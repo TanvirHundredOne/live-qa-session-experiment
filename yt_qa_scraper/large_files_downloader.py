@@ -94,12 +94,14 @@ def download_transcript(url, folder, langs=("en-orig"), max_tries=5):
 # %%
 
 # %%
-root_csv_path = Path("/home/safi/Desktop/projects/yt_qa_scraper/stage2/csv_files")
+root_csv_path = Path(
+    "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2/csv_files"
+)
 root_video_folder = Path(
-    "/home/safi/Desktop/projects/yt_qa_scraper/stage2/video_folder"
+    "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2/video_folder"
 )
 root_transcript_folder = Path(
-    "/home/safi/Desktop/projects/yt_qa_scraper/stage2/transcript_folder"
+    "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2/transcript_folder"
 )
 
 # for playlist_url in [
@@ -108,13 +110,15 @@ root_transcript_folder = Path(
 # ]:
 for csv_path in root_csv_path.glob("**/*.csv"):
     # csv_path = Path(
-    #     "/home/safi/Desktop/projects/yt_qa_scraper/stage2/csv_files/temp_dump_caltech_lfd.csv"
+    #     "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2/csv_files/temp_dump_caltech_lfd.csv"
     # )
     df = pd.read_csv(csv_path)
     # %%
 
     video_folder = root_video_folder / csv_path.stem.removeprefix("temp_dump_")
-    transcript_folder = root_transcript_folder / csv_path.stem.removeprefix("temp_dump_")
+    transcript_folder = root_transcript_folder / csv_path.stem.removeprefix(
+        "temp_dump_"
+    )
 
     # video_folder = root_video_folder / URL(playlist_url).query["list"]
     # transcript_folder = root_transcript_folder / URL(playlist_url).query["list"]

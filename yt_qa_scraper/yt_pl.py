@@ -37,6 +37,18 @@ def get_playlist_videos(playlist_url):
     return videos
 
 
+def get_video_title(url):
+    opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "skip_download": True,
+    }
+
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(url, download=False)
+        return info.get("title")
+
+
 # %% Example
 if __name__ == "__main__":
     playlist_url = (
@@ -48,6 +60,8 @@ if __name__ == "__main__":
     for video in videos:
         print(f"{video['number']}. {video['title']}")
         print(video["url"])
+        print(get_video_title(video["url"]))
+        print(video["title"])
         print()
 
 # %%

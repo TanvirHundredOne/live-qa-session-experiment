@@ -282,7 +282,9 @@ def ask_yt(yt_video_url, question, output_file, debugger_address="127.0.0.1:9222
 # -----------------------------
 
 if __name__ == "__main__":
-    ROOT = Path("/home/safi/Desktop/projects/yt_qa_scraper/stage2")
+    ROOT = Path(
+        "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2"
+    )
     # VIDEO_URL = "https://www.youtube.com/watch?v=KmjklPj0ob0"
     # v_code = URL(VIDEO_URL).query["v"]
     # QUESTION = "What questions are asked durring this whole lecture?"
