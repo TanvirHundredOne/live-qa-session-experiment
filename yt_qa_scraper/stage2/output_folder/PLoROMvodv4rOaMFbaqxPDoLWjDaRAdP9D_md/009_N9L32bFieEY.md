@@ -1,0 +1,638 @@
+Questions and Answers During the Video
+1. What is Natural Language Generation?
+**Question**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:02:32](https://www.youtube.com/watch?v=N9L32bFieEY&t=152s)
+
+- **End:** [00:02:35](https://www.youtube.com/watch?v=N9L32bFieEY&t=155s)
+
+- **Question:** Let's ask the question of what is natural language generation?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:02:36](https://www.youtube.com/watch?v=N9L32bFieEY&t=156s)
+
+- **End:** [00:03:08](https://www.youtube.com/watch?v=N9L32bFieEY&t=188s)
+
+- **Addresses:** 1
+
+- **Answer:** Natural language generation (NLG) is one side of natural language processing, where the task output is in natural language. It focuses on systems that produce fluent, coherent, and useful language outputs for human consumption.
+
+
+
+**Answer status:** Fully answered
+
+
+
+2. Examples of Natural Language Generation
+**Question**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:03:27](https://www.youtube.com/watch?v=N9L32bFieEY&t=207s)
+
+- **End:** [00:03:30](https://www.youtube.com/watch?v=N9L32bFieEY&t=210s)
+
+- **Question:** First, what are some examples of natural language generation?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:03:30](https://www.youtube.com/watch?v=N9L32bFieEY&t=210s)
+
+- **End:** [00:04:40](https://www.youtube.com/watch?v=N9L32bFieEY&t=280s)
+
+- **Addresses:** 2
+
+- **Answer:** Examples include machine translation, digital assistants (Siri, Alexa), summarization systems, creative story writing, data-to-text generation, and visual description-based systems like image captioning.
+
+
+
+**Answer status:** Fully answered
+
+
+
+3. How to categorize NLG tasks?
+**Question**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:05:42](https://www.youtube.com/watch?v=N9L32bFieEY&t=342s)
+
+- **End:** [00:05:47](https://www.youtube.com/watch?v=N9L32bFieEY&t=347s)
+
+- **Question:** So there are so many tasks that actually belong to the nlg category, so how do we categorize these tasks?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:05:47](https://www.youtube.com/watch?v=N9L32bFieEY&t=347s)
+
+- **End:** [00:07:33](https://www.youtube.com/watch?v=N9L32bFieEY&t=453s)
+
+- **Addresses:** 3
+
+- **Answer:** One common way is to think about the open-endedness of the task on a spectrum. Non-open-ended tasks (machine translation, summarization) have outputs mostly determined by the input. Open-ended tasks (story generation, dialogue) have a large space of valid outputs.
+
+
+
+**Answer status:** Fully answered
+
+
+
+4. How to formalize the categorization of NLG tasks?
+**Question**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:08:10](https://www.youtube.com/watch?v=N9L32bFieEY&t=490s)
+
+- **End:** [00:08:13](https://www.youtube.com/watch?v=N9L32bFieEY&t=493s)
+
+- **Question:** How do we formalize this categorization?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:08:13](https://www.youtube.com/watch?v=N9L32bFieEY&t=493s)
+
+- **End:** [00:08:27](https://www.youtube.com/watch?v=N9L32bFieEY&t=507s)
+
+- **Addresses:** 4
+
+- **Answer:** One way of formalizing it is by computing the entropy of the NLG system. High entropy indicates more open-ended tasks, while low entropy indicates less open-ended tasks.
+
+
+
+**Answer status:** Fully answered
+
+
+
+5. Clarification on Teacher Forcing vs Student Forcing
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:14:13](https://www.youtube.com/watch?v=N9L32bFieEY&t=853s)
+
+- **End:** [00:14:24](https://www.youtube.com/watch?v=N9L32bFieEY&t=864s)
+
+- **Question:** Could you explain the difference between teacher forcing and student forcing?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:14:26](https://www.youtube.com/watch?v=N9L32bFieEY&t=866s)
+
+- **End:** [00:15:00](https://www.youtube.com/watch?v=N9L32bFieEY&t=900s)
+
+- **Addresses:** 5
+
+- **Answer:** Teacher forcing uses gold-standard reference data up until timestamp T to train the model to predict the next token. Student forcing does not have access to gold reference data; instead, the model uses its own generated text as input to predict the next token.
+
+
+
+**Answer status:** Fully answered
+
+
+
+6. Is the online magnitude a detector for machine-generated text?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:21:16](https://www.youtube.com/watch?v=N9L32bFieEY&t=1276s)
+
+- **End:** [00:21:24](https://www.youtube.com/watch?v=N9L32bFieEY&t=1284s)
+
+- **Question:** Is the online magnitude a detector of whether some text is generated by a machine?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:21:24](https://www.youtube.com/watch?v=N9L32bFieEY&t=1284s)
+
+- **End:** [00:22:14](https://www.youtube.com/watch?v=N9L32bFieEY&t=1334s)
+
+- **Addresses:** 6
+
+- **Answer:** Not really. It can only detect simple things that humans can also detect, like repetition. More robust decoding approaches exist that generate text looking more human-like, so it's not the definitive answer for detection.
+
+
+
+**Answer status:** Fully answered
+
+
+
+7. How does top-k sampling help?
+**Question**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:24:10](https://www.youtube.com/watch?v=N9L32bFieEY&t=1450s)
+
+- **End:** [00:24:18](https://www.youtube.com/watch?v=N9L32bFieEY&t=1458s)
+
+- **Question:** The solution here that we have for this problem of long tail is that we should just cut off the tail, we should just zero out the probabilities that we don't want and one idea is called top-k sampling. How does that work?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:24:18](https://www.youtube.com/watch?v=N9L32bFieEY&t=1458s)
+
+- **End:** [00:24:28](https://www.youtube.com/watch?v=N9L32bFieEY&t=1468s)
+
+- **Addresses:** 7
+
+- **Answer:** The idea is that we would only sample from the top-k tokens in the probability distribution.
+
+
+
+**Answer status:** Fully answered
+
+
+
+8. Why not use weighted sampling instead of top-k?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:25:41](https://www.youtube.com/watch?v=N9L32bFieEY&t=1541s)
+
+- **End:** [00:25:56](https://www.youtube.com/watch?v=N9L32bFieEY&t=1556s)
+
+- **Question:** Why don't we consider the case where we sample and then we just weight the probability of each word by its score or something rather than just looking at top-k?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:30:36](https://www.youtube.com/watch?v=N9L32bFieEY&t=1836s)
+
+- **End:** [00:31:05](https://www.youtube.com/watch?v=N9L32bFieEY&t=1865s)
+
+- **Addresses:** 8
+
+- **Answer:** Doing top-k or top-p sampling does not necessarily save compute time, as you still need to calculate softmax over the entire vocabulary to properly compute the distribution. These methods are intended for improving performance rather than saving compute.
+
+
+
+**Answer status:** Fully answered
+
+
+
+9. How to select the best candidate in re-ranking?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:37:22](https://www.youtube.com/watch?v=N9L32bFieEY&t=2242s)
+
+- **End:** [00:37:31](https://www.youtube.com/watch?v=N9L32bFieEY&t=2251s)
+
+- **Question:** What is the strategy usually used to generate these other candidates and how do we choose the best one?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:37:31](https://www.youtube.com/watch?v=N9L32bFieEY&t=2251s)
+
+- **End:** [00:38:45](https://www.youtube.com/watch?v=N9L32bFieEY&t=2325s)
+
+- **Addresses:** 9
+
+- **Answer:** You sample from the model multiple times to get different candidates. Once you have a bunch of samples, you re-rank them using a scoring function (like style, coherence, or consistency) and select the candidate with the highest score.
+
+
+
+**Answer status:** Fully answered
+
+
+
+10. What is perplexity?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:39:02](https://www.youtube.com/watch?v=N9L32bFieEY&t=2342s)
+
+- **End:** [00:39:08](https://www.youtube.com/watch?v=N9L32bFieEY&t=2348s)
+
+- **Question:** Sorry, what is perplexity?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:39:08](https://www.youtube.com/watch?v=N9L32bFieEY&t=2348s)
+
+- **End:** [00:39:28](https://www.youtube.com/watch?v=N9L32bFieEY&t=2368s)
+
+- **Addresses:** 10
+
+- **Answer:** Perplexity can be regarded as being proportional to the negative log probabilities. A high perplexity indicates a low probability (you are more perplexed), while a low perplexity indicates a higher probability.
+
+
+
+**Answer status:** Fully answered
+
+
+
+11. What is gold text?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:43:57](https://www.youtube.com/watch?v=N9L32bFieEY&t=2637s)
+
+- **End:** [00:44:03](https://www.youtube.com/watch?v=N9L32bFieEY&t=2643s)
+
+- **Question:** What does gold mean?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:44:03](https://www.youtube.com/watch?v=N9L32bFieEY&t=2643s)
+
+- **End:** [00:44:11](https://www.youtube.com/watch?v=N9L32bFieEY&t=2651s)
+
+- **Addresses:** 11
+
+- **Answer:** Gold just means human-written text in the corpus.
+
+
+
+**Answer status:** Fully answered
+
+
+
+12. Are reinforcement learning and architecture orthogonal?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:49:37](https://www.youtube.com/watch?v=N9L32bFieEY&t=2977s)
+
+- **End:** [00:49:40](https://www.youtube.com/watch?v=N9L32bFieEY&t=2980s)
+
+- **Question:** Can you just use that with any architecture?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:49:40](https://www.youtube.com/watch?v=N9L32bFieEY&t=2980s)
+
+- **End:** [00:49:50](https://www.youtube.com/watch?v=N9L32bFieEY&t=2990s)
+
+- **Addresses:** 12
+
+- **Answer:** Yes, the questions about architecture and objectives are orthogonal. You can apply it to an LSTM or a Transformer.
+
+
+
+**Answer status:** Fully answered
+
+
+
+13. How did they implement RLHF in ChatGPT?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:49:54](https://www.youtube.com/watch?v=N9L32bFieEY&t=2994s)
+
+- **End:** [00:50:02](https://www.youtube.com/watch?v=N9L32bFieEY&t=3002s)
+
+- **Question:** Can you just, like, with the model, fine-tune for this, for example, can we build another Transformer to calculate?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:50:02](https://www.youtube.com/watch?v=N9L32bFieEY&t=3002s)
+
+- **End:** [00:50:39](https://www.youtube.com/watch?v=N9L32bFieEY&t=3039s)
+
+- **Addresses:** 13
+
+- **Answer:** They used GPT-3 as the generator (policy model) and another pre-trained model (also likely GPT-3) fine-tuned on human preferences as the reward model. They then put the reward model into RL and updated the policy model.
+
+
+
+**Answer status:** Fully answered
+
+
+
+14. Difference between Dagger and Scheduled Sampling?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [00:52:43](https://www.youtube.com/watch?v=N9L32bFieEY&t=3163s)
+
+- **End:** [00:53:01](https://www.youtube.com/watch?v=N9L32bFieEY&t=3181s)
+
+- **Question:** Do you mean the difference between Dagger and scheduled sampling is how long the sequence is?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [00:53:01](https://www.youtube.com/watch?v=N9L32bFieEY&t=3181s)
+
+- **End:** [00:54:14](https://www.youtube.com/watch?v=N9L32bFieEY&t=3254s)
+
+- **Addresses:** 14
+
+- **Answer:** Roughly, yes. Dagger is a higher-level framework where you aggregate data after an epoch, whereas scheduled sampling is a smoother, more flexible method for integrating data during training. Both aim to help the model learn to correct itself.
+
+
+
+**Answer status:** Fully answered
+
+
+
+15. Why discretize in the Moth score?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [01:03:23](https://www.youtube.com/watch?v=N9L32bFieEY&t=3803s)
+
+- **End:** [01:03:28](https://www.youtube.com/watch?v=N9L32bFieEY&t=3808s)
+
+- **Question:** Why do we want to discretize it?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [01:03:28](https://www.youtube.com/watch?v=N9L32bFieEY&t=3808s)
+
+- **End:** [01:04:47](https://www.youtube.com/watch?v=N9L32bFieEY&t=3887s)
+
+- **Addresses:** 15
+
+- **Answer:** It is hard to work with a continuous space because sentences in it act like Dirac delta distributions. Discretization via k-means clustering allows for a smoother distribution, making it easier to quantify distance metrics or divergence.
+
+
+
+**Answer status:** Fully answered
+
+
+
+16. Explanation of Moth score?
+**Question**
+
+
+
+
+- **Speaker:** Audience Member
+
+- **Start:** [01:06:47](https://www.youtube.com/watch?v=N9L32bFieEY&t=4007s)
+
+- **End:** [01:06:55](https://www.youtube.com/watch?v=N9L32bFieEY&t=4015s)
+
+- **Question:** I'm still trying to understand the Moth score. Is it possible to write it in even just kind of pseudo-simple form?
+
+
+
+**Answer**
+
+
+**Response segment 1**
+
+
+
+
+- **Speaker:** Presenter (Xiang Lisa Li)
+
+- **Start:** [01:06:58](https://www.youtube.com/watch?v=N9L32bFieEY&t=4018s)
+
+- **End:** [01:07:15](https://www.youtube.com/watch?v=N9L32bFieEY&t=4035s)
+
+- **Addresses:** 16
+
+- **Answer:** I think it's possible, but I want to finish my slides. Happy to chat after class. You can search for the Moth score paper; I think it was one of the best papers in a conference like ICML or NeurIPS.
+
+
+
+**Answer status:** No answer found (Deferred to after class)
