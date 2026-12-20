@@ -1,0 +1,7135 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 9715,
+    "dDurationMs": 4755,
+    "segs": [ {
+      "utf8": "My name Kristen, so\nI'm at Irrational Labs right now."
+    } ]
+  }, {
+    "tStartMs": 14470,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "At Irrational Labs how many\nof you know Dan Ariely?"
+    } ]
+  }, {
+    "tStartMs": 18040,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "Great."
+    } ]
+  }, {
+    "tStartMs": 18660,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "So, he's a kind of famed author,\nprofessor at Duke."
+    } ]
+  }, {
+    "tStartMs": 22870,
+    "dDurationMs": 3943,
+    "segs": [ {
+      "utf8": "And kind of a thought leader, he is\na though leader in behavioral economics."
+    } ]
+  }, {
+    "tStartMs": 26813,
+    "dDurationMs": 3879,
+    "segs": [ {
+      "utf8": "So what Irrational Labs does is\ntry to merge this understanding"
+    } ]
+  }, {
+    "tStartMs": 30692,
+    "dDurationMs": 2488,
+    "segs": [ {
+      "utf8": "of human behavior, human psychology,"
+    } ]
+  }, {
+    "tStartMs": 33180,
+    "dDurationMs": 4901,
+    "segs": [ {
+      "utf8": "and then teach products that are trying\nto change the world how to better improve"
+    } ]
+  }, {
+    "tStartMs": 38081,
+    "dDurationMs": 4639,
+    "segs": [ {
+      "utf8": "their users lives through understanding\nthe psychology of their users."
+    } ]
+  }, {
+    "tStartMs": 42720,
+    "dDurationMs": 3818,
+    "segs": [ {
+      "utf8": "Partly trying to take the academic world\nand say, hey folks, there's learnings"
+    } ]
+  }, {
+    "tStartMs": 46538,
+    "dDurationMs": 3594,
+    "segs": [ {
+      "utf8": "over here that you guys should be trying\nto pay attention to while you go try and"
+    } ]
+  }, {
+    "tStartMs": 50132,
+    "dDurationMs": 2792,
+    "segs": [ {
+      "utf8": "build products that will\nchange people's lives forever."
+    } ]
+  }, {
+    "tStartMs": 52924,
+    "dDurationMs": 1867,
+    "segs": [ {
+      "utf8": "So, how we do that?"
+    } ]
+  }, {
+    "tStartMs": 54791,
+    "dDurationMs": 5854,
+    "segs": [ {
+      "utf8": "We don't like to say consulting but\nwe help companies do this."
+    } ]
+  }, {
+    "tStartMs": 60645,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "We're helping Google, we've helped Intuit,\nNetflix, Fidelity, Lyft."
+    } ]
+  }, {
+    "tStartMs": 66375,
+    "dDurationMs": 3896,
+    "segs": [ {
+      "utf8": "And basically they come to us with\nall sorts of problems from trying to"
+    } ]
+  }, {
+    "tStartMs": 70271,
+    "dDurationMs": 3629,
+    "segs": [ {
+      "utf8": "increasing willingness to pay,\nto helping people save money,"
+    } ]
+  }, {
+    "tStartMs": 73900,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "to helping people save time,\nemploying motivation, you name it."
+    } ]
+  }, {
+    "tStartMs": 77750,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "And you think about the stuff that's in\nthe academic world about understanding"
+    } ]
+  }, {
+    "tStartMs": 81350,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "human behavior, and it can be applied\nto help them solve their problems."
+    } ]
+  }, {
+    "tStartMs": 84600,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "We also do events."
+    } ]
+  }, {
+    "tStartMs": 85300,
+    "dDurationMs": 4424,
+    "segs": [ {
+      "utf8": "So every year, we'll have start ups and\nacademics get in a room and hang out for"
+    } ]
+  }, {
+    "tStartMs": 89724,
+    "dDurationMs": 2765,
+    "segs": [ {
+      "utf8": "about three days and\nbasically share insights."
+    } ]
+  }, {
+    "tStartMs": 92489,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "And they walk away with the experiment\ndesigns to the academics learn what folks"
+    } ]
+  }, {
+    "tStartMs": 96999,
+    "dDurationMs": 4107,
+    "segs": [ {
+      "utf8": "in the real world are doing and\nthe products people actually have a theory"
+    } ]
+  }, {
+    "tStartMs": 101106,
+    "dDurationMs": 2854,
+    "segs": [ {
+      "utf8": "that can shortcut a little\nbit of their road maps."
+    } ]
+  }, {
+    "tStartMs": 103960,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "And then most recently,\nI'm very excited about this,"
+    } ]
+  }, {
+    "tStartMs": 106200,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "on Monday we're releasing workbooks."
+    } ]
+  }, {
+    "tStartMs": 108240,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "So we basically, took the last year and\na half and said, very nice, and"
+    } ]
+  }, {
+    "tStartMs": 111820,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "you can definitely read Daniel Kahneman,\nThinking Fast and Slow, Dan books."
+    } ]
+  }, {
+    "tStartMs": 115650,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "But in general, there's still\nthis kind of missing link between"
+    } ]
+  }, {
+    "tStartMs": 119810,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "how we talk about the learnings of\nhuman behavior and product folks."
+    } ]
+  }, {
+    "tStartMs": 123840,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "And so these workbooks are our effort,\nthere's about ten of them."
+    } ]
+  }, {
+    "tStartMs": 126360,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "And they go through key behaviors and\nincentives and"
+    } ]
+  }, {
+    "tStartMs": 128230,
+    "dDurationMs": 3602,
+    "segs": [ {
+      "utf8": "pricing and\nsocial proof to try connect the gap."
+    } ]
+  }, {
+    "tStartMs": 131832,
+    "dDurationMs": 1918,
+    "segs": [ {
+      "utf8": "It is literally we want\npeople to print this out."
+    } ]
+  }, {
+    "tStartMs": 133750,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "I know this is crazy."
+    } ]
+  }, {
+    "tStartMs": 135460,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "I don't even know what I'm thinking."
+    } ]
+  }, {
+    "tStartMs": 136580,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "But thinking is you would sit in\na room with your product team and"
+    } ]
+  }, {
+    "tStartMs": 139660,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "think about how do you intervene\nin a users life to help them"
+    } ]
+  }, {
+    "tStartMs": 144200,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "to bridge this intention and action gap."
+    } ]
+  }, {
+    "tStartMs": 147360,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "And trying to give the folks the tools\nto do that versus just talking three or"
+    } ]
+  }, {
+    "tStartMs": 151710,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "five users."
+    } ]
+  }, {
+    "tStartMs": 153490,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "Which is very nice, very insightful but\nwe think there's probably a better way."
+    } ]
+  }, {
+    "tStartMs": 156810,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "And that's kind of what I'm going to talk\ntoday about is there's a better way."
+    } ]
+  }, {
+    "tStartMs": 159980,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "So as a product community, you know, we\ncan, we're trying to change people's lives"
+    } ]
+  }, {
+    "tStartMs": 163410,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "and I think that we could be doing\nit in a more successful way."
+    } ]
+  }, {
+    "tStartMs": 168260,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "The one way we could do this,\noops, I just ruined it."
+    } ]
+  }, {
+    "tStartMs": 173930,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "So we could start by looking at\nthe product and basically say what"
+    } ]
+  }, {
+    "tStartMs": 177200,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "are principles of product development that\nwould help us design better products?"
+    } ]
+  }, {
+    "tStartMs": 180950,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "But what I propose, because behavioral\neconomics is really about the study of how"
+    } ]
+  }, {
+    "tStartMs": 184420,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "people make decisions,\nthat we take more lessons from life."
+    } ]
+  }, {
+    "tStartMs": 187330,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "So, I'm going to share some lessons from\nmy life, and then we'll apply it and"
+    } ]
+  }, {
+    "tStartMs": 190400,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "figure out how to scale that out into\nprinciples of product, product and"
+    } ]
+  }, {
+    "tStartMs": 195140,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "behavioral design thinking."
+    } ]
+  }, {
+    "tStartMs": 196670,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "So obviously,\nevery good story starts with the womb."
+    } ]
+  }, {
+    "tStartMs": 199810,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "And so I'm a twin."
+    } ]
+  }, {
+    "tStartMs": 201510,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "That’s me, this is my sister and\nwe're fraternal twins."
+    } ]
+  }, {
+    "tStartMs": 204550,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "And if you don't know about fraternal\ntwins what happens is that about 99.95% of"
+    } ]
+  }, {
+    "tStartMs": 209000,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "our DNA is the same just like sisters."
+    } ]
+  }, {
+    "tStartMs": 212140,
+    "dDurationMs": 4487,
+    "segs": [ {
+      "utf8": "But the thing about fraternal twins is\nthat we share basically everything, right?"
+    } ]
+  }, {
+    "tStartMs": 216627,
+    "dDurationMs": 4869,
+    "segs": [ {
+      "utf8": "So, we shared bunk beds, obviously\nparents, lunches, clothes, classes,"
+    } ]
+  }, {
+    "tStartMs": 221496,
+    "dDurationMs": 4521,
+    "segs": [ {
+      "utf8": "sports, transportation to and\nfrom school, like everything, right?"
+    } ]
+  }, {
+    "tStartMs": 226017,
+    "dDurationMs": 3886,
+    "segs": [ {
+      "utf8": "Actually, so the funny thing,\nI told my sister this litter spiel for"
+    } ]
+  }, {
+    "tStartMs": 229903,
+    "dDurationMs": 1274,
+    "segs": [ {
+      "utf8": "the slide last night."
+    } ]
+  }, {
+    "tStartMs": 231177,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "And so this is what I'm going to say and\nshe's like Brittany we shared everything."
+    } ]
+  }, {
+    "tStartMs": 234627,
+    "dDurationMs": 5046,
+    "segs": [ {
+      "utf8": "And then she looks at me, Kristen we\nshared everything except boyfriends."
+    } ]
+  }, {
+    "tStartMs": 239673,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "Like this is a very on point comment, and\nthen we looked at each other and said,"
+    } ]
+  }, {
+    "tStartMs": 243183,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "actually one, and I was like,"
+    } ]
+  }, {
+    "tStartMs": 244423,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "wow, that's, [LAUGH],\nI'll share that with the class tomorrow."
+    } ]
+  }, {
+    "tStartMs": 248863,
+    "dDurationMs": 3327,
+    "segs": [ {
+      "utf8": "And so, but if you think about this,\nand how similar we are."
+    } ]
+  }, {
+    "tStartMs": 252190,
+    "dDurationMs": 4662,
+    "segs": [ {
+      "utf8": "This is what we look like now, this is\nmy sister she is a yogi, meditative,"
+    } ]
+  }, {
+    "tStartMs": 256852,
+    "dDurationMs": 2896,
+    "segs": [ {
+      "utf8": "like somebody who's\nlike pure San Franscio."
+    } ]
+  }, {
+    "tStartMs": 259748,
+    "dDurationMs": 4298,
+    "segs": [ {
+      "utf8": "Like this girl she just represents\nthe culture of yogis in San Franscio and"
+    } ]
+  }, {
+    "tStartMs": 264046,
+    "dDurationMs": 5024,
+    "segs": [ {
+      "utf8": "I'm this professional multitasker,\nI leave during stretching exercises."
+    } ]
+  }, {
+    "tStartMs": 269070,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "Yeah, at the end of workouts,\nI could be doing three things."
+    } ]
+  }, {
+    "tStartMs": 273030,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "But if I'm doing one, this is terrible."
+    } ]
+  }, {
+    "tStartMs": 275020,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "And you think about how actually\nwe became so different."
+    } ]
+  }, {
+    "tStartMs": 277810,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "And in reality, it's that, and\nthis is kind of the first lesson here."
+    } ]
+  }, {
+    "tStartMs": 280870,
+    "dDurationMs": 2115,
+    "segs": [ {
+      "utf8": "We have small details\nmake a big difference."
+    } ]
+  }, {
+    "tStartMs": 282985,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "All right, so the very small\ndetails obviously in our DNA and"
+    } ]
+  }, {
+    "tStartMs": 285815,
+    "dDurationMs": 3345,
+    "segs": [ {
+      "utf8": "in our environment make a huge\ndifference on the outcomes of our lives."
+    } ]
+  }, {
+    "tStartMs": 290570,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "We'll go on to the next one."
+    } ]
+  }, {
+    "tStartMs": 292250,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "So other big decisions and\nmaybe this has hit you guys before."
+    } ]
+  }, {
+    "tStartMs": 295010,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "Coming to Stanford,\nit'll hit you after but at some point,"
+    } ]
+  }, {
+    "tStartMs": 297830,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "you have to make a decision\nabout where you want to live."
+    } ]
+  }, {
+    "tStartMs": 301230,
+    "dDurationMs": 6820,
+    "segs": [ {
+      "utf8": "And so after school, I had a job offer\nfrom a nice consulting company in Chicago."
+    } ]
+  }, {
+    "tStartMs": 308050,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "Or I was going to go with Intuit and\nhang out in San Francisco."
+    } ]
+  }, {
+    "tStartMs": 312280,
+    "dDurationMs": 3099,
+    "segs": [ {
+      "utf8": "And so the obvious thing, you look at\nhow much they're going to pay you."
+    } ]
+  }, {
+    "tStartMs": 316915,
+    "dDurationMs": 3464,
+    "segs": [ {
+      "utf8": "And Intuit is paying me $9,000 more and\nas any college kid I was like this"
+    } ]
+  }, {
+    "tStartMs": 320379,
+    "dDurationMs": 3271,
+    "segs": [ {
+      "utf8": "is a very good deal,\n$9,000 more in San Francisco, fabulous."
+    } ]
+  }, {
+    "tStartMs": 323650,
+    "dDurationMs": 891,
+    "segs": [ {
+      "utf8": "And then you think,"
+    } ]
+  }, {
+    "tStartMs": 324541,
+    "dDurationMs": 2679,
+    "segs": [ {
+      "utf8": "well this is a terrible way to\nthink about the world, [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 327220,
+    "dDurationMs": 4334,
+    "segs": [ {
+      "utf8": "San Francisco is actually much more\nexpensive as I soon found out when"
+    } ]
+  }, {
+    "tStartMs": 331554,
+    "dDurationMs": 1066,
+    "segs": [ {
+      "utf8": "I got here."
+    } ]
+  }, {
+    "tStartMs": 332620,
+    "dDurationMs": 2476,
+    "segs": [ {
+      "utf8": "I looked this up and\nit's 100% more for bread."
+    } ]
+  }, {
+    "tStartMs": 335096,
+    "dDurationMs": 3884,
+    "segs": [ {
+      "utf8": "[LAUGH] And it's 78% more for rent."
+    } ]
+  }, {
+    "tStartMs": 338980,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "But what I did is something\ncalled this money illusion."
+    } ]
+  }, {
+    "tStartMs": 341520,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "So you take x and you take x plus 9,\nand then you say which is better?"
+    } ]
+  }, {
+    "tStartMs": 345200,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "Now you have something that's better."
+    } ]
+  }, {
+    "tStartMs": 346490,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "It's a very easy to do equation."
+    } ]
+  }, {
+    "tStartMs": 348370,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "But the reality is that's\nnot what I should have done."
+    } ]
+  }, {
+    "tStartMs": 350780,
+    "dDurationMs": 1130,
+    "segs": [ {
+      "utf8": "Despite the cost of living,"
+    } ]
+  }, {
+    "tStartMs": 351910,
+    "dDurationMs": 2018,
+    "segs": [ {
+      "utf8": "you think about what I should\nhave paid attention to."
+    } ]
+  }, {
+    "tStartMs": 353928,
+    "dDurationMs": 3172,
+    "segs": [ {
+      "utf8": "And you know, the commutes."
+    } ]
+  }, {
+    "tStartMs": 357100,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "I'm living in San Francisco,\ngoing to Mountain View"
+    } ]
+  }, {
+    "tStartMs": 361070,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "commute is not one of the things that\nincreases our happiness by any means."
+    } ]
+  }, {
+    "tStartMs": 366750,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "The culture, so you have all these\ntext folks in San Fransisco."
+    } ]
+  }, {
+    "tStartMs": 370340,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "You've got kind of like\nthe Midwest corn playing"
+    } ]
+  }, {
+    "tStartMs": 373190,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "dodgeball after work folks in Chicago."
+    } ]
+  }, {
+    "tStartMs": 375780,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "And then, the other thing is\nobviously this concept of mating."
+    } ]
+  }, {
+    "tStartMs": 379530,
+    "dDurationMs": 1182,
+    "segs": [ {
+      "utf8": "Possibility this is what you should look"
+    } ]
+  }, {
+    "tStartMs": 380712,
+    "dDurationMs": 1502,
+    "segs": [ {
+      "utf8": "at if your planning on\nmaking a long term decision."
+    } ]
+  }, {
+    "tStartMs": 382214,
+    "dDurationMs": 2411,
+    "segs": [ {
+      "utf8": "They'll have impact."
+    } ]
+  }, {
+    "tStartMs": 384625,
+    "dDurationMs": 4105,
+    "segs": [ {
+      "utf8": "And there are more men in\nSan Fransisco less in Chicago."
+    } ]
+  }, {
+    "tStartMs": 388730,
+    "dDurationMs": 4167,
+    "segs": [ {
+      "utf8": "But then again, as I was doing this\nresearch, I realized I include engineers."
+    } ]
+  }, {
+    "tStartMs": 392897,
+    "dDurationMs": 2772,
+    "segs": [ {
+      "utf8": "\u003e\u003e [SOUND]\n\u003e\u003e I know."
+    } ]
+  }, {
+    "tStartMs": 395669,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "[LAUGH] Just kidding guys."
+    } ]
+  }, {
+    "tStartMs": 396890,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Totally kidding."
+    } ]
+  }, {
+    "tStartMs": 398370,
+    "dDurationMs": 3325,
+    "segs": [ {
+      "utf8": "Seeing how that would go."
+    } ]
+  }, {
+    "tStartMs": 401695,
+    "dDurationMs": 2165,
+    "segs": [ {
+      "utf8": "[LAUGH] Okay, so the point of this though."
+    } ]
+  }, {
+    "tStartMs": 403860,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "You're moving across cities,\nhuge life decision and you're paying"
+    } ]
+  }, {
+    "tStartMs": 407420,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "attention to what you're paying attention\nto incorrect math in only one factor, but"
+    } ]
+  }, {
+    "tStartMs": 412100,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "it's the most salient factor."
+    } ]
+  }, {
+    "tStartMs": 413950,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "And so, I actually was using my\ngut intuition on this, in theory,"
+    } ]
+  }, {
+    "tStartMs": 419030,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "one of the biggest decisions\nthat I'll make in my life, or"
+    } ]
+  }, {
+    "tStartMs": 421810,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "one thing that determines\noutcome the most."
+    } ]
+  }, {
+    "tStartMs": 425430,
+    "dDurationMs": 5311,
+    "segs": [ {
+      "utf8": "Okay so, the next kind of life epiphany\nonly happened about six months ago."
+    } ]
+  }, {
+    "tStartMs": 430741,
+    "dDurationMs": 2719,
+    "segs": [ {
+      "utf8": "And so six months ago,\nI started using Stitch Fix."
+    } ]
+  }, {
+    "tStartMs": 433460,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "Do we know Stitch Fix?"
+    } ]
+  }, {
+    "tStartMs": 435110,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "Trunk club for men."
+    } ]
+  }, {
+    "tStartMs": 437730,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "So these are services\nthat ship you clothes."
+    } ]
+  }, {
+    "tStartMs": 441800,
+    "dDurationMs": 2696,
+    "segs": [ {
+      "utf8": "You try them on, and\nif you don't like them you ship them back."
+    } ]
+  }, {
+    "tStartMs": 444496,
+    "dDurationMs": 3664,
+    "segs": [ {
+      "utf8": "Kind of crazy, right?"
+    } ]
+  }, {
+    "tStartMs": 448160,
+    "dDurationMs": 3052,
+    "segs": [ {
+      "utf8": "So it's like a Zappos, but\ninstead of you going and ordering,"
+    } ]
+  }, {
+    "tStartMs": 451212,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "they literally just ship you\na ton of clothes, six items."
+    } ]
+  }, {
+    "tStartMs": 454042,
+    "dDurationMs": 3488,
+    "segs": [ {
+      "utf8": "I don't know what Trunk Club does, ship\nyou items and then you ship them back."
+    } ]
+  }, {
+    "tStartMs": 457530,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "Before Stitch Fix, I didn't get any\ncompliments on my clothes, nothing."
+    } ]
+  }, {
+    "tStartMs": 463640,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "And I realized the reason I signed up for\nStitch Fix is my roommate,"
+    } ]
+  }, {
+    "tStartMs": 466850,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "I got a new room mate and\nshe's very, very stylish."
+    } ]
+  }, {
+    "tStartMs": 469270,
+    "dDurationMs": 1846,
+    "segs": [ {
+      "utf8": "She's like a person, for females."
+    } ]
+  }, {
+    "tStartMs": 471116,
+    "dDurationMs": 1856,
+    "segs": [ {
+      "utf8": "Like it's like, she has toe polish,"
+    } ]
+  }, {
+    "tStartMs": 472972,
+    "dDurationMs": 3158,
+    "segs": [ {
+      "utf8": "she has nail polish on her toes\nthat matches like her bag."
+    } ]
+  }, {
+    "tStartMs": 476130,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "This is the extent of how\nstylish this woman is."
+    } ]
+  }, {
+    "tStartMs": 478770,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "I was really why don't I do this?"
+    } ]
+  }, {
+    "tStartMs": 480660,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "And it's not that I don't want to be."
+    } ]
+  }, {
+    "tStartMs": 482980,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Stylish, that looks very nice, right?"
+    } ]
+  }, {
+    "tStartMs": 485420,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "Like who wouldn't want to look very nice,\nthis is great."
+    } ]
+  }, {
+    "tStartMs": 488390,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "What I realized is that it\nwas actually a lot of work,"
+    } ]
+  }, {
+    "tStartMs": 492430,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "being stylish is a lot of work."
+    } ]
+  }, {
+    "tStartMs": 493790,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "And so\nit's not that I didn't want to be stylish,"
+    } ]
+  }, {
+    "tStartMs": 495230,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "it's actually there was a ton of friction\ninvolved with me wanting to be stylish and"
+    } ]
+  }, {
+    "tStartMs": 498880,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "me actually being stylish."
+    } ]
+  }, {
+    "tStartMs": 499870,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "And so Stitch Fix comes along,\nships me clothes."
+    } ]
+  }, {
+    "tStartMs": 502500,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "I have them, I try them on and now like\nliterally before six months ago I was"
+    } ]
+  }, {
+    "tStartMs": 506520,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "wearing black and this is the only\ntime that I would get compliments,"
+    } ]
+  }, {
+    "tStartMs": 509390,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "and now I'm actually now I'm\npointing them out so you have to,"
+    } ]
+  }, {
+    "tStartMs": 513560,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "hopefully it passes the bar of just\nbeing better than just all black,"
+    } ]
+  }, {
+    "tStartMs": 517340,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "but in reality it also\nmakes the decision harder."
+    } ]
+  }, {
+    "tStartMs": 520160,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "And if you think about that decision and\nno way could Stitch Fix could be better"
+    } ]
+  }, {
+    "tStartMs": 524770,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "at deciding what I would like than I am,\nright?"
+    } ]
+  }, {
+    "tStartMs": 527020,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "I've answered five question questionnaire."
+    } ]
+  }, {
+    "tStartMs": 529150,
+    "dDurationMs": 3676,
+    "segs": [ {
+      "utf8": "How could I possibly like the stuff\nthat Stitch Fix sends me more than me"
+    } ]
+  }, {
+    "tStartMs": 532826,
+    "dDurationMs": 3945,
+    "segs": [ {
+      "utf8": "infesting looking for clothes that\nwould actually fit and look nice on me."
+    } ]
+  }, {
+    "tStartMs": 536771,
+    "dDurationMs": 2951,
+    "segs": [ {
+      "utf8": "In reality its a lot of work to have to go"
+    } ]
+  }, {
+    "tStartMs": 539722,
+    "dDurationMs": 4631,
+    "segs": [ {
+      "utf8": "shopping versus actually having\nthem shipped back to you."
+    } ]
+  }, {
+    "tStartMs": 544353,
+    "dDurationMs": 3434,
+    "segs": [ {
+      "utf8": "So here's kind of the assumption,\nthe environment around me,"
+    } ]
+  }, {
+    "tStartMs": 547787,
+    "dDurationMs": 2224,
+    "segs": [ {
+      "utf8": "I moved in with my roommate, I realized,"
+    } ]
+  }, {
+    "tStartMs": 550011,
+    "dDurationMs": 4213,
+    "segs": [ {
+      "utf8": "holy **** there's another world out there\nof style that I could be in, right?"
+    } ]
+  }, {
+    "tStartMs": 554224,
+    "dDurationMs": 1815,
+    "segs": [ {
+      "utf8": "Isn't that what we all think?"
+    } ]
+  }, {
+    "tStartMs": 556039,
+    "dDurationMs": 3996,
+    "segs": [ {
+      "utf8": "I avoided friction, it take a lot of time,\nand then the concept of"
+    } ]
+  }, {
+    "tStartMs": 560035,
+    "dDurationMs": 4736,
+    "segs": [ {
+      "utf8": "actually just having to give stuff up\nmade me follow through with it, right?"
+    } ]
+  }, {
+    "tStartMs": 564771,
+    "dDurationMs": 2571,
+    "segs": [ {
+      "utf8": "because I'd have to ship something\nback and I had already tried it on."
+    } ]
+  }, {
+    "tStartMs": 570023,
+    "dDurationMs": 4985,
+    "segs": [ {
+      "utf8": "Okay, so what I'd like to pause it\nhere is basically that the fabric of"
+    } ]
+  }, {
+    "tStartMs": 575008,
+    "dDurationMs": 4224,
+    "segs": [ {
+      "utf8": "human decision making is not\nnecessarily big principle but"
+    } ]
+  }, {
+    "tStartMs": 579232,
+    "dDurationMs": 4878,
+    "segs": [ {
+      "utf8": "it's what we, the mistakes we make\nin our day to day life, right?"
+    } ]
+  }, {
+    "tStartMs": 584110,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "So how humans behaves is not\nthis abstract concept but"
+    } ]
+  }, {
+    "tStartMs": 587610,
+    "dDurationMs": 4587,
+    "segs": [ {
+      "utf8": "it's how we make decisions and\nhow we fail to make good decisions, and"
+    } ]
+  }, {
+    "tStartMs": 592197,
+    "dDurationMs": 3373,
+    "segs": [ {
+      "utf8": "how this could impact our future and\nour outcomes."
+    } ]
+  }, {
+    "tStartMs": 595570,
+    "dDurationMs": 5620,
+    "segs": [ {
+      "utf8": "And so as someone positing this you'd say,\nwell this is actually true?"
+    } ]
+  }, {
+    "tStartMs": 601190,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "Where's your proof?"
+    } ]
+  }, {
+    "tStartMs": 602120,
+    "dDurationMs": 3364,
+    "segs": [ {
+      "utf8": "And so now we'll kind of go through\nwhat the academics have said about"
+    } ]
+  }, {
+    "tStartMs": 605484,
+    "dDurationMs": 3128,
+    "segs": [ {
+      "utf8": "what these life lessons are in\nthe fabric of our decisions, and"
+    } ]
+  }, {
+    "tStartMs": 608612,
+    "dDurationMs": 2671,
+    "segs": [ {
+      "utf8": "figure out how we can apply\nthat to the product world."
+    } ]
+  }, {
+    "tStartMs": 613661,
+    "dDurationMs": 3399,
+    "segs": [ {
+      "utf8": "Okay, so this is,\nany vegetarians in the audience?"
+    } ]
+  }, {
+    "tStartMs": 618240,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "Okay, so you won't like any of these."
+    } ]
+  }, {
+    "tStartMs": 621920,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "But when they surveyed people\nabout which one they like more,"
+    } ]
+  }, {
+    "tStartMs": 624840,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "it turns out without the label, equal."
+    } ]
+  }, {
+    "tStartMs": 628460,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "We start calling something 75% lean and\n25% fat and all of a sudden the world"
+    } ]
+  }, {
+    "tStartMs": 632270,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "changes and people are very,\nvery negative about the 25% fat label."
+    } ]
+  }, {
+    "tStartMs": 637230,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "Now in reality nothing has changed, these\nburgers are the exact same piece of meat,"
+    } ]
+  }, {
+    "tStartMs": 641970,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "and yet we kind of change our whole\nframe of mind just on the small details."
+    } ]
+  }, {
+    "tStartMs": 647140,
+    "dDurationMs": 3547,
+    "segs": [ {
+      "utf8": "Of all the things that I think that\nthe behavioral economics world has"
+    } ]
+  }, {
+    "tStartMs": 650687,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "given folks is this paying\nattention to the small details and"
+    } ]
+  }, {
+    "tStartMs": 653806,
+    "dDurationMs": 2587,
+    "segs": [ {
+      "utf8": "how it will change big outcomes and\nbig behavior."
+    } ]
+  }, {
+    "tStartMs": 658729,
+    "dDurationMs": 3561,
+    "segs": [ {
+      "utf8": "Okay, so this is can we incorrectly pay\nattention to what's easily measurable?"
+    } ]
+  }, {
+    "tStartMs": 662290,
+    "dDurationMs": 1589,
+    "segs": [ {
+      "utf8": "Our gut intuition is not always right."
+    } ]
+  }, {
+    "tStartMs": 665210,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "Okay, so at some point in your life,\nI don't know,"
+    } ]
+  }, {
+    "tStartMs": 667120,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "I gave a talk and asked people how\nmany people have bought houses, and"
+    } ]
+  }, {
+    "tStartMs": 670040,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "everyone raised their hands, I'm guessing\nin this room, has anyone bought a house?"
+    } ]
+  }, {
+    "tStartMs": 674550,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "We have one house buyer,\ntwo house, three, awesome."
+    } ]
+  }, {
+    "tStartMs": 677610,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "So other people can imagine a world\nwhere you have to buy a house."
+    } ]
+  }, {
+    "tStartMs": 682430,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "I know its not going to happen in San\nFrancisco for many of us at anytime soon."
+    } ]
+  }, {
+    "tStartMs": 687440,
+    "dDurationMs": 3585,
+    "segs": [ {
+      "utf8": "So small house, big house, these are the\nkind of decision you have to understand"
+    } ]
+  }, {
+    "tStartMs": 691025,
+    "dDurationMs": 2014,
+    "segs": [ {
+      "utf8": "what are your preferences\nin buying a house?"
+    } ]
+  }, {
+    "tStartMs": 693039,
+    "dDurationMs": 4263,
+    "segs": [ {
+      "utf8": "Anyone have an idea of what\nwould go into making up someones"
+    } ]
+  }, {
+    "tStartMs": 697302,
+    "dDurationMs": 2704,
+    "segs": [ {
+      "utf8": "preferences of purchasing a house."
+    } ]
+  }, {
+    "tStartMs": 700006,
+    "dDurationMs": 2227,
+    "segs": [ {
+      "utf8": "That is one of the biggest\ndecisions people will make."
+    } ]
+  }, {
+    "tStartMs": 702233,
+    "dDurationMs": 1504,
+    "segs": [ {
+      "utf8": "\u003e\u003e Family size."
+    } ]
+  }, {
+    "tStartMs": 703737,
+    "dDurationMs": 1551,
+    "segs": [ {
+      "utf8": "\u003e\u003e Family type, great."
+    } ]
+  }, {
+    "tStartMs": 705288,
+    "dDurationMs": 1159,
+    "segs": [ {
+      "utf8": "\u003e\u003e No, size."
+    } ]
+  }, {
+    "tStartMs": 706447,
+    "dDurationMs": 2312,
+    "segs": [ {
+      "utf8": "\u003e\u003e Family size, okay, yep."
+    } ]
+  }, {
+    "tStartMs": 708759,
+    "dDurationMs": 597,
+    "segs": [ {
+      "utf8": "\u003e\u003e Location."
+    } ]
+  }, {
+    "tStartMs": 709356,
+    "dDurationMs": 1681,
+    "segs": [ {
+      "utf8": "\u003e\u003e Location, yep."
+    } ]
+  }, {
+    "tStartMs": 711037,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "\u003e\u003e Price."
+    } ]
+  }, {
+    "tStartMs": 712067,
+    "dDurationMs": 1153,
+    "segs": [ {
+      "utf8": "\u003e\u003e Price."
+    } ]
+  }, {
+    "tStartMs": 716113,
+    "dDurationMs": 927,
+    "segs": [ {
+      "utf8": "\u003e\u003e Size?"
+    } ]
+  }, {
+    "tStartMs": 717040,
+    "dDurationMs": 1286,
+    "segs": [ {
+      "utf8": "Size, yep."
+    } ]
+  }, {
+    "tStartMs": 718326,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "\u003e\u003e Clean schools."
+    } ]
+  }, {
+    "tStartMs": 719707,
+    "dDurationMs": 4136,
+    "segs": [ {
+      "utf8": "\u003e\u003e Cleaning, schools, cleaning,\nso the size basically, yeah."
+    } ]
+  }, {
+    "tStartMs": 723843,
+    "dDurationMs": 2942,
+    "segs": [ {
+      "utf8": "Preference for cleaning,\nhow much you like it or you don't like it."
+    } ]
+  }, {
+    "tStartMs": 726785,
+    "dDurationMs": 4257,
+    "segs": [ {
+      "utf8": "We've kind of also thought of other ones,\npreference for luxury, so"
+    } ]
+  }, {
+    "tStartMs": 731042,
+    "dDurationMs": 2682,
+    "segs": [ {
+      "utf8": "how much you actually\nlike a status symbol."
+    } ]
+  }, {
+    "tStartMs": 733724,
+    "dDurationMs": 3916,
+    "segs": [ {
+      "utf8": "Taxes could be another one depending\non what state you're from."
+    } ]
+  }, {
+    "tStartMs": 739260,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "So Uri Simonsohn did a nice study and\nbasically said, well,"
+    } ]
+  }, {
+    "tStartMs": 741510,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "let's actually look at\nthis scientifically."
+    } ]
+  }, {
+    "tStartMs": 743120,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "And he took people who were moving\nfrom San Francisco and Alabama and"
+    } ]
+  }, {
+    "tStartMs": 745660,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "said we're going to go to Pittsburgh."
+    } ]
+  }, {
+    "tStartMs": 747900,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "And what would determine what house people"
+    } ]
+  }, {
+    "tStartMs": 750780,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "would buy if they're moving\nfrom different cities."
+    } ]
+  }, {
+    "tStartMs": 753360,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "And what he did was basically take\npeople the same exact income, right?"
+    } ]
+  }, {
+    "tStartMs": 756330,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "So money was not a question."
+    } ]
+  }, {
+    "tStartMs": 757570,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "They had the same exact\nmeans to purchase houses."
+    } ]
+  }, {
+    "tStartMs": 761180,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "And so\nwhat now was the kind of of the what,"
+    } ]
+  }, {
+    "tStartMs": 763080,
+    "dDurationMs": 2922,
+    "segs": [ {
+      "utf8": "how did people decide if they were\ngoing to buy a big or small house?"
+    } ]
+  }, {
+    "tStartMs": 767460,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "Yep."
+    } ]
+  }, {
+    "tStartMs": 768500,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "\u003e\u003e They were before."
+    } ]
+  }, {
+    "tStartMs": 769370,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "\u003e\u003e Exactly, so\nin a perfectly rational world,"
+    } ]
+  }, {
+    "tStartMs": 772380,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "the prices of the city your moving\nto would be what we should look at."
+    } ]
+  }, {
+    "tStartMs": 777690,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "Not the prices of the city\nthat you're moving from."
+    } ]
+  }, {
+    "tStartMs": 780490,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "Right, this is a little crazy but\nif you're moving from an expensive city,"
+    } ]
+  }, {
+    "tStartMs": 783400,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "you're buying an expensive house."
+    } ]
+  }, {
+    "tStartMs": 785020,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "Doesn't matter the prices, doesn't\nmatter how the house actually looks."
+    } ]
+  }, {
+    "tStartMs": 788860,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "So your preference for luxury,\nor your family size or"
+    } ]
+  }, {
+    "tStartMs": 791240,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "any of these factors\nthat were controlled for."
+    } ]
+  }, {
+    "tStartMs": 794730,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "It matters actually that\nwhere you moved from."
+    } ]
+  }, {
+    "tStartMs": 797730,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "So this is interesting, right,"
+    } ]
+  }, {
+    "tStartMs": 798790,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "because this is one of the biggest\ndecisions that we're going to"
+    } ]
+  }, {
+    "tStartMs": 802270,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "make from our wealth perspective and\ngiving up money in our lifetime."
+    } ]
+  }, {
+    "tStartMs": 805850,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "And yet we're using it on a heuristic\nthat just doesn't make sense."
+    } ]
+  }, {
+    "tStartMs": 808800,
+    "dDurationMs": 3676,
+    "segs": [ {
+      "utf8": "And you could tell, because after a year\nthese people either downgraded if they had"
+    } ]
+  }, {
+    "tStartMs": 812476,
+    "dDurationMs": 2482,
+    "segs": [ {
+      "utf8": "a big house, or\nthey upgraded if they had a small house."
+    } ]
+  }, {
+    "tStartMs": 814958,
+    "dDurationMs": 5123,
+    "segs": [ {
+      "utf8": "So their preference is upon moving weren't\nreflective of their overall preferences"
+    } ]
+  }, {
+    "tStartMs": 820081,
+    "dDurationMs": 4847,
+    "segs": [ {
+      "utf8": "and those were soon determined after about\na year living with this one decision."
+    } ]
+  }, {
+    "tStartMs": 827131,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "Okay, the last little piece of this is\nit's the environment around us that"
+    } ]
+  }, {
+    "tStartMs": 830741,
+    "dDurationMs": 529,
+    "segs": [ {
+      "utf8": "matters."
+    } ]
+  }, {
+    "tStartMs": 831270,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "Friction is terrible and that we\nhate to give things up that we have."
+    } ]
+  }, {
+    "tStartMs": 836140,
+    "dDurationMs": 5740,
+    "segs": [ {
+      "utf8": "And so this is base in the 1980s\nin the savings world for"
+    } ]
+  }, {
+    "tStartMs": 841880,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "companies, when they were trying to\noffer their employees a retirement plan,"
+    } ]
+  }, {
+    "tStartMs": 846500,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "it was called a field of dreams approach."
+    } ]
+  }, {
+    "tStartMs": 847970,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "And what this meant was that they were\njust going to throw out all of the savings"
+    } ]
+  }, {
+    "tStartMs": 852540,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "and options that you quoted someone."
+    } ]
+  }, {
+    "tStartMs": 854660,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "So you get to pick which\nasset class you want,"
+    } ]
+  }, {
+    "tStartMs": 856930,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "you get to pick how much you get to save."
+    } ]
+  }, {
+    "tStartMs": 859020,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "All of these variables were\nopen to people to decide."
+    } ]
+  }, {
+    "tStartMs": 864080,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "And what happened is that researchers,\nand this was a good thing, right?"
+    } ]
+  }, {
+    "tStartMs": 867590,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "You give people more choice, if you give\nthem offers, they will save, if you give"
+    } ]
+  }, {
+    "tStartMs": 871560,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "them options, they will save, and\nthat's just kind of the resounding factor."
+    } ]
+  }, {
+    "tStartMs": 875080,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "And what happened is that a lot of\nresearchers said this is very interesting,"
+    } ]
+  }, {
+    "tStartMs": 878870,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "but probably not correct."
+    } ]
+  }, {
+    "tStartMs": 881670,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "And so they said, if we just give people\nthe option to save, how many people save?"
+    } ]
+  }, {
+    "tStartMs": 886850,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "And then if we give people\nthe option to save,"
+    } ]
+  }, {
+    "tStartMs": 889880,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "but we give them the kind of\nautomatic enrollment check box."
+    } ]
+  }, {
+    "tStartMs": 895060,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "And in one case, we give them an automatic\nenrollment with 3%, in one case, with 6%,"
+    } ]
+  }, {
+    "tStartMs": 899060,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "and in one case,\nthey don't have the automatic enrollment."
+    } ]
+  }, {
+    "tStartMs": 902240,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "Now when you have the automatic\nenrollment, more people saved."
+    } ]
+  }, {
+    "tStartMs": 905470,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "But the interesting thing with the study\nis that when you give people automatic"
+    } ]
+  }, {
+    "tStartMs": 909480,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "enrollment on 3 or 6%,\nboth the same number of people saved."
+    } ]
+  }, {
+    "tStartMs": 912920,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "So again, it's not that you have\na preference, kind of like the clothing,"
+    } ]
+  }, {
+    "tStartMs": 916050,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "it's not that you have a preference not\nto save, it's that there's too much"
+    } ]
+  }, {
+    "tStartMs": 919230,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "friction in between you doing\nsomething and you not doing something."
+    } ]
+  }, {
+    "tStartMs": 922710,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "And so by closing the gap of friction,\nyou're able to meet the intention and"
+    } ]
+  }, {
+    "tStartMs": 925540,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "action gap."
+    } ]
+  }, {
+    "tStartMs": 926590,
+    "dDurationMs": 4819,
+    "segs": [ {
+      "utf8": "That's exactly what happened here, because\nif you say, I have a preference to Save or"
+    } ]
+  }, {
+    "tStartMs": 931409,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "not save them these should be different,\nbecause you actually have a preference"
+    } ]
+  }, {
+    "tStartMs": 935899,
+    "dDurationMs": 2857,
+    "segs": [ {
+      "utf8": "that is 3 to 6%,\nthe amount that you would save."
+    } ]
+  }, {
+    "tStartMs": 942306,
+    "dDurationMs": 3604,
+    "segs": [ {
+      "utf8": "Okay, so I kind of said this as a joke."
+    } ]
+  }, {
+    "tStartMs": 945910,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "My lessons equal behavioral economics\nprinciples, but in reality,"
+    } ]
+  }, {
+    "tStartMs": 949900,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "we're thinking about the aggregate\nfabric of human decision-making and"
+    } ]
+  }, {
+    "tStartMs": 955100,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "trying to apply that to the principles\nof behavioral economics."
+    } ]
+  }, {
+    "tStartMs": 958210,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "So when I say behavioral economics,\nand I've been saying this a lot,"
+    } ]
+  }, {
+    "tStartMs": 960630,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "I just want to pause to give a definition."
+    } ]
+  }, {
+    "tStartMs": 962840,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "Does anyone have a definition\nthat they'd like to share?"
+    } ]
+  }, {
+    "tStartMs": 967090,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "With us of what they think\nbehavioral economics is."
+    } ]
+  }, {
+    "tStartMs": 974841,
+    "dDurationMs": 4322,
+    "segs": [ {
+      "utf8": "Crickets, I once did something to someone,\nquick story,"
+    } ]
+  }, {
+    "tStartMs": 979163,
+    "dDurationMs": 5533,
+    "segs": [ {
+      "utf8": "if you ever want to get a friend mad at\nyou, they post something on Facebook,"
+    } ]
+  }, {
+    "tStartMs": 984696,
+    "dDurationMs": 5634,
+    "segs": [ {
+      "utf8": "and then no one responds, and\nyou do a 12-minute soundtrack of crickets."
+    } ]
+  }, {
+    "tStartMs": 990330,
+    "dDurationMs": 3026,
+    "segs": [ {
+      "utf8": "[LAUGH] Very funny, okay."
+    } ]
+  }, {
+    "tStartMs": 993356,
+    "dDurationMs": 894,
+    "segs": [ {
+      "utf8": "Yes."
+    } ]
+  }, {
+    "tStartMs": 994250,
+    "dDurationMs": 5020,
+    "segs": [ {
+      "utf8": "\u003e\u003e I guess how people either align with,\nor deviate from, rational decision-making?"
+    } ]
+  }, {
+    "tStartMs": 999270,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep that's beautiful."
+    } ]
+  }, {
+    "tStartMs": 1001190,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "So the long form explanation\nthat I usually say,"
+    } ]
+  }, {
+    "tStartMs": 1004810,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "in typical economics there's a supply and\ndemand curve and"
+    } ]
+  }, {
+    "tStartMs": 1007960,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "this is very nice in theory, but\na lot of times it doesn't work."
+    } ]
+  }, {
+    "tStartMs": 1011880,
+    "dDurationMs": 2075,
+    "segs": [ {
+      "utf8": "There are other factors acting on us,"
+    } ]
+  }, {
+    "tStartMs": 1013955,
+    "dDurationMs": 3035,
+    "segs": [ {
+      "utf8": "that will deviate as from\na pure supply and demand."
+    } ]
+  }, {
+    "tStartMs": 1016990,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "So whether it be that other people\nare around, or that the words on a label"
+    } ]
+  }, {
+    "tStartMs": 1021470,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "are different, or that you think\nyou're going to lose something,"
+    } ]
+  }, {
+    "tStartMs": 1025110,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "at some point we're going to deviate from\nthe perfect supply and demand world."
+    } ]
+  }, {
+    "tStartMs": 1029280,
+    "dDurationMs": 5410,
+    "segs": [ {
+      "utf8": "And behavioral economics seeks to\nunderstand why we do that, how we do it?"
+    } ]
+  }, {
+    "tStartMs": 1034690,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "And then the behavioral\nacademics seek to graph that,"
+    } ]
+  }, {
+    "tStartMs": 1038470,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "and if you call it social science they\ndon't care as much about graphing, but"
+    } ]
+  }, {
+    "tStartMs": 1042360,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "they still care about deviating\nfrom the norm of rational behavior."
+    } ]
+  }, {
+    "tStartMs": 1046830,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "Cool, okay, so\nwe're on the same page as we go on."
+    } ]
+  }, {
+    "tStartMs": 1050960,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "Okay, so then the question is, okay,"
+    } ]
+  }, {
+    "tStartMs": 1052480,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "great, Kristen,\nwe've got all these principles of"
+    } ]
+  }, {
+    "tStartMs": 1055360,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "human behavior that apply to kind of\naggregate fabric of decision-making."
+    } ]
+  }, {
+    "tStartMs": 1059240,
+    "dDurationMs": 2139,
+    "segs": [ {
+      "utf8": "But we are in the product world and"
+    } ]
+  }, {
+    "tStartMs": 1061379,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "we want to know how to apply this\nstuff to our day-to-day life."
+    } ]
+  }, {
+    "tStartMs": 1065439,
+    "dDurationMs": 2559,
+    "segs": [ {
+      "utf8": "Day-to-day life as in building and\nthinking about building products for"
+    } ]
+  }, {
+    "tStartMs": 1067998,
+    "dDurationMs": 1402,
+    "segs": [ {
+      "utf8": "other people."
+    } ]
+  }, {
+    "tStartMs": 1069400,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "So for the past year and a half,"
+    } ]
+  }, {
+    "tStartMs": 1071750,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "we've kind of outlined the process\nthat we take when we're thinking about"
+    } ]
+  }, {
+    "tStartMs": 1075400,
+    "dDurationMs": 3818,
+    "segs": [ {
+      "utf8": "taking academic science and\napplying it to the product world."
+    } ]
+  }, {
+    "tStartMs": 1079218,
+    "dDurationMs": 4292,
+    "segs": [ {
+      "utf8": "And I'm going to use a term that is\na little bit overdone in the Valley here,"
+    } ]
+  }, {
+    "tStartMs": 1083510,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "if we go to Kansas, it'll be wildly\nreceived, but hacking as a metaphor."
+    } ]
+  }, {
+    "tStartMs": 1087730,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "And so the concept of hacking really is\nthat, and this actually quote sums it up,"
+    } ]
+  }, {
+    "tStartMs": 1092410,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "a hacker can find a tiny vulnerability to\nget into a server and then remove this."
+    } ]
+  }, {
+    "tStartMs": 1097150,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "And so what this is,\nis that hackers have a deep curiosity."
+    } ]
+  }, {
+    "tStartMs": 1100650,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "They look at the full system, and\nthen they attack the small details."
+    } ]
+  }, {
+    "tStartMs": 1103870,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "And that's basically how we think about\napplying behavioral economics to product"
+    } ]
+  }, {
+    "tStartMs": 1107930,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "questions, is that we\nhave a deep curiosity for"
+    } ]
+  }, {
+    "tStartMs": 1110570,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "why someone is doing something,\ntheir mindset,"
+    } ]
+  }, {
+    "tStartMs": 1112920,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "we're looking at the whole system of\nhow they're making that decision."
+    } ]
+  }, {
+    "tStartMs": 1115550,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "And then we're finding that tiny\nvulnerability to understand how we can"
+    } ]
+  }, {
+    "tStartMs": 1118270,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "bridge the intention and action gap."
+    } ]
+  }, {
+    "tStartMs": 1121960,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "Okay, so I just want to give us a tangible\nexample of why a hacker is cool, and"
+    } ]
+  }, {
+    "tStartMs": 1125990,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "if you know the target example,"
+    } ]
+  }, {
+    "tStartMs": 1127410,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "you know that basically they hacked\nin to the system in two ways."
+    } ]
+  }, {
+    "tStartMs": 1131590,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "So hackers had to figure out how to\nhack into the credit card system."
+    } ]
+  }, {
+    "tStartMs": 1134450,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "And then they had to figure\nout how to store it."
+    } ]
+  }, {
+    "tStartMs": 1136540,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "And the theory behind this, and"
+    } ]
+  }, {
+    "tStartMs": 1137880,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "I'm not an expert in security although\nI've tried to talk to the security experts"
+    } ]
+  }, {
+    "tStartMs": 1141840,
+    "dDurationMs": 4642,
+    "segs": [ {
+      "utf8": "to validate this, they give me the head\nnod that generically, this is correct."
+    } ]
+  }, {
+    "tStartMs": 1146482,
+    "dDurationMs": 5086,
+    "segs": [ {
+      "utf8": "That they basically,\nthere's a tiny instant [SOUND] before"
+    } ]
+  }, {
+    "tStartMs": 1151568,
+    "dDurationMs": 4882,
+    "segs": [ {
+      "utf8": "the credit card is saved,\nis encrypted, from when it's"
+    } ]
+  }, {
+    "tStartMs": 1156450,
+    "dDurationMs": 5306,
+    "segs": [ {
+      "utf8": "taken to it's encrypted that\nit's stored in this RAM store."
+    } ]
+  }, {
+    "tStartMs": 1161756,
+    "dDurationMs": 3014,
+    "segs": [ {
+      "utf8": "And at that second, they can pull\nthis because there's a vulnerability."
+    } ]
+  }, {
+    "tStartMs": 1164770,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "But the people still have\nto get into the system and"
+    } ]
+  }, {
+    "tStartMs": 1167270,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "still have to store it somewhere."
+    } ]
+  }, {
+    "tStartMs": 1168460,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "And then the interesting\nthing about the Target hack,"
+    } ]
+  }, {
+    "tStartMs": 1171310,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "is that the whole system was breached,\nwas that the way they got into it"
+    } ]
+  }, {
+    "tStartMs": 1174830,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "was by exposing a vulnerability\nin the vendor side of the system."
+    } ]
+  }, {
+    "tStartMs": 1178670,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "So the vendor servers,\nit was a one-off, they could get in and"
+    } ]
+  }, {
+    "tStartMs": 1181690,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "hack in through when people were\nuploading their vendor documents in the,"
+    } ]
+  }, {
+    "tStartMs": 1186670,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "kind of the auth system that\nvendors would log in to."
+    } ]
+  }, {
+    "tStartMs": 1189570,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "They got in through there and"
+    } ]
+  }, {
+    "tStartMs": 1191000,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "then were able to scrape the credit\ncard information through here."
+    } ]
+  }, {
+    "tStartMs": 1193730,
+    "dDurationMs": 4377,
+    "segs": [ {
+      "utf8": "So by looking at the whole system not\njust one piece, but the full decision"
+    } ]
+  }, {
+    "tStartMs": 1198107,
+    "dDurationMs": 4036,
+    "segs": [ {
+      "utf8": "making process they found\nthe vulnerabilities to hack the system."
+    } ]
+  }, {
+    "tStartMs": 1206583,
+    "dDurationMs": 3509,
+    "segs": [ {
+      "utf8": "Okay, so what I'd like to propose now, is\nyou can say that's a great metaphor let's"
+    } ]
+  }, {
+    "tStartMs": 1210092,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "just try applying it to\na variety of things."
+    } ]
+  }, {
+    "tStartMs": 1211920,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "And we'll show you theoretically how\nwe can apply it to something like, food"
+    } ]
+  }, {
+    "tStartMs": 1215990,
+    "dDurationMs": 6477,
+    "segs": [ {
+      "utf8": "consumption and then actually how we've\napplied it in some of our consulting work."
+    } ]
+  }, {
+    "tStartMs": 1222467,
+    "dDurationMs": 7283,
+    "segs": [ {
+      "utf8": "So food consumption, it's a huge problem,\n30% of the US is now obese."
+    } ]
+  }, {
+    "tStartMs": 1229750,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "And it's actually more impactful\nwhen we look at childhood obesity."
+    } ]
+  }, {
+    "tStartMs": 1234420,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "So this is the scary chart that\ngets more scary as time goes on for"
+    } ]
+  }, {
+    "tStartMs": 1239410,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "childhood obesity."
+    } ]
+  }, {
+    "tStartMs": 1241572,
+    "dDurationMs": 4028,
+    "segs": [ {
+      "utf8": "So if we want to pause for a second, we're\ngoing to basically say how would we hack"
+    } ]
+  }, {
+    "tStartMs": 1245600,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "this system and take this system\ndown to a cafeteria level."
+    } ]
+  }, {
+    "tStartMs": 1250040,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "So Brian Wansink is a researcher\nat the University of Illinois and"
+    } ]
+  }, {
+    "tStartMs": 1254410,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "he does a lot of, if you're ever\ninterested in understanding more about how"
+    } ]
+  }, {
+    "tStartMs": 1258130,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "to hack the food system, Mindless Eating\nis his latest book, very nice."
+    } ]
+  }, {
+    "tStartMs": 1262750,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "But let's just talk about how\nto hack the cafeteria system."
+    } ]
+  }, {
+    "tStartMs": 1265290,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "So any ideas?"
+    } ]
+  }, {
+    "tStartMs": 1269236,
+    "dDurationMs": 4014,
+    "segs": [ {
+      "utf8": "Yeah, we want to get people to eat less or\neat healthier?"
+    } ]
+  }, {
+    "tStartMs": 1273250,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "\u003e\u003e Smaller plates."
+    } ]
+  }, {
+    "tStartMs": 1274260,
+    "dDurationMs": 2571,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, ooh, this is a seminal one,"
+    } ]
+  }, {
+    "tStartMs": 1276831,
+    "dDurationMs": 4189,
+    "segs": [ {
+      "utf8": "basically we eat not with our stomach but\nwith our eyes."
+    } ]
+  }, {
+    "tStartMs": 1281020,
+    "dDurationMs": 3849,
+    "segs": [ {
+      "utf8": "If we have a smaller plate,\nyou'll eat less."
+    } ]
+  }, {
+    "tStartMs": 1284869,
+    "dDurationMs": 4822,
+    "segs": [ {
+      "utf8": "\u003e\u003e Labels, saying that this is fat,\nthis is not fat or [INAUDIBLE]."
+    } ]
+  }, {
+    "tStartMs": 1289691,
+    "dDurationMs": 5478,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep, I would say labels in general can\nwork, depending on what the label is."
+    } ]
+  }, {
+    "tStartMs": 1295169,
+    "dDurationMs": 3953,
+    "segs": [ {
+      "utf8": "So generically how we think about\ninformation is that it's very nice, but"
+    } ]
+  }, {
+    "tStartMs": 1299122,
+    "dDurationMs": 3403,
+    "segs": [ {
+      "utf8": "if it's not surprising,\nit doesn't really change behavior."
+    } ]
+  }, {
+    "tStartMs": 1302525,
+    "dDurationMs": 3111,
+    "segs": [ {
+      "utf8": "So if you think about calorie\nlabels in New York, very nice,"
+    } ]
+  }, {
+    "tStartMs": 1305636,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "didn't make people eat healthier."
+    } ]
+  }, {
+    "tStartMs": 1307535,
+    "dDurationMs": 4839,
+    "segs": [ {
+      "utf8": "So there's a few studies, but plus or\nminus a couple percentages, right?"
+    } ]
+  }, {
+    "tStartMs": 1312374,
+    "dDurationMs": 2622,
+    "segs": [ {
+      "utf8": "But labels actually,\nwe'll come to this in a second,"
+    } ]
+  }, {
+    "tStartMs": 1314996,
+    "dDurationMs": 1596,
+    "segs": [ {
+      "utf8": "could be used in a different way."
+    } ]
+  }, {
+    "tStartMs": 1316592,
+    "dDurationMs": 1697,
+    "segs": [ {
+      "utf8": "\u003e\u003e But not calorie labels, but"
+    } ]
+  }, {
+    "tStartMs": 1318289,
+    "dDurationMs": 4386,
+    "segs": [ {
+      "utf8": "it would take like an hour to run\nthis off if you ate a cup of it?"
+    } ]
+  }, {
+    "tStartMs": 1322675,
+    "dDurationMs": 3194,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so giving somebody some kind of\nan opportunity cost in their real life."
+    } ]
+  }, {
+    "tStartMs": 1327300,
+    "dDurationMs": 981,
+    "segs": [ {
+      "utf8": "Very nice."
+    } ]
+  }, {
+    "tStartMs": 1328281,
+    "dDurationMs": 1623,
+    "segs": [ {
+      "utf8": "\u003e\u003e Put healthy stuff earlier."
+    } ]
+  }, {
+    "tStartMs": 1329904,
+    "dDurationMs": 5973,
+    "segs": [ {
+      "utf8": "\u003e\u003e Earlier, yep, very nice you could,\nwe'll get to another idea, but yep."
+    } ]
+  }, {
+    "tStartMs": 1335877,
+    "dDurationMs": 3473,
+    "segs": [ {
+      "utf8": "\u003e\u003e Getting rid of the trays and\nthings that make it easy to [INAUDIBLE]."
+    } ]
+  }, {
+    "tStartMs": 1339350,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep, so\nthis is actually counterintuitive."
+    } ]
+  }, {
+    "tStartMs": 1341110,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "Trays help you eat healthier."
+    } ]
+  }, {
+    "tStartMs": 1343180,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "And the counterintuitiveness is\nthat you can't take a salad plate,"
+    } ]
+  }, {
+    "tStartMs": 1346860,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "if you don't have a tray."
+    } ]
+  }, {
+    "tStartMs": 1349930,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "And so\nin places where you want to get salad,"
+    } ]
+  }, {
+    "tStartMs": 1352020,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "you want to get people to take\nan actual plate of salad that's bigger,"
+    } ]
+  }, {
+    "tStartMs": 1354530,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "you want them to have trays\nthat can take two plates."
+    } ]
+  }, {
+    "tStartMs": 1357770,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Yep?"
+    } ]
+  }, {
+    "tStartMs": 1359625,
+    "dDurationMs": 2655,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE], so\nright next to the cake have fruit and"
+    } ]
+  }, {
+    "tStartMs": 1362280,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "kind of make it a binary decision, so\nthat it's easier to take the healthy one."
+    } ]
+  }, {
+    "tStartMs": 1366620,
+    "dDurationMs": 2757,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so you're talking about\nreducing friction, which is great."
+    } ]
+  }, {
+    "tStartMs": 1369377,
+    "dDurationMs": 4806,
+    "segs": [ {
+      "utf8": "So say we want to reduce\nfriction to healthy items and"
+    } ]
+  }, {
+    "tStartMs": 1374183,
+    "dDurationMs": 3477,
+    "segs": [ {
+      "utf8": "add friction to non-healthy ones."
+    } ]
+  }, {
+    "tStartMs": 1377660,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "There's also this question of relativity,\nof if you're comparing a healthy"
+    } ]
+  }, {
+    "tStartMs": 1380610,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "versus a non-healthy thing,\nis it easier to make the decision?"
+    } ]
+  }, {
+    "tStartMs": 1383600,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "And it probably depends on\nthe person a little bit more,"
+    } ]
+  }, {
+    "tStartMs": 1388310,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "as we think about their\nmindset as they're going in."
+    } ]
+  }, {
+    "tStartMs": 1390250,
+    "dDurationMs": 3365,
+    "segs": [ {
+      "utf8": "How set are they on a healthy\nversus a non-healthy."
+    } ]
+  }, {
+    "tStartMs": 1393615,
+    "dDurationMs": 1565,
+    "segs": [ {
+      "utf8": "Yep.\n\u003e\u003e Defaults,"
+    } ]
+  }, {
+    "tStartMs": 1395180,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "all plates should come with an orange or\nsalad already on them."
+    } ]
+  }, {
+    "tStartMs": 1398190,
+    "dDurationMs": 2883,
+    "segs": [ {
+      "utf8": "\u003e\u003e Beautiful, great idea!"
+    } ]
+  }, {
+    "tStartMs": 1401073,
+    "dDurationMs": 524,
+    "segs": [ {
+      "utf8": "Yep."
+    } ]
+  }, {
+    "tStartMs": 1401597,
+    "dDurationMs": 3471,
+    "segs": [ {
+      "utf8": "\u003e\u003e In the corner you can see that possibly"
+    } ]
+  }, {
+    "tStartMs": 1405068,
+    "dDurationMs": 4995,
+    "segs": [ {
+      "utf8": "something [INAUDIBLE] be able to\nhave the option, but not visible."
+    } ]
+  }, {
+    "tStartMs": 1410063,
+    "dDurationMs": 3899,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, ding, ding, ding, yes."
+    } ]
+  }, {
+    "tStartMs": 1413962,
+    "dDurationMs": 5236,
+    "segs": [ {
+      "utf8": "\u003e\u003e Shorten the time you're spending in\nline, but more of the same options,"
+    } ]
+  }, {
+    "tStartMs": 1419198,
+    "dDurationMs": 4053,
+    "segs": [ {
+      "utf8": "but then you make the line faster,\nyou could come back and"
+    } ]
+  }, {
+    "tStartMs": 1423251,
+    "dDurationMs": 2956,
+    "segs": [ {
+      "utf8": "easily takes more if you want-\n\u003e\u003e Yep."
+    } ]
+  }, {
+    "tStartMs": 1426207,
+    "dDurationMs": 2403,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE] take more [INAUDIBLE]."
+    } ]
+  }, {
+    "tStartMs": 1428610,
+    "dDurationMs": 4845,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep, so maybe adding friction or\nadding a wait-time, to things that"
+    } ]
+  }, {
+    "tStartMs": 1433455,
+    "dDurationMs": 4995,
+    "segs": [ {
+      "utf8": "are unhealthy and decreasing it for\nthings that are healthy, yep?"
+    } ]
+  }, {
+    "tStartMs": 1438450,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "\u003e\u003e Like in the picture, I mean if people\nserve you rather than you getting your own"
+    } ]
+  }, {
+    "tStartMs": 1442130,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "food they can control how much you eat."
+    } ]
+  }, {
+    "tStartMs": 1443860,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 1447000,
+    "dDurationMs": 3393,
+    "segs": [ {
+      "utf8": "Paternalism, very nice [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 1450393,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "So this is definitely one serving sizes\nand having a control, just like a small"
+    } ]
+  }, {
+    "tStartMs": 1454843,
+    "dDurationMs": 4198,
+    "segs": [ {
+      "utf8": "plates, can you get it so that it's\nnot that your eyes are eating for you."
+    } ]
+  }, {
+    "tStartMs": 1462520,
+    "dDurationMs": 662,
+    "segs": [ {
+      "utf8": "Cool?\nOkay,"
+    } ]
+  }, {
+    "tStartMs": 1463182,
+    "dDurationMs": 1888,
+    "segs": [ {
+      "utf8": "we'll go through some\nthings that Brian tested."
+    } ]
+  }, {
+    "tStartMs": 1466610,
+    "dDurationMs": 2242,
+    "segs": [ {
+      "utf8": "So we have this putting the Broccoli,"
+    } ]
+  }, {
+    "tStartMs": 1468852,
+    "dDurationMs": 3582,
+    "segs": [ {
+      "utf8": "and who says putting the good\nthings at the front of the line?"
+    } ]
+  }, {
+    "tStartMs": 1475474,
+    "dDurationMs": 2156,
+    "segs": [ {
+      "utf8": "So this is the label idea."
+    } ]
+  }, {
+    "tStartMs": 1477630,
+    "dDurationMs": 1375,
+    "segs": [ {
+      "utf8": "Can we rename stuff?"
+    } ]
+  }, {
+    "tStartMs": 1479005,
+    "dDurationMs": 1855,
+    "segs": [ {
+      "utf8": "But actually, make it seem more unhealthy."
+    } ]
+  }, {
+    "tStartMs": 1480860,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "[SOUND] So we say corn, people maybe\nare attracted to creamy corn, right?"
+    } ]
+  }, {
+    "tStartMs": 1486020,
+    "dDurationMs": 4239,
+    "segs": [ {
+      "utf8": "So if you're able to basically give\nsexy labels to things people will"
+    } ]
+  }, {
+    "tStartMs": 1490259,
+    "dDurationMs": 956,
+    "segs": [ {
+      "utf8": "eat them more."
+    } ]
+  }, {
+    "tStartMs": 1491215,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "So if you go to a restaurant, you think\nabout actually it's just chicken, but they"
+    } ]
+  }, {
+    "tStartMs": 1495125,
+    "dDurationMs": 4475,
+    "segs": [ {
+      "utf8": "put all these labels on why this chicken\nis amazing, and it's been tested for menu."
+    } ]
+  }, {
+    "tStartMs": 1499600,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "That these types of descriptive labels\nwill increase the perceived value, and"
+    } ]
+  }, {
+    "tStartMs": 1502933,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "help us choose them more frequently."
+    } ]
+  }, {
+    "tStartMs": 1504532,
+    "dDurationMs": 3666,
+    "segs": [ {
+      "utf8": "Actually for our next conference at start\nup which is our annual conference we're"
+    } ]
+  }, {
+    "tStartMs": 1508198,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "bringing in an menu expert."
+    } ]
+  }, {
+    "tStartMs": 1509333,
+    "dDurationMs": 4489,
+    "segs": [ {
+      "utf8": "He's very good at helping the relativity\nof decisions when people are forced to"
+    } ]
+  }, {
+    "tStartMs": 1513822,
+    "dDurationMs": 878,
+    "segs": [ {
+      "utf8": "make a choice."
+    } ]
+  }, {
+    "tStartMs": 1517540,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "Hiding the ice cream, so\nthis is exactly what it is you close it,"
+    } ]
+  }, {
+    "tStartMs": 1521130,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "you make it more opaque."
+    } ]
+  }, {
+    "tStartMs": 1522760,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "And what happens you\nactually have to open it."
+    } ]
+  }, {
+    "tStartMs": 1526230,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "This is terrible right."
+    } ]
+  }, {
+    "tStartMs": 1527190,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "This takes a lot of effort to open it,\nbut in fact it actually works."
+    } ]
+  }, {
+    "tStartMs": 1531250,
+    "dDurationMs": 3944,
+    "segs": [ {
+      "utf8": "So one of the ideas that Dan always\nprophecies to folks he talks to about, and"
+    } ]
+  }, {
+    "tStartMs": 1535194,
+    "dDurationMs": 2466,
+    "segs": [ {
+      "utf8": "I don't know if he has\nmet any refrigerator, or"
+    } ]
+  }, {
+    "tStartMs": 1537660,
+    "dDurationMs": 2114,
+    "segs": [ {
+      "utf8": "appliance makers to get them to do this."
+    } ]
+  }, {
+    "tStartMs": 1539774,
+    "dDurationMs": 4244,
+    "segs": [ {
+      "utf8": "But it would be,\nwhy in the world do we have our fruit, and"
+    } ]
+  }, {
+    "tStartMs": 1544018,
+    "dDurationMs": 3458,
+    "segs": [ {
+      "utf8": "veggie drawer in\nthe refrigerator to be a low."
+    } ]
+  }, {
+    "tStartMs": 1547476,
+    "dDurationMs": 1714,
+    "segs": [ {
+      "utf8": "So some of times it's very low."
+    } ]
+  }, {
+    "tStartMs": 1549190,
+    "dDurationMs": 1672,
+    "segs": [ {
+      "utf8": "And it's opaque, so you can't see it."
+    } ]
+  }, {
+    "tStartMs": 1550862,
+    "dDurationMs": 3679,
+    "segs": [ {
+      "utf8": "So if things are going to go bad, you\ncan't even see that it's going to go bad,"
+    } ]
+  }, {
+    "tStartMs": 1554541,
+    "dDurationMs": 2289,
+    "segs": [ {
+      "utf8": "and you have to make an effort to open it."
+    } ]
+  }, {
+    "tStartMs": 1556830,
+    "dDurationMs": 3963,
+    "segs": [ {
+      "utf8": "How could we reduce the friction of having\nthe healthy stuff in the refrigerator"
+    } ]
+  }, {
+    "tStartMs": 1560793,
+    "dDurationMs": 2897,
+    "segs": [ {
+      "utf8": "where what we open the most,\nwe see it the most, be less and"
+    } ]
+  }, {
+    "tStartMs": 1563690,
+    "dDurationMs": 3811,
+    "segs": [ {
+      "utf8": "increase the chances that we'll actually\neat healthy on a day to day basis."
+    } ]
+  }, {
+    "tStartMs": 1567501,
+    "dDurationMs": 4954,
+    "segs": [ {
+      "utf8": "Okay, use of tray so\nthis is actually very nice"
+    } ]
+  }, {
+    "tStartMs": 1572455,
+    "dDurationMs": 5093,
+    "segs": [ {
+      "utf8": "to get people to take a tray,\nshrink the bowls."
+    } ]
+  }, {
+    "tStartMs": 1577548,
+    "dDurationMs": 4541,
+    "segs": [ {
+      "utf8": "So hiding things [LAUGH] this isn't your\npaternalistic we're just going to make it"
+    } ]
+  }, {
+    "tStartMs": 1582089,
+    "dDurationMs": 2311,
+    "segs": [ {
+      "utf8": "like an Easter egg hunt and hide things."
+    } ]
+  }, {
+    "tStartMs": 1585500,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "This is another kind of counterintuitive\none if you change how the food looks,"
+    } ]
+  }, {
+    "tStartMs": 1589310,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "and this could be changing the bowl or\nadding lighting."
+    } ]
+  }, {
+    "tStartMs": 1592740,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "Will actually increase how much\npeople purchase healthy food."
+    } ]
+  }, {
+    "tStartMs": 1596850,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "Offer a salad, so just purely asking\nthe question, do you want a salad?"
+    } ]
+  }, {
+    "tStartMs": 1601730,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "So Michael asked me,\ndo you have video when I started."
+    } ]
+  }, {
+    "tStartMs": 1604780,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "I feel I should have video,\nlike maybe I should have video."
+    } ]
+  }, {
+    "tStartMs": 1607420,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "Right, just putting the question in your\nhead of do you want a salad will increase"
+    } ]
+  }, {
+    "tStartMs": 1612390,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "people taking it."
+    } ]
+  }, {
+    "tStartMs": 1613750,
+    "dDurationMs": 1855,
+    "segs": [ {
+      "utf8": "Instead of putting it in\nthe front of the line,"
+    } ]
+  }, {
+    "tStartMs": 1615605,
+    "dDurationMs": 2009,
+    "segs": [ {
+      "utf8": "you can also block the cashier\nwith the salad bar."
+    } ]
+  }, {
+    "tStartMs": 1617614,
+    "dDurationMs": 4416,
+    "segs": [ {
+      "utf8": "So people have to move around\nit in order to take things."
+    } ]
+  }, {
+    "tStartMs": 1622030,
+    "dDurationMs": 2447,
+    "segs": [ {
+      "utf8": "And then this is the nice idea to have,"
+    } ]
+  }, {
+    "tStartMs": 1624477,
+    "dDurationMs": 4443,
+    "segs": [ {
+      "utf8": "use the lines as a facilitator to\nhave people make better decisions."
+    } ]
+  }, {
+    "tStartMs": 1628920,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "So imagine that you had one line for\nunhealthy things, and one line for healthy"
+    } ]
+  }, {
+    "tStartMs": 1633100,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "things, or you had people pay cash versus\ncredit card for the unhealthy things."
+    } ]
+  }, {
+    "tStartMs": 1637330,
+    "dDurationMs": 3294,
+    "segs": [ {
+      "utf8": "So just adding friction helps people stop,\nand think, and be a little more"
+    } ]
+  }, {
+    "tStartMs": 1640624,
+    "dDurationMs": 3154,
+    "segs": [ {
+      "utf8": "rational than just reaching for\nthe cookie or reaching for the muffin."
+    } ]
+  }, {
+    "tStartMs": 1645730,
+    "dDurationMs": 4688,
+    "segs": [ {
+      "utf8": "Yep, yep, nope, so, yep?"
+    } ]
+  }, {
+    "tStartMs": 1650418,
+    "dDurationMs": 1193,
+    "segs": [ {
+      "utf8": "So."
+    } ]
+  }, {
+    "tStartMs": 1651611,
+    "dDurationMs": 2047,
+    "segs": [ {
+      "utf8": "\u003e\u003e Do people ever get angry that you're\nhiding the things that they want?"
+    } ]
+  }, {
+    "tStartMs": 1653658,
+    "dDurationMs": 2839,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1656497,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "so, you know I Google they do this, where\nthey move around things a lot, and so"
+    } ]
+  }, {
+    "tStartMs": 1661147,
+    "dDurationMs": 4373,
+    "segs": [ {
+      "utf8": "I think there is some kind of\na question of, am I being manipulated?"
+    } ]
+  }, {
+    "tStartMs": 1665520,
+    "dDurationMs": 3303,
+    "segs": [ {
+      "utf8": "Which is really your question of like,\nhow far can we go to manipulate people."
+    } ]
+  }, {
+    "tStartMs": 1668823,
+    "dDurationMs": 4543,
+    "segs": [ {
+      "utf8": "And kind of what I would posit that\nwe think is, we think that just"
+    } ]
+  }, {
+    "tStartMs": 1673366,
+    "dDurationMs": 4998,
+    "segs": [ {
+      "utf8": "random of how if the cafeteria was\ndesigned and it was purely random."
+    } ]
+  }, {
+    "tStartMs": 1678364,
+    "dDurationMs": 2756,
+    "segs": [ {
+      "utf8": "That this is somehow not\nmanipulation either."
+    } ]
+  }, {
+    "tStartMs": 1681120,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "In reality, somebody had to make\nthe decision to put something somewhere."
+    } ]
+  }, {
+    "tStartMs": 1685970,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "And so that decision has been made for"
+    } ]
+  }, {
+    "tStartMs": 1687737,
+    "dDurationMs": 2402,
+    "segs": [ {
+      "utf8": "us, either intentionally\nto help us eat better."
+    } ]
+  }, {
+    "tStartMs": 1690139,
+    "dDurationMs": 4367,
+    "segs": [ {
+      "utf8": "And If it's not intentionally,\nthen it's still being made for us, and"
+    } ]
+  }, {
+    "tStartMs": 1694506,
+    "dDurationMs": 3294,
+    "segs": [ {
+      "utf8": "making our decisions that\nwe're not even aware of that"
+    } ]
+  }, {
+    "tStartMs": 1697800,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "our decisions are being made by\nthis random algorithm, right?"
+    } ]
+  }, {
+    "tStartMs": 1702120,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "And so the questions is,\ndo you believe in a random algorithm or"
+    } ]
+  }, {
+    "tStartMs": 1704490,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "do you believe in somebody\nactually designing a system?"
+    } ]
+  }, {
+    "tStartMs": 1708150,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "And obviously, there are pro's and con's,"
+    } ]
+  }, {
+    "tStartMs": 1710270,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "you say who's designing the system\nmatters a lot in that case."
+    } ]
+  }, {
+    "tStartMs": 1714090,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "But in reality, when you're thinking\nabout eating heathy, saving money,"
+    } ]
+  }, {
+    "tStartMs": 1717270,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "saving energy, all these good things."
+    } ]
+  }, {
+    "tStartMs": 1719310,
+    "dDurationMs": 4393,
+    "segs": [ {
+      "utf8": "We get more liberties to design\nthe system, and be the choice architect."
+    } ]
+  }, {
+    "tStartMs": 1723703,
+    "dDurationMs": 4127,
+    "segs": [ {
+      "utf8": "But yeah, if you have people running\naround and like digging for things."
+    } ]
+  }, {
+    "tStartMs": 1727830,
+    "dDurationMs": 4684,
+    "segs": [ {
+      "utf8": "There's no point system to that,\nthen there's definitely a line."
+    } ]
+  }, {
+    "tStartMs": 1732514,
+    "dDurationMs": 4176,
+    "segs": [ {
+      "utf8": "And actually as your building products\nkind of the line is usually legal."
+    } ]
+  }, {
+    "tStartMs": 1736690,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "Right?"
+    } ]
+  }, {
+    "tStartMs": 1737750,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "In deciding how far you want to go."
+    } ]
+  }, {
+    "tStartMs": 1739880,
+    "dDurationMs": 3889,
+    "segs": [ {
+      "utf8": "Even though it seems okay,\nyou're still basically,"
+    } ]
+  }, {
+    "tStartMs": 1743769,
+    "dDurationMs": 4154,
+    "segs": [ {
+      "utf8": "you have a lot of rules and\nregulations that you can't do."
+    } ]
+  }, {
+    "tStartMs": 1747923,
+    "dDurationMs": 4567,
+    "segs": [ {
+      "utf8": "Okay, so we're going to go out\nwith the next thought exercise."
+    } ]
+  }, {
+    "tStartMs": 1752490,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "So have you guys,\nyou guys go to this city, and there's this"
+    } ]
+  }, {
+    "tStartMs": 1757750,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "There's this cab company and it has\nfacial hair on the front of the cab."
+    } ]
+  }, {
+    "tStartMs": 1764440,
+    "dDurationMs": 4627,
+    "segs": [ {
+      "utf8": "So there's this cab company and they,\ncab company, and they take riders from one"
+    } ]
+  }, {
+    "tStartMs": 1769067,
+    "dDurationMs": 4897,
+    "segs": [ {
+      "utf8": "destination to another, and they're busy,\nand less busy times, and less busy times"
+    } ]
+  }, {
+    "tStartMs": 1773964,
+    "dDurationMs": 4965,
+    "segs": [ {
+      "utf8": "are that's calm, Tuesday mornings and more\nbusy times are Friday nights, and drivers"
+    } ]
+  }, {
+    "tStartMs": 1778929,
+    "dDurationMs": 4601,
+    "segs": [ {
+      "utf8": "can make more money on Friday nights,\nbecause there is more people on the roads."
+    } ]
+  }, {
+    "tStartMs": 1783530,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "But the problem is that drivers\nalso have lives too, and"
+    } ]
+  }, {
+    "tStartMs": 1786009,
+    "dDurationMs": 3642,
+    "segs": [ {
+      "utf8": "it's very difficult to convince them to\ndrive on Friday night when they also would"
+    } ]
+  }, {
+    "tStartMs": 1789651,
+    "dDurationMs": 1559,
+    "segs": [ {
+      "utf8": "like to go out with their friends."
+    } ]
+  }, {
+    "tStartMs": 1792720,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "But on a Tuesday,\nMorning very easy to get them to drive."
+    } ]
+  }, {
+    "tStartMs": 1794860,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "So we have this in proportion, we have a\nlot of people wanting to drive on Tuesday,"
+    } ]
+  }, {
+    "tStartMs": 1798110,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "not a lot of people wanting\nto drive on Fridays, but"
+    } ]
+  }, {
+    "tStartMs": 1800500,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "more people wanting to\ntake rides on Fridays."
+    } ]
+  }, {
+    "tStartMs": 1802830,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "So we can't, we got a question\nsays how would we convince people,"
+    } ]
+  }, {
+    "tStartMs": 1807290,
+    "dDurationMs": 3437,
+    "segs": [ {
+      "utf8": "drivers, to drive more on\nFriday than on Tuesday."
+    } ]
+  }, {
+    "tStartMs": 1810727,
+    "dDurationMs": 888,
+    "segs": [ {
+      "utf8": "What would you guys say?"
+    } ]
+  }, {
+    "tStartMs": 1814345,
+    "dDurationMs": 1025,
+    "segs": [ {
+      "utf8": "Yep."
+    } ]
+  }, {
+    "tStartMs": 1815370,
+    "dDurationMs": 1085,
+    "segs": [ {
+      "utf8": "\u003e\u003e More money, so"
+    } ]
+  }, {
+    "tStartMs": 1816455,
+    "dDurationMs": 5351,
+    "segs": [ {
+      "utf8": "give them more of the cut on Friday\nnights as opposed to on Tuesday mornings."
+    } ]
+  }, {
+    "tStartMs": 1821806,
+    "dDurationMs": 1647,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep, so that is definitely one answer."
+    } ]
+  }, {
+    "tStartMs": 1823453,
+    "dDurationMs": 2397,
+    "segs": [ {
+      "utf8": "For this we wanted to\ntake off the table money."
+    } ]
+  }, {
+    "tStartMs": 1825850,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "So money is interesting for\na couple reasons, but it's very expensive."
+    } ]
+  }, {
+    "tStartMs": 1829950,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "So if you think about building\na strategy based on money,"
+    } ]
+  }, {
+    "tStartMs": 1832360,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "we could pay everyone to do everything."
+    } ]
+  }, {
+    "tStartMs": 1833910,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "Maybe if you're Google you can do this,\nbut most companies can't."
+    } ]
+  }, {
+    "tStartMs": 1836530,
+    "dDurationMs": 2689,
+    "segs": [ {
+      "utf8": "So we don't want to build a long\nterm strategy based on Money if"
+    } ]
+  }, {
+    "tStartMs": 1839219,
+    "dDurationMs": 853,
+    "segs": [ {
+      "utf8": "we don't have to."
+    } ]
+  }, {
+    "tStartMs": 1840072,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "That is definitely\na variable we can play with."
+    } ]
+  }, {
+    "tStartMs": 1842012,
+    "dDurationMs": 5219,
+    "segs": [ {
+      "utf8": "But we don't have to the other thing is,\nthat money brings"
+    } ]
+  }, {
+    "tStartMs": 1847231,
+    "dDurationMs": 4802,
+    "segs": [ {
+      "utf8": "in more of a kind of kills\nthe interistic motivation."
+    } ]
+  }, {
+    "tStartMs": 1852033,
+    "dDurationMs": 3098,
+    "segs": [ {
+      "utf8": "And basically takes away\nkind of any doing it for"
+    } ]
+  }, {
+    "tStartMs": 1855131,
+    "dDurationMs": 4689,
+    "segs": [ {
+      "utf8": "the greater good aspect when you're\ngoing to start paying people."
+    } ]
+  }, {
+    "tStartMs": 1859820,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "So imagine paying your kids\nto eat broccoli, right?"
+    } ]
+  }, {
+    "tStartMs": 1862320,
+    "dDurationMs": 1499,
+    "segs": [ {
+      "utf8": "Not so good, because then they wont,"
+    } ]
+  }, {
+    "tStartMs": 1863819,
+    "dDurationMs": 2743,
+    "segs": [ {
+      "utf8": "they'll think they always need\nto get paid to eat broccoli."
+    } ]
+  }, {
+    "tStartMs": 1866562,
+    "dDurationMs": 4105,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE] really want to go\nsomewhere on Friday nigh,t and"
+    } ]
+  }, {
+    "tStartMs": 1870667,
+    "dDurationMs": 2554,
+    "segs": [ {
+      "utf8": "say this person wants a casual ride."
+    } ]
+  }, {
+    "tStartMs": 1873221,
+    "dDurationMs": 1424,
+    "segs": [ {
+      "utf8": "Do you want to take them?"
+    } ]
+  }, {
+    "tStartMs": 1874645,
+    "dDurationMs": 915,
+    "segs": [ {
+      "utf8": "\u003e\u003e Interesting."
+    } ]
+  }, {
+    "tStartMs": 1875560,
+    "dDurationMs": 5205,
+    "segs": [ {
+      "utf8": "Yeah, so basically,\nbeautiful women to drivers [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 1880765,
+    "dDurationMs": 4422,
+    "segs": [ {
+      "utf8": "No, there is something how you make\nit more attractive in general,"
+    } ]
+  }, {
+    "tStartMs": 1885187,
+    "dDurationMs": 1491,
+    "segs": [ {
+      "utf8": "to have people drive."
+    } ]
+  }, {
+    "tStartMs": 1886678,
+    "dDurationMs": 3375,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE] drivers."
+    } ]
+  }, {
+    "tStartMs": 1890053,
+    "dDurationMs": 1489,
+    "segs": [ {
+      "utf8": "\u003e\u003e On Tuesdays."
+    } ]
+  }, {
+    "tStartMs": 1891542,
+    "dDurationMs": 4129,
+    "segs": [ {
+      "utf8": "So we're basically going to then say,\nmaybe we'll pay a bar to have,"
+    } ]
+  }, {
+    "tStartMs": 1895671,
+    "dDurationMs": 3211,
+    "segs": [ {
+      "utf8": "just make Tuesday night\nthe night in San Francisco."
+    } ]
+  }, {
+    "tStartMs": 1898882,
+    "dDurationMs": 2628,
+    "segs": [ {
+      "utf8": "So kind of make it so\nit's an even opportunity class."
+    } ]
+  }, {
+    "tStartMs": 1901510,
+    "dDurationMs": 2247,
+    "segs": [ {
+      "utf8": "This is very nice,\nprobably not as practical,"
+    } ]
+  }, {
+    "tStartMs": 1903757,
+    "dDurationMs": 2763,
+    "segs": [ {
+      "utf8": "since Friday always has that\nallure of Saturday after it."
+    } ]
+  }, {
+    "tStartMs": 1906520,
+    "dDurationMs": 2678,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE]\n\u003e\u003e Taco Tuesday!"
+    } ]
+  }, {
+    "tStartMs": 1909198,
+    "dDurationMs": 1855,
+    "segs": [ {
+      "utf8": "So yeah,\nTaco Tuesday is doing some of the work,"
+    } ]
+  }, {
+    "tStartMs": 1911053,
+    "dDurationMs": 1447,
+    "segs": [ {
+      "utf8": "we would have to do a little bit more."
+    } ]
+  }, {
+    "tStartMs": 1912500,
+    "dDurationMs": 5045,
+    "segs": [ {
+      "utf8": "I don't know, what could do, We'll go\nto other ideas for this later [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 1917545,
+    "dDurationMs": 3022,
+    "segs": [ {
+      "utf8": "\u003e\u003e If you have other commitments,\nyou don't have to drive all night,"
+    } ]
+  }, {
+    "tStartMs": 1920567,
+    "dDurationMs": 1758,
+    "segs": [ {
+      "utf8": "but you could drive from eight to nine."
+    } ]
+  }, {
+    "tStartMs": 1922325,
+    "dDurationMs": 4078,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, exactly, so are our people\nopposed to full night, i think they have"
+    } ]
+  }, {
+    "tStartMs": 1926403,
+    "dDurationMs": 4442,
+    "segs": [ {
+      "utf8": "to drive the full night, or are they\nopposed to just driving an hour or two?"
+    } ]
+  }, {
+    "tStartMs": 1930845,
+    "dDurationMs": 4005,
+    "segs": [ {
+      "utf8": "[INAUDIBLE]\nwant to help reduce drunk driving."
+    } ]
+  }, {
+    "tStartMs": 1934850,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "\u003e\u003e Interesting, okay."
+    } ]
+  }, {
+    "tStartMs": 1935490,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "So basically calling on\nthe altruistic motivation."
+    } ]
+  }, {
+    "tStartMs": 1938840,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "So typically we think that that\nstuff is very nice but doesn't work."
+    } ]
+  }, {
+    "tStartMs": 1944590,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "As well as something else if you\nthink about global warming, right?"
+    } ]
+  }, {
+    "tStartMs": 1947600,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "The worst problem ever invented."
+    } ]
+  }, {
+    "tStartMs": 1948960,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "You're basically trying to save the world,"
+    } ]
+  }, {
+    "tStartMs": 1952163,
+    "dDurationMs": 4985,
+    "segs": [ {
+      "utf8": "you don't see the counterfactual\nof the world actually being saved."
+    } ]
+  }, {
+    "tStartMs": 1957148,
+    "dDurationMs": 4842,
+    "segs": [ {
+      "utf8": "So for this to work we'd have to show them\nthe counterfactual of somebody getting in"
+    } ]
+  }, {
+    "tStartMs": 1961990,
+    "dDurationMs": 1947,
+    "segs": [ {
+      "utf8": "an accident from drunk driving."
+    } ]
+  }, {
+    "tStartMs": 1963937,
+    "dDurationMs": 1438,
+    "segs": [ {
+      "utf8": "[LAUGH]\n\u003e\u003e [INAUDIBLE]"
+    } ]
+  }, {
+    "tStartMs": 1965375,
+    "dDurationMs": 775,
+    "segs": [ {
+      "utf8": "\u003e\u003e We'll think about that one,"
+    } ]
+  }, {
+    "tStartMs": 1966150,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "come back to it, yeah."
+    } ]
+  }, {
+    "tStartMs": 1966770,
+    "dDurationMs": 932,
+    "segs": [ {
+      "utf8": "\u003e\u003e You can make it fun, so"
+    } ]
+  }, {
+    "tStartMs": 1967702,
+    "dDurationMs": 3208,
+    "segs": [ {
+      "utf8": "that you're kind of simulating what it\nwould be like to be out on Friday night."
+    } ]
+  }, {
+    "tStartMs": 1970910,
+    "dDurationMs": 5958,
+    "segs": [ {
+      "utf8": "But with the people in your car to\nsomehow make the driving experience."
+    } ]
+  }, {
+    "tStartMs": 1976868,
+    "dDurationMs": 3349,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, exactly, so yeah, so if we\nunderstood that people actually want fun,"
+    } ]
+  }, {
+    "tStartMs": 1980217,
+    "dDurationMs": 981,
+    "segs": [ {
+      "utf8": "could we play to that."
+    } ]
+  }, {
+    "tStartMs": 1981198,
+    "dDurationMs": 3917,
+    "segs": [ {
+      "utf8": "And make it easier for them to have fun."
+    } ]
+  }, {
+    "tStartMs": 1985115,
+    "dDurationMs": 4975,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE] friends to drive as well,\nso there's no fighting until later."
+    } ]
+  }, {
+    "tStartMs": 1990090,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "\u003e\u003e Interesting, so mutual destruction,\nif I'm not having fun no one's having fun."
+    } ]
+  }, {
+    "tStartMs": 1994330,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "I like it."
+    } ]
+  }, {
+    "tStartMs": 1995580,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "I just don't want to be your friend\nif you become a Lyft driver then."
+    } ]
+  }, {
+    "tStartMs": 2002000,
+    "dDurationMs": 604,
+    "segs": [ {
+      "utf8": "Anyone else?"
+    } ]
+  }, {
+    "tStartMs": 2005480,
+    "dDurationMs": 2554,
+    "segs": [ {
+      "utf8": "So this is how we approach the problem."
+    } ]
+  }, {
+    "tStartMs": 2008034,
+    "dDurationMs": 4947,
+    "segs": [ {
+      "utf8": "Basically said, okay, let's look at how\npeople are making the decision to drive,"
+    } ]
+  }, {
+    "tStartMs": 2012981,
+    "dDurationMs": 1125,
+    "segs": [ {
+      "utf8": "and when to drive."
+    } ]
+  }, {
+    "tStartMs": 2014106,
+    "dDurationMs": 4134,
+    "segs": [ {
+      "utf8": "And then we're going to lay out the whole\nprocess of how they make this decision."
+    } ]
+  }, {
+    "tStartMs": 2018240,
+    "dDurationMs": 1188,
+    "segs": [ {
+      "utf8": "And we'll figure out\nwhen we can intervene."
+    } ]
+  }, {
+    "tStartMs": 2019428,
+    "dDurationMs": 1997,
+    "segs": [ {
+      "utf8": "Kind of like this hacker mentality, right?"
+    } ]
+  }, {
+    "tStartMs": 2021425,
+    "dDurationMs": 2285,
+    "segs": [ {
+      "utf8": "We figure out,\nhow is a decision being made?"
+    } ]
+  }, {
+    "tStartMs": 2023710,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "And then, where can we insert ourselves?"
+    } ]
+  }, {
+    "tStartMs": 2025490,
+    "dDurationMs": 2715,
+    "segs": [ {
+      "utf8": "And so what we have is drivers\nactivate their account."
+    } ]
+  }, {
+    "tStartMs": 2028205,
+    "dDurationMs": 3737,
+    "segs": [ {
+      "utf8": "They set up the preferences for\nthe number of hours that they work,"
+    } ]
+  }, {
+    "tStartMs": 2031942,
+    "dDurationMs": 3348,
+    "segs": [ {
+      "utf8": "they sign up once a week on\nWednesday to work the next week."
+    } ]
+  }, {
+    "tStartMs": 2035290,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "They get notified of their hours in which\nthey actually have their hours confirmed."
+    } ]
+  }, {
+    "tStartMs": 2040030,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "They drive and then they get notified for\nhow much they make while they drive."
+    } ]
+  }, {
+    "tStartMs": 2044930,
+    "dDurationMs": 5364,
+    "segs": [ {
+      "utf8": "And then if they want they can\npick up hours intermittently."
+    } ]
+  }, {
+    "tStartMs": 2050294,
+    "dDurationMs": 3515,
+    "segs": [ {
+      "utf8": "So with this flow, what we did is say,"
+    } ]
+  }, {
+    "tStartMs": 2053809,
+    "dDurationMs": 5342,
+    "segs": [ {
+      "utf8": "where are people making the decision\nto set their hours, anyone?"
+    } ]
+  }, {
+    "tStartMs": 2059151,
+    "dDurationMs": 766,
+    "segs": [ {
+      "utf8": "On Wednesday."
+    } ]
+  }, {
+    "tStartMs": 2059917,
+    "dDurationMs": 4902,
+    "segs": [ {
+      "utf8": "Yep, and where are they learning about how\nmuch money they could make on a Friday"
+    } ]
+  }, {
+    "tStartMs": 2064819,
+    "dDurationMs": 1771,
+    "segs": [ {
+      "utf8": "night over a Tuesday night?"
+    } ]
+  }, {
+    "tStartMs": 2068540,
+    "dDurationMs": 5266,
+    "segs": [ {
+      "utf8": "Not on Wednesday, yep,\ntwo days after they drive."
+    } ]
+  }, {
+    "tStartMs": 2073806,
+    "dDurationMs": 1495,
+    "segs": [ {
+      "utf8": "So then now this is kind of interesting,\nright?"
+    } ]
+  }, {
+    "tStartMs": 2075301,
+    "dDurationMs": 3844,
+    "segs": [ {
+      "utf8": "So we basically say we want to convince\ndrivers that they should drive on"
+    } ]
+  }, {
+    "tStartMs": 2079145,
+    "dDurationMs": 969,
+    "segs": [ {
+      "utf8": "a different day."
+    } ]
+  }, {
+    "tStartMs": 2080114,
+    "dDurationMs": 3342,
+    "segs": [ {
+      "utf8": "But we're telling them about the benefit\nof doing it at a completely different"
+    } ]
+  }, {
+    "tStartMs": 2083456,
+    "dDurationMs": 1072,
+    "segs": [ {
+      "utf8": "time, revolutionary."
+    } ]
+  }, {
+    "tStartMs": 2084528,
+    "dDurationMs": 2719,
+    "segs": [ {
+      "utf8": "But what if we told them about\nthe benefit of them driving at the point"
+    } ]
+  }, {
+    "tStartMs": 2087247,
+    "dDurationMs": 2143,
+    "segs": [ {
+      "utf8": "they're making a decision?"
+    } ]
+  }, {
+    "tStartMs": 2089390,
+    "dDurationMs": 3083,
+    "segs": [ {
+      "utf8": "So what we did basically is bring\nthe opportunity cost of their decision on"
+    } ]
+  }, {
+    "tStartMs": 2092473,
+    "dDurationMs": 1202,
+    "segs": [ {
+      "utf8": "the scheduling interface."
+    } ]
+  }, {
+    "tStartMs": 2093675,
+    "dDurationMs": 2078,
+    "segs": [ {
+      "utf8": "And we said when you're\npicking your hours,"
+    } ]
+  }, {
+    "tStartMs": 2095753,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "you now know Fridays you can make 35 and\non Tuesdays you make 15."
+    } ]
+  }, {
+    "tStartMs": 2099112,
+    "dDurationMs": 1658,
+    "segs": [ {
+      "utf8": "My gosh!"
+    } ]
+  }, {
+    "tStartMs": 2100770,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "And then we totaled it up for them."
+    } ]
+  }, {
+    "tStartMs": 2101938,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "And so at the end, they had a number\nof hours and how much they would make."
+    } ]
+  }, {
+    "tStartMs": 2106008,
+    "dDurationMs": 3742,
+    "segs": [ {
+      "utf8": "Versus how much on average they could\nmake if they drove all Fridays."
+    } ]
+  }, {
+    "tStartMs": 2109750,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "We did this in different conditions."
+    } ]
+  }, {
+    "tStartMs": 2110960,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "We said this is very nice, but\nwhat if we actually showed them how much"
+    } ]
+  }, {
+    "tStartMs": 2114360,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "gain they could make by\nworking more Fridays?"
+    } ]
+  }, {
+    "tStartMs": 2116340,
+    "dDurationMs": 2874,
+    "segs": [ {
+      "utf8": "So Fridays had that plus 15, right?"
+    } ]
+  }, {
+    "tStartMs": 2119214,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "And so the average was Tuesday and\nit was more money on Fridays."
+    } ]
+  }, {
+    "tStartMs": 2122317,
+    "dDurationMs": 3703,
+    "segs": [ {
+      "utf8": "And so that's also nice, but\nwe can also show how much they're losing."
+    } ]
+  }, {
+    "tStartMs": 2126020,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "So on Tuesdays we put a minus 15 and\nwhich would work better, right?"
+    } ]
+  }, {
+    "tStartMs": 2131170,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "So basically this is how\nwe think about testing."
+    } ]
+  }, {
+    "tStartMs": 2132790,
+    "dDurationMs": 2619,
+    "segs": [ {
+      "utf8": "We say okay we have a hypothesis,\nwe have a theory of change."
+    } ]
+  }, {
+    "tStartMs": 2135409,
+    "dDurationMs": 4142,
+    "segs": [ {
+      "utf8": "Which is showing people the opportunity\ncost at the point of decision is kind of"
+    } ]
+  }, {
+    "tStartMs": 2139551,
+    "dDurationMs": 1078,
+    "segs": [ {
+      "utf8": "our theory, here."
+    } ]
+  }, {
+    "tStartMs": 2140629,
+    "dDurationMs": 991,
+    "segs": [ {
+      "utf8": "And we have different tests."
+    } ]
+  }, {
+    "tStartMs": 2141620,
+    "dDurationMs": 2612,
+    "segs": [ {
+      "utf8": "We have different controls,\nwe think just showing them is nice."
+    } ]
+  }, {
+    "tStartMs": 2144232,
+    "dDurationMs": 2534,
+    "segs": [ {
+      "utf8": "But we could probably do ina gain and\na loss and"
+    } ]
+  }, {
+    "tStartMs": 2146766,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "then we have a control where\nthere were no changes."
+    } ]
+  }, {
+    "tStartMs": 2149646,
+    "dDurationMs": 552,
+    "segs": [ {
+      "utf8": "Yup."
+    } ]
+  }, {
+    "tStartMs": 2150198,
+    "dDurationMs": 4872,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE] but if say I did."
+    } ]
+  }, {
+    "tStartMs": 2155070,
+    "dDurationMs": 4794,
+    "segs": [ {
+      "utf8": "Could you also say, I want to work?"
+    } ]
+  }, {
+    "tStartMs": 2159864,
+    "dDurationMs": 2495,
+    "segs": [ {
+      "utf8": "I'm guaranteed that I'll work\n20 hours in the next week."
+    } ]
+  }, {
+    "tStartMs": 2162359,
+    "dDurationMs": 2085,
+    "segs": [ {
+      "utf8": "And right now they're having\nincentive on Wednesday so"
+    } ]
+  }, {
+    "tStartMs": 2164444,
+    "dDurationMs": 2476,
+    "segs": [ {
+      "utf8": "they're probably if anything\nwould be crunching on Tuesdays."
+    } ]
+  }, {
+    "tStartMs": 2166920,
+    "dDurationMs": 7540,
+    "segs": [ {
+      "utf8": "So if you wanted them to actually crunch\nyou could have that cross on Saturday."
+    } ]
+  }, {
+    "tStartMs": 2174460,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "\u003e\u003e Interesting, so\nyou're saying, get them-"
+    } ]
+  }, {
+    "tStartMs": 2176400,
+    "dDurationMs": 1543,
+    "segs": [ {
+      "utf8": "\u003e\u003e So if they're like,"
+    } ]
+  }, {
+    "tStartMs": 2177943,
+    "dDurationMs": 3015,
+    "segs": [ {
+      "utf8": "I still need ten hours\nleft to make my cut."
+    } ]
+  }, {
+    "tStartMs": 2180958,
+    "dDurationMs": 742,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep."
+    } ]
+  }, {
+    "tStartMs": 2181700,
+    "dDurationMs": 2713,
+    "segs": [ {
+      "utf8": "\u003e\u003e That ten hours, you better make it."
+    } ]
+  }, {
+    "tStartMs": 2184413,
+    "dDurationMs": 2437,
+    "segs": [ {
+      "utf8": "\u003e\u003e I like this, because this is\nactually how people think, so"
+    } ]
+  }, {
+    "tStartMs": 2186850,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "they don't think in how\nmuch they make per hour."
+    } ]
+  }, {
+    "tStartMs": 2189210,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "They think in totals of how much\nthey're going to make per week."
+    } ]
+  }, {
+    "tStartMs": 2191460,
+    "dDurationMs": 1983,
+    "segs": [ {
+      "utf8": "So that would be very nice,\nkind of giving them a,"
+    } ]
+  }, {
+    "tStartMs": 2193443,
+    "dDurationMs": 3231,
+    "segs": [ {
+      "utf8": "you said you wanted to make $400 this\nweek, and right now you're at 300."
+    } ]
+  }, {
+    "tStartMs": 2196674,
+    "dDurationMs": 2291,
+    "segs": [ {
+      "utf8": "You could work two Fridays or\nfive Tuesdays."
+    } ]
+  }, {
+    "tStartMs": 2198965,
+    "dDurationMs": 1865,
+    "segs": [ {
+      "utf8": "[LAUGH] What do you want to do?"
+    } ]
+  }, {
+    "tStartMs": 2200830,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "And then have them sign off."
+    } ]
+  }, {
+    "tStartMs": 2201860,
+    "dDurationMs": 4306,
+    "segs": [ {
+      "utf8": "So get them kind of at this,\nwhere they're feeling emotional."
+    } ]
+  }, {
+    "tStartMs": 2206166,
+    "dDurationMs": 1864,
+    "segs": [ {
+      "utf8": "\u003e\u003e Friday becomes their\nlast chance to [CROSSTALK]."
+    } ]
+  }, {
+    "tStartMs": 2208030,
+    "dDurationMs": 672,
+    "segs": [ {
+      "utf8": "\u003e\u003e Right."
+    } ]
+  }, {
+    "tStartMs": 2208702,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "Yep, very nice."
+    } ]
+  }, {
+    "tStartMs": 2210822,
+    "dDurationMs": 736,
+    "segs": [ {
+      "utf8": "That's great."
+    } ]
+  }, {
+    "tStartMs": 2213812,
+    "dDurationMs": 5584,
+    "segs": [ {
+      "utf8": "Yeah, so any ideas on which\ncondition that we tried worked?"
+    } ]
+  }, {
+    "tStartMs": 2219396,
+    "dDurationMs": 3192,
+    "segs": [ {
+      "utf8": "\u003e\u003e I feel like the minus 15\nactually worked the best."
+    } ]
+  }, {
+    "tStartMs": 2222588,
+    "dDurationMs": 4924,
+    "segs": [ {
+      "utf8": "Because I would imagine that people\ndislike losing more than they like"
+    } ]
+  }, {
+    "tStartMs": 2227512,
+    "dDurationMs": 758,
+    "segs": [ {
+      "utf8": "gaining."
+    } ]
+  }, {
+    "tStartMs": 2229370,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, you're correct here."
+    } ]
+  }, {
+    "tStartMs": 2230430,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "This is called prospect theory."
+    } ]
+  }, {
+    "tStartMs": 2231620,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "And they do dislike losing\nmore than they like gaining."
+    } ]
+  }, {
+    "tStartMs": 2236240,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "And so, all the conditions worked,\nwhich is very nice."
+    } ]
+  }, {
+    "tStartMs": 2240590,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "And then that one worked the most."
+    } ]
+  }, {
+    "tStartMs": 2243270,
+    "dDurationMs": 1984,
+    "segs": [ {
+      "utf8": "No-\n\u003e\u003e [INAUDIBLE]"
+    } ]
+  }, {
+    "tStartMs": 2245254,
+    "dDurationMs": 1352,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's showing the minus."
+    } ]
+  }, {
+    "tStartMs": 2246606,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "So not all of the conditions but"
+    } ]
+  }, {
+    "tStartMs": 2248876,
+    "dDurationMs": 5253,
+    "segs": [ {
+      "utf8": "the conditions that we tried to show\nthem the opportunity cost worked."
+    } ]
+  }, {
+    "tStartMs": 2254129,
+    "dDurationMs": 3954,
+    "segs": [ {
+      "utf8": "Okay so now we're going to do another fun."
+    } ]
+  }, {
+    "tStartMs": 2258083,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "What would we do to try to\nreduce honking in India?"
+    } ]
+  }, {
+    "tStartMs": 2266720,
+    "dDurationMs": 4242,
+    "segs": [ {
+      "utf8": "Okay so I don't live in India but we have\nto realize that there is honking in India."
+    } ]
+  }, {
+    "tStartMs": 2270962,
+    "dDurationMs": 2992,
+    "segs": [ {
+      "utf8": "That happens a lot."
+    } ]
+  }, {
+    "tStartMs": 2273954,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's because they don't drive in lanes."
+    } ]
+  }, {
+    "tStartMs": 2275594,
+    "dDurationMs": 2696,
+    "segs": [ {
+      "utf8": "So you have to get them\nto drive in lanes first."
+    } ]
+  }, {
+    "tStartMs": 2278290,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "Because it's a free for all."
+    } ]
+  }, {
+    "tStartMs": 2280150,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "The lanes don't mean anything in India."
+    } ]
+  }, {
+    "tStartMs": 2281900,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "So you honk to let people know\nthat they're behind you, or"
+    } ]
+  }, {
+    "tStartMs": 2284410,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "that you're behind them."
+    } ]
+  }, {
+    "tStartMs": 2285990,
+    "dDurationMs": 598,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 2286588,
+    "dDurationMs": 4105,
+    "segs": [ {
+      "utf8": "So this is actually what their research\nis, they found that when they looked at"
+    } ]
+  }, {
+    "tStartMs": 2290693,
+    "dDurationMs": 2807,
+    "segs": [ {
+      "utf8": "people are they honking out of danger,\nall the time?"
+    } ]
+  }, {
+    "tStartMs": 2293500,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "\u003e\u003e I'm telling you I'm here."
+    } ]
+  }, {
+    "tStartMs": 2297920,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep, so [INAUDIBLE] but\nis it necessary?"
+    } ]
+  }, {
+    "tStartMs": 2299170,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "On a scale of one to necessary they\nmeasured, is it necessary that they honk?"
+    } ]
+  }, {
+    "tStartMs": 2303260,
+    "dDurationMs": 3225,
+    "segs": [ {
+      "utf8": "What they realized is that\nit was much more habitual."
+    } ]
+  }, {
+    "tStartMs": 2306485,
+    "dDurationMs": 1874,
+    "segs": [ {
+      "utf8": "[CROSSTALK] That people are doing this."
+    } ]
+  }, {
+    "tStartMs": 2308359,
+    "dDurationMs": 2531,
+    "segs": [ {
+      "utf8": "Yeah but\nwhat you brought up was a very nice point."
+    } ]
+  }, {
+    "tStartMs": 2310890,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "There's one kind of thinking\nin behavioral economics,"
+    } ]
+  }, {
+    "tStartMs": 2313800,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "let's just make a policy which\nwe usually think works the most."
+    } ]
+  }, {
+    "tStartMs": 2317640,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "Right, if you just make\na law to prohibit smoking."
+    } ]
+  }, {
+    "tStartMs": 2321180,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "People would smoke less."
+    } ]
+  }, {
+    "tStartMs": 2322470,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "This is very nice."
+    } ]
+  }, {
+    "tStartMs": 2323220,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "And so here we are trying to hypothesize\non how to get people to smoke less."
+    } ]
+  }, {
+    "tStartMs": 2326090,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "And in general,\npolicy is one thing to go to."
+    } ]
+  }, {
+    "tStartMs": 2328680,
+    "dDurationMs": 3128,
+    "segs": [ {
+      "utf8": "Now obviously, this just takes\na really long time for most things."
+    } ]
+  }, {
+    "tStartMs": 2331808,
+    "dDurationMs": 2774,
+    "segs": [ {
+      "utf8": "So in the product world we\nkind of get to hack that system."
+    } ]
+  }, {
+    "tStartMs": 2334582,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "And say yes, I understand\nthe policy would be much better."
+    } ]
+  }, {
+    "tStartMs": 2337251,
+    "dDurationMs": 4209,
+    "segs": [ {
+      "utf8": "But we are fast moving human beings and\nwe would like to get a change out sooner."
+    } ]
+  }, {
+    "tStartMs": 2342840,
+    "dDurationMs": 5618,
+    "segs": [ {
+      "utf8": "So in general, yes,\na policy to have lanes would probably,"
+    } ]
+  }, {
+    "tStartMs": 2348458,
+    "dDurationMs": 5192,
+    "segs": [ {
+      "utf8": "given that you get over the adoption hump,\nbe the best."
+    } ]
+  }, {
+    "tStartMs": 2353650,
+    "dDurationMs": 3353,
+    "segs": [ {
+      "utf8": "\u003e\u003e If you were editing the product\nyou could put some horn back in"
+    } ]
+  }, {
+    "tStartMs": 2357003,
+    "dDurationMs": 2316,
+    "segs": [ {
+      "utf8": "an uncomfortable place like on the roof."
+    } ]
+  }, {
+    "tStartMs": 2359319,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "Actively pressing the horn would\nbe just kind of uncomfortable."
+    } ]
+  }, {
+    "tStartMs": 2362409,
+    "dDurationMs": 2867,
+    "segs": [ {
+      "utf8": "[INAUDIBLE] work with existing cars,\nyou could make it so"
+    } ]
+  }, {
+    "tStartMs": 2365276,
+    "dDurationMs": 2751,
+    "segs": [ {
+      "utf8": "you have to press three times\nin order to get one honk."
+    } ]
+  }, {
+    "tStartMs": 2368027,
+    "dDurationMs": 4414,
+    "segs": [ {
+      "utf8": "\u003e\u003e Beautiful, okay, we're going to hold\nonto that idea, hold onto that nugget."
+    } ]
+  }, {
+    "tStartMs": 2372441,
+    "dDurationMs": 1664,
+    "segs": [ {
+      "utf8": "[LAUGH] Any other ideas?"
+    } ]
+  }, {
+    "tStartMs": 2374105,
+    "dDurationMs": 624,
+    "segs": [ {
+      "utf8": "\u003e\u003e Make horns louder."
+    } ]
+  }, {
+    "tStartMs": 2374729,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 2378929,
+    "dDurationMs": 1632,
+    "segs": [ {
+      "utf8": "\u003e\u003e And what would that do, tell me more?"
+    } ]
+  }, {
+    "tStartMs": 2380561,
+    "dDurationMs": 3109,
+    "segs": [ {
+      "utf8": "\u003e\u003e I feel like it would\nprobably cause a drown out of"
+    } ]
+  }, {
+    "tStartMs": 2383670,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "noise because everybody's\nhonking at the same time."
+    } ]
+  }, {
+    "tStartMs": 2387260,
+    "dDurationMs": 4508,
+    "segs": [ {
+      "utf8": "Adding your honking won't help or\npressing the horn will be so"
+    } ]
+  }, {
+    "tStartMs": 2391768,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "loud that it will startle you."
+    } ]
+  }, {
+    "tStartMs": 2394035,
+    "dDurationMs": 2639,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Yes,"
+    } ]
+  }, {
+    "tStartMs": 2396674,
+    "dDurationMs": 2645,
+    "segs": [ {
+      "utf8": "yes, so the startle effect, I like this."
+    } ]
+  }, {
+    "tStartMs": 2399319,
+    "dDurationMs": 3861,
+    "segs": [ {
+      "utf8": "We can call it the my god."
+    } ]
+  }, {
+    "tStartMs": 2403180,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "So the reason honking is not great is\nthere's the negative externality to it."
+    } ]
+  }, {
+    "tStartMs": 2409010,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "And that it It impacts people\nwho aren't in the car,"
+    } ]
+  }, {
+    "tStartMs": 2412670,
+    "dDurationMs": 1758,
+    "segs": [ {
+      "utf8": "probably more than the people in the car."
+    } ]
+  }, {
+    "tStartMs": 2414428,
+    "dDurationMs": 4002,
+    "segs": [ {
+      "utf8": "And so when we're designing the system\none of the things to plus or minus is"
+    } ]
+  }, {
+    "tStartMs": 2418430,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "how much of a negative externality\nare we creating for other people around?"
+    } ]
+  }, {
+    "tStartMs": 2421910,
+    "dDurationMs": 2807,
+    "segs": [ {
+      "utf8": "So if we think that it's too\nmuch of a negative externality,"
+    } ]
+  }, {
+    "tStartMs": 2424717,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "that would be too scary for\nus to implement,"
+    } ]
+  }, {
+    "tStartMs": 2426753,
+    "dDurationMs": 4089,
+    "segs": [ {
+      "utf8": "because the of the comments people\nare honking louder, but it's escalating."
+    } ]
+  }, {
+    "tStartMs": 2430842,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "\u003e\u003e So you can increase the negative\neffect inside the car, but"
+    } ]
+  }, {
+    "tStartMs": 2433442,
+    "dDurationMs": 3387,
+    "segs": [ {
+      "utf8": "in a non-dangerous way, you can make\nthe horn a really embarrassing sound?"
+    } ]
+  }, {
+    "tStartMs": 2436829,
+    "dDurationMs": 1127,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes!"
+    } ]
+  }, {
+    "tStartMs": 2437956,
+    "dDurationMs": 2244,
+    "segs": [ {
+      "utf8": "Okay, this is great."
+    } ]
+  }, {
+    "tStartMs": 2440200,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "And if you haven't watched the video,\nsomebody else sent it to Michael,"
+    } ]
+  }, {
+    "tStartMs": 2442720,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "this is exactly what they did."
+    } ]
+  }, {
+    "tStartMs": 2444610,
+    "dDurationMs": 4146,
+    "segs": [ {
+      "utf8": "So they basically, they basically\nhad every time that you honked,"
+    } ]
+  }, {
+    "tStartMs": 2448756,
+    "dDurationMs": 3068,
+    "segs": [ {
+      "utf8": "it would honk back at you and\nyou had to turn it off."
+    } ]
+  }, {
+    "tStartMs": 2451824,
+    "dDurationMs": 3946,
+    "segs": [ {
+      "utf8": "So both of you guys were right on of\nbasically what this did is that I'm"
+    } ]
+  }, {
+    "tStartMs": 2455770,
+    "dDurationMs": 3949,
+    "segs": [ {
+      "utf8": "going to press the button, and\nI know that I'm going to have friction,"
+    } ]
+  }, {
+    "tStartMs": 2459719,
+    "dDurationMs": 2267,
+    "segs": [ {
+      "utf8": "I'm going to have to think to turn it off."
+    } ]
+  }, {
+    "tStartMs": 2461986,
+    "dDurationMs": 4754,
+    "segs": [ {
+      "utf8": "And so this got people to stop and think\nbefore they actually started honking."
+    } ]
+  }, {
+    "tStartMs": 2466740,
+    "dDurationMs": 4949,
+    "segs": [ {
+      "utf8": "So when we think about a habit it's\nusually done by just not thinking, right?"
+    } ]
+  }, {
+    "tStartMs": 2471689,
+    "dDurationMs": 3032,
+    "segs": [ {
+      "utf8": "And if we want to stop a habit,\nwe want to introduce some friction."
+    } ]
+  }, {
+    "tStartMs": 2474721,
+    "dDurationMs": 4787,
+    "segs": [ {
+      "utf8": "And we want to make people think\nbefore they actually complete the task"
+    } ]
+  }, {
+    "tStartMs": 2479508,
+    "dDurationMs": 2238,
+    "segs": [ {
+      "utf8": "that is usually routine, yep?"
+    } ]
+  }, {
+    "tStartMs": 2481746,
+    "dDurationMs": 4267,
+    "segs": [ {
+      "utf8": "\u003e\u003e Isn't that kind of dangerous, when\nyou're talking about honking and driving?"
+    } ]
+  }, {
+    "tStartMs": 2486013,
+    "dDurationMs": 4877,
+    "segs": [ {
+      "utf8": "If you're adding friction before you do\nsomething that's like a mechanism of I"
+    } ]
+  }, {
+    "tStartMs": 2490890,
+    "dDurationMs": 2641,
+    "segs": [ {
+      "utf8": "need to let you know there's danger here."
+    } ]
+  }, {
+    "tStartMs": 2493531,
+    "dDurationMs": 2497,
+    "segs": [ {
+      "utf8": "Adding friction seems kind of."
+    } ]
+  }, {
+    "tStartMs": 2496028,
+    "dDurationMs": 2598,
+    "segs": [ {
+      "utf8": "\u003e\u003e This is true, so\nin India this is the research that they"
+    } ]
+  }, {
+    "tStartMs": 2498626,
+    "dDurationMs": 3796,
+    "segs": [ {
+      "utf8": "did prior to this is that they figured out\nthat people were honking out of habit."
+    } ]
+  }, {
+    "tStartMs": 2502422,
+    "dDurationMs": 3356,
+    "segs": [ {
+      "utf8": "And there's some percentage of things\nthat you actually don't want to and"
+    } ]
+  }, {
+    "tStartMs": 2505778,
+    "dDurationMs": 2675,
+    "segs": [ {
+      "utf8": "it doesn't make you do something\nbefore you honk, right?"
+    } ]
+  }, {
+    "tStartMs": 2508453,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "So it's only after."
+    } ]
+  }, {
+    "tStartMs": 2509413,
+    "dDurationMs": 4285,
+    "segs": [ {
+      "utf8": "\u003e\u003e Right, but\nunless people are honking out of habit"
+    } ]
+  }, {
+    "tStartMs": 2513698,
+    "dDurationMs": 3154,
+    "segs": [ {
+      "utf8": "100% of the time there is a-\n\u003e\u003e Yeah, but"
+    } ]
+  }, {
+    "tStartMs": 2516852,
+    "dDurationMs": 1832,
+    "segs": [ {
+      "utf8": "this doesn't prevent you from honking,\nright?"
+    } ]
+  }, {
+    "tStartMs": 2518684,
+    "dDurationMs": 1835,
+    "segs": [ {
+      "utf8": "So there's nothing in between you and\nhonking."
+    } ]
+  }, {
+    "tStartMs": 2520519,
+    "dDurationMs": 3546,
+    "segs": [ {
+      "utf8": "\u003e\u003e But what you're saying though is\nthat you will, no matter whether,"
+    } ]
+  }, {
+    "tStartMs": 2524065,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "I realize it doesn't prevent\nyou from honking, but"
+    } ]
+  }, {
+    "tStartMs": 2526755,
+    "dDurationMs": 3568,
+    "segs": [ {
+      "utf8": "what you're saying is that it\nintroduces friction before you honk."
+    } ]
+  }, {
+    "tStartMs": 2530323,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yup."
+    } ]
+  }, {
+    "tStartMs": 2531011,
+    "dDurationMs": 2905,
+    "segs": [ {
+      "utf8": "\u003e\u003e And\nif that happens 100% of the time, but"
+    } ]
+  }, {
+    "tStartMs": 2533916,
+    "dDurationMs": 3447,
+    "segs": [ {
+      "utf8": "not 100% of the time are you\nhonking out of habit."
+    } ]
+  }, {
+    "tStartMs": 2537363,
+    "dDurationMs": 4363,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, I think you're on to something of\nhow much if we introduce thinking before"
+    } ]
+  }, {
+    "tStartMs": 2541726,
+    "dDurationMs": 4554,
+    "segs": [ {
+      "utf8": "something in the way think too much in\nsomething that we don't need to think in."
+    } ]
+  }, {
+    "tStartMs": 2546280,
+    "dDurationMs": 3162,
+    "segs": [ {
+      "utf8": "That should be instinctual and\nthe thing with danger zones like this,"
+    } ]
+  }, {
+    "tStartMs": 2549442,
+    "dDurationMs": 1671,
+    "segs": [ {
+      "utf8": "we think actually are instinctual."
+    } ]
+  }, {
+    "tStartMs": 2551113,
+    "dDurationMs": 4256,
+    "segs": [ {
+      "utf8": "So we think that if you're going to be in\na dangerous situation that you would be"
+    } ]
+  }, {
+    "tStartMs": 2555369,
+    "dDurationMs": 1492,
+    "segs": [ {
+      "utf8": "instincted did to do this."
+    } ]
+  }, {
+    "tStartMs": 2556861,
+    "dDurationMs": 1854,
+    "segs": [ {
+      "utf8": "And then we actually just\nwant to interfere and"
+    } ]
+  }, {
+    "tStartMs": 2558715,
+    "dDurationMs": 2835,
+    "segs": [ {
+      "utf8": "make you think in times where\nyou could change that behavior."
+    } ]
+  }, {
+    "tStartMs": 2561550,
+    "dDurationMs": 3071,
+    "segs": [ {
+      "utf8": "But in general,\nif you're in a dangerous situation,"
+    } ]
+  }, {
+    "tStartMs": 2564621,
+    "dDurationMs": 4209,
+    "segs": [ {
+      "utf8": "the hypothesis was that you're not\ngoing to be stopping from honking because"
+    } ]
+  }, {
+    "tStartMs": 2568830,
+    "dDurationMs": 3098,
+    "segs": [ {
+      "utf8": "you're thinking that that's\nactually an instinct."
+    } ]
+  }, {
+    "tStartMs": 2571928,
+    "dDurationMs": 686,
+    "segs": [ {
+      "utf8": "Yep?"
+    } ]
+  }, {
+    "tStartMs": 2572614,
+    "dDurationMs": 4175,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think one other very good example\nhere is that you can see the fire alarm"
+    } ]
+  }, {
+    "tStartMs": 2576789,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "here, or the exit door here."
+    } ]
+  }, {
+    "tStartMs": 2579050,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "It's a security exit door here if you\npush the door you can hear the alarm."
+    } ]
+  }, {
+    "tStartMs": 2583110,
+    "dDurationMs": 1703,
+    "segs": [ {
+      "utf8": "So even if people don't\nwant to push that door,"
+    } ]
+  }, {
+    "tStartMs": 2584813,
+    "dDurationMs": 2019,
+    "segs": [ {
+      "utf8": "they don't want to embarrass\nother people in the room."
+    } ]
+  }, {
+    "tStartMs": 2586832,
+    "dDurationMs": 4189,
+    "segs": [ {
+      "utf8": "But in the case is that they can\nunderstand the emergency issue is over"
+    } ]
+  }, {
+    "tStartMs": 2591021,
+    "dDurationMs": 2906,
+    "segs": [ {
+      "utf8": "there's embarrassment so\nI can still use that door."
+    } ]
+  }, {
+    "tStartMs": 2593927,
+    "dDurationMs": 4333,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep good analogy yep."
+    } ]
+  }, {
+    "tStartMs": 2598260,
+    "dDurationMs": 3216,
+    "segs": [ {
+      "utf8": "\u003e\u003e So did you say that when you once\nhonk it, it honks back at you and"
+    } ]
+  }, {
+    "tStartMs": 2601476,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "then you have to push it again?"
+    } ]
+  }, {
+    "tStartMs": 2603075,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep."
+    } ]
+  }, {
+    "tStartMs": 2603695,
+    "dDurationMs": 5459,
+    "segs": [ {
+      "utf8": "\u003e\u003e So don't people get the habit of\nhonking twice to put it on and then off?"
+    } ]
+  }, {
+    "tStartMs": 2609154,
+    "dDurationMs": 6702,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah maybe so the net result of this\nstudy was 60% reduction in honking."
+    } ]
+  }, {
+    "tStartMs": 2615856,
+    "dDurationMs": 1281,
+    "segs": [ {
+      "utf8": "\u003e\u003e But a lot of these sites,"
+    } ]
+  }, {
+    "tStartMs": 2617137,
+    "dDurationMs": 4103,
+    "segs": [ {
+      "utf8": "these studies show what happens at\nthe beginning of introducing this product."
+    } ]
+  }, {
+    "tStartMs": 2621240,
+    "dDurationMs": 3111,
+    "segs": [ {
+      "utf8": "And you don't really know what would\nhappen if people were using this for"
+    } ]
+  }, {
+    "tStartMs": 2624351,
+    "dDurationMs": 571,
+    "segs": [ {
+      "utf8": "a long time."
+    } ]
+  }, {
+    "tStartMs": 2624922,
+    "dDurationMs": 2519,
+    "segs": [ {
+      "utf8": "Maybe they would get in\nthe habit of doing it twice."
+    } ]
+  }, {
+    "tStartMs": 2627441,
+    "dDurationMs": 4381,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep so this is a nice question just in\ngeneral about how behavioral economics"
+    } ]
+  }, {
+    "tStartMs": 2631822,
+    "dDurationMs": 1648,
+    "segs": [ {
+      "utf8": "studies long term effects."
+    } ]
+  }, {
+    "tStartMs": 2633470,
+    "dDurationMs": 4081,
+    "segs": [ {
+      "utf8": "And in general, in a ideal world\nwe're actually studying much"
+    } ]
+  }, {
+    "tStartMs": 2637551,
+    "dDurationMs": 3927,
+    "segs": [ {
+      "utf8": "longer term effects than we do so\nfor eating, or smoking, or"
+    } ]
+  }, {
+    "tStartMs": 2641478,
+    "dDurationMs": 4468,
+    "segs": [ {
+      "utf8": "any kind of behavior change,\nwe need to really study longitudinal."
+    } ]
+  }, {
+    "tStartMs": 2645946,
+    "dDurationMs": 5136,
+    "segs": [ {
+      "utf8": "And there's this kind of first use, and\nelongated use that people think of."
+    } ]
+  }, {
+    "tStartMs": 2651082,
+    "dDurationMs": 1889,
+    "segs": [ {
+      "utf8": "So you're right on, I think with this,"
+    } ]
+  }, {
+    "tStartMs": 2652971,
+    "dDurationMs": 2626,
+    "segs": [ {
+      "utf8": "this is something where\nyou're just adding friction."
+    } ]
+  }, {
+    "tStartMs": 2655597,
+    "dDurationMs": 657,
+    "segs": [ {
+      "utf8": "And again,"
+    } ]
+  }, {
+    "tStartMs": 2656254,
+    "dDurationMs": 3956,
+    "segs": [ {
+      "utf8": "if you can get them over the habit hump\nof actually doing it all the time."
+    } ]
+  }, {
+    "tStartMs": 2660210,
+    "dDurationMs": 4124,
+    "segs": [ {
+      "utf8": "Then the long-term effects, hopefully that\nyou don't need to keep doing the honking."
+    } ]
+  }, {
+    "tStartMs": 2664334,
+    "dDurationMs": 2746,
+    "segs": [ {
+      "utf8": "This is obviously a social\ncoordination effort, right."
+    } ]
+  }, {
+    "tStartMs": 2667080,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "If everyone's still honking and\nthen you're the only one who's changed,"
+    } ]
+  }, {
+    "tStartMs": 2669950,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "it's a different story."
+    } ]
+  }, {
+    "tStartMs": 2670830,
+    "dDurationMs": 4186,
+    "segs": [ {
+      "utf8": "But the theory of the case is that for\nsome behaviors, if you can create a new"
+    } ]
+  }, {
+    "tStartMs": 2675016,
+    "dDurationMs": 4213,
+    "segs": [ {
+      "utf8": "habit, that you don't need the negative\nreinforcement to go on forever."
+    } ]
+  }, {
+    "tStartMs": 2683956,
+    "dDurationMs": 4029,
+    "segs": [ {
+      "utf8": "Other thoughts?"
+    } ]
+  }, {
+    "tStartMs": 2687985,
+    "dDurationMs": 3878,
+    "segs": [ {
+      "utf8": "So this is, as I was talking about\nkind of how we lay out the process,"
+    } ]
+  }, {
+    "tStartMs": 2691863,
+    "dDurationMs": 3555,
+    "segs": [ {
+      "utf8": "this is what we did with an insurance\ncompany in South Africa."
+    } ]
+  }, {
+    "tStartMs": 2695418,
+    "dDurationMs": 4148,
+    "segs": [ {
+      "utf8": "Where we basically said they want people\nto go to the gym and we laid out,"
+    } ]
+  }, {
+    "tStartMs": 2699566,
+    "dDurationMs": 3338,
+    "segs": [ {
+      "utf8": "we went to the gym,\nwe went through their whole process."
+    } ]
+  }, {
+    "tStartMs": 2702904,
+    "dDurationMs": 3907,
+    "segs": [ {
+      "utf8": "They have discounts at supermarkets,\nthey have fitness assessments,"
+    } ]
+  }, {
+    "tStartMs": 2706811,
+    "dDurationMs": 1737,
+    "segs": [ {
+      "utf8": "they get their glucose tested."
+    } ]
+  }, {
+    "tStartMs": 2708548,
+    "dDurationMs": 2946,
+    "segs": [ {
+      "utf8": "They want people to go to the gym,\nand so a coworker and"
+    } ]
+  }, {
+    "tStartMs": 2711494,
+    "dDurationMs": 4566,
+    "segs": [ {
+      "utf8": "I went through the whole process and\nthen laid out for one specific behavior."
+    } ]
+  }, {
+    "tStartMs": 2716060,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "What are the big pieces\nthat we want people to do?"
+    } ]
+  }, {
+    "tStartMs": 2718470,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "Where is that vulnerability and what\nare the barriers to doing this action?"
+    } ]
+  }, {
+    "tStartMs": 2722250,
+    "dDurationMs": 3197,
+    "segs": [ {
+      "utf8": "And then we apply behavioral\neconomics to these barriers."
+    } ]
+  }, {
+    "tStartMs": 2725447,
+    "dDurationMs": 3366,
+    "segs": [ {
+      "utf8": "So it's become kind of a very nice\nunderstanding the full system,"
+    } ]
+  }, {
+    "tStartMs": 2728813,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "looking at the details with\na curiosity for human behavior."
+    } ]
+  }, {
+    "tStartMs": 2731893,
+    "dDurationMs": 2091,
+    "segs": [ {
+      "utf8": "And we have the tools of these or"
+    } ]
+  }, {
+    "tStartMs": 2733984,
+    "dDurationMs": 3545,
+    "segs": [ {
+      "utf8": "psychology we can kind of\nwork backwards and solve."
+    } ]
+  }, {
+    "tStartMs": 2741273,
+    "dDurationMs": 4061,
+    "segs": [ {
+      "utf8": "So again my big hypothesis in the theory\nhere is that the principles of human"
+    } ]
+  }, {
+    "tStartMs": 2745334,
+    "dDurationMs": 4136,
+    "segs": [ {
+      "utf8": "decision making are actually\nthe principles of product design."
+    } ]
+  }, {
+    "tStartMs": 2749470,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "And so as we're product designers,"
+    } ]
+  }, {
+    "tStartMs": 2751980,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "we're not just looking at asking users\nquestions, but we're looking at more of"
+    } ]
+  }, {
+    "tStartMs": 2756280,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "the theory of how they respond to\nbig decisions in front of them?"
+    } ]
+  }, {
+    "tStartMs": 2759640,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "And that we can narrow it down into\nunderstanding that the environment is"
+    } ]
+  }, {
+    "tStartMs": 2763720,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "important, small details matter,\nand friction is a big determinant."
+    } ]
+  }, {
+    "tStartMs": 2768140,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "And many times we get this wrong, right."
+    } ]
+  }, {
+    "tStartMs": 2769670,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "We pay attention to\nthe things that don't matter."
+    } ]
+  }, {
+    "tStartMs": 2771140,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "We use our gut instinct, and\nwe hold onto things a bit too long."
+    } ]
+  }, {
+    "tStartMs": 2774870,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "So I'll leave you guys with some good and\nbad news."
+    } ]
+  }, {
+    "tStartMs": 2777000,
+    "dDurationMs": 5980,
+    "segs": [ {
+      "utf8": "So the bad news is that over the last,"
+    } ]
+  }, {
+    "tStartMs": 2782980,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "100 years ago 10% of our mortality was\ndetermined by human decision making."
+    } ]
+  }, {
+    "tStartMs": 2788580,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "Any guesses for what,\nhow much is determined by now?"
+    } ]
+  }, {
+    "tStartMs": 2793230,
+    "dDurationMs": 2446,
+    "segs": [ {
+      "utf8": "So how much do we affect our own death?"
+    } ]
+  }, {
+    "tStartMs": 2795676,
+    "dDurationMs": 5361,
+    "segs": [ {
+      "utf8": "Decisions that humans\nmake affect human death."
+    } ]
+  }, {
+    "tStartMs": 2801037,
+    "dDurationMs": 1391,
+    "segs": [ {
+      "utf8": "\u003e\u003e 30%."
+    } ]
+  }, {
+    "tStartMs": 2802428,
+    "dDurationMs": 1243,
+    "segs": [ {
+      "utf8": "\u003e\u003e A little bit higher."
+    } ]
+  }, {
+    "tStartMs": 2803671,
+    "dDurationMs": 1434,
+    "segs": [ {
+      "utf8": "\u003e\u003e 50?"
+    } ]
+  }, {
+    "tStartMs": 2805105,
+    "dDurationMs": 883,
+    "segs": [ {
+      "utf8": "\u003e\u003e In between."
+    } ]
+  }, {
+    "tStartMs": 2805988,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e [CROSSTALK] You guys are math people."
+    } ]
+  }, {
+    "tStartMs": 2808721,
+    "dDurationMs": 1809,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Just kidding."
+    } ]
+  }, {
+    "tStartMs": 2810530,
+    "dDurationMs": 2331,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE]\n\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 2812861,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e So 40% of decisions right now are,"
+    } ]
+  }, {
+    "tStartMs": 2816761,
+    "dDurationMs": 3644,
+    "segs": [ {
+      "utf8": "40% of deaths are impacted\nby human decision making."
+    } ]
+  }, {
+    "tStartMs": 2820405,
+    "dDurationMs": 3465,
+    "segs": [ {
+      "utf8": "And this means, this is all the cancers,"
+    } ]
+  }, {
+    "tStartMs": 2823870,
+    "dDurationMs": 4558,
+    "segs": [ {
+      "utf8": "this is diabetes,\nsmoking that we actually control."
+    } ]
+  }, {
+    "tStartMs": 2828428,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "And this is good, this is obviously\nterrible news, and this is good news for"
+    } ]
+  }, {
+    "tStartMs": 2832668,
+    "dDurationMs": 3052,
+    "segs": [ {
+      "utf8": "people who are willing and\nready to create products and"
+    } ]
+  }, {
+    "tStartMs": 2835720,
+    "dDurationMs": 2076,
+    "segs": [ {
+      "utf8": "solutions that can help solve them."
+    } ]
+  }, {
+    "tStartMs": 2837796,
+    "dDurationMs": 1995,
+    "segs": [ {
+      "utf8": "So the world is not getting any easier."
+    } ]
+  }, {
+    "tStartMs": 2839791,
+    "dDurationMs": 4945,
+    "segs": [ {
+      "utf8": "Danny earlier always says,\nthe Dunkin' Donuts B 2.0 is going to be"
+    } ]
+  }, {
+    "tStartMs": 2844736,
+    "dDurationMs": 4015,
+    "segs": [ {
+      "utf8": "more unhealthy and less good for\nus than the first one."
+    } ]
+  }, {
+    "tStartMs": 2848751,
+    "dDurationMs": 3469,
+    "segs": [ {
+      "utf8": "And so we have to figure out\nmechanisms and product and"
+    } ]
+  }, {
+    "tStartMs": 2852220,
+    "dDurationMs": 2939,
+    "segs": [ {
+      "utf8": "solutions to help kind of curve this 40%."
+    } ]
+  }, {
+    "tStartMs": 2855159,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "But the people in this room,"
+    } ]
+  }, {
+    "tStartMs": 2856818,
+    "dDurationMs": 4231,
+    "segs": [ {
+      "utf8": "the people that we're friends with\nare the people that do this, right."
+    } ]
+  }, {
+    "tStartMs": 2861049,
+    "dDurationMs": 3582,
+    "segs": [ {
+      "utf8": "Given the fact that the environment\ncan influence decision making,"
+    } ]
+  }, {
+    "tStartMs": 2864631,
+    "dDurationMs": 2294,
+    "segs": [ {
+      "utf8": "this is a huge win for\nproduct people right."
+    } ]
+  }, {
+    "tStartMs": 2866925,
+    "dDurationMs": 1904,
+    "segs": [ {
+      "utf8": "because it means we can\ndesign the environment,"
+    } ]
+  }, {
+    "tStartMs": 2868829,
+    "dDurationMs": 2584,
+    "segs": [ {
+      "utf8": "we can help people who have\nintentions meet their actions."
+    } ]
+  }, {
+    "tStartMs": 2871413,
+    "dDurationMs": 4461,
+    "segs": [ {
+      "utf8": "And super empowering for all of us."
+    } ]
+  }, {
+    "tStartMs": 2875874,
+    "dDurationMs": 2769,
+    "segs": [ {
+      "utf8": "And that is all that I've got."
+    } ]
+  }, {
+    "tStartMs": 2878643,
+    "dDurationMs": 2575,
+    "segs": [ {
+      "utf8": "Do we have questions,\nor how do you want to?"
+    } ]
+  }, {
+    "tStartMs": 2881218,
+    "dDurationMs": 3861,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, we have some time for\nquestions, thoughts, suggestions."
+    } ]
+  }, {
+    "tStartMs": 2885079,
+    "dDurationMs": 744,
+    "segs": [ {
+      "utf8": "\u003e\u003e Crickets!"
+    } ]
+  }, {
+    "tStartMs": 2885823,
+    "dDurationMs": 511,
+    "segs": [ {
+      "utf8": "Sorry."
+    } ]
+  }, {
+    "tStartMs": 2886334,
+    "dDurationMs": 3653,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]\n\u003e\u003e Thank you guys."
+    } ]
+  }, {
+    "tStartMs": 2889987,
+    "dDurationMs": 1213,
+    "segs": [ {
+      "utf8": "Yep."
+    } ]
+  }, {
+    "tStartMs": 2891200,
+    "dDurationMs": 4102,
+    "segs": [ {
+      "utf8": "\u003e\u003e I have a question about how gender,"
+    } ]
+  }, {
+    "tStartMs": 2895302,
+    "dDurationMs": 6566,
+    "segs": [ {
+      "utf8": "because sometime people say\nwhen you make the decision,"
+    } ]
+  }, {
+    "tStartMs": 2901868,
+    "dDurationMs": 6392,
+    "segs": [ {
+      "utf8": "usually guys are supposed\nto be more rational."
+    } ]
+  }, {
+    "tStartMs": 2908260,
+    "dDurationMs": 6310,
+    "segs": [ {
+      "utf8": "But you can see a lot of\nexamples when people buy iPhone,"
+    } ]
+  }, {
+    "tStartMs": 2914570,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "and you ask whether they choose\nthe white color, or the black color."
+    } ]
+  }, {
+    "tStartMs": 2918480,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "The women usually give you answer,\nI just like the white color."
+    } ]
+  }, {
+    "tStartMs": 2922790,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "Or they don't think like\nwhy they really like it."
+    } ]
+  }, {
+    "tStartMs": 2925840,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "But when you see the case for\nthe guys they go the apple store, and"
+    } ]
+  }, {
+    "tStartMs": 2930610,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "they have the whole plan."
+    } ]
+  }, {
+    "tStartMs": 2932250,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "But for\nthe last minute they change their plan."
+    } ]
+  }, {
+    "tStartMs": 2936240,
+    "dDurationMs": 5930,
+    "segs": [ {
+      "utf8": "So I'm not saying men are more\nrational than the women."
+    } ]
+  }, {
+    "tStartMs": 2942170,
+    "dDurationMs": 4913,
+    "segs": [ {
+      "utf8": "But do guys have research\nto show whether the gender"
+    } ]
+  }, {
+    "tStartMs": 2947083,
+    "dDurationMs": 5037,
+    "segs": [ {
+      "utf8": "play a different role in\nhow they make the decision."
+    } ]
+  }, {
+    "tStartMs": 2952120,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "The rationale they use\na different way to show it?"
+    } ]
+  }, {
+    "tStartMs": 2954920,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep."
+    } ]
+  }, {
+    "tStartMs": 2955540,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "So two answers to your questions."
+    } ]
+  }, {
+    "tStartMs": 2956730,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "There's the nice one about individual\ndifferences in general, and"
+    } ]
+  }, {
+    "tStartMs": 2959230,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "how the field looks at\nindividual differences."
+    } ]
+  }, {
+    "tStartMs": 2961860,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "And in reality, there hasn't been too many\nfindings about how individual differences."
+    } ]
+  }, {
+    "tStartMs": 2967170,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "Like this person pays\nattention to social proof, and"
+    } ]
+  }, {
+    "tStartMs": 2970270,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "this person pays attention\nto loss aversion."
+    } ]
+  }, {
+    "tStartMs": 2974360,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "That's just who I am, and\nthat is who I will be forever."
+    } ]
+  }, {
+    "tStartMs": 2977800,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "Instead, the field looks\nat it like a mindset."
+    } ]
+  }, {
+    "tStartMs": 2980430,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "So in some instances, you have\nthe mindset, let's just do search and"
+    } ]
+  }, {
+    "tStartMs": 2984760,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "browse which we were\ntalking about at lunch."
+    } ]
+  }, {
+    "tStartMs": 2986610,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "In some instances,\nyou're on the mindset of search."
+    } ]
+  }, {
+    "tStartMs": 2989320,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "In some instances,\nyou're in the mindset of browse."
+    } ]
+  }, {
+    "tStartMs": 2991620,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "In the search world,\nyou're more suscept to social-proof."
+    } ]
+  }, {
+    "tStartMs": 2994360,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "Sorry, in the browse world, you're\nmore willing to accept social norms."
+    } ]
+  }, {
+    "tStartMs": 2998930,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "And in the search world, you're not."
+    } ]
+  }, {
+    "tStartMs": 3001530,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "And so, its really not, but\nin another world when I'm searching for"
+    } ]
+  }, {
+    "tStartMs": 3006160,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "let's say shoes,\nbecause I have no idea how to buy shoes."
+    } ]
+  }, {
+    "tStartMs": 3010340,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "I didn't, before I was very\nsusceptible to social norms, and"
+    } ]
+  }, {
+    "tStartMs": 3013300,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "now I'm not as susceptible\nto social norms."
+    } ]
+  }, {
+    "tStartMs": 3015790,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "And so its really the mindset that\nwe're going into a problem with."
+    } ]
+  }, {
+    "tStartMs": 3019380,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "So then the question becomes,\ndo women and men have different mindsets?"
+    } ]
+  }, {
+    "tStartMs": 3022940,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "And I think we have different mindsets,\nand different types of products."
+    } ]
+  }, {
+    "tStartMs": 3025820,
+    "dDurationMs": 3894,
+    "segs": [ {
+      "utf8": "So we may be more akin to in\nthe culture that we live in,"
+    } ]
+  }, {
+    "tStartMs": 3029714,
+    "dDurationMs": 4166,
+    "segs": [ {
+      "utf8": "there maybe some times when\nwe have different mindsets."
+    } ]
+  }, {
+    "tStartMs": 3033880,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "But the question really is, when you're\nthinking about designing a product,"
+    } ]
+  }, {
+    "tStartMs": 3036740,
+    "dDurationMs": 1170,
+    "segs": [ {
+      "utf8": "what is your user's mindset?"
+    } ]
+  }, {
+    "tStartMs": 3037910,
+    "dDurationMs": 6260,
+    "segs": [ {
+      "utf8": "And usually it's not determined by gender,\nor age, or race, or culture even."
+    } ]
+  }, {
+    "tStartMs": 3045270,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "The second thing is that our environment\ndetermines a lot of we're socially"
+    } ]
+  }, {
+    "tStartMs": 3049980,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "brought up."
+    } ]
+  }, {
+    "tStartMs": 3051070,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "So, this researcher went to they said,"
+    } ]
+  }, {
+    "tStartMs": 3055360,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "women seem to react negatively\nto competition versus men."
+    } ]
+  }, {
+    "tStartMs": 3059150,
+    "dDurationMs": 3366,
+    "segs": [ {
+      "utf8": "And this is kind of been proven\nacross western society that,"
+    } ]
+  }, {
+    "tStartMs": 3062516,
+    "dDurationMs": 1584,
+    "segs": [ {
+      "utf8": "you've had a Craiglist ad."
+    } ]
+  }, {
+    "tStartMs": 3064100,
+    "dDurationMs": 2849,
+    "segs": [ {
+      "utf8": "And then you have people applying and\nyou make it more or less competitive, and"
+    } ]
+  }, {
+    "tStartMs": 3066949,
+    "dDurationMs": 2901,
+    "segs": [ {
+      "utf8": "get more men if it's more competitive and\nless women."
+    } ]
+  }, {
+    "tStartMs": 3069850,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "Which is very interesting if we think\nabout the Cheryl Sandberg kind of"
+    } ]
+  }, {
+    "tStartMs": 3073980,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "movement, as actually, women don't\nrespond as well to competition."
+    } ]
+  }, {
+    "tStartMs": 3077140,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "And the question was,\nis this something inherent to women, or"
+    } ]
+  }, {
+    "tStartMs": 3080430,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "is it something that kind of\nsociety has brought us up?"
+    } ]
+  }, {
+    "tStartMs": 3083450,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "So what he did,\nis forget what the society was."
+    } ]
+  }, {
+    "tStartMs": 3086350,
+    "dDurationMs": 5590,
+    "segs": [ {
+      "utf8": "But in Africa, there was this group\nwhich actually had the roles flipped."
+    } ]
+  }, {
+    "tStartMs": 3091940,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "So that women were the Patriarchs,\nwomen were the people who led the society."
+    } ]
+  }, {
+    "tStartMs": 3096100,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "They were the ones who kind of\nmade all the decisions."
+    } ]
+  }, {
+    "tStartMs": 3098670,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "And he played the same kind of game,"
+    } ]
+  }, {
+    "tStartMs": 3100080,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "where he played with women in the US,\nhe played that with women in this culture."
+    } ]
+  }, {
+    "tStartMs": 3104750,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "And it turns out they were\nmore competitive than men."
+    } ]
+  }, {
+    "tStartMs": 3107960,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "So the hypothesis there is that, A,"
+    } ]
+  }, {
+    "tStartMs": 3109770,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "we don't really notice this is one\nsociety versus all of the Western US."
+    } ]
+  }, {
+    "tStartMs": 3115030,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "We're not really sure, but\nthe theory is that it's a mindset, and"
+    } ]
+  }, {
+    "tStartMs": 3119000,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "it's how our culture's grown off\nthat it's not an inherent difference"
+    } ]
+  }, {
+    "tStartMs": 3122400,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "in us that would kind of\nmake us act differently."
+    } ]
+  }, {
+    "tStartMs": 3126960,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "When you think about\nthe differences of humans,"
+    } ]
+  }, {
+    "tStartMs": 3128830,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "we've talked about fraternal\ntwins being different."
+    } ]
+  }, {
+    "tStartMs": 3130980,
+    "dDurationMs": 3678,
+    "segs": [ {
+      "utf8": "But literally the difference\nbetween humans aren't that much."
+    } ]
+  }, {
+    "tStartMs": 3134658,
+    "dDurationMs": 5616,
+    "segs": [ {
+      "utf8": "And you think about that as an aggregate\nworld, we're actually quite similar."
+    } ]
+  }, {
+    "tStartMs": 3140274,
+    "dDurationMs": 5305,
+    "segs": [ {
+      "utf8": "\u003e\u003e So my question is how much\ndoes the process habit behavior,"
+    } ]
+  }, {
+    "tStartMs": 3145579,
+    "dDurationMs": 4652,
+    "segs": [ {
+      "utf8": "and number two is while there's\nsome of the strong emotions"
+    } ]
+  }, {
+    "tStartMs": 3150231,
+    "dDurationMs": 4669,
+    "segs": [ {
+      "utf8": "that you can leverage to make\npeople change that behavior."
+    } ]
+  }, {
+    "tStartMs": 3154900,
+    "dDurationMs": 4194,
+    "segs": [ {
+      "utf8": "For some of us smoking they put sometimes,\nthey put the smoking kills and"
+    } ]
+  }, {
+    "tStartMs": 3159094,
+    "dDurationMs": 3593,
+    "segs": [ {
+      "utf8": "some other ad and\nalso underneath that [INAUDIBLE]."
+    } ]
+  }, {
+    "tStartMs": 3162687,
+    "dDurationMs": 1917,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so emotion, in general,"
+    } ]
+  }, {
+    "tStartMs": 3164604,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "is one of the most powerful forces\nof why we do the things we do."
+    } ]
+  }, {
+    "tStartMs": 3168370,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "So, we high level this to like\nyes emotions, and no emotions."
+    } ]
+  }, {
+    "tStartMs": 3172610,
+    "dDurationMs": 2575,
+    "segs": [ {
+      "utf8": "Where you have something that\ncould bring you fear and"
+    } ]
+  }, {
+    "tStartMs": 3175185,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "then you're pulled away from it and\nyou don't want to do it, or"
+    } ]
+  }, {
+    "tStartMs": 3177545,
+    "dDurationMs": 2615,
+    "segs": [ {
+      "utf8": "it's something that could get you\nexcited and you want to do it."
+    } ]
+  }, {
+    "tStartMs": 3180160,
+    "dDurationMs": 4015,
+    "segs": [ {
+      "utf8": "So all these dating sites get you"
+    } ]
+  }, {
+    "tStartMs": 3184175,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "very emotionally aroused with\npictures of nice looking people."
+    } ]
+  }, {
+    "tStartMs": 3187305,
+    "dDurationMs": 3275,
+    "segs": [ {
+      "utf8": "And gets you attracted to going\nthere versus something like"
+    } ]
+  }, {
+    "tStartMs": 3190580,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "audit system that's going to get\nyou fear of losing your money."
+    } ]
+  }, {
+    "tStartMs": 3193990,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "So in general the emotions actually\nkind of drive a lot of our behavior,"
+    } ]
+  }, {
+    "tStartMs": 3197460,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "and it manipulating people's emotional\nstate at a point of decision is a big,"
+    } ]
+  }, {
+    "tStartMs": 3202830,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "big tactic for\nhow we think about behavior change."
+    } ]
+  }, {
+    "tStartMs": 3205590,
+    "dDurationMs": 3638,
+    "segs": [ {
+      "utf8": "And it's going to be different with each\nkind of product that we're talking about,"
+    } ]
+  }, {
+    "tStartMs": 3209228,
+    "dDurationMs": 2382,
+    "segs": [ {
+      "utf8": "so there's no like one like\nyou should use fear here."
+    } ]
+  }, {
+    "tStartMs": 3211610,
+    "dDurationMs": 3583,
+    "segs": [ {
+      "utf8": "You know fear is very motivating,\nbut has long term negative effects."
+    } ]
+  }, {
+    "tStartMs": 3215193,
+    "dDurationMs": 2627,
+    "segs": [ {
+      "utf8": "When you're thinking about managing your\nmoney you don't really want to lose it."
+    } ]
+  }, {
+    "tStartMs": 3217820,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "It may get you to act initially, but\nwhat do you think about long term."
+    } ]
+  }, {
+    "tStartMs": 3221700,
+    "dDurationMs": 4003,
+    "segs": [ {
+      "utf8": "And so there's no, unfortunately most\nbehavior economics is never carbon copy,"
+    } ]
+  }, {
+    "tStartMs": 3225703,
+    "dDurationMs": 2127,
+    "segs": [ {
+      "utf8": "here's a frame work, here's what you do."
+    } ]
+  }, {
+    "tStartMs": 3227830,
+    "dDurationMs": 2862,
+    "segs": [ {
+      "utf8": "And just, it's mostly\nunderstanding the environment, and"
+    } ]
+  }, {
+    "tStartMs": 3230692,
+    "dDurationMs": 2648,
+    "segs": [ {
+      "utf8": "just kind of hacking when, and\nfigure out how to apply it."
+    } ]
+  }, {
+    "tStartMs": 3235670,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "Did I miss a question?"
+    } ]
+  }, {
+    "tStartMs": 3236880,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "You had another one.\n\u003e\u003e Yeah, so,"
+    } ]
+  }, {
+    "tStartMs": 3238190,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "I was wondering also what's the role\nof habit to a person's behavior."
+    } ]
+  }, {
+    "tStartMs": 3243260,
+    "dDurationMs": 4502,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, habits are something interesting,\nbecause there's kind of like habit thing"
+    } ]
+  }, {
+    "tStartMs": 3247762,
+    "dDurationMs": 4328,
+    "segs": [ {
+      "utf8": "where product people really want to figure\nout how to make their behavior a habit."
+    } ]
+  }, {
+    "tStartMs": 3252090,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "And we really want to\nthink deeply about that,"
+    } ]
+  }, {
+    "tStartMs": 3254390,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "how much do we need to be in a user's\nlife that we're not interfering."
+    } ]
+  }, {
+    "tStartMs": 3258610,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "In general, I don't want to log in\nto my accounting system everyday."
+    } ]
+  }, {
+    "tStartMs": 3262170,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "It just does not want to be a habit, and"
+    } ]
+  }, {
+    "tStartMs": 3263830,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "yet, product teams are thinking\nI need to increase engagement."
+    } ]
+  }, {
+    "tStartMs": 3266350,
+    "dDurationMs": 1170,
+    "segs": [ {
+      "utf8": "I need to increase engagement, and"
+    } ]
+  }, {
+    "tStartMs": 3267520,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "in reality how much actually has to be a\nhabit, and I propose not too much, right?"
+    } ]
+  }, {
+    "tStartMs": 3272780,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "So good behaviors, even saving money,\nif you default us,"
+    } ]
+  }, {
+    "tStartMs": 3276810,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "we don't have to think about how\nmuch money we're saving everyday."
+    } ]
+  }, {
+    "tStartMs": 3280710,
+    "dDurationMs": 1937,
+    "segs": [ {
+      "utf8": "They're little decisions, but again,"
+    } ]
+  }, {
+    "tStartMs": 3282647,
+    "dDurationMs": 3723,
+    "segs": [ {
+      "utf8": "we really want to think carefully about\nwhy we want habits so we'll start there."
+    } ]
+  }, {
+    "tStartMs": 3286370,
+    "dDurationMs": 3643,
+    "segs": [ {
+      "utf8": "And then in general habits are something\nwhere you want to think about,"
+    } ]
+  }, {
+    "tStartMs": 3290013,
+    "dDurationMs": 2233,
+    "segs": [ {
+      "utf8": "when it fits in the user's\ntime of the day."
+    } ]
+  }, {
+    "tStartMs": 3292246,
+    "dDurationMs": 4414,
+    "segs": [ {
+      "utf8": "So we talk a lot about triggers\nin the world of habits."
+    } ]
+  }, {
+    "tStartMs": 3296660,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "I'm kind of high on the horse of\nfiguring out when you can hack my day."
+    } ]
+  }, {
+    "tStartMs": 3300390,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "Is it before I get on the train?"
+    } ]
+  }, {
+    "tStartMs": 3301840,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "Is it after I get off?"
+    } ]
+  }, {
+    "tStartMs": 3303900,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "Is it right before I go to bed?"
+    } ]
+  }, {
+    "tStartMs": 3305370,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "Brushing our teeth is like the biggest\nuniversal habit that we have, and"
+    } ]
+  }, {
+    "tStartMs": 3308120,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "there are two set times\na day that we do it."
+    } ]
+  }, {
+    "tStartMs": 3310550,
+    "dDurationMs": 3792,
+    "segs": [ {
+      "utf8": "There's some reward substitution\nwith the toothpaste going on, but"
+    } ]
+  }, {
+    "tStartMs": 3314342,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "in general we have a time to do it,\nand we have a place, and"
+    } ]
+  }, {
+    "tStartMs": 3317422,
+    "dDurationMs": 2828,
+    "segs": [ {
+      "utf8": "there's some social coordination to it."
+    } ]
+  }, {
+    "tStartMs": 3320250,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "So, I'm not a huge proponent of having\na habit saying we should just form habits"
+    } ]
+  }, {
+    "tStartMs": 3323617,
+    "dDurationMs": 3283,
+    "segs": [ {
+      "utf8": "with every product that we're doing,\nbecause I don't think this is a good idea."
+    } ]
+  }, {
+    "tStartMs": 3326900,
+    "dDurationMs": 2633,
+    "segs": [ {
+      "utf8": "But we can be very thoughtful about it,\nand"
+    } ]
+  }, {
+    "tStartMs": 3329533,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "it's more about figuring out when during\nyour day we can hack your life, yeah."
+    } ]
+  }, {
+    "tStartMs": 3334453,
+    "dDurationMs": 3068,
+    "segs": [ {
+      "utf8": "\u003e\u003e I'm curious about like it's\nalmost an arms race here."
+    } ]
+  }, {
+    "tStartMs": 3337521,
+    "dDurationMs": 3489,
+    "segs": [ {
+      "utf8": "I'm going to channel [INAUDIBLE] Paris,\nGoogle."
+    } ]
+  }, {
+    "tStartMs": 3341010,
+    "dDurationMs": 1388,
+    "segs": [ {
+      "utf8": "\u003e\u003e I just talked to him right before this."
+    } ]
+  }, {
+    "tStartMs": 3342398,
+    "dDurationMs": 1692,
+    "segs": [ {
+      "utf8": "\u003e\u003e Cool."
+    } ]
+  }, {
+    "tStartMs": 3344090,
+    "dDurationMs": 2185,
+    "segs": [ {
+      "utf8": "So, you probably don't\nwant to talk about that."
+    } ]
+  }, {
+    "tStartMs": 3346275,
+    "dDurationMs": 1565,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e So basically,"
+    } ]
+  }, {
+    "tStartMs": 3347840,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "if you're talking about this what\nI want to be, and where I am."
+    } ]
+  }, {
+    "tStartMs": 3352220,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "Everyone wants to be on top of the news,\non top of their email,"
+    } ]
+  }, {
+    "tStartMs": 3355560,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "on top of the information in their lives."
+    } ]
+  }, {
+    "tStartMs": 3358020,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep.\n\u003e\u003e And so, what we've begun to do is,"
+    } ]
+  }, {
+    "tStartMs": 3360250,
+    "dDurationMs": 3819,
+    "segs": [ {
+      "utf8": "is create a lot of design interventions\nthat allow them to achieve this"
+    } ]
+  }, {
+    "tStartMs": 3364069,
+    "dDurationMs": 4291,
+    "segs": [ {
+      "utf8": "immediate notifications if you get\na email, just information flying at you."
+    } ]
+  }, {
+    "tStartMs": 3368360,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "You're the first person to know that."
+    } ]
+  }, {
+    "tStartMs": 3370740,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Whatever.\n\u003e\u003e Yep."
+    } ]
+  }, {
+    "tStartMs": 3372550,
+    "dDurationMs": 3877,
+    "segs": [ {
+      "utf8": "\u003e\u003e And yet, there is a collective drain,\nthat's what I would argue,"
+    } ]
+  }, {
+    "tStartMs": 3376427,
+    "dDurationMs": 3553,
+    "segs": [ {
+      "utf8": "that when everyone's doing this,\neveryone is less effective, or"
+    } ]
+  }, {
+    "tStartMs": 3379980,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "I, despite my pension,\nam less effective than I was trying to do."
+    } ]
+  }, {
+    "tStartMs": 3384800,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep."
+    } ]
+  }, {
+    "tStartMs": 3387578,
+    "dDurationMs": 4342,
+    "segs": [ {
+      "utf8": "\u003e\u003e There's two ways to read this, one, do\nyou just read that as a collective system"
+    } ]
+  }, {
+    "tStartMs": 3391920,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "where we now need to re-hack across\nall of these different products?"
+    } ]
+  }, {
+    "tStartMs": 3396940,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, I think it is a scary\nworld we're going into."
+    } ]
+  }, {
+    "tStartMs": 3400840,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "Right, so everyone's kind of vying for\nyour attention, and I've heard someone say"
+    } ]
+  }, {
+    "tStartMs": 3404180,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "they've put all these Harvard grads\nto make you log into Facebook more."
+    } ]
+  }, {
+    "tStartMs": 3408220,
+    "dDurationMs": 1808,
+    "segs": [ {
+      "utf8": "How are we supposed to fight against this?"
+    } ]
+  }, {
+    "tStartMs": 3410028,
+    "dDurationMs": 2642,
+    "segs": [ {
+      "utf8": "And it's true, it's very, very difficult."
+    } ]
+  }, {
+    "tStartMs": 3412670,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "So, I think there's different\napproaches that you can take."
+    } ]
+  }, {
+    "tStartMs": 3414800,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "One is kind of a policy, right?"
+    } ]
+  }, {
+    "tStartMs": 3416770,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "We're going to say in general, apps can\nonly have x amount of notifications,"
+    } ]
+  }, {
+    "tStartMs": 3420380,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "they can only trigger you so much."
+    } ]
+  }, {
+    "tStartMs": 3421910,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "They can get you at these times, but\nthey can't get you at these times, and"
+    } ]
+  }, {
+    "tStartMs": 3424870,
+    "dDurationMs": 2045,
+    "segs": [ {
+      "utf8": "that's the policy way."
+    } ]
+  }, {
+    "tStartMs": 3426915,
+    "dDurationMs": 5199,
+    "segs": [ {
+      "utf8": "\u003e\u003e [CROSSTALK] I want to know\nimmediately when I got the email, right?"
+    } ]
+  }, {
+    "tStartMs": 3432114,
+    "dDurationMs": 3902,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep, so some of this is a collective\nconsciousness of that this is not"
+    } ]
+  }, {
+    "tStartMs": 3436016,
+    "dDurationMs": 754,
+    "segs": [ {
+      "utf8": "good for us."
+    } ]
+  }, {
+    "tStartMs": 3436770,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "And then the policy would\nhave to come from that."
+    } ]
+  }, {
+    "tStartMs": 3438850,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "So I'm not a big believer in\npolicy being the fastest way."
+    } ]
+  }, {
+    "tStartMs": 3442030,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "But you can imagine web standards,"
+    } ]
+  }, {
+    "tStartMs": 3443810,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "how web standards form is that there is\nthe uniform way of doing something became,"
+    } ]
+  }, {
+    "tStartMs": 3450570,
+    "dDurationMs": 5550,
+    "segs": [ {
+      "utf8": "the UIs within mobile apps were\njust kind of drag and drop then."
+    } ]
+  }, {
+    "tStartMs": 3456120,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "And people understood the framework\nof how to act and behave."
+    } ]
+  }, {
+    "tStartMs": 3459650,
+    "dDurationMs": 3865,
+    "segs": [ {
+      "utf8": "So one approach would be understanding,\nis there always an off setting to apps?"
+    } ]
+  }, {
+    "tStartMs": 3463515,
+    "dDurationMs": 3901,
+    "segs": [ {
+      "utf8": "Right, where we basically add in\nmore features that let the user"
+    } ]
+  }, {
+    "tStartMs": 3467416,
+    "dDurationMs": 4407,
+    "segs": [ {
+      "utf8": "either default themselves into not\nhaving it go off at certain times, or"
+    } ]
+  }, {
+    "tStartMs": 3471823,
+    "dDurationMs": 5317,
+    "segs": [ {
+      "utf8": "shutting it on silent at certain times,\nor only letting certain things through."
+    } ]
+  }, {
+    "tStartMs": 3477140,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "And so there's the mechanisms of defaults\nthat's missing from this system right now."
+    } ]
+  }, {
+    "tStartMs": 3482810,
+    "dDurationMs": 3257,
+    "segs": [ {
+      "utf8": "Literally, we're just not able\nto turn off or say what we want."
+    } ]
+  }, {
+    "tStartMs": 3486067,
+    "dDurationMs": 4167,
+    "segs": [ {
+      "utf8": "And if we can't default\nourselves into a better state,"
+    } ]
+  }, {
+    "tStartMs": 3490234,
+    "dDurationMs": 2856,
+    "segs": [ {
+      "utf8": "then apps are just going to keep coming."
+    } ]
+  }, {
+    "tStartMs": 3493090,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "So if we can't say no,"
+    } ]
+  }, {
+    "tStartMs": 3493850,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "you can't do that, then the user\nhas to have some control over that."
+    } ]
+  }, {
+    "tStartMs": 3496910,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "And then there’s this, just in general,\nkind of, how do we prioritize our time,"
+    } ]
+  }, {
+    "tStartMs": 3502440,
+    "dDurationMs": 5385,
+    "segs": [ {
+      "utf8": "and I don't think we're there yet, where\nwe understand that this is a problem."
+    } ]
+  }, {
+    "tStartMs": 3509992,
+    "dDurationMs": 4568,
+    "segs": [ {
+      "utf8": "So there's some social coordination there,\nas well, to get this to be a problem."
+    } ]
+  }, {
+    "tStartMs": 3514560,
+    "dDurationMs": 3682,
+    "segs": [ {
+      "utf8": "And so it's now looked upon that you\nanswer your email quickly as like a very"
+    } ]
+  }, {
+    "tStartMs": 3518242,
+    "dDurationMs": 648,
+    "segs": [ {
+      "utf8": "good thing."
+    } ]
+  }, {
+    "tStartMs": 3518890,
+    "dDurationMs": 4261,
+    "segs": [ {
+      "utf8": "So if you can create a social norm,\neven within a small company, that this is"
+    } ]
+  }, {
+    "tStartMs": 3523151,
+    "dDurationMs": 4079,
+    "segs": [ {
+      "utf8": "a bad thing, you could probably help\nwith how people go about their day."
+    } ]
+  }, {
+    "tStartMs": 3527230,
+    "dDurationMs": 2297,
+    "segs": [ {
+      "utf8": "Now we can't change the whole world, but"
+    } ]
+  }, {
+    "tStartMs": 3529527,
+    "dDurationMs": 4199,
+    "segs": [ {
+      "utf8": "these kind of team related social norms\nare very powerful to get people not to"
+    } ]
+  }, {
+    "tStartMs": 3533726,
+    "dDurationMs": 3164,
+    "segs": [ {
+      "utf8": "reward behavior like responding\nto an email right away."
+    } ]
+  }, {
+    "tStartMs": 3536890,
+    "dDurationMs": 3254,
+    "segs": [ {
+      "utf8": "\u003e\u003e I just can't help thinking that the end\nuser's not only the winner here, but"
+    } ]
+  }, {
+    "tStartMs": 3540144,
+    "dDurationMs": 2146,
+    "segs": [ {
+      "utf8": "insist that maybe they\nstop smoking as much."
+    } ]
+  }, {
+    "tStartMs": 3542290,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "But also potentially a loser,\nwho is sort of being guided toward"
+    } ]
+  }, {
+    "tStartMs": 3546720,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "behaviors that they may not\nhave chosen to do otherwise."
+    } ]
+  }, {
+    "tStartMs": 3550200,
+    "dDurationMs": 2601,
+    "segs": [ {
+      "utf8": "Imagine that you are not the cafeteria\ntrying to get [INAUDIBLE]."
+    } ]
+  }, {
+    "tStartMs": 3552801,
+    "dDurationMs": 4339,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so the good news though is that\nthe people who are doing the **** things"
+    } ]
+  }, {
+    "tStartMs": 3557140,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "have learned this long ago."
+    } ]
+  }, {
+    "tStartMs": 3558930,
+    "dDurationMs": 3785,
+    "segs": [ {
+      "utf8": "So we're preaching really to the people\nwho are trying to change big behavior."
+    } ]
+  }, {
+    "tStartMs": 3562715,
+    "dDurationMs": 4405,
+    "segs": [ {
+      "utf8": "because the magazine stands,\nBuzzfeed, they've got it, right?"
+    } ]
+  }, {
+    "tStartMs": 3567120,
+    "dDurationMs": 622,
+    "segs": [ {
+      "utf8": "It's the non profits."
+    } ]
+  }, {
+    "tStartMs": 3567742,
+    "dDurationMs": 3813,
+    "segs": [ {
+      "utf8": "I talked to this gal who\nwas running Learn Up, and"
+    } ]
+  }, {
+    "tStartMs": 3571555,
+    "dDurationMs": 3535,
+    "segs": [ {
+      "utf8": "she's trying to get\npeople to apply to jobs."
+    } ]
+  }, {
+    "tStartMs": 3575090,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "So low income people, they'll apply to\njobs at Staples and Walgreens, right?"
+    } ]
+  }, {
+    "tStartMs": 3579620,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "And I'm like, hey Alexis, we just need\nto add a deadline, so that people have"
+    } ]
+  }, {
+    "tStartMs": 3584450,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "a time to respond, because if you add\na deadline, we've done a test before."
+    } ]
+  }, {
+    "tStartMs": 3587270,
+    "dDurationMs": 1447,
+    "segs": [ {
+      "utf8": "It increases their response rates by 10x."
+    } ]
+  }, {
+    "tStartMs": 3588717,
+    "dDurationMs": 5033,
+    "segs": [ {
+      "utf8": "She's like, there is no way that I could\ntake that service away from people."
+    } ]
+  }, {
+    "tStartMs": 3593750,
+    "dDurationMs": 4758,
+    "segs": [ {
+      "utf8": "Because we want to give the service of\nhaving them be able to apply whenever."
+    } ]
+  }, {
+    "tStartMs": 3598508,
+    "dDurationMs": 4441,
+    "segs": [ {
+      "utf8": "So the mindset really has to change for\npeople who are trying to do good things,"
+    } ]
+  }, {
+    "tStartMs": 3602949,
+    "dDurationMs": 4781,
+    "segs": [ {
+      "utf8": "because they're going uphill, right,\nagainst human behavior, and in reality,"
+    } ]
+  }, {
+    "tStartMs": 3607730,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "we react very well to deadlines."
+    } ]
+  }, {
+    "tStartMs": 3610220,
+    "dDurationMs": 2381,
+    "segs": [ {
+      "utf8": "Right, they're self control mechanisms for\nus."
+    } ]
+  }, {
+    "tStartMs": 3612601,
+    "dDurationMs": 3883,
+    "segs": [ {
+      "utf8": "But the mindset when we're trying to\ndo these kind of nice behavior change,"
+    } ]
+  }, {
+    "tStartMs": 3616484,
+    "dDurationMs": 3716,
+    "segs": [ {
+      "utf8": "you talk to a non profit, and\nthey're just clueless about some of this."
+    } ]
+  }, {
+    "tStartMs": 3621420,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "So I agree, it's something where if you\nsay, in reality, we talk to Zinga folks,"
+    } ]
+  }, {
+    "tStartMs": 3626020,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "and they understand this."
+    } ]
+  }, {
+    "tStartMs": 3627860,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "We're not teaching them a ton of, although\nwe think we can teach them how to get more"
+    } ]
+  }, {
+    "tStartMs": 3631690,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "enjoyment from games and\ndesign experience better, so"
+    } ]
+  }, {
+    "tStartMs": 3634360,
+    "dDurationMs": 3502,
+    "segs": [ {
+      "utf8": "that people are happier if they're\nwasting this amount of time, regardless."
+    } ]
+  }, {
+    "tStartMs": 3637862,
+    "dDurationMs": 4734,
+    "segs": [ {
+      "utf8": "[LAUGH] No but you think about designing\nan experience like this, and you think,"
+    } ]
+  }, {
+    "tStartMs": 3642596,
+    "dDurationMs": 2627,
+    "segs": [ {
+      "utf8": "how would you do it so\npeople are better off?"
+    } ]
+  }, {
+    "tStartMs": 3645223,
+    "dDurationMs": 2767,
+    "segs": [ {
+      "utf8": "And actually we could do it, so\npeople are better off, right,"
+    } ]
+  }, {
+    "tStartMs": 3647990,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "this is not their motivation."
+    } ]
+  }, {
+    "tStartMs": 3651230,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "Yep?\n\u003e\u003e Do you mind talking a little bit more"
+    } ]
+  }, {
+    "tStartMs": 3652840,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "about the browse bug versus the search\nbug, where you can comply to social"
+    } ]
+  }, {
+    "tStartMs": 3658040,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "norms versus not complying to social\nnorms as it applies to product design?"
+    } ]
+  }, {
+    "tStartMs": 3662050,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "\u003e\u003e So if you think about certainty, so\nif I were to hand you a coupon, and"
+    } ]
+  }, {
+    "tStartMs": 3666210,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "I were to either hand it to you when\nyou're at the check out of a store, or"
+    } ]
+  }, {
+    "tStartMs": 3669980,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "if I were to hand it to you right\nas you were getting out of the car,"
+    } ]
+  }, {
+    "tStartMs": 3674930,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "which would you be more susceptible to?"
+    } ]
+  }, {
+    "tStartMs": 3678431,
+    "dDurationMs": 1759,
+    "segs": [ {
+      "utf8": "\u003e\u003e When I get out of the car."
+    } ]
+  }, {
+    "tStartMs": 3680190,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "\u003e\u003e Exactly, this is what social proof\nis to browse and search is, basically,"
+    } ]
+  }, {
+    "tStartMs": 3684330,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "you think about someone's certainty\nin what they're going to purchase,"
+    } ]
+  }, {
+    "tStartMs": 3686800,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "their certainty in their decisions."
+    } ]
+  }, {
+    "tStartMs": 3688510,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "And social proof works best\nin uncertain situations,"
+    } ]
+  }, {
+    "tStartMs": 3692290,
+    "dDurationMs": 3985,
+    "segs": [ {
+      "utf8": "when we don't actually know what we want,\nor we don't know the right way to behave."
+    } ]
+  }, {
+    "tStartMs": 3696275,
+    "dDurationMs": 5455,
+    "segs": [ {
+      "utf8": "So basically, you're browsing for\nsomething, you don't really know."
+    } ]
+  }, {
+    "tStartMs": 3701730,
+    "dDurationMs": 2993,
+    "segs": [ {
+      "utf8": "If somebody says, 80% of people\nhave bought this, you're like,"
+    } ]
+  }, {
+    "tStartMs": 3704723,
+    "dDurationMs": 2701,
+    "segs": [ {
+      "utf8": "thank you very much,\nthis will go into my decision framework."
+    } ]
+  }, {
+    "tStartMs": 3707424,
+    "dDurationMs": 2706,
+    "segs": [ {
+      "utf8": "Versus if you say,\nI actually really want this,"
+    } ]
+  }, {
+    "tStartMs": 3710130,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "telling me that 80% of people\nalready bought something else."
+    } ]
+  }, {
+    "tStartMs": 3714060,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "Much harder to convince me out of it,\nbut it's not who I am,"
+    } ]
+  }, {
+    "tStartMs": 3717560,
+    "dDurationMs": 3647,
+    "segs": [ {
+      "utf8": "it's a mindset of how I'm\napproaching my product decision."
+    } ]
+  }, {
+    "tStartMs": 3721207,
+    "dDurationMs": 3223,
+    "segs": [ {
+      "utf8": "\u003e\u003e Have one more question?"
+    } ]
+  }, {
+    "tStartMs": 3727020,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "\u003e\u003e Or one more joke?"
+    } ]
+  }, {
+    "tStartMs": 3730289,
+    "dDurationMs": 4401,
+    "segs": [ {
+      "utf8": "\u003e\u003e A small administrative question,\nactually."
+    } ]
+  }, {
+    "tStartMs": 3734690,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "\u003e\u003e If this is administrative,\nI'll take it after class."
+    } ]
+  }, {
+    "tStartMs": 3737580,
+    "dDurationMs": 1359,
+    "segs": [ {
+      "utf8": "The website redirect is down, I know."
+    } ]
+  }, {
+    "tStartMs": 3741718,
+    "dDurationMs": 2442,
+    "segs": [ {
+      "utf8": "\u003e\u003e So I guess I was going to ask\nsomething sort of related too."
+    } ]
+  }, {
+    "tStartMs": 3744160,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "Obviously, you guys are talking about\npositive behavior change, and clearly,"
+    } ]
+  }, {
+    "tStartMs": 3747510,
+    "dDurationMs": 2785,
+    "segs": [ {
+      "utf8": "there's companies out there that are\ntrying induce negative behavior change or"
+    } ]
+  }, {
+    "tStartMs": 3750295,
+    "dDurationMs": 1775,
+    "segs": [ {
+      "utf8": "self-serving behavior change for them."
+    } ]
+  }, {
+    "tStartMs": 3752070,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yep.\n\u003e\u003e So as individuals, though,"
+    } ]
+  }, {
+    "tStartMs": 3753810,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "what would you say are clues\nthat you can look out for"
+    } ]
+  }, {
+    "tStartMs": 3756240,
+    "dDurationMs": 4055,
+    "segs": [ {
+      "utf8": "as you start falling into\nthe funnel of being manipulated?"
+    } ]
+  }, {
+    "tStartMs": 3760295,
+    "dDurationMs": 3216,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Interesting, so"
+    } ]
+  }, {
+    "tStartMs": 3763511,
+    "dDurationMs": 3769,
+    "segs": [ {
+      "utf8": "I think you want to figure out if you're\nbridging the intention action gap."
+    } ]
+  }, {
+    "tStartMs": 3768380,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "So does the user have\nan intention to do something,"
+    } ]
+  }, {
+    "tStartMs": 3770730,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "and are you helping them\nthen complete this action?"
+    } ]
+  }, {
+    "tStartMs": 3774170,
+    "dDurationMs": 3486,
+    "segs": [ {
+      "utf8": "So, for instance,"
+    } ]
+  }, {
+    "tStartMs": 3777656,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "you think about doing diabetes."
+    } ]
+  }, {
+    "tStartMs": 3783406,
+    "dDurationMs": 4433,
+    "segs": [ {
+      "utf8": "Doctors are people who are saying I think\nyou need to exercise this much, and"
+    } ]
+  }, {
+    "tStartMs": 3787839,
+    "dDurationMs": 2146,
+    "segs": [ {
+      "utf8": "I think you need to eat this much, and"
+    } ]
+  }, {
+    "tStartMs": 3789985,
+    "dDurationMs": 2785,
+    "segs": [ {
+      "utf8": "I think you need to take\nthis amount of insulin."
+    } ]
+  }, {
+    "tStartMs": 3792770,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "And this is very paternalistic of them\nto tell us this, because in reality,"
+    } ]
+  }, {
+    "tStartMs": 3797680,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "what should happen is they should take me\npersonally as an individual and say you,"
+    } ]
+  }, {
+    "tStartMs": 3801980,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "personally, given all of your stats,\nneed to do something."
+    } ]
+  }, {
+    "tStartMs": 3806560,
+    "dDurationMs": 2416,
+    "segs": [ {
+      "utf8": "Or they should say,\nKristen, just figure it out."
+    } ]
+  }, {
+    "tStartMs": 3808976,
+    "dDurationMs": 2647,
+    "segs": [ {
+      "utf8": "You should be able to say\nhow much you have to eat and"
+    } ]
+  }, {
+    "tStartMs": 3811623,
+    "dDurationMs": 3103,
+    "segs": [ {
+      "utf8": "how much you have to diet and\nhow much you have to exercise."
+    } ]
+  }, {
+    "tStartMs": 3814726,
+    "dDurationMs": 3473,
+    "segs": [ {
+      "utf8": "When in reality, these things are very,\nvery difficult for"
+    } ]
+  }, {
+    "tStartMs": 3818199,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "an individual to figure out themselves,\nand it's very difficult for"
+    } ]
+  }, {
+    "tStartMs": 3822219,
+    "dDurationMs": 4221,
+    "segs": [ {
+      "utf8": "a doctor to just prescribe me\npersonally a recommendation on this."
+    } ]
+  }, {
+    "tStartMs": 3826440,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "And so what we end up doing is\nthe system is very noisy, difficult for"
+    } ]
+  }, {
+    "tStartMs": 3829920,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "me to figure it out, difficult to even\ngive me a personal recommendation."
+    } ]
+  }, {
+    "tStartMs": 3833210,
+    "dDurationMs": 3606,
+    "segs": [ {
+      "utf8": "In this case, we're better just giving\na recommendation to a group of people"
+    } ]
+  }, {
+    "tStartMs": 3836816,
+    "dDurationMs": 2334,
+    "segs": [ {
+      "utf8": "who are in their mid 20s and\nwhat they should do."
+    } ]
+  }, {
+    "tStartMs": 3839150,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "And you think about that kind of thing."
+    } ]
+  }, {
+    "tStartMs": 3840990,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "You're saying, yeah,\nI'm being paternalistic and"
+    } ]
+  }, {
+    "tStartMs": 3842780,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "I'm telling everyone one thing\nthat I think they should do."
+    } ]
+  }, {
+    "tStartMs": 3845480,
+    "dDurationMs": 2184,
+    "segs": [ {
+      "utf8": "But in reality,\nyou're making a decision on my life much,"
+    } ]
+  }, {
+    "tStartMs": 3847664,
+    "dDurationMs": 2684,
+    "segs": [ {
+      "utf8": "much easier because there's no way\nthat I could figure it out by myself."
+    } ]
+  }, {
+    "tStartMs": 3850348,
+    "dDurationMs": 5302,
+    "segs": [ {
+      "utf8": "And there's no way that you personally, as\na doctor, could give me one prescription."
+    } ]
+  }, {
+    "tStartMs": 3855650,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "So I think you really want to\nthink intention action,"
+    } ]
+  }, {
+    "tStartMs": 3858190,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "is it going to be harder for\nthe user to figure it out?"
+    } ]
+  }, {
+    "tStartMs": 3860260,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "because a lot of times,\nwe think we're data engineers,"
+    } ]
+  }, {
+    "tStartMs": 3863010,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "you have these data engineers at Google\nsaying, can't they just figure it out?"
+    } ]
+  }, {
+    "tStartMs": 3866540,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Well if you can't figure it out,\nhow do they figure it out?"
+    } ]
+  }, {
+    "tStartMs": 3869380,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "And so, giving people choice\nsometimes makes them worse off."
+    } ]
+  }, {
+    "tStartMs": 3872150,
+    "dDurationMs": 6019,
+    "segs": [ {
+      "utf8": "Too many choices in 401(k),\npeople don't choose to have a retirement."
+    } ]
+  }, {
+    "tStartMs": 3878169,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "This is terrible, right?"
+    } ]
+  }, {
+    "tStartMs": 3881569,
+    "dDurationMs": 2238,
+    "segs": [ {
+      "utf8": "\u003e\u003e Okay, let's [CROSSTALK]\n\u003e\u003e No, it's terrible, no,"
+    } ]
+  }, {
+    "tStartMs": 3883807,
+    "dDurationMs": 2048,
+    "segs": [ {
+      "utf8": "we need one joke,\nI can't end up, it's terrible."
+    } ]
+  }, {
+    "tStartMs": 3885855,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "[LAUGH]\n\u003e\u003e All right,"
+    } ]
+  }, {
+    "tStartMs": 3887754,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "let's thank Kristen for that."
+    } ]
+  }, {
+    "tStartMs": 3889034,
+    "dDurationMs": 2126,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]"
+    } ]
+  } ]
+}

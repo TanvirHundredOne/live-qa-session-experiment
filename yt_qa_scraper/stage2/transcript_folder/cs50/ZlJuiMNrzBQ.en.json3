@@ -1,0 +1,8797 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 2339,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "This is CS 50 week 2."
+    } ]
+  }, {
+    "tStartMs": 6030,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "we're excited to have like a little group here,"
+    } ]
+  }, {
+    "tStartMs": 8510,
+    "dDurationMs": 3399,
+    "segs": [ {
+      "utf8": "so feel free to drop questions in the chat."
+    } ]
+  }, {
+    "tStartMs": 12189,
+    "dDurationMs": 300,
+    "segs": [ {
+      "utf8": "Um,"
+    } ]
+  }, {
+    "tStartMs": 12510,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "hopefully this will be an interactive session,"
+    } ]
+  }, {
+    "tStartMs": 14550,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "so I'm gonna be asking you guys for"
+    } ]
+  }, {
+    "tStartMs": 16709,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "some input and"
+    } ]
+  }, {
+    "tStartMs": 18389,
+    "dDurationMs": 2621,
+    "segs": [ {
+      "utf8": "and you can feel free to ask questions as well."
+    } ]
+  }, {
+    "tStartMs": 22600,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "So,"
+    } ]
+  }, {
+    "tStartMs": 24590,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "Let's get started."
+    } ]
+  }, {
+    "tStartMs": 26030,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "So I'm Kelly."
+    } ]
+  }, {
+    "tStartMs": 27389,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "If you haven't seen me before,"
+    } ]
+  }, {
+    "tStartMs": 29030,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "I'm the preceptor here at Harvard,"
+    } ]
+  }, {
+    "tStartMs": 30989,
+    "dDurationMs": 621,
+    "segs": [ {
+      "utf8": "so I run"
+    } ]
+  }, {
+    "tStartMs": 31850,
+    "dDurationMs": 839,
+    "segs": [ {
+      "utf8": "the college,"
+    } ]
+  }, {
+    "tStartMs": 32750,
+    "dDurationMs": 389,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 33150,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "class on campus here."
+    } ]
+  }, {
+    "tStartMs": 34950,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "That's my email if you ever"
+    } ]
+  }, {
+    "tStartMs": 37029,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "want to contact me."
+    } ]
+  }, {
+    "tStartMs": 40509,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "And so this week,"
+    } ]
+  }, {
+    "tStartMs": 42189,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "week two,"
+    } ]
+  }, {
+    "tStartMs": 43319,
+    "dDurationMs": 581,
+    "segs": [ {
+      "utf8": "we got"
+    } ]
+  }, {
+    "tStartMs": 44200,
+    "dDurationMs": 2579,
+    "segs": [ {
+      "utf8": "more in depth on C."
+    } ]
+  }, {
+    "tStartMs": 47240,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "and so some of the questions that"
+    } ]
+  }, {
+    "tStartMs": 49119,
+    "dDurationMs": 2721,
+    "segs": [ {
+      "utf8": "that in lecture David addressed and some"
+    } ]
+  }, {
+    "tStartMs": 51840,
+    "dDurationMs": 1979,
+    "segs": [ {
+      "utf8": "questions that you might still be thinking about"
+    } ]
+  }, {
+    "tStartMs": 54200,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "are"
+    } ]
+  }, {
+    "tStartMs": 55040,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "what steps are involved in compilation."
+    } ]
+  }, {
+    "tStartMs": 57729,
+    "dDurationMs": 851,
+    "segs": [ {
+      "utf8": "So how does"
+    } ]
+  }, {
+    "tStartMs": 59000,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "code"
+    } ]
+  }, {
+    "tStartMs": 60000,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "turn from source code"
+    } ]
+  }, {
+    "tStartMs": 61799,
+    "dDurationMs": 660,
+    "segs": [ {
+      "utf8": "to"
+    } ]
+  }, {
+    "tStartMs": 63119,
+    "dDurationMs": 1461,
+    "segs": [ {
+      "utf8": "what actually runs?"
+    } ]
+  }, {
+    "tStartMs": 64919,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "When should we use arrays?"
+    } ]
+  }, {
+    "tStartMs": 67040,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "What are strings?"
+    } ]
+  }, {
+    "tStartMs": 68839,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "And what's the point of command line arguments?"
+    } ]
+  }, {
+    "tStartMs": 72650,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "What are these things?"
+    } ]
+  }, {
+    "tStartMs": 73449,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "What's the difference between"
+    } ]
+  }, {
+    "tStartMs": 75529,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "a standard input?"
+    } ]
+  }, {
+    "tStartMs": 77980,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "And then finally a question that you might be thinking about"
+    } ]
+  }, {
+    "tStartMs": 81309,
+    "dDurationMs": 1341,
+    "segs": [ {
+      "utf8": "as you write your code"
+    } ]
+  }, {
+    "tStartMs": 83160,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "is what makes for good design?"
+    } ]
+  }, {
+    "tStartMs": 85750,
+    "dDurationMs": 519,
+    "segs": [ {
+      "utf8": "What does"
+    } ]
+  }, {
+    "tStartMs": 86620,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "design mean?"
+    } ]
+  }, {
+    "tStartMs": 87519,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "And as you may know,"
+    } ]
+  }, {
+    "tStartMs": 89709,
+    "dDurationMs": 5091,
+    "segs": [ {
+      "utf8": "design is one of the axes that we grade for and so what are we looking for"
+    } ]
+  }, {
+    "tStartMs": 95069,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "when we think about good design?"
+    } ]
+  }, {
+    "tStartMs": 97790,
+    "dDurationMs": 2059,
+    "segs": [ {
+      "utf8": "So we're gonna start with that point"
+    } ]
+  }, {
+    "tStartMs": 100230,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "and I'm gonna ask you all"
+    } ]
+  }, {
+    "tStartMs": 102669,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "what you think are"
+    } ]
+  }, {
+    "tStartMs": 104349,
+    "dDurationMs": 3301,
+    "segs": [ {
+      "utf8": "some characteristics of good design"
+    } ]
+  }, {
+    "tStartMs": 107989,
+    "dDurationMs": 841,
+    "segs": [ {
+      "utf8": "in code."
+    } ]
+  }, {
+    "tStartMs": 110360,
+    "dDurationMs": 2659,
+    "segs": [ {
+      "utf8": "So feel free to write in the chat what do you think"
+    } ]
+  }, {
+    "tStartMs": 113440,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "good design means?"
+    } ]
+  }, {
+    "tStartMs": 121980,
+    "dDurationMs": 719,
+    "segs": [ {
+      "utf8": "Simple,"
+    } ]
+  }, {
+    "tStartMs": 123519,
+    "dDurationMs": 1531,
+    "segs": [ {
+      "utf8": "easy for someone else to read,"
+    } ]
+  }, {
+    "tStartMs": 125180,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "not for boast,"
+    } ]
+  }, {
+    "tStartMs": 125980,
+    "dDurationMs": 469,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 126819,
+    "dDurationMs": 210,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 127139,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "so is it helpful for someone else?"
+    } ]
+  }, {
+    "tStartMs": 129839,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "Can they understand what's going on in your code?"
+    } ]
+  }, {
+    "tStartMs": 132419,
+    "dDurationMs": 1161,
+    "segs": [ {
+      "utf8": "Is it efficient?"
+    } ]
+  }, {
+    "tStartMs": 133660,
+    "dDurationMs": 979,
+    "segs": [ {
+      "utf8": "Is it simple?"
+    } ]
+  }, {
+    "tStartMs": 135139,
+    "dDurationMs": 450,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 135919,
+    "dDurationMs": 90,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 136100,
+    "dDurationMs": 689,
+    "segs": [ {
+      "utf8": "these are great."
+    } ]
+  }, {
+    "tStartMs": 137559,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "So some of the things that we came up with"
+    } ]
+  }, {
+    "tStartMs": 140330,
+    "dDurationMs": 2309,
+    "segs": [ {
+      "utf8": "that you can think about when you're writing your code,"
+    } ]
+  }, {
+    "tStartMs": 143059,
+    "dDurationMs": 761,
+    "segs": [ {
+      "utf8": "first question is,"
+    } ]
+  }, {
+    "tStartMs": 143899,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "is your code"
+    } ]
+  }, {
+    "tStartMs": 144899,
+    "dDurationMs": 851,
+    "segs": [ {
+      "utf8": "efficient?"
+    } ]
+  }, {
+    "tStartMs": 146300,
+    "dDurationMs": 119,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 146580,
+    "dDurationMs": 160,
+    "segs": [ {
+      "utf8": "no,"
+    } ]
+  }, {
+    "tStartMs": 147229,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "don't repeat yourself."
+    } ]
+  }, {
+    "tStartMs": 148220,
+    "dDurationMs": 1589,
+    "segs": [ {
+      "utf8": "So as the slide says,"
+    } ]
+  }, {
+    "tStartMs": 150100,
+    "dDurationMs": 2519,
+    "segs": [ {
+      "utf8": "we wanna avoid unnecessary repetition"
+    } ]
+  }, {
+    "tStartMs": 152860,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "and redundant operations."
+    } ]
+  }, {
+    "tStartMs": 155410,
+    "dDurationMs": 539,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 156570,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "you should avoid copying and pasting your code"
+    } ]
+  }, {
+    "tStartMs": 159089,
+    "dDurationMs": 3851,
+    "segs": [ {
+      "utf8": "even if you're making slight changes and that usually should be a sign"
+    } ]
+  }, {
+    "tStartMs": 163169,
+    "dDurationMs": 1961,
+    "segs": [ {
+      "utf8": "if you're doing some copy and pasting"
+    } ]
+  }, {
+    "tStartMs": 165630,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "perhaps this is a good time for you to consider using"
+    } ]
+  }, {
+    "tStartMs": 168919,
+    "dDurationMs": 3581,
+    "segs": [ {
+      "utf8": "loops or abstractions using a function"
+    } ]
+  }, {
+    "tStartMs": 172850,
+    "dDurationMs": 3579,
+    "segs": [ {
+      "utf8": "to try to hide away some of that repetition."
+    } ]
+  }, {
+    "tStartMs": 177610,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "And then with redundant operations"
+    } ]
+  }, {
+    "tStartMs": 180460,
+    "dDurationMs": 2819,
+    "segs": [ {
+      "utf8": "if a variable is computed multiple times"
+    } ]
+  }, {
+    "tStartMs": 183740,
+    "dDurationMs": 4459,
+    "segs": [ {
+      "utf8": "that can be also a sign that maybe you should consider storing this variable"
+    } ]
+  }, {
+    "tStartMs": 188539,
+    "dDurationMs": 461,
+    "segs": [ {
+      "utf8": "in"
+    } ]
+  }, {
+    "tStartMs": 189479,
+    "dDurationMs": 3041,
+    "segs": [ {
+      "utf8": "storing this value in a variable so that you're not"
+    } ]
+  }, {
+    "tStartMs": 192899,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "repeatedly computing the same thing over and over again."
+    } ]
+  }, {
+    "tStartMs": 197479,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "Another question you can ask is,"
+    } ]
+  }, {
+    "tStartMs": 199440,
+    "dDurationMs": 2119,
+    "segs": [ {
+      "utf8": "is your code easy to maintain?"
+    } ]
+  }, {
+    "tStartMs": 201880,
+    "dDurationMs": 2179,
+    "segs": [ {
+      "utf8": "So if your problem gets bigger"
+    } ]
+  }, {
+    "tStartMs": 204160,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "and bigger,"
+    } ]
+  }, {
+    "tStartMs": 205559,
+    "dDurationMs": 1741,
+    "segs": [ {
+      "utf8": "is your code going to be easy"
+    } ]
+  }, {
+    "tStartMs": 207440,
+    "dDurationMs": 899,
+    "segs": [ {
+      "utf8": "to keep up"
+    } ]
+  }, {
+    "tStartMs": 208529,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "with the scale of"
+    } ]
+  }, {
+    "tStartMs": 210479,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "what you're working on?"
+    } ]
+  }, {
+    "tStartMs": 212000,
+    "dDurationMs": 210,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 212600,
+    "dDurationMs": 3319,
+    "segs": [ {
+      "utf8": "two things to think about here are prototyping your functions."
+    } ]
+  }, {
+    "tStartMs": 216320,
+    "dDurationMs": 1239,
+    "segs": [ {
+      "utf8": "So as a reminder,"
+    } ]
+  }, {
+    "tStartMs": 217600,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "this is when"
+    } ]
+  }, {
+    "tStartMs": 218639,
+    "dDurationMs": 861,
+    "segs": [ {
+      "utf8": "you're declaring"
+    } ]
+  }, {
+    "tStartMs": 220059,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "potentially a helper function,"
+    } ]
+  }, {
+    "tStartMs": 221839,
+    "dDurationMs": 3011,
+    "segs": [ {
+      "utf8": "so a function that's helping you solve the problem you're doing."
+    } ]
+  }, {
+    "tStartMs": 225490,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "And taking that first"
+    } ]
+  }, {
+    "tStartMs": 227660,
+    "dDurationMs": 759,
+    "segs": [ {
+      "utf8": "prototype,"
+    } ]
+  }, {
+    "tStartMs": 228619,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "the first line that declares this function"
+    } ]
+  }, {
+    "tStartMs": 231339,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "and declaring it"
+    } ]
+  }, {
+    "tStartMs": 232380,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "above your main function."
+    } ]
+  }, {
+    "tStartMs": 234940,
+    "dDurationMs": 739,
+    "segs": [ {
+      "utf8": "And so"
+    } ]
+  }, {
+    "tStartMs": 235940,
+    "dDurationMs": 4539,
+    "segs": [ {
+      "utf8": "it's easy for other humans to read and it keeps your main code at the top"
+    } ]
+  }, {
+    "tStartMs": 240899,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "and so that's helpful."
+    } ]
+  }, {
+    "tStartMs": 242460,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "Another thing we would like to note is to avoid magic numbers."
+    } ]
+  }, {
+    "tStartMs": 246490,
+    "dDurationMs": 349,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 247220,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "what does that mean?"
+    } ]
+  }, {
+    "tStartMs": 249139,
+    "dDurationMs": 1021,
+    "segs": [ {
+      "utf8": "Magic numbers"
+    } ]
+  }, {
+    "tStartMs": 250339,
+    "dDurationMs": 3071,
+    "segs": [ {
+      "utf8": "we think of as hard coded numbers."
+    } ]
+  }, {
+    "tStartMs": 253820,
+    "dDurationMs": 459,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 254580,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "these numbers that might be might seem a little bit"
+    } ]
+  }, {
+    "tStartMs": 257059,
+    "dDurationMs": 3299,
+    "segs": [ {
+      "utf8": "arbitrary and their value will not change throughout the program."
+    } ]
+  }, {
+    "tStartMs": 260949,
+    "dDurationMs": 2109,
+    "segs": [ {
+      "utf8": "And so if that's the case we encourage you to use"
+    } ]
+  }, {
+    "tStartMs": 263398,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "constants to define that as a constant."
+    } ]
+  }, {
+    "tStartMs": 266069,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "For example,"
+    } ]
+  }, {
+    "tStartMs": 267009,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "something you might do in this week's problem set"
+    } ]
+  }, {
+    "tStartMs": 270069,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "is use"
+    } ]
+  }, {
+    "tStartMs": 271378,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "the fact that"
+    } ]
+  }, {
+    "tStartMs": 272709,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "the alphabet has 26 letters"
+    } ]
+  }, {
+    "tStartMs": 275269,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "and so"
+    } ]
+  }, {
+    "tStartMs": 276148,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "over the course of your program,"
+    } ]
+  }, {
+    "tStartMs": 278069,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "the alphabet is not suddenly going to add more letters"
+    } ]
+  }, {
+    "tStartMs": 282069,
+    "dDurationMs": 2299,
+    "segs": [ {
+      "utf8": "and so that is a number 26"
+    } ]
+  }, {
+    "tStartMs": 284829,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "that might be good to define as a constant"
+    } ]
+  }, {
+    "tStartMs": 287549,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "rather than just"
+    } ]
+  }, {
+    "tStartMs": 288628,
+    "dDurationMs": 2041,
+    "segs": [ {
+      "utf8": "simply typing in 26."
+    } ]
+  }, {
+    "tStartMs": 293079,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "So to"
+    } ]
+  }, {
+    "tStartMs": 294519,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "sort of reinforce some of these ideas we're gonna play a little game."
+    } ]
+  }, {
+    "tStartMs": 297799,
+    "dDurationMs": 1451,
+    "segs": [ {
+      "utf8": "I'm gonna show two"
+    } ]
+  }, {
+    "tStartMs": 299480,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "pieces of code"
+    } ]
+  }, {
+    "tStartMs": 300920,
+    "dDurationMs": 3289,
+    "segs": [ {
+      "utf8": "and I'd like you to put in the chat which one do you think"
+    } ]
+  }, {
+    "tStartMs": 304399,
+    "dDurationMs": 981,
+    "segs": [ {
+      "utf8": "is better"
+    } ]
+  }, {
+    "tStartMs": 305600,
+    "dDurationMs": 1799,
+    "segs": [ {
+      "utf8": "and why do you think that?"
+    } ]
+  }, {
+    "tStartMs": 309480,
+    "dDurationMs": 3569,
+    "segs": [ {
+      "utf8": "So I take a second to think about that and read the pieces of code here."
+    } ]
+  }, {
+    "tStartMs": 318769,
+    "dDurationMs": 260,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 319160,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "so I'm seeing people"
+    } ]
+  }, {
+    "tStartMs": 320690,
+    "dDurationMs": 1200,
+    "segs": [ {
+      "utf8": "are saying the second option,"
+    } ]
+  }, {
+    "tStartMs": 322089,
+    "dDurationMs": 661,
+    "segs": [ {
+      "utf8": "option B,"
+    } ]
+  }, {
+    "tStartMs": 322760,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "is better."
+    } ]
+  }, {
+    "tStartMs": 324429,
+    "dDurationMs": 1041,
+    "segs": [ {
+      "utf8": "Someone says A."
+    } ]
+  }, {
+    "tStartMs": 327940,
+    "dDurationMs": 320,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 328420,
+    "dDurationMs": 379,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 329100,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "the difference here"
+    } ]
+  }, {
+    "tStartMs": 330299,
+    "dDurationMs": 1201,
+    "segs": [ {
+      "utf8": "we can see is that"
+    } ]
+  }, {
+    "tStartMs": 331660,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "in option A"
+    } ]
+  }, {
+    "tStartMs": 333540,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "in this conditional check we're checking is I less than"
+    } ]
+  }, {
+    "tStartMs": 337540,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "the length of"
+    } ]
+  }, {
+    "tStartMs": 339299,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "some string."
+    } ]
+  }, {
+    "tStartMs": 341079,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "Option B,"
+    } ]
+  }, {
+    "tStartMs": 342480,
+    "dDurationMs": 979,
+    "segs": [ {
+      "utf8": "we're declaring"
+    } ]
+  }, {
+    "tStartMs": 344079,
+    "dDurationMs": 2181,
+    "segs": [ {
+      "utf8": "this length of the string sterling"
+    } ]
+  }, {
+    "tStartMs": 346600,
+    "dDurationMs": 440,
+    "segs": [ {
+      "utf8": "um"
+    } ]
+  }, {
+    "tStartMs": 347230,
+    "dDurationMs": 1049,
+    "segs": [ {
+      "utf8": "as N"
+    } ]
+  }, {
+    "tStartMs": 348760,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "and then the conditional check is I is less than N."
+    } ]
+  }, {
+    "tStartMs": 352690,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "And so"
+    } ]
+  }, {
+    "tStartMs": 354670,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "We would prefer option B in this scenario"
+    } ]
+  }, {
+    "tStartMs": 357750,
+    "dDurationMs": 2739,
+    "segs": [ {
+      "utf8": "because we don't have to perform this"
+    } ]
+  }, {
+    "tStartMs": 360649,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "string length computation every time we run this loop."
+    } ]
+  }, {
+    "tStartMs": 365750,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "If we kept it as option A,"
+    } ]
+  }, {
+    "tStartMs": 367529,
+    "dDurationMs": 2761,
+    "segs": [ {
+      "utf8": "we'd be doing a lot of unnecessary computation"
+    } ]
+  }, {
+    "tStartMs": 370630,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "because we have to get the length."
+    } ]
+  }, {
+    "tStartMs": 372070,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "We're asking every single time"
+    } ]
+  }, {
+    "tStartMs": 373709,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "how long is the string?"
+    } ]
+  }, {
+    "tStartMs": 374739,
+    "dDurationMs": 991,
+    "segs": [ {
+      "utf8": "How long is the string?"
+    } ]
+  }, {
+    "tStartMs": 376070,
+    "dDurationMs": 350,
+    "segs": [ {
+      "utf8": "When,"
+    } ]
+  }, {
+    "tStartMs": 376589,
+    "dDurationMs": 1141,
+    "segs": [ {
+      "utf8": "when you run this loop,"
+    } ]
+  }, {
+    "tStartMs": 377910,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "it's not necessarily going to change lengths."
+    } ]
+  }, {
+    "tStartMs": 381880,
+    "dDurationMs": 269,
+    "segs": [ {
+      "utf8": "All right,"
+    } ]
+  }, {
+    "tStartMs": 382239,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "so how about"
+    } ]
+  }, {
+    "tStartMs": 383480,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "this"
+    } ]
+  }, {
+    "tStartMs": 384519,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "example here?"
+    } ]
+  }, {
+    "tStartMs": 387200,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "So you have option A and option B."
+    } ]
+  }, {
+    "tStartMs": 398429,
+    "dDurationMs": 280,
+    "segs": [ {
+      "utf8": "All right,"
+    } ]
+  }, {
+    "tStartMs": 398790,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 399059,
+    "dDurationMs": 1761,
+    "segs": [ {
+      "utf8": "so I'm seeing a lot of people say option A."
+    } ]
+  }, {
+    "tStartMs": 403350,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "So as we see here"
+    } ]
+  }, {
+    "tStartMs": 405070,
+    "dDurationMs": 1459,
+    "segs": [ {
+      "utf8": "talking about magic numbers,"
+    } ]
+  }, {
+    "tStartMs": 407350,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "option A declares months in a year equals 12 as a constant integer"
+    } ]
+  }, {
+    "tStartMs": 412869,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "and so"
+    } ]
+  }, {
+    "tStartMs": 414190,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "like someone said in the chat here,"
+    } ]
+  }, {
+    "tStartMs": 415339,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "the number of months in a year"
+    } ]
+  }, {
+    "tStartMs": 417510,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "are not gonna change"
+    } ]
+  }, {
+    "tStartMs": 418670,
+    "dDurationMs": 1819,
+    "segs": [ {
+      "utf8": "throughout the course of your program"
+    } ]
+  }, {
+    "tStartMs": 420670,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "and so"
+    } ]
+  }, {
+    "tStartMs": 422149,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "having that defined as a constant"
+    } ]
+  }, {
+    "tStartMs": 423869,
+    "dDurationMs": 1881,
+    "segs": [ {
+      "utf8": "is arguably better design."
+    } ]
+  }, {
+    "tStartMs": 426260,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "Than having just a 12 in your code where"
+    } ]
+  }, {
+    "tStartMs": 429670,
+    "dDurationMs": 2509,
+    "segs": [ {
+      "utf8": "someone reading it might not know what that means."
+    } ]
+  }, {
+    "tStartMs": 432480,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "So this is a good example of avoiding magic numbers."
+    } ]
+  }, {
+    "tStartMs": 436850,
+    "dDurationMs": 239,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 437170,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "how about"
+    } ]
+  }, {
+    "tStartMs": 438450,
+    "dDurationMs": 539,
+    "segs": [ {
+      "utf8": "this"
+    } ]
+  }, {
+    "tStartMs": 439619,
+    "dDurationMs": 370,
+    "segs": [ {
+      "utf8": "example?"
+    } ]
+  }, {
+    "tStartMs": 441929,
+    "dDurationMs": 821,
+    "segs": [ {
+      "utf8": "So we have 2"
+    } ]
+  }, {
+    "tStartMs": 443209,
+    "dDurationMs": 1481,
+    "segs": [ {
+      "utf8": "if statements here."
+    } ]
+  }, {
+    "tStartMs": 461890,
+    "dDurationMs": 259,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 462250,
+    "dDurationMs": 179,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 462549,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "so I'm seeing some people say A."
+    } ]
+  }, {
+    "tStartMs": 467339,
+    "dDurationMs": 1111,
+    "segs": [ {
+      "utf8": "Does anyone want to"
+    } ]
+  }, {
+    "tStartMs": 468630,
+    "dDurationMs": 1859,
+    "segs": [ {
+      "utf8": "make a guess as to why"
+    } ]
+  }, {
+    "tStartMs": 470880,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "A might be a better option here?"
+    } ]
+  }, {
+    "tStartMs": 482429,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "One less line of code."
+    } ]
+  }, {
+    "tStartMs": 484429,
+    "dDurationMs": 1231,
+    "segs": [ {
+      "utf8": "It's redundant to ask else,"
+    } ]
+  }, {
+    "tStartMs": 486269,
+    "dDurationMs": 380,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 486910,
+    "dDurationMs": 199,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 487230,
+    "dDurationMs": 1319,
+    "segs": [ {
+      "utf8": "so that that's exactly right."
+    } ]
+  }, {
+    "tStartMs": 488670,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 489390,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "in these"
+    } ]
+  }, {
+    "tStartMs": 490260,
+    "dDurationMs": 789,
+    "segs": [ {
+      "utf8": "two options."
+    } ]
+  }, {
+    "tStartMs": 491910,
+    "dDurationMs": 1209,
+    "segs": [ {
+      "utf8": "We see option A."
+    } ]
+  }, {
+    "tStartMs": 493350,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "We have,"
+    } ]
+  }, {
+    "tStartMs": 494029,
+    "dDurationMs": 2161,
+    "segs": [ {
+      "utf8": "we're checking if some expression is true."
+    } ]
+  }, {
+    "tStartMs": 496670,
+    "dDurationMs": 639,
+    "segs": [ {
+      "utf8": "If that's true,"
+    } ]
+  }, {
+    "tStartMs": 497470,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "let's return a success,"
+    } ]
+  }, {
+    "tStartMs": 499390,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "otherwise we'll do"
+    } ]
+  }, {
+    "tStartMs": 501190,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "uh return status code of one."
+    } ]
+  }, {
+    "tStartMs": 503790,
+    "dDurationMs": 919,
+    "segs": [ {
+      "utf8": "And the other option,"
+    } ]
+  }, {
+    "tStartMs": 504940,
+    "dDurationMs": 730,
+    "segs": [ {
+      "utf8": "option B,"
+    } ]
+  }, {
+    "tStartMs": 506209,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "we're still checking that expression,"
+    } ]
+  }, {
+    "tStartMs": 507829,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "but in the case"
+    } ]
+  }, {
+    "tStartMs": 509190,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "that the expression is not true."
+    } ]
+  }, {
+    "tStartMs": 511899,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "We're also adding an ES case here,"
+    } ]
+  }, {
+    "tStartMs": 514979,
+    "dDurationMs": 421,
+    "segs": [ {
+      "utf8": "but the ELS"
+    } ]
+  }, {
+    "tStartMs": 516250,
+    "dDurationMs": 210,
+    "segs": [ {
+      "utf8": "case,"
+    } ]
+  }, {
+    "tStartMs": 516500,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "as people are saying,"
+    } ]
+  }, {
+    "tStartMs": 517299,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "is redundant"
+    } ]
+  }, {
+    "tStartMs": 518669,
+    "dDurationMs": 1731,
+    "segs": [ {
+      "utf8": "because you're not gonna reach that,"
+    } ]
+  }, {
+    "tStartMs": 520659,
+    "dDurationMs": 580,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 521580,
+    "dDurationMs": 1329,
+    "segs": [ {
+      "utf8": "in any other case"
+    } ]
+  }, {
+    "tStartMs": 523219,
+    "dDurationMs": 621,
+    "segs": [ {
+      "utf8": "and so"
+    } ]
+  }, {
+    "tStartMs": 523979,
+    "dDurationMs": 2551,
+    "segs": [ {
+      "utf8": "no matter what we're gonna be returning one and so it's,"
+    } ]
+  }, {
+    "tStartMs": 526539,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "it's not necessary to have that"
+    } ]
+  }, {
+    "tStartMs": 528789,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "extra case."
+    } ]
+  }, {
+    "tStartMs": 530539,
+    "dDurationMs": 320,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 530940,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "how about this next one?"
+    } ]
+  }, {
+    "tStartMs": 532099,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "So this is also."
+    } ]
+  }, {
+    "tStartMs": 534140,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "A conditional."
+    } ]
+  }, {
+    "tStartMs": 538140,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "Which"
+    } ]
+  }, {
+    "tStartMs": 539219,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "flows better,"
+    } ]
+  }, {
+    "tStartMs": 540859,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "which makes"
+    } ]
+  }, {
+    "tStartMs": 541940,
+    "dDurationMs": 1239,
+    "segs": [ {
+      "utf8": "which one's better designed."
+    } ]
+  }, {
+    "tStartMs": 561210,
+    "dDurationMs": 209,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 561530,
+    "dDurationMs": 89,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 561739,
+    "dDurationMs": 1661,
+    "segs": [ {
+      "utf8": "so I'm seeing a lot of people say B."
+    } ]
+  }, {
+    "tStartMs": 564380,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "And why might that be?"
+    } ]
+  }, {
+    "tStartMs": 573979,
+    "dDurationMs": 1211,
+    "segs": [ {
+      "utf8": "It's more succinct,"
+    } ]
+  }, {
+    "tStartMs": 575200,
+    "dDurationMs": 459,
+    "segs": [ {
+      "utf8": "if false,"
+    } ]
+  }, {
+    "tStartMs": 575770,
+    "dDurationMs": 1170,
+    "segs": [ {
+      "utf8": "exit immediately,"
+    } ]
+  }, {
+    "tStartMs": 577260,
+    "dDurationMs": 359,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 577780,
+    "dDurationMs": 199,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 578150,
+    "dDurationMs": 449,
+    "segs": [ {
+      "utf8": "so."
+    } ]
+  }, {
+    "tStartMs": 579510,
+    "dDurationMs": 2219,
+    "segs": [ {
+      "utf8": "What's going on in in this program"
+    } ]
+  }, {
+    "tStartMs": 582039,
+    "dDurationMs": 690,
+    "segs": [ {
+      "utf8": "is that"
+    } ]
+  }, {
+    "tStartMs": 582830,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "we have some"
+    } ]
+  }, {
+    "tStartMs": 584150,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "bullying"
+    } ]
+  }, {
+    "tStartMs": 585179,
+    "dDurationMs": 1911,
+    "segs": [ {
+      "utf8": "that's storing either true or false,"
+    } ]
+  }, {
+    "tStartMs": 587669,
+    "dDurationMs": 661,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 588469,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "we wanna check if"
+    } ]
+  }, {
+    "tStartMs": 590270,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "that is true."
+    } ]
+  }, {
+    "tStartMs": 592549,
+    "dDurationMs": 1401,
+    "segs": [ {
+      "utf8": "If success is true,"
+    } ]
+  }, {
+    "tStartMs": 594469,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "we're gonna like do a lot of"
+    } ]
+  }, {
+    "tStartMs": 596789,
+    "dDurationMs": 421,
+    "segs": [ {
+      "utf8": "code"
+    } ]
+  }, {
+    "tStartMs": 597390,
+    "dDurationMs": 1219,
+    "segs": [ {
+      "utf8": "we're gonna run a lot of things."
+    } ]
+  }, {
+    "tStartMs": 598750,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "If it's not true,"
+    } ]
+  }, {
+    "tStartMs": 600340,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "then we might have some."
+    } ]
+  }, {
+    "tStartMs": 602340,
+    "dDurationMs": 1230,
+    "segs": [ {
+      "utf8": "Exit case like"
+    } ]
+  }, {
+    "tStartMs": 603739,
+    "dDurationMs": 1961,
+    "segs": [ {
+      "utf8": "you should just stop the program immediately."
+    } ]
+  }, {
+    "tStartMs": 606809,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "And so"
+    } ]
+  }, {
+    "tStartMs": 608289,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "adding that as a guardrail at the beginning before you have your"
+    } ]
+  }, {
+    "tStartMs": 612169,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "lots of code"
+    } ]
+  }, {
+    "tStartMs": 613919,
+    "dDurationMs": 671,
+    "segs": [ {
+      "utf8": "is"
+    } ]
+  }, {
+    "tStartMs": 615080,
+    "dDurationMs": 2909,
+    "segs": [ {
+      "utf8": "arguably like easier to tell what's going on here"
+    } ]
+  }, {
+    "tStartMs": 618229,
+    "dDurationMs": 1281,
+    "segs": [ {
+      "utf8": "um and because"
+    } ]
+  }, {
+    "tStartMs": 619650,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "it is a little bit more succinct here we're avoiding"
+    } ]
+  }, {
+    "tStartMs": 622090,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "that extra ES case."
+    } ]
+  }, {
+    "tStartMs": 624609,
+    "dDurationMs": 281,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 625049,
+    "dDurationMs": 481,
+    "segs": [ {
+      "utf8": "great."
+    } ]
+  }, {
+    "tStartMs": 627849,
+    "dDurationMs": 4921,
+    "segs": [ {
+      "utf8": "So I just want to pause here if anyone has any questions about design,"
+    } ]
+  }, {
+    "tStartMs": 633090,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "what we're looking for in design,"
+    } ]
+  }, {
+    "tStartMs": 634330,
+    "dDurationMs": 1539,
+    "segs": [ {
+      "utf8": "any of those scenarios."
+    } ]
+  }, {
+    "tStartMs": 648590,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 650150,
+    "dDurationMs": 319,
+    "segs": [ {
+      "utf8": "alright,"
+    } ]
+  }, {
+    "tStartMs": 650590,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "so let's get into the actual,"
+    } ]
+  }, {
+    "tStartMs": 652190,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "oh,"
+    } ]
+  }, {
+    "tStartMs": 652919,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "question."
+    } ]
+  }, {
+    "tStartMs": 653150,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "So we only need to use Ls when we have more than 2 possible answers or options."
+    } ]
+  }, {
+    "tStartMs": 659099,
+    "dDurationMs": 200,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 659380,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "so it'll depend on the code that you're running,"
+    } ]
+  }, {
+    "tStartMs": 662260,
+    "dDurationMs": 299,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 662659,
+    "dDurationMs": 4681,
+    "segs": [ {
+      "utf8": "you can think about whether or not adding this ELS case is gonna be redundant or not."
+    } ]
+  }, {
+    "tStartMs": 667739,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 668820,
+    "dDurationMs": 2089,
+    "segs": [ {
+      "utf8": "is the code within your ELSE block"
+    } ]
+  }, {
+    "tStartMs": 671380,
+    "dDurationMs": 739,
+    "segs": [ {
+      "utf8": "going to run."
+    } ]
+  }, {
+    "tStartMs": 673059,
+    "dDurationMs": 11,
+    "segs": [ {
+      "utf8": "In"
+    } ]
+  }, {
+    "tStartMs": 673580,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "either case,"
+    } ]
+  }, {
+    "tStartMs": 674940,
+    "dDurationMs": 479,
+    "segs": [ {
+      "utf8": "like"
+    } ]
+  }, {
+    "tStartMs": 675619,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "if you had the ES block or if you didn't,"
+    } ]
+  }, {
+    "tStartMs": 678380,
+    "dDurationMs": 1539,
+    "segs": [ {
+      "utf8": "so that's sort of a good way to tell."
+    } ]
+  }, {
+    "tStartMs": 680950,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "But"
+    } ]
+  }, {
+    "tStartMs": 681390,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "thank you for the question."
+    } ]
+  }, {
+    "tStartMs": 683780,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 685900,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "Anyone else?"
+    } ]
+  }, {
+    "tStartMs": 686510,
+    "dDurationMs": 370,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 687219,
+    "dDurationMs": 2041,
+    "segs": [ {
+      "utf8": "feel free to drop more questions in the chat and"
+    } ]
+  }, {
+    "tStartMs": 689260,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "we'll move on to the content of this week."
+    } ]
+  }, {
+    "tStartMs": 692140,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "First of which we're talking about arrays."
+    } ]
+  }, {
+    "tStartMs": 696140,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 697099,
+    "dDurationMs": 1651,
+    "segs": [ {
+      "utf8": "as an example,"
+    } ]
+  }, {
+    "tStartMs": 699369,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "some of you may know this game Pac-Man"
+    } ]
+  }, {
+    "tStartMs": 702369,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "or have seen a leaderboard like this on a video game"
+    } ]
+  }, {
+    "tStartMs": 705849,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "and so"
+    } ]
+  }, {
+    "tStartMs": 707330,
+    "dDurationMs": 3659,
+    "segs": [ {
+      "utf8": "if we were making a video game of our own here and we wanted to store"
+    } ]
+  }, {
+    "tStartMs": 711250,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "the top 5 scores of our players."
+    } ]
+  }, {
+    "tStartMs": 715820,
+    "dDurationMs": 2649,
+    "segs": [ {
+      "utf8": "So far the only way we know how to do this"
+    } ]
+  }, {
+    "tStartMs": 718710,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "is by declaring like 5 integers maybe"
+    } ]
+  }, {
+    "tStartMs": 722809,
+    "dDurationMs": 2591,
+    "segs": [ {
+      "utf8": "score 1 score 2 score 3,"
+    } ]
+  }, {
+    "tStartMs": 725409,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "score 4 score 5,"
+    } ]
+  }, {
+    "tStartMs": 728130,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "but that is not necessarily going to be"
+    } ]
+  }, {
+    "tStartMs": 730690,
+    "dDurationMs": 1219,
+    "segs": [ {
+      "utf8": "the best way to do this,"
+    } ]
+  }, {
+    "tStartMs": 732010,
+    "dDurationMs": 370,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 732729,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "It's a lot of variables to keep track of"
+    } ]
+  }, {
+    "tStartMs": 735780,
+    "dDurationMs": 689,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 736570,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "um it's not"
+    } ]
+  }, {
+    "tStartMs": 738090,
+    "dDurationMs": 879,
+    "segs": [ {
+      "utf8": "super well designed,"
+    } ]
+  }, {
+    "tStartMs": 739010,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "it's a little sloppy,"
+    } ]
+  }, {
+    "tStartMs": 739929,
+    "dDurationMs": 401,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 740770,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "And so."
+    } ]
+  }, {
+    "tStartMs": 742119,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "Arrays that we introduced this week"
+    } ]
+  }, {
+    "tStartMs": 744659,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "are a nice way of"
+    } ]
+  }, {
+    "tStartMs": 746679,
+    "dDurationMs": 4021,
+    "segs": [ {
+      "utf8": "of categorizing or storing these items together"
+    } ]
+  }, {
+    "tStartMs": 751200,
+    "dDurationMs": 2339,
+    "segs": [ {
+      "utf8": "so you might imagine that we have an array"
+    } ]
+  }, {
+    "tStartMs": 753679,
+    "dDurationMs": 961,
+    "segs": [ {
+      "utf8": "like this"
+    } ]
+  }, {
+    "tStartMs": 754880,
+    "dDurationMs": 2219,
+    "segs": [ {
+      "utf8": "that stores our top 5"
+    } ]
+  }, {
+    "tStartMs": 757280,
+    "dDurationMs": 1959,
+    "segs": [ {
+      "utf8": "scores in Pac-Man."
+    } ]
+  }, {
+    "tStartMs": 761000,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "So if I were to try to actually declare this array,"
+    } ]
+  }, {
+    "tStartMs": 763510,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "how do I make this array,"
+    } ]
+  }, {
+    "tStartMs": 765869,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "you might write a line,"
+    } ]
+  }, {
+    "tStartMs": 766940,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "a line of code that looks sort of like this."
+    } ]
+  }, {
+    "tStartMs": 768950,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "So we have in"
+    } ]
+  }, {
+    "tStartMs": 770109,
+    "dDurationMs": 1021,
+    "segs": [ {
+      "utf8": "scores,"
+    } ]
+  }, {
+    "tStartMs": 771869,
+    "dDurationMs": 1961,
+    "segs": [ {
+      "utf8": "square brackets 5."
+    } ]
+  }, {
+    "tStartMs": 775000,
+    "dDurationMs": 3059,
+    "segs": [ {
+      "utf8": "And so what is this actually composed of?"
+    } ]
+  }, {
+    "tStartMs": 778760,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "First we have the name,"
+    } ]
+  }, {
+    "tStartMs": 780000,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "so we have a name of the array,"
+    } ]
+  }, {
+    "tStartMs": 782200,
+    "dDurationMs": 1859,
+    "segs": [ {
+      "utf8": "this case called scores."
+    } ]
+  }, {
+    "tStartMs": 785619,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "We also specify the"
+    } ]
+  }, {
+    "tStartMs": 787460,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "number of items we're gonna have in this,"
+    } ]
+  }, {
+    "tStartMs": 790500,
+    "dDurationMs": 229,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 790739,
+    "dDurationMs": 701,
+    "segs": [ {
+      "utf8": "array,"
+    } ]
+  }, {
+    "tStartMs": 791659,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "which in this case is 5."
+    } ]
+  }, {
+    "tStartMs": 794450,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "And then we also have to specify the type,"
+    } ]
+  }, {
+    "tStartMs": 796969,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "so what are"
+    } ]
+  }, {
+    "tStartMs": 798650,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "the items gonna be?"
+    } ]
+  }, {
+    "tStartMs": 799929,
+    "dDurationMs": 81,
+    "segs": [ {
+      "utf8": "What,"
+    } ]
+  }, {
+    "tStartMs": 800070,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "what type will they be?"
+    } ]
+  }, {
+    "tStartMs": 801419,
+    "dDurationMs": 1171,
+    "segs": [ {
+      "utf8": "So in this case integers."
+    } ]
+  }, {
+    "tStartMs": 804059,
+    "dDurationMs": 401,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 804669,
+    "dDurationMs": 3151,
+    "segs": [ {
+      "utf8": "and so that's how I declare like an empty array."
+    } ]
+  }, {
+    "tStartMs": 807830,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "We don't have any values in it."
+    } ]
+  }, {
+    "tStartMs": 809669,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "How might I,"
+    } ]
+  }, {
+    "tStartMs": 811400,
+    "dDurationMs": 420,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 811869,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "update this with say our"
+    } ]
+  }, {
+    "tStartMs": 813989,
+    "dDurationMs": 651,
+    "segs": [ {
+      "utf8": "first,"
+    } ]
+  }, {
+    "tStartMs": 814950,
+    "dDurationMs": 229,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 815190,
+    "dDurationMs": 440,
+    "segs": [ {
+      "utf8": "score,"
+    } ]
+  }, {
+    "tStartMs": 815710,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "our highest score."
+    } ]
+  }, {
+    "tStartMs": 820559,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "So that might look something like this,"
+    } ]
+  }, {
+    "tStartMs": 822479,
+    "dDurationMs": 130,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 822719,
+    "dDurationMs": 340,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 823200,
+    "dDurationMs": 2469,
+    "segs": [ {
+      "utf8": "arrays are 0 indexed,"
+    } ]
+  }, {
+    "tStartMs": 825869,
+    "dDurationMs": 1131,
+    "segs": [ {
+      "utf8": "meaning that"
+    } ]
+  }, {
+    "tStartMs": 827239,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "the first thing in the array"
+    } ]
+  }, {
+    "tStartMs": 829080,
+    "dDurationMs": 2579,
+    "segs": [ {
+      "utf8": "we call the index 0"
+    } ]
+  }, {
+    "tStartMs": 831869,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "and then index 1234,"
+    } ]
+  }, {
+    "tStartMs": 834640,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "and so on."
+    } ]
+  }, {
+    "tStartMs": 836039,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "So if I wanted to set the first"
+    } ]
+  }, {
+    "tStartMs": 838640,
+    "dDurationMs": 2579,
+    "segs": [ {
+      "utf8": "highest score to 120,"
+    } ]
+  }, {
+    "tStartMs": 841719,
+    "dDurationMs": 2621,
+    "segs": [ {
+      "utf8": "I would write a line of code like so that says"
+    } ]
+  }, {
+    "tStartMs": 844840,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "the name of the array,"
+    } ]
+  }, {
+    "tStartMs": 846119,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "so scores"
+    } ]
+  }, {
+    "tStartMs": 847359,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "at the index of 0."
+    } ]
+  }, {
+    "tStartMs": 850150,
+    "dDurationMs": 1909,
+    "segs": [ {
+      "utf8": "We're going to set that equal to 120."
+    } ]
+  }, {
+    "tStartMs": 853229,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "And so similarly"
+    } ]
+  }, {
+    "tStartMs": 855549,
+    "dDurationMs": 2341,
+    "segs": [ {
+      "utf8": "if I wanted to update the next highest score,"
+    } ]
+  }, {
+    "tStartMs": 858030,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "it would be scores"
+    } ]
+  }, {
+    "tStartMs": 859909,
+    "dDurationMs": 2611,
+    "segs": [ {
+      "utf8": "at the index of 1 equals 86"
+    } ]
+  }, {
+    "tStartMs": 862909,
+    "dDurationMs": 1371,
+    "segs": [ {
+      "utf8": "so so on and so forth"
+    } ]
+  }, {
+    "tStartMs": 864429,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "we can fill up our entire array"
+    } ]
+  }, {
+    "tStartMs": 866909,
+    "dDurationMs": 2301,
+    "segs": [ {
+      "utf8": "if you knew all 5 ahead of time,"
+    } ]
+  }, {
+    "tStartMs": 869510,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "this is another way of doing so so you can"
+    } ]
+  }, {
+    "tStartMs": 872789,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "immediately declare"
+    } ]
+  }, {
+    "tStartMs": 874789,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "the array scores"
+    } ]
+  }, {
+    "tStartMs": 876719,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "with its five values in curly braces like so,"
+    } ]
+  }, {
+    "tStartMs": 880190,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "and that would"
+    } ]
+  }, {
+    "tStartMs": 881070,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "set up your array."
+    } ]
+  }, {
+    "tStartMs": 882659,
+    "dDurationMs": 411,
+    "segs": [ {
+      "utf8": "Like"
+    } ]
+  }, {
+    "tStartMs": 883299,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "this."
+    } ]
+  }, {
+    "tStartMs": 885739,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 886619,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "if I have this array"
+    } ]
+  }, {
+    "tStartMs": 888580,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "and I wanted to say print them to the screen so we're like showing the leaderboard,"
+    } ]
+  }, {
+    "tStartMs": 892900,
+    "dDurationMs": 2639,
+    "segs": [ {
+      "utf8": "we might have a 4 loop like so."
+    } ]
+  }, {
+    "tStartMs": 896289,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 897710,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "I've set up my array of scores"
+    } ]
+  }, {
+    "tStartMs": 901150,
+    "dDurationMs": 1279,
+    "segs": [ {
+      "utf8": "like so and then"
+    } ]
+  }, {
+    "tStartMs": 902549,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "I've set up a 4 loop"
+    } ]
+  }, {
+    "tStartMs": 904070,
+    "dDurationMs": 1219,
+    "segs": [ {
+      "utf8": "that starts at 0"
+    } ]
+  }, {
+    "tStartMs": 905859,
+    "dDurationMs": 891,
+    "segs": [ {
+      "utf8": "and goes up to 5,"
+    } ]
+  }, {
+    "tStartMs": 906789,
+    "dDurationMs": 2351,
+    "segs": [ {
+      "utf8": "which means it's gonna repeat 5 times,"
+    } ]
+  }, {
+    "tStartMs": 909390,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "which is the amount"
+    } ]
+  }, {
+    "tStartMs": 910710,
+    "dDurationMs": 1139,
+    "segs": [ {
+      "utf8": "of scores we have"
+    } ]
+  }, {
+    "tStartMs": 912440,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "and then for each repetition we're gonna print"
+    } ]
+  }, {
+    "tStartMs": 915659,
+    "dDurationMs": 551,
+    "segs": [ {
+      "utf8": "the"
+    } ]
+  }, {
+    "tStartMs": 917030,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "placeholder"
+    } ]
+  }, {
+    "tStartMs": 918510,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "of an integer"
+    } ]
+  }, {
+    "tStartMs": 919640,
+    "dDurationMs": 3409,
+    "segs": [ {
+      "utf8": "and have scores at the index of"
+    } ]
+  }, {
+    "tStartMs": 923150,
+    "dDurationMs": 639,
+    "segs": [ {
+      "utf8": "I."
+    } ]
+  }, {
+    "tStartMs": 924750,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "So what's going on there?"
+    } ]
+  }, {
+    "tStartMs": 927130,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "Well,"
+    } ]
+  }, {
+    "tStartMs": 928159,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "you can think of the first time"
+    } ]
+  }, {
+    "tStartMs": 929849,
+    "dDurationMs": 2981,
+    "segs": [ {
+      "utf8": "this 4 loop repeating I is going to equal 0"
+    } ]
+  }, {
+    "tStartMs": 933289,
+    "dDurationMs": 2661,
+    "segs": [ {
+      "utf8": "and so on that first iteration we're gonna print out"
+    } ]
+  }, {
+    "tStartMs": 936210,
+    "dDurationMs": 1279,
+    "segs": [ {
+      "utf8": "scores at index zero,"
+    } ]
+  }, {
+    "tStartMs": 937609,
+    "dDurationMs": 2581,
+    "segs": [ {
+      "utf8": "which is like the first score of 120"
+    } ]
+  }, {
+    "tStartMs": 940530,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "and then on every subsequent"
+    } ]
+  }, {
+    "tStartMs": 942330,
+    "dDurationMs": 4139,
+    "segs": [ {
+      "utf8": "iteration I is gonna go from 0 to 11 to 2,"
+    } ]
+  }, {
+    "tStartMs": 946809,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "and then print the next item in the array."
+    } ]
+  }, {
+    "tStartMs": 950369,
+    "dDurationMs": 1021,
+    "segs": [ {
+      "utf8": "So that is"
+    } ]
+  }, {
+    "tStartMs": 951770,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "one way that we can print out the items that are in our array."
+    } ]
+  }, {
+    "tStartMs": 958190,
+    "dDurationMs": 679,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 959349,
+    "dDurationMs": 2801,
+    "segs": [ {
+      "utf8": "any questions about arrays,"
+    } ]
+  }, {
+    "tStartMs": 962549,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "working with them,"
+    } ]
+  }, {
+    "tStartMs": 963619,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "declaring them?"
+    } ]
+  }, {
+    "tStartMs": 965729,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "Updating values."
+    } ]
+  }, {
+    "tStartMs": 977049,
+    "dDurationMs": 471,
+    "segs": [ {
+      "utf8": "Alright,"
+    } ]
+  }, {
+    "tStartMs": 977700,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "feel free to drop"
+    } ]
+  }, {
+    "tStartMs": 979219,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "them in the chat if you do."
+    } ]
+  }, {
+    "tStartMs": 981020,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "We'll move on to strings."
+    } ]
+  }, {
+    "tStartMs": 982289,
+    "dDurationMs": 310,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 982809,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "what if you don't know the size of the array and want it to be updated by user input?"
+    } ]
+  }, {
+    "tStartMs": 987580,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "That's a great question."
+    } ]
+  }, {
+    "tStartMs": 989510,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "And this actually"
+    } ]
+  }, {
+    "tStartMs": 991200,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "will be something that we address in a coming week,"
+    } ]
+  }, {
+    "tStartMs": 995080,
+    "dDurationMs": 479,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 995760,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 996919,
+    "dDurationMs": 2581,
+    "segs": [ {
+      "utf8": "one way to do so could be actually that you just"
+    } ]
+  }, {
+    "tStartMs": 1000159,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "ask the user first you get the size,"
+    } ]
+  }, {
+    "tStartMs": 1003080,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "and then you declare the array"
+    } ]
+  }, {
+    "tStartMs": 1005440,
+    "dDurationMs": 409,
+    "segs": [ {
+      "utf8": "so you"
+    } ]
+  }, {
+    "tStartMs": 1006159,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "so that you actually know"
+    } ]
+  }, {
+    "tStartMs": 1007880,
+    "dDurationMs": 2859,
+    "segs": [ {
+      "utf8": "that length arrays are always dynamic."
+    } ]
+  }, {
+    "tStartMs": 1011719,
+    "dDurationMs": 661,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 1013000,
+    "dDurationMs": 1599,
+    "segs": [ {
+      "utf8": "if you have experience with Python,"
+    } ]
+  }, {
+    "tStartMs": 1014619,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "it is a little bit different."
+    } ]
+  }, {
+    "tStartMs": 1016119,
+    "dDurationMs": 341,
+    "segs": [ {
+      "utf8": "Um,"
+    } ]
+  }, {
+    "tStartMs": 1016750,
+    "dDurationMs": 869,
+    "segs": [ {
+      "utf8": "Python's like"
+    } ]
+  }, {
+    "tStartMs": 1017880,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "lists versus sees arrays."
+    } ]
+  }, {
+    "tStartMs": 1020280,
+    "dDurationMs": 250,
+    "segs": [ {
+      "utf8": "Um,"
+    } ]
+  }, {
+    "tStartMs": 1020590,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "when you declare an array in C,"
+    } ]
+  }, {
+    "tStartMs": 1022780,
+    "dDurationMs": 3659,
+    "segs": [ {
+      "utf8": "that's the length that it's gonna be like that's the memory that's allocated,"
+    } ]
+  }, {
+    "tStartMs": 1026750,
+    "dDurationMs": 319,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1027160,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "you can't necessarily change that,"
+    } ]
+  }, {
+    "tStartMs": 1028760,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 1029479,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "in coming weeks we're gonna learn about another data structure that is dynamic."
+    } ]
+  }, {
+    "tStartMs": 1033560,
+    "dDurationMs": 1019,
+    "segs": [ {
+      "utf8": "You can add"
+    } ]
+  }, {
+    "tStartMs": 1035040,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "more things to the end of it and change that length."
+    } ]
+  }, {
+    "tStartMs": 1039138,
+    "dDurationMs": 1170,
+    "segs": [ {
+      "utf8": "Some great questions."
+    } ]
+  }, {
+    "tStartMs": 1042578,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "What's the difference between an array and a list?"
+    } ]
+  }, {
+    "tStartMs": 1044818,
+    "dDurationMs": 1110,
+    "segs": [ {
+      "utf8": "Does he use lists?"
+    } ]
+  }, {
+    "tStartMs": 1046288,
+    "dDurationMs": 1231,
+    "segs": [ {
+      "utf8": "C does not use lists."
+    } ]
+  }, {
+    "tStartMs": 1048298,
+    "dDurationMs": 2201,
+    "segs": [ {
+      "utf8": "And you can actually we'll talk about this"
+    } ]
+  }, {
+    "tStartMs": 1050499,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "in Python Week when we see those differences,"
+    } ]
+  }, {
+    "tStartMs": 1053249,
+    "dDurationMs": 370,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 1053869,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "um C uses arrays."
+    } ]
+  }, {
+    "tStartMs": 1055899,
+    "dDurationMs": 730,
+    "segs": [ {
+      "utf8": "Those are,"
+    } ]
+  }, {
+    "tStartMs": 1056779,
+    "dDurationMs": 200,
+    "segs": [ {
+      "utf8": "you know,"
+    } ]
+  }, {
+    "tStartMs": 1057058,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "static."
+    } ]
+  }, {
+    "tStartMs": 1058338,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "They're not gonna be changing lengths."
+    } ]
+  }, {
+    "tStartMs": 1060438,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "Uh,"
+    } ]
+  }, {
+    "tStartMs": 1060458,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "Python does use lists which are a little bit different because"
+    } ]
+  }, {
+    "tStartMs": 1064739,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "they're a little bit more"
+    } ]
+  }, {
+    "tStartMs": 1066098,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "dynamic,"
+    } ]
+  }, {
+    "tStartMs": 1067298,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1068259,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "but you'll hear more about that"
+    } ]
+  }, {
+    "tStartMs": 1069779,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "in Python."
+    } ]
+  }, {
+    "tStartMs": 1075219,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1075829,
+    "dDurationMs": 360,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 1076589,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "we'll move on to strings,"
+    } ]
+  }, {
+    "tStartMs": 1078109,
+    "dDurationMs": 421,
+    "segs": [ {
+      "utf8": "which."
+    } ]
+  }, {
+    "tStartMs": 1080209,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "Oh,"
+    } ]
+  }, {
+    "tStartMs": 1080410,
+    "dDurationMs": 1429,
+    "segs": [ {
+      "utf8": "do they support multiple data types?"
+    } ]
+  }, {
+    "tStartMs": 1082170,
+    "dDurationMs": 159,
+    "segs": [ {
+      "utf8": "No."
+    } ]
+  }, {
+    "tStartMs": 1082449,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "So that's actually a good question."
+    } ]
+  }, {
+    "tStartMs": 1083689,
+    "dDurationMs": 260,
+    "segs": [ {
+      "utf8": "In"
+    } ]
+  }, {
+    "tStartMs": 1084250,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "an array,"
+    } ]
+  }, {
+    "tStartMs": 1085380,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "every single item in that array,"
+    } ]
+  }, {
+    "tStartMs": 1086849,
+    "dDurationMs": 681,
+    "segs": [ {
+      "utf8": "the element"
+    } ]
+  }, {
+    "tStartMs": 1087729,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "has to be of the same data type,"
+    } ]
+  }, {
+    "tStartMs": 1089609,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "which is why we,"
+    } ]
+  }, {
+    "tStartMs": 1090969,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "when we declare an array,"
+    } ]
+  }, {
+    "tStartMs": 1093930,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "state that very explicitly,"
+    } ]
+  }, {
+    "tStartMs": 1095329,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "like in"
+    } ]
+  }, {
+    "tStartMs": 1096449,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "scores"
+    } ]
+  }, {
+    "tStartMs": 1098729,
+    "dDurationMs": 1081,
+    "segs": [ {
+      "utf8": "square bracket 5,"
+    } ]
+  }, {
+    "tStartMs": 1099969,
+    "dDurationMs": 161,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 1100170,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "That's gonna be 5"
+    } ]
+  }, {
+    "tStartMs": 1101410,
+    "dDurationMs": 939,
+    "segs": [ {
+      "utf8": "integers"
+    } ]
+  }, {
+    "tStartMs": 1102650,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "in an array."
+    } ]
+  }, {
+    "tStartMs": 1104010,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "Great question."
+    } ]
+  }, {
+    "tStartMs": 1107079,
+    "dDurationMs": 211,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1107369,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "so we'll move on to strings."
+    } ]
+  }, {
+    "tStartMs": 1109170,
+    "dDurationMs": 519,
+    "segs": [ {
+      "utf8": "Strings,"
+    } ]
+  }, {
+    "tStartMs": 1109810,
+    "dDurationMs": 539,
+    "segs": [ {
+      "utf8": "as,"
+    } ]
+  }, {
+    "tStartMs": 1110800,
+    "dDurationMs": 210,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 1111020,
+    "dDurationMs": 1169,
+    "segs": [ {
+      "utf8": "we heard in lecture,"
+    } ]
+  }, {
+    "tStartMs": 1112569,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "are actually not a key word"
+    } ]
+  }, {
+    "tStartMs": 1114650,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "that are in C natively,"
+    } ]
+  }, {
+    "tStartMs": 1116719,
+    "dDurationMs": 140,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 1116969,
+    "dDurationMs": 321,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 1117489,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "this like string,"
+    } ]
+  }, {
+    "tStartMs": 1119150,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1119880,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "variable type is actually ACS 50"
+    } ]
+  }, {
+    "tStartMs": 1123329,
+    "dDurationMs": 341,
+    "segs": [ {
+      "utf8": "provided"
+    } ]
+  }, {
+    "tStartMs": 1123969,
+    "dDurationMs": 1441,
+    "segs": [ {
+      "utf8": "training wheel per se,"
+    } ]
+  }, {
+    "tStartMs": 1125849,
+    "dDurationMs": 321,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1126209,
+    "dDurationMs": 2081,
+    "segs": [ {
+      "utf8": "before we actually dive into what that is."
+    } ]
+  }, {
+    "tStartMs": 1130520,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "But one thing we did learn is that"
+    } ]
+  }, {
+    "tStartMs": 1132530,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "just like an array,"
+    } ]
+  }, {
+    "tStartMs": 1134209,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "a string can actually just be thought of"
+    } ]
+  }, {
+    "tStartMs": 1136939,
+    "dDurationMs": 611,
+    "segs": [ {
+      "utf8": "as"
+    } ]
+  }, {
+    "tStartMs": 1137770,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "an array of characters,"
+    } ]
+  }, {
+    "tStartMs": 1140530,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "so in this case if I have the name Emma."
+    } ]
+  }, {
+    "tStartMs": 1143880,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "The way you can think about it"
+    } ]
+  }, {
+    "tStartMs": 1145800,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "as an array"
+    } ]
+  }, {
+    "tStartMs": 1147560,
+    "dDurationMs": 2179,
+    "segs": [ {
+      "utf8": "name is actually gonna just be these"
+    } ]
+  }, {
+    "tStartMs": 1150040,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "five"
+    } ]
+  }, {
+    "tStartMs": 1151719,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "characters,"
+    } ]
+  }, {
+    "tStartMs": 1152890,
+    "dDurationMs": 110,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 1153079,
+    "dDurationMs": 1321,
+    "segs": [ {
+      "utf8": "So E M M A"
+    } ]
+  }, {
+    "tStartMs": 1154599,
+    "dDurationMs": 2821,
+    "segs": [ {
+      "utf8": "and then what is that backslash zero?"
+    } ]
+  }, {
+    "tStartMs": 1157560,
+    "dDurationMs": 1799,
+    "segs": [ {
+      "utf8": "Does anyone wanna put that in the chat?"
+    } ]
+  }, {
+    "tStartMs": 1161010,
+    "dDurationMs": 959,
+    "segs": [ {
+      "utf8": "What's that for?"
+    } ]
+  }, {
+    "tStartMs": 1163119,
+    "dDurationMs": 441,
+    "segs": [ {
+      "utf8": "No,"
+    } ]
+  }, {
+    "tStartMs": 1163680,
+    "dDurationMs": 230,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1164119,
+    "dDurationMs": 541,
+    "segs": [ {
+      "utf8": "exactly,"
+    } ]
+  }, {
+    "tStartMs": 1165119,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 1166469,
+    "dDurationMs": 1961,
+    "segs": [ {
+      "utf8": "that backslash 00"
+    } ]
+  }, {
+    "tStartMs": 1168650,
+    "dDurationMs": 2669,
+    "segs": [ {
+      "utf8": "indicates the end of your string."
+    } ]
+  }, {
+    "tStartMs": 1171640,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 1172439,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "when it's stored in memory,"
+    } ]
+  }, {
+    "tStartMs": 1174880,
+    "dDurationMs": 2319,
+    "segs": [ {
+      "utf8": "you know exactly where that string is ending."
+    } ]
+  }, {
+    "tStartMs": 1178390,
+    "dDurationMs": 1339,
+    "segs": [ {
+      "utf8": "So in the same way that"
+    } ]
+  }, {
+    "tStartMs": 1179949,
+    "dDurationMs": 1681,
+    "segs": [ {
+      "utf8": "strings are arrayed"
+    } ]
+  }, {
+    "tStartMs": 1181750,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "just like arrays,"
+    } ]
+  }, {
+    "tStartMs": 1182670,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "we can actually"
+    } ]
+  }, {
+    "tStartMs": 1183709,
+    "dDurationMs": 1461,
+    "segs": [ {
+      "utf8": "index into them"
+    } ]
+  }, {
+    "tStartMs": 1185310,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "to get certain characters."
+    } ]
+  }, {
+    "tStartMs": 1187750,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "So if I wanted to get"
+    } ]
+  }, {
+    "tStartMs": 1189310,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "specifically the first letter of this string,"
+    } ]
+  }, {
+    "tStartMs": 1192430,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "I can do the same square bracket notation to index"
+    } ]
+  }, {
+    "tStartMs": 1196380,
+    "dDurationMs": 2309,
+    "segs": [ {
+      "utf8": "and get the 0th index."
+    } ]
+  }, {
+    "tStartMs": 1199160,
+    "dDurationMs": 929,
+    "segs": [ {
+      "utf8": "So in this case,"
+    } ]
+  }, {
+    "tStartMs": 1200589,
+    "dDurationMs": 2551,
+    "segs": [ {
+      "utf8": "name square bracket 0 would get us E."
+    } ]
+  }, {
+    "tStartMs": 1204880,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "Why we put and why do we put the end"
+    } ]
+  }, {
+    "tStartMs": 1207000,
+    "dDurationMs": 2939,
+    "segs": [ {
+      "utf8": "on the string so the null character is helpful because"
+    } ]
+  }, {
+    "tStartMs": 1210219,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "um"
+    } ]
+  }, {
+    "tStartMs": 1211359,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "just so that when it's in memory or if you're working with strings"
+    } ]
+  }, {
+    "tStartMs": 1215119,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "if you encounter the null character,"
+    } ]
+  }, {
+    "tStartMs": 1216739,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "then you know that"
+    } ]
+  }, {
+    "tStartMs": 1218000,
+    "dDurationMs": 1859,
+    "segs": [ {
+      "utf8": "the string has finished,"
+    } ]
+  }, {
+    "tStartMs": 1220479,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "that the string"
+    } ]
+  }, {
+    "tStartMs": 1221400,
+    "dDurationMs": 539,
+    "segs": [ {
+      "utf8": "is,"
+    } ]
+  }, {
+    "tStartMs": 1222119,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "that's the end of the string."
+    } ]
+  }, {
+    "tStartMs": 1224640,
+    "dDurationMs": 699,
+    "segs": [ {
+      "utf8": "Good question."
+    } ]
+  }, {
+    "tStartMs": 1226900,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1227609,
+    "dDurationMs": 951,
+    "segs": [ {
+      "utf8": "and so similarly,"
+    } ]
+  }, {
+    "tStartMs": 1228579,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "if I wanted to get the second"
+    } ]
+  }, {
+    "tStartMs": 1229890,
+    "dDurationMs": 429,
+    "segs": [ {
+      "utf8": "character,"
+    } ]
+  }, {
+    "tStartMs": 1230699,
+    "dDurationMs": 1971,
+    "segs": [ {
+      "utf8": "I would do name at index 1"
+    } ]
+  }, {
+    "tStartMs": 1232900,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "and so on."
+    } ]
+  }, {
+    "tStartMs": 1234619,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "Any questions about"
+    } ]
+  }, {
+    "tStartMs": 1236189,
+    "dDurationMs": 2621,
+    "segs": [ {
+      "utf8": "more questions about strings and how that works?"
+    } ]
+  }, {
+    "tStartMs": 1245400,
+    "dDurationMs": 549,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 1247270,
+    "dDurationMs": 169,
+    "segs": [ {
+      "utf8": "All right,"
+    } ]
+  }, {
+    "tStartMs": 1247520,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "so we're going to put this into practice a little bit."
+    } ]
+  }, {
+    "tStartMs": 1252599,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "Um,"
+    } ]
+  }, {
+    "tStartMs": 1253930,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "it is NUL,"
+    } ]
+  }, {
+    "tStartMs": 1255369,
+    "dDurationMs": 281,
+    "segs": [ {
+      "utf8": "yes,"
+    } ]
+  }, {
+    "tStartMs": 1255810,
+    "dDurationMs": 419,
+    "segs": [ {
+      "utf8": "NUL,"
+    } ]
+  }, {
+    "tStartMs": 1256290,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "I believe."
+    } ]
+  }, {
+    "tStartMs": 1258479,
+    "dDurationMs": 490,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1259400,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "good question."
+    } ]
+  }, {
+    "tStartMs": 1260640,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1261680,
+    "dDurationMs": 1779,
+    "segs": [ {
+      "utf8": "so we're gonna start out with this exercise."
+    } ]
+  }, {
+    "tStartMs": 1264109,
+    "dDurationMs": 2321,
+    "segs": [ {
+      "utf8": "If you're watching this asynchronously,"
+    } ]
+  }, {
+    "tStartMs": 1266479,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "I encourage you"
+    } ]
+  }, {
+    "tStartMs": 1267880,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "to pause here and give this a try for yourself,"
+    } ]
+  }, {
+    "tStartMs": 1271219,
+    "dDurationMs": 130,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1271400,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "but we're gonna walk through"
+    } ]
+  }, {
+    "tStartMs": 1273520,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "this."
+    } ]
+  }, {
+    "tStartMs": 1274910,
+    "dDurationMs": 470,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 1276040,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "this"
+    } ]
+  }, {
+    "tStartMs": 1277079,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "exercise character by character,"
+    } ]
+  }, {
+    "tStartMs": 1278520,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "we wanna write a program called Printtsy"
+    } ]
+  }, {
+    "tStartMs": 1281359,
+    "dDurationMs": 2901,
+    "segs": [ {
+      "utf8": "that takes a string as input from the user"
+    } ]
+  }, {
+    "tStartMs": 1284599,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "and then prints it character by character."
+    } ]
+  }, {
+    "tStartMs": 1288160,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 1290390,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "So I moved to the terminal."
+    } ]
+  }, {
+    "tStartMs": 1296189,
+    "dDurationMs": 270,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1296510,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "oops."
+    } ]
+  }, {
+    "tStartMs": 1298060,
+    "dDurationMs": 169,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1298270,
+    "dDurationMs": 1049,
+    "segs": [ {
+      "utf8": "I'll restart my"
+    } ]
+  }, {
+    "tStartMs": 1300150,
+    "dDurationMs": 789,
+    "segs": [ {
+      "utf8": "code space here."
+    } ]
+  }, {
+    "tStartMs": 1301150,
+    "dDurationMs": 2689,
+    "segs": [ {
+      "utf8": "What are the operations that can be performed using strings?"
+    } ]
+  }, {
+    "tStartMs": 1303910,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "That's a great question,"
+    } ]
+  }, {
+    "tStartMs": 1305310,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "so."
+    } ]
+  }, {
+    "tStartMs": 1306640,
+    "dDurationMs": 1849,
+    "segs": [ {
+      "utf8": "As we'll talk about very shortly,"
+    } ]
+  }, {
+    "tStartMs": 1308530,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "strings"
+    } ]
+  }, {
+    "tStartMs": 1310109,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "and each character within them,"
+    } ]
+  }, {
+    "tStartMs": 1311170,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "the character"
+    } ]
+  }, {
+    "tStartMs": 1312209,
+    "dDurationMs": 1681,
+    "segs": [ {
+      "utf8": "is also represented as,"
+    } ]
+  }, {
+    "tStartMs": 1314010,
+    "dDurationMs": 229,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1314329,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "can be represented as a number,"
+    } ]
+  }, {
+    "tStartMs": 1315650,
+    "dDurationMs": 179,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 1315969,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "So capital A"
+    } ]
+  }, {
+    "tStartMs": 1317560,
+    "dDurationMs": 3029,
+    "segs": [ {
+      "utf8": "on the ASCI tables is equivalent to"
+    } ]
+  }, {
+    "tStartMs": 1321729,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "A or 65,"
+    } ]
+  }, {
+    "tStartMs": 1323369,
+    "dDurationMs": 340,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1324250,
+    "dDurationMs": 660,
+    "segs": [ {
+      "utf8": "and so."
+    } ]
+  }, {
+    "tStartMs": 1325829,
+    "dDurationMs": 2701,
+    "segs": [ {
+      "utf8": "You can do these sorts of operations where you"
+    } ]
+  }, {
+    "tStartMs": 1328890,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "add"
+    } ]
+  }, {
+    "tStartMs": 1329989,
+    "dDurationMs": 571,
+    "segs": [ {
+      "utf8": "say"
+    } ]
+  }, {
+    "tStartMs": 1330819,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "1"
+    } ]
+  }, {
+    "tStartMs": 1331589,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "to 65 and represent that as a character"
+    } ]
+  }, {
+    "tStartMs": 1334670,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "and that will be B"
+    } ]
+  }, {
+    "tStartMs": 1336469,
+    "dDurationMs": 661,
+    "segs": [ {
+      "utf8": "and so"
+    } ]
+  }, {
+    "tStartMs": 1337550,
+    "dDurationMs": 4939,
+    "segs": [ {
+      "utf8": "we're gonna actually do this in a following exercise but let's start out here."
+    } ]
+  }, {
+    "tStartMs": 1343640,
+    "dDurationMs": 150,
+    "segs": [ {
+      "utf8": "We're gonna"
+    } ]
+  }, {
+    "tStartMs": 1344920,
+    "dDurationMs": 939,
+    "segs": [ {
+      "utf8": "hide this away."
+    } ]
+  }, {
+    "tStartMs": 1346920,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "I'm gonna start by coding print."
+    } ]
+  }, {
+    "tStartMs": 1349900,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "Oops."
+    } ]
+  }, {
+    "tStartMs": 1354469,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1354810,
+    "dDurationMs": 2539,
+    "segs": [ {
+      "utf8": "we're gonna start by coding print.c."
+    } ]
+  }, {
+    "tStartMs": 1358469,
+    "dDurationMs": 31,
+    "segs": [ {
+      "utf8": "It's"
+    } ]
+  }, {
+    "tStartMs": 1359540,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "and we're gonna include some libraries to start with."
+    } ]
+  }, {
+    "tStartMs": 1364560,
+    "dDurationMs": 2139,
+    "segs": [ {
+      "utf8": "So what are some libraries that I know I'm gonna use"
+    } ]
+  }, {
+    "tStartMs": 1367420,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "um."
+    } ]
+  }, {
+    "tStartMs": 1369089,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "I know that I'm gonna be using Get string,"
+    } ]
+  }, {
+    "tStartMs": 1372410,
+    "dDurationMs": 1679,
+    "segs": [ {
+      "utf8": "which is in CS50.H,"
+    } ]
+  }, {
+    "tStartMs": 1374170,
+    "dDurationMs": 1059,
+    "segs": [ {
+      "utf8": "so I'm gonna include that."
+    } ]
+  }, {
+    "tStartMs": 1376390,
+    "dDurationMs": 2329,
+    "segs": [ {
+      "utf8": "I also know that I need standard IO yeah."
+    } ]
+  }, {
+    "tStartMs": 1380420,
+    "dDurationMs": 919,
+    "segs": [ {
+      "utf8": "Standard IO."
+    } ]
+  }, {
+    "tStartMs": 1381660,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "H."
+    } ]
+  }, {
+    "tStartMs": 1386880,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "And"
+    } ]
+  }, {
+    "tStartMs": 1388369,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "I also"
+    } ]
+  }, {
+    "tStartMs": 1390369,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "know."
+    } ]
+  }, {
+    "tStartMs": 1392229,
+    "dDurationMs": 401,
+    "segs": [ {
+      "utf8": "Actually,"
+    } ]
+  }, {
+    "tStartMs": 1392790,
+    "dDurationMs": 199,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1393150,
+    "dDurationMs": 199,
+    "segs": [ {
+      "utf8": "we'll,"
+    } ]
+  }, {
+    "tStartMs": 1393430,
+    "dDurationMs": 1259,
+    "segs": [ {
+      "utf8": "we'll start with those two,"
+    } ]
+  }, {
+    "tStartMs": 1395030,
+    "dDurationMs": 1909,
+    "segs": [ {
+      "utf8": "and then I'm gonna do Ain't Maine Void"
+    } ]
+  }, {
+    "tStartMs": 1397699,
+    "dDurationMs": 250,
+    "segs": [ {
+      "utf8": "here."
+    } ]
+  }, {
+    "tStartMs": 1399719,
+    "dDurationMs": 3821,
+    "segs": [ {
+      "utf8": "And so first off I want to start by asking the user for some input."
+    } ]
+  }, {
+    "tStartMs": 1403969,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "So I'm gonna do string"
+    } ]
+  }, {
+    "tStartMs": 1406640,
+    "dDurationMs": 540,
+    "segs": [ {
+      "utf8": "text."
+    } ]
+  }, {
+    "tStartMs": 1408130,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "Equals get string and then."
+    } ]
+  }, {
+    "tStartMs": 1410709,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "Ask for"
+    } ]
+  }, {
+    "tStartMs": 1411959,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "some input here."
+    } ]
+  }, {
+    "tStartMs": 1416250,
+    "dDurationMs": 359,
+    "segs": [ {
+      "utf8": "All right,"
+    } ]
+  }, {
+    "tStartMs": 1416719,
+    "dDurationMs": 1031,
+    "segs": [ {
+      "utf8": "and so once I get"
+    } ]
+  }, {
+    "tStartMs": 1418250,
+    "dDurationMs": 1579,
+    "segs": [ {
+      "utf8": "this text variable."
+    } ]
+  }, {
+    "tStartMs": 1421699,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "How am I going to print it out"
+    } ]
+  }, {
+    "tStartMs": 1423699,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "character by character."
+    } ]
+  }, {
+    "tStartMs": 1427650,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "So if I'm doing it character by character,"
+    } ]
+  }, {
+    "tStartMs": 1429280,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "what?"
+    } ]
+  }, {
+    "tStartMs": 1430550,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "Might I use"
+    } ]
+  }, {
+    "tStartMs": 1434140,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "To do something repeatedly."
+    } ]
+  }, {
+    "tStartMs": 1439439,
+    "dDurationMs": 481,
+    "segs": [ {
+      "utf8": "A loop."
+    } ]
+  }, {
+    "tStartMs": 1440089,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "Yes,"
+    } ]
+  }, {
+    "tStartMs": 1440489,
+    "dDurationMs": 521,
+    "segs": [ {
+      "utf8": "thank you."
+    } ]
+  }, {
+    "tStartMs": 1441329,
+    "dDurationMs": 280,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1441689,
+    "dDurationMs": 1111,
+    "segs": [ {
+      "utf8": "but what kind of loop?"
+    } ]
+  }, {
+    "tStartMs": 1443050,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "That's the question."
+    } ]
+  }, {
+    "tStartMs": 1443689,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "So we could do a 4 loop."
+    } ]
+  }, {
+    "tStartMs": 1445520,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "We could do a Y loop."
+    } ]
+  }, {
+    "tStartMs": 1447130,
+    "dDurationMs": 199,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1447410,
+    "dDurationMs": 1029,
+    "segs": [ {
+      "utf8": "so people are saying 4 loop."
+    } ]
+  }, {
+    "tStartMs": 1448689,
+    "dDurationMs": 81,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1448890,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "let's do a 4 loop."
+    } ]
+  }, {
+    "tStartMs": 1451150,
+    "dDurationMs": 969,
+    "segs": [ {
+      "utf8": "So for"
+    } ]
+  }, {
+    "tStartMs": 1453500,
+    "dDurationMs": 2459,
+    "segs": [ {
+      "utf8": "And I equals 0."
+    } ]
+  }, {
+    "tStartMs": 1456739,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "And then what is this 4 loop?"
+    } ]
+  }, {
+    "tStartMs": 1458739,
+    "dDurationMs": 1041,
+    "segs": [ {
+      "utf8": "How many times it's going,"
+    } ]
+  }, {
+    "tStartMs": 1460060,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "how many times is it going to repeat?"
+    } ]
+  }, {
+    "tStartMs": 1466510,
+    "dDurationMs": 929,
+    "segs": [ {
+      "utf8": "Depends on"
+    } ]
+  }, {
+    "tStartMs": 1467800,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "the user's input,"
+    } ]
+  }, {
+    "tStartMs": 1468760,
+    "dDurationMs": 359,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 1471290,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "So how do I get the length of"
+    } ]
+  }, {
+    "tStartMs": 1474560,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "The string that the user is going to input."
+    } ]
+  }, {
+    "tStartMs": 1480099,
+    "dDurationMs": 470,
+    "segs": [ {
+      "utf8": "Sterling,"
+    } ]
+  }, {
+    "tStartMs": 1480910,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "yes."
+    } ]
+  }, {
+    "tStartMs": 1483849,
+    "dDurationMs": 281,
+    "segs": [ {
+      "utf8": "Yes,"
+    } ]
+  }, {
+    "tStartMs": 1484199,
+    "dDurationMs": 150,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1484489,
+    "dDurationMs": 281,
+    "segs": [ {
+      "utf8": "great,"
+    } ]
+  }, {
+    "tStartMs": 1484890,
+    "dDurationMs": 979,
+    "segs": [ {
+      "utf8": "so I can use"
+    } ]
+  }, {
+    "tStartMs": 1486910,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "sterling,"
+    } ]
+  }, {
+    "tStartMs": 1487650,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "which is a function"
+    } ]
+  }, {
+    "tStartMs": 1489410,
+    "dDurationMs": 2679,
+    "segs": [ {
+      "utf8": "that is actually in string.h."
+    } ]
+  }, {
+    "tStartMs": 1492939,
+    "dDurationMs": 2571,
+    "segs": [ {
+      "utf8": "So I also need to make sure that I include that up here"
+    } ]
+  }, {
+    "tStartMs": 1495849,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "before using it."
+    } ]
+  }, {
+    "tStartMs": 1497640,
+    "dDurationMs": 2329,
+    "segs": [ {
+      "utf8": "So this is going to go up to the length of"
+    } ]
+  }, {
+    "tStartMs": 1500609,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "The text"
+    } ]
+  }, {
+    "tStartMs": 1501849,
+    "dDurationMs": 1801,
+    "segs": [ {
+      "utf8": "and then each time increment."
+    } ]
+  }, {
+    "tStartMs": 1504930,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "Great,"
+    } ]
+  }, {
+    "tStartMs": 1505849,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "and then for each"
+    } ]
+  }, {
+    "tStartMs": 1507170,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "iteration,"
+    } ]
+  }, {
+    "tStartMs": 1508250,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "I wanna print out."
+    } ]
+  }, {
+    "tStartMs": 1510699,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "What am I printing out here?"
+    } ]
+  }, {
+    "tStartMs": 1515699,
+    "dDurationMs": 1471,
+    "segs": [ {
+      "utf8": "If I want to do character by character,"
+    } ]
+  }, {
+    "tStartMs": 1517260,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1517550,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "percent C,"
+    } ]
+  }, {
+    "tStartMs": 1518459,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "which is the format code for a character,"
+    } ]
+  }, {
+    "tStartMs": 1520619,
+    "dDurationMs": 541,
+    "segs": [ {
+      "utf8": "great,"
+    } ]
+  }, {
+    "tStartMs": 1521699,
+    "dDurationMs": 931,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 1523219,
+    "dDurationMs": 2061,
+    "segs": [ {
+      "utf8": "that will be a placeholder for"
+    } ]
+  }, {
+    "tStartMs": 1526099,
+    "dDurationMs": 581,
+    "segs": [ {
+      "utf8": "my"
+    } ]
+  }, {
+    "tStartMs": 1527060,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "character"
+    } ]
+  }, {
+    "tStartMs": 1528109,
+    "dDurationMs": 291,
+    "segs": [ {
+      "utf8": "within"
+    } ]
+  }, {
+    "tStartMs": 1528619,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "the text,"
+    } ]
+  }, {
+    "tStartMs": 1530219,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "right,"
+    } ]
+  }, {
+    "tStartMs": 1530619,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "so."
+    } ]
+  }, {
+    "tStartMs": 1532810,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Which index am I going to do here?"
+    } ]
+  }, {
+    "tStartMs": 1536890,
+    "dDurationMs": 130,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1537099,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "people are saying text at index I."
+    } ]
+  }, {
+    "tStartMs": 1539459,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1539689,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "so that I is going to iterate each time."
+    } ]
+  }, {
+    "tStartMs": 1544619,
+    "dDurationMs": 1801,
+    "segs": [ {
+      "utf8": "Someone asked about including the."
+    } ]
+  }, {
+    "tStartMs": 1547319,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "Backslash and"
+    } ]
+  }, {
+    "tStartMs": 1549319,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "what might that do stylistically"
+    } ]
+  }, {
+    "tStartMs": 1551219,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "you think about."
+    } ]
+  }, {
+    "tStartMs": 1555920,
+    "dDurationMs": 1029,
+    "segs": [ {
+      "utf8": "I can also show you,"
+    } ]
+  }, {
+    "tStartMs": 1557119,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1557430,
+    "dDurationMs": 169,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 1557680,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "that's gonna put each character on a new line exactly,"
+    } ]
+  }, {
+    "tStartMs": 1560359,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1560560,
+    "dDurationMs": 1679,
+    "segs": [ {
+      "utf8": "if I included this backslash N"
+    } ]
+  }, {
+    "tStartMs": 1562579,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "rather than seeing"
+    } ]
+  }, {
+    "tStartMs": 1564160,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "like"
+    } ]
+  }, {
+    "tStartMs": 1564880,
+    "dDurationMs": 989,
+    "segs": [ {
+      "utf8": "if I put Kelly,"
+    } ]
+  }, {
+    "tStartMs": 1565920,
+    "dDurationMs": 419,
+    "segs": [ {
+      "utf8": "my name,"
+    } ]
+  }, {
+    "tStartMs": 1566959,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "we would have"
+    } ]
+  }, {
+    "tStartMs": 1568319,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "K on one line,"
+    } ]
+  }, {
+    "tStartMs": 1569199,
+    "dDurationMs": 1581,
+    "segs": [ {
+      "utf8": "then E on the next line,"
+    } ]
+  }, {
+    "tStartMs": 1570839,
+    "dDurationMs": 321,
+    "segs": [ {
+      "utf8": "L,"
+    } ]
+  }, {
+    "tStartMs": 1571280,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "and so on."
+    } ]
+  }, {
+    "tStartMs": 1572719,
+    "dDurationMs": 2811,
+    "segs": [ {
+      "utf8": "So let's start by making this print."
+    } ]
+  }, {
+    "tStartMs": 1577030,
+    "dDurationMs": 1059,
+    "segs": [ {
+      "utf8": "Dot slash print"
+    } ]
+  }, {
+    "tStartMs": 1578609,
+    "dDurationMs": 1021,
+    "segs": [ {
+      "utf8": "I put in my name."
+    } ]
+  }, {
+    "tStartMs": 1580939,
+    "dDurationMs": 201,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1581260,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "so if that,"
+    } ]
+  }, {
+    "tStartMs": 1581810,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "if I include the backslash and then it prints it out on each line."
+    } ]
+  }, {
+    "tStartMs": 1587329,
+    "dDurationMs": 201,
+    "segs": [ {
+      "utf8": "Right,"
+    } ]
+  }, {
+    "tStartMs": 1587810,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "as someone's saying in the chat."
+    } ]
+  }, {
+    "tStartMs": 1590160,
+    "dDurationMs": 3319,
+    "segs": [ {
+      "utf8": "If I want a new line at the end of printing it out,"
+    } ]
+  }, {
+    "tStartMs": 1593640,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "I should include."
+    } ]
+  }, {
+    "tStartMs": 1595780,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "A backslash and here"
+    } ]
+  }, {
+    "tStartMs": 1598219,
+    "dDurationMs": 400,
+    "segs": [ {
+      "utf8": "instead."
+    } ]
+  }, {
+    "tStartMs": 1599959,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "So let's"
+    } ]
+  }, {
+    "tStartMs": 1602040,
+    "dDurationMs": 1079,
+    "segs": [ {
+      "utf8": "make print again."
+    } ]
+  }, {
+    "tStartMs": 1604189,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "Dot slash print."
+    } ]
+  }, {
+    "tStartMs": 1607150,
+    "dDurationMs": 480,
+    "segs": [ {
+      "utf8": "Great,"
+    } ]
+  }, {
+    "tStartMs": 1608109,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "so we've printed out what the user has given us."
+    } ]
+  }, {
+    "tStartMs": 1612000,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "Any questions about this exercise,"
+    } ]
+  }, {
+    "tStartMs": 1614800,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "feel free to put them in the chat."
+    } ]
+  }, {
+    "tStartMs": 1616800,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "So before we move on to the next exercise,"
+    } ]
+  }, {
+    "tStartMs": 1619479,
+    "dDurationMs": 3541,
+    "segs": [ {
+      "utf8": "I do want to take a second to look back at our print.c program"
+    } ]
+  }, {
+    "tStartMs": 1623319,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "and ask if we're noticing any design improvements that could be made"
+    } ]
+  }, {
+    "tStartMs": 1628439,
+    "dDurationMs": 1561,
+    "segs": [ {
+      "utf8": "because this program does work,"
+    } ]
+  }, {
+    "tStartMs": 1630079,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "it's correct,"
+    } ]
+  }, {
+    "tStartMs": 1631439,
+    "dDurationMs": 361,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 1632160,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "like we were talking about design earlier,"
+    } ]
+  }, {
+    "tStartMs": 1634400,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "there are always ways that we can make this maybe"
+    } ]
+  }, {
+    "tStartMs": 1637319,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "happen a little bit more efficiently."
+    } ]
+  }, {
+    "tStartMs": 1640880,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "So,"
+    } ]
+  }, {
+    "tStartMs": 1641790,
+    "dDurationMs": 1429,
+    "segs": [ {
+      "utf8": "one thing you might notice here"
+    } ]
+  }, {
+    "tStartMs": 1643520,
+    "dDurationMs": 1679,
+    "segs": [ {
+      "utf8": "is within our for loop,"
+    } ]
+  }, {
+    "tStartMs": 1645599,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "we're comparing I is less than ster length of text."
+    } ]
+  }, {
+    "tStartMs": 1649569,
+    "dDurationMs": 2861,
+    "segs": [ {
+      "utf8": "And so the Stirling function is being computed"
+    } ]
+  }, {
+    "tStartMs": 1652599,
+    "dDurationMs": 1831,
+    "segs": [ {
+      "utf8": "every single time we run"
+    } ]
+  }, {
+    "tStartMs": 1654689,
+    "dDurationMs": 680,
+    "segs": [ {
+      "utf8": "the for loop."
+    } ]
+  }, {
+    "tStartMs": 1656640,
+    "dDurationMs": 3049,
+    "segs": [ {
+      "utf8": "But is that number gonna be changing while we run the for loop?"
+    } ]
+  }, {
+    "tStartMs": 1659880,
+    "dDurationMs": 689,
+    "segs": [ {
+      "utf8": "Probably not."
+    } ]
+  }, {
+    "tStartMs": 1661130,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "That text length is just gonna be a static number."
+    } ]
+  }, {
+    "tStartMs": 1665369,
+    "dDurationMs": 541,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 1666689,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "one way we can improve this design"
+    } ]
+  }, {
+    "tStartMs": 1669410,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "is by"
+    } ]
+  }, {
+    "tStartMs": 1671329,
+    "dDurationMs": 2421,
+    "segs": [ {
+      "utf8": "setting the length to its own variable."
+    } ]
+  }, {
+    "tStartMs": 1675800,
+    "dDurationMs": 2319,
+    "segs": [ {
+      "utf8": "And this will be computed at the beginning of the 4 loop."
+    } ]
+  }, {
+    "tStartMs": 1678930,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "And then each time we perform this comparison within the for loop,"
+    } ]
+  }, {
+    "tStartMs": 1683689,
+    "dDurationMs": 1701,
+    "segs": [ {
+      "utf8": "we're just comparing to"
+    } ]
+  }, {
+    "tStartMs": 1685729,
+    "dDurationMs": 2181,
+    "segs": [ {
+      "utf8": "this new variable that I call Ln."
+    } ]
+  }, {
+    "tStartMs": 1689020,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "And so"
+    } ]
+  }, {
+    "tStartMs": 1689979,
+    "dDurationMs": 581,
+    "segs": [ {
+      "utf8": "this way"
+    } ]
+  }, {
+    "tStartMs": 1690739,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "we're reducing some of that computation"
+    } ]
+  }, {
+    "tStartMs": 1693300,
+    "dDurationMs": 3019,
+    "segs": [ {
+      "utf8": "and this program will run just a little bit more efficiently."
+    } ]
+  }, {
+    "tStartMs": 1697719,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "So if you have any questions about that,"
+    } ]
+  }, {
+    "tStartMs": 1699479,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "feel free to drop them in the chat."
+    } ]
+  }, {
+    "tStartMs": 1702030,
+    "dDurationMs": 2069,
+    "segs": [ {
+      "utf8": "But now we can move on to"
+    } ]
+  }, {
+    "tStartMs": 1704239,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "reverse."
+    } ]
+  }, {
+    "tStartMs": 1705439,
+    "dDurationMs": 341,
+    "segs": [ {
+      "utf8": "C,"
+    } ]
+  }, {
+    "tStartMs": 1706160,
+    "dDurationMs": 1959,
+    "segs": [ {
+      "utf8": "which is going to be similar to the last one,"
+    } ]
+  }, {
+    "tStartMs": 1708160,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "but with a little bit of a"
+    } ]
+  }, {
+    "tStartMs": 1710199,
+    "dDurationMs": 801,
+    "segs": [ {
+      "utf8": "spin on things."
+    } ]
+  }, {
+    "tStartMs": 1711160,
+    "dDurationMs": 380,
+    "segs": [ {
+      "utf8": "So,"
+    } ]
+  }, {
+    "tStartMs": 1711839,
+    "dDurationMs": 841,
+    "segs": [ {
+      "utf8": "we're going to write a program,"
+    } ]
+  }, {
+    "tStartMs": 1712709,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "reverse.c that takes an input"
+    } ]
+  }, {
+    "tStartMs": 1715280,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "as a string and then reverses it."
+    } ]
+  }, {
+    "tStartMs": 1718839,
+    "dDurationMs": 2411,
+    "segs": [ {
+      "utf8": "So the first letter becomes the last letter,"
+    } ]
+  }, {
+    "tStartMs": 1721520,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "the second becomes second last,"
+    } ]
+  }, {
+    "tStartMs": 1723150,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "and so on."
+    } ]
+  }, {
+    "tStartMs": 1725650,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "So I'm gonna go back"
+    } ]
+  }, {
+    "tStartMs": 1727170,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "to my ID"
+    } ]
+  }, {
+    "tStartMs": 1729170,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "and I'm going to code reverse."
+    } ]
+  }, {
+    "tStartMs": 1731930,
+    "dDurationMs": 419,
+    "segs": [ {
+      "utf8": "C."
+    } ]
+  }, {
+    "tStartMs": 1734459,
+    "dDurationMs": 711,
+    "segs": [ {
+      "utf8": "And since"
+    } ]
+  }, {
+    "tStartMs": 1735790,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "this program is going to be pretty similar to the last one,"
+    } ]
+  }, {
+    "tStartMs": 1738229,
+    "dDurationMs": 1671,
+    "segs": [ {
+      "utf8": "I'm just gonna copy and paste,"
+    } ]
+  }, {
+    "tStartMs": 1740189,
+    "dDurationMs": 2621,
+    "segs": [ {
+      "utf8": "print that C here and use that as a base."
+    } ]
+  }, {
+    "tStartMs": 1743930,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "So what"
+    } ]
+  }, {
+    "tStartMs": 1745369,
+    "dDurationMs": 1761,
+    "segs": [ {
+      "utf8": "is gonna be different about reverse."
+    } ]
+  }, {
+    "tStartMs": 1747449,
+    "dDurationMs": 441,
+    "segs": [ {
+      "utf8": "C"
+    } ]
+  }, {
+    "tStartMs": 1748239,
+    "dDurationMs": 891,
+    "segs": [ {
+      "utf8": "rather than print?"
+    } ]
+  }, {
+    "tStartMs": 1749410,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "We know we want to print it backwards."
+    } ]
+  }, {
+    "tStartMs": 1752170,
+    "dDurationMs": 580,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 1753569,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "what line of code might I want to change here?"
+    } ]
+  }, {
+    "tStartMs": 1759109,
+    "dDurationMs": 171,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 1759400,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "so this 4 loop."
+    } ]
+  }, {
+    "tStartMs": 1761810,
+    "dDurationMs": 1409,
+    "segs": [ {
+      "utf8": "Right now we're iterating"
+    } ]
+  }, {
+    "tStartMs": 1763770,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "I starting at 0 and then"
+    } ]
+  }, {
+    "tStartMs": 1766520,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "until the length of the text."
+    } ]
+  }, {
+    "tStartMs": 1768869,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "But maybe it makes sense for us to reverse that,"
+    } ]
+  }, {
+    "tStartMs": 1772680,
+    "dDurationMs": 529,
+    "segs": [ {
+      "utf8": "so."
+    } ]
+  }, {
+    "tStartMs": 1776300,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "Rather than starting I at 0,"
+    } ]
+  }, {
+    "tStartMs": 1778380,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "maybe I'm going to start it"
+    } ]
+  }, {
+    "tStartMs": 1780339,
+    "dDurationMs": 721,
+    "segs": [ {
+      "utf8": "at"
+    } ]
+  }, {
+    "tStartMs": 1781290,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "the length of the text."
+    } ]
+  }, {
+    "tStartMs": 1786439,
+    "dDurationMs": 2601,
+    "segs": [ {
+      "utf8": "And then instead of incrementing,"
+    } ]
+  }, {
+    "tStartMs": 1789239,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "maybe I"
+    } ]
+  }, {
+    "tStartMs": 1790670,
+    "dDurationMs": 649,
+    "segs": [ {
+      "utf8": "decrement."
+    } ]
+  }, {
+    "tStartMs": 1792630,
+    "dDurationMs": 1969,
+    "segs": [ {
+      "utf8": "And I want I to stop"
+    } ]
+  }, {
+    "tStartMs": 1794910,
+    "dDurationMs": 2209,
+    "segs": [ {
+      "utf8": "when I get to the 0 with the character"
+    } ]
+  }, {
+    "tStartMs": 1797750,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "so I can do."
+    } ]
+  }, {
+    "tStartMs": 1799900,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "Keep iterating until I is greater or equal to 0,"
+    } ]
+  }, {
+    "tStartMs": 1804500,
+    "dDurationMs": 2199,
+    "segs": [ {
+      "utf8": "but are there any issues with this?"
+    } ]
+  }, {
+    "tStartMs": 1809520,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "So setting I to sterling"
+    } ]
+  }, {
+    "tStartMs": 1812439,
+    "dDurationMs": 650,
+    "segs": [ {
+      "utf8": "text."
+    } ]
+  }, {
+    "tStartMs": 1814010,
+    "dDurationMs": 1359,
+    "segs": [ {
+      "utf8": "So let's say I have"
+    } ]
+  }, {
+    "tStartMs": 1815569,
+    "dDurationMs": 1061,
+    "segs": [ {
+      "utf8": "an input of"
+    } ]
+  }, {
+    "tStartMs": 1816760,
+    "dDurationMs": 2949,
+    "segs": [ {
+      "utf8": "the word cat that's 3 characters long."
+    } ]
+  }, {
+    "tStartMs": 1820890,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "This is gonna give me"
+    } ]
+  }, {
+    "tStartMs": 1822489,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "3."
+    } ]
+  }, {
+    "tStartMs": 1824660,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "But"
+    } ]
+  }, {
+    "tStartMs": 1825859,
+    "dDurationMs": 480,
+    "segs": [ {
+      "utf8": "as we know,"
+    } ]
+  }, {
+    "tStartMs": 1826500,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "because of zero indexing."
+    } ]
+  }, {
+    "tStartMs": 1828760,
+    "dDurationMs": 2599,
+    "segs": [ {
+      "utf8": "That is actually not gonna be within the string itself."
+    } ]
+  }, {
+    "tStartMs": 1831640,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "I'm actually gonna get the Noel character which"
+    } ]
+  }, {
+    "tStartMs": 1834560,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "um we talked a little bit about"
+    } ]
+  }, {
+    "tStartMs": 1836760,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "which looks like that backslash zero,"
+    } ]
+  }, {
+    "tStartMs": 1840000,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "but that's not gonna print anything."
+    } ]
+  }, {
+    "tStartMs": 1842119,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "And so I actually want to start"
+    } ]
+  }, {
+    "tStartMs": 1844290,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "this loop at ster length of text"
+    } ]
+  }, {
+    "tStartMs": 1847050,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "minus 1,"
+    } ]
+  }, {
+    "tStartMs": 1848010,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "so that it starts"
+    } ]
+  }, {
+    "tStartMs": 1849290,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "at the end of my string rather than"
+    } ]
+  }, {
+    "tStartMs": 1851560,
+    "dDurationMs": 679,
+    "segs": [ {
+      "utf8": "beyond it"
+    } ]
+  }, {
+    "tStartMs": 1852410,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "at that null character."
+    } ]
+  }, {
+    "tStartMs": 1855219,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "So let me try this out."
+    } ]
+  }, {
+    "tStartMs": 1858949,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "Gonna make rivers."
+    } ]
+  }, {
+    "tStartMs": 1861900,
+    "dDurationMs": 1419,
+    "segs": [ {
+      "utf8": "Dot slash reverse."
+    } ]
+  }, {
+    "tStartMs": 1864119,
+    "dDurationMs": 781,
+    "segs": [ {
+      "utf8": "And then"
+    } ]
+  }, {
+    "tStartMs": 1865119,
+    "dDurationMs": 1171,
+    "segs": [ {
+      "utf8": "maybe I'll put my name again."
+    } ]
+  }, {
+    "tStartMs": 1867430,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "Great."
+    } ]
+  }, {
+    "tStartMs": 1867750,
+    "dDurationMs": 1459,
+    "segs": [ {
+      "utf8": "And then we see it going"
+    } ]
+  }, {
+    "tStartMs": 1869699,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "Y L L E K in reverse,"
+    } ]
+  }, {
+    "tStartMs": 1872310,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "just like we wanted to."
+    } ]
+  }, {
+    "tStartMs": 1875219,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "All right,"
+    } ]
+  }, {
+    "tStartMs": 1875579,
+    "dDurationMs": 1961,
+    "segs": [ {
+      "utf8": "so we've done these two exercises,"
+    } ]
+  }, {
+    "tStartMs": 1877969,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 1878650,
+    "dDurationMs": 2689,
+    "segs": [ {
+      "utf8": "drop in the chat if you have any questions about either of them,"
+    } ]
+  }, {
+    "tStartMs": 1881819,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 1882979,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "we'll continue from here."
+    } ]
+  }, {
+    "tStartMs": 1886069,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "So working with strings a little bit more"
+    } ]
+  }, {
+    "tStartMs": 1888229,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "if you recall"
+    } ]
+  }, {
+    "tStartMs": 1889949,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "each of the letters that we work with"
+    } ]
+  }, {
+    "tStartMs": 1893390,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "by the ASCI table that was decided by"
+    } ]
+  }, {
+    "tStartMs": 1896670,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "some humans many"
+    } ]
+  }, {
+    "tStartMs": 1898150,
+    "dDurationMs": 459,
+    "segs": [ {
+      "utf8": "time"
+    } ]
+  }, {
+    "tStartMs": 1898949,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "a long time ago"
+    } ]
+  }, {
+    "tStartMs": 1900150,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "I declared"
+    } ]
+  }, {
+    "tStartMs": 1901310,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "these numbers to be equivalent"
+    } ]
+  }, {
+    "tStartMs": 1904150,
+    "dDurationMs": 969,
+    "segs": [ {
+      "utf8": "to these letters"
+    } ]
+  }, {
+    "tStartMs": 1905390,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "and so because they have these numerical"
+    } ]
+  }, {
+    "tStartMs": 1908140,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "representations"
+    } ]
+  }, {
+    "tStartMs": 1909270,
+    "dDurationMs": 1299,
+    "segs": [ {
+      "utf8": "we can actually do some."
+    } ]
+  }, {
+    "tStartMs": 1911290,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "Like operations"
+    } ]
+  }, {
+    "tStartMs": 1913130,
+    "dDurationMs": 699,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 1914650,
+    "dDurationMs": 2459,
+    "segs": [ {
+      "utf8": "checking things using these"
+    } ]
+  }, {
+    "tStartMs": 1917250,
+    "dDurationMs": 1859,
+    "segs": [ {
+      "utf8": "numbers and so one example of that."
+    } ]
+  }, {
+    "tStartMs": 1920250,
+    "dDurationMs": 1209,
+    "segs": [ {
+      "utf8": "Might be with"
+    } ]
+  }, {
+    "tStartMs": 1922000,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "so Emma for example the string here"
+    } ]
+  }, {
+    "tStartMs": 1925189,
+    "dDurationMs": 711,
+    "segs": [ {
+      "utf8": "actually"
+    } ]
+  }, {
+    "tStartMs": 1926119,
+    "dDurationMs": 1061,
+    "segs": [ {
+      "utf8": "can be written out"
+    } ]
+  }, {
+    "tStartMs": 1927359,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "as this array of integers."
+    } ]
+  }, {
+    "tStartMs": 1930670,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "And so why is this helpful information to know?"
+    } ]
+  }, {
+    "tStartMs": 1934859,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "Let's try"
+    } ]
+  }, {
+    "tStartMs": 1936060,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "seeing that in this exercise."
+    } ]
+  }, {
+    "tStartMs": 1938869,
+    "dDurationMs": 771,
+    "segs": [ {
+      "utf8": "So we're gonna write"
+    } ]
+  }, {
+    "tStartMs": 1939859,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "a program called Alphabetical"
+    } ]
+  }, {
+    "tStartMs": 1941660,
+    "dDurationMs": 1319,
+    "segs": [ {
+      "utf8": "that prints out yes"
+    } ]
+  }, {
+    "tStartMs": 1943099,
+    "dDurationMs": 2781,
+    "segs": [ {
+      "utf8": "if a lowercase strings characters"
+    } ]
+  }, {
+    "tStartMs": 1946219,
+    "dDurationMs": 1531,
+    "segs": [ {
+      "utf8": "are in alphabetical order,"
+    } ]
+  }, {
+    "tStartMs": 1948260,
+    "dDurationMs": 1479,
+    "segs": [ {
+      "utf8": "no if they are not."
+    } ]
+  }, {
+    "tStartMs": 1951069,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "So right off the bat here."
+    } ]
+  }, {
+    "tStartMs": 1953479,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "How"
+    } ]
+  }, {
+    "tStartMs": 1954560,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "do I know"
+    } ]
+  }, {
+    "tStartMs": 1955829,
+    "dDurationMs": 711,
+    "segs": [ {
+      "utf8": "if something"
+    } ]
+  }, {
+    "tStartMs": 1957119,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "is in alphabetical order?"
+    } ]
+  }, {
+    "tStartMs": 1959280,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "Say if I got"
+    } ]
+  }, {
+    "tStartMs": 1960479,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "a lowercase A and lowercase b."
+    } ]
+  }, {
+    "tStartMs": 1963800,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "How would I know that these two things?"
+    } ]
+  }, {
+    "tStartMs": 1967050,
+    "dDurationMs": 789,
+    "segs": [ {
+      "utf8": "In order"
+    } ]
+  }, {
+    "tStartMs": 1968209,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "are alphabetical,"
+    } ]
+  }, {
+    "tStartMs": 1969890,
+    "dDurationMs": 79,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 1970089,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "so someone says if X is less than Y."
+    } ]
+  }, {
+    "tStartMs": 1974150,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "As we saw with this chart."
+    } ]
+  }, {
+    "tStartMs": 1976069,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "B"
+    } ]
+  }, {
+    "tStartMs": 1977510,
+    "dDurationMs": 1469,
+    "segs": [ {
+      "utf8": "has the value of 98,"
+    } ]
+  }, {
+    "tStartMs": 1979229,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "which is greater"
+    } ]
+  }, {
+    "tStartMs": 1980530,
+    "dDurationMs": 559,
+    "segs": [ {
+      "utf8": "than"
+    } ]
+  }, {
+    "tStartMs": 1981270,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "A's value of 97."
+    } ]
+  }, {
+    "tStartMs": 1984150,
+    "dDurationMs": 3819,
+    "segs": [ {
+      "utf8": "So we can take that piece of knowledge into this exercise"
+    } ]
+  }, {
+    "tStartMs": 1988589,
+    "dDurationMs": 1341,
+    "segs": [ {
+      "utf8": "and come up with a way"
+    } ]
+  }, {
+    "tStartMs": 1990430,
+    "dDurationMs": 639,
+    "segs": [ {
+      "utf8": "to check."
+    } ]
+  }, {
+    "tStartMs": 1992170,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "If our string is in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 1996040,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "So I'm gonna start"
+    } ]
+  }, {
+    "tStartMs": 1997000,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "coding alphabetical.c."
+    } ]
+  }, {
+    "tStartMs": 2002050,
+    "dDurationMs": 789,
+    "segs": [ {
+      "utf8": "And then"
+    } ]
+  }, {
+    "tStartMs": 2004109,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "Before"
+    } ]
+  }, {
+    "tStartMs": 2004969,
+    "dDurationMs": 1041,
+    "segs": [ {
+      "utf8": "I'm also gonna."
+    } ]
+  }, {
+    "tStartMs": 2006920,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "Let's just build on this"
+    } ]
+  }, {
+    "tStartMs": 2008560,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "prissy."
+    } ]
+  }, {
+    "tStartMs": 2010660,
+    "dDurationMs": 289,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2011069,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "so the first part is the same,"
+    } ]
+  }, {
+    "tStartMs": 2012069,
+    "dDurationMs": 120,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 2012229,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "We're asking for an input here,"
+    } ]
+  }, {
+    "tStartMs": 2014949,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "but now we're not gonna be printing out"
+    } ]
+  }, {
+    "tStartMs": 2018020,
+    "dDurationMs": 630,
+    "segs": [ {
+      "utf8": "anything,"
+    } ]
+  }, {
+    "tStartMs": 2019160,
+    "dDurationMs": 590,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 2019760,
+    "dDurationMs": 929,
+    "segs": [ {
+      "utf8": "within this loop,"
+    } ]
+  }, {
+    "tStartMs": 2020949,
+    "dDurationMs": 1461,
+    "segs": [ {
+      "utf8": "but we do wanna check"
+    } ]
+  }, {
+    "tStartMs": 2022910,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "whether something"
+    } ]
+  }, {
+    "tStartMs": 2024510,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "whether the characters are in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 2029180,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "So like a few people have said here"
+    } ]
+  }, {
+    "tStartMs": 2031099,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "we're gonna be checking"
+    } ]
+  }, {
+    "tStartMs": 2033800,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "the ASCI value we're gonna be comparing it."
+    } ]
+  }, {
+    "tStartMs": 2036660,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "So,"
+    } ]
+  }, {
+    "tStartMs": 2038250,
+    "dDurationMs": 479,
+    "segs": [ {
+      "utf8": "let's see,"
+    } ]
+  }, {
+    "tStartMs": 2038890,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "I can do an if statement."
+    } ]
+  }, {
+    "tStartMs": 2041699,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "And then what might this condition look like here?"
+    } ]
+  }, {
+    "tStartMs": 2045699,
+    "dDurationMs": 2421,
+    "segs": [ {
+      "utf8": "Let's say if I want to check the first letter"
+    } ]
+  }, {
+    "tStartMs": 2048370,
+    "dDurationMs": 1289,
+    "segs": [ {
+      "utf8": "against the second letter."
+    } ]
+  }, {
+    "tStartMs": 2054489,
+    "dDurationMs": 1719,
+    "segs": [ {
+      "utf8": "Or perhaps what is,"
+    } ]
+  }, {
+    "tStartMs": 2056300,
+    "dDurationMs": 899,
+    "segs": [ {
+      "utf8": "how do I get"
+    } ]
+  }, {
+    "tStartMs": 2057699,
+    "dDurationMs": 1259,
+    "segs": [ {
+      "utf8": "the first letter of"
+    } ]
+  }, {
+    "tStartMs": 2059060,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "this text variable."
+    } ]
+  }, {
+    "tStartMs": 2066350,
+    "dDurationMs": 170,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2066719,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "text I"
+    } ]
+  }, {
+    "tStartMs": 2068228,
+    "dDurationMs": 971,
+    "segs": [ {
+      "utf8": "text or text 0."
+    } ]
+  }, {
+    "tStartMs": 2070768,
+    "dDurationMs": 521,
+    "segs": [ {
+      "utf8": "Great,"
+    } ]
+  }, {
+    "tStartMs": 2071768,
+    "dDurationMs": 420,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 2072928,
+    "dDurationMs": 2081,
+    "segs": [ {
+      "utf8": "0 index would get us the first letter."
+    } ]
+  }, {
+    "tStartMs": 2075768,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "And of course because we're doing this within a loop"
+    } ]
+  }, {
+    "tStartMs": 2078569,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "that's great we're starting with"
+    } ]
+  }, {
+    "tStartMs": 2080569,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "I equal to 0"
+    } ]
+  }, {
+    "tStartMs": 2082648,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "and so we want to check if that's less than."
+    } ]
+  }, {
+    "tStartMs": 2086050,
+    "dDurationMs": 1109,
+    "segs": [ {
+      "utf8": "The next letter,"
+    } ]
+  }, {
+    "tStartMs": 2087438,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "which is gonna be I plus"
+    } ]
+  }, {
+    "tStartMs": 2089469,
+    "dDurationMs": 489,
+    "segs": [ {
+      "utf8": "1."
+    } ]
+  }, {
+    "tStartMs": 2092938,
+    "dDurationMs": 480,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2095989,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "So if this is true."
+    } ]
+  }, {
+    "tStartMs": 2098659,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "Then"
+    } ]
+  }, {
+    "tStartMs": 2099580,
+    "dDurationMs": 659,
+    "segs": [ {
+      "utf8": "what?"
+    } ]
+  }, {
+    "tStartMs": 2105600,
+    "dDurationMs": 2799,
+    "segs": [ {
+      "utf8": "If it's if these two characters are in alphabetical order,"
+    } ]
+  }, {
+    "tStartMs": 2108570,
+    "dDurationMs": 220,
+    "segs": [ {
+      "utf8": "then"
+    } ]
+  }, {
+    "tStartMs": 2109449,
+    "dDurationMs": 921,
+    "segs": [ {
+      "utf8": "what should I be doing?"
+    } ]
+  }, {
+    "tStartMs": 2113899,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "Print no so we wanna print no if it's not in alphabetical order,"
+    } ]
+  }, {
+    "tStartMs": 2117699,
+    "dDurationMs": 161,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2117979,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "so we're not really doing anything"
+    } ]
+  }, {
+    "tStartMs": 2120219,
+    "dDurationMs": 581,
+    "segs": [ {
+      "utf8": "if"
+    } ]
+  }, {
+    "tStartMs": 2120979,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "this is true"
+    } ]
+  }, {
+    "tStartMs": 2122379,
+    "dDurationMs": 2661,
+    "segs": [ {
+      "utf8": "and so when we have cases like this it might be good to think"
+    } ]
+  }, {
+    "tStartMs": 2125459,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "like"
+    } ]
+  }, {
+    "tStartMs": 2126060,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "how can I restructure this"
+    } ]
+  }, {
+    "tStartMs": 2127820,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "maybe to"
+    } ]
+  }, {
+    "tStartMs": 2129620,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "change."
+    } ]
+  }, {
+    "tStartMs": 2131389,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "This"
+    } ]
+  }, {
+    "tStartMs": 2132590,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "or this condition."
+    } ]
+  }, {
+    "tStartMs": 2135709,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "So rather than checking if it is in alphabetical order,"
+    } ]
+  }, {
+    "tStartMs": 2139070,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "maybe we check if it's not in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 2143800,
+    "dDurationMs": 119,
+    "segs": [ {
+      "utf8": "Right,"
+    } ]
+  }, {
+    "tStartMs": 2144040,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "so if this"
+    } ]
+  }, {
+    "tStartMs": 2144959,
+    "dDurationMs": 1061,
+    "segs": [ {
+      "utf8": "is greater than"
+    } ]
+  }, {
+    "tStartMs": 2146590,
+    "dDurationMs": 1109,
+    "segs": [ {
+      "utf8": "the the next letter."
+    } ]
+  }, {
+    "tStartMs": 2148739,
+    "dDurationMs": 1561,
+    "segs": [ {
+      "utf8": "Then we already know that the rest of the"
+    } ]
+  }, {
+    "tStartMs": 2150300,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "string is not going to be in alphabetical order"
+    } ]
+  }, {
+    "tStartMs": 2152699,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "so we can print F."
+    } ]
+  }, {
+    "tStartMs": 2154750,
+    "dDurationMs": 729,
+    "segs": [ {
+      "utf8": "No"
+    } ]
+  }, {
+    "tStartMs": 2157050,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "And then just"
+    } ]
+  }, {
+    "tStartMs": 2158310,
+    "dDurationMs": 589,
+    "segs": [ {
+      "utf8": "finish"
+    } ]
+  }, {
+    "tStartMs": 2159560,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "this program,"
+    } ]
+  }, {
+    "tStartMs": 2160659,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "Return 0."
+    } ]
+  }, {
+    "tStartMs": 2162810,
+    "dDurationMs": 200,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2163209,
+    "dDurationMs": 530,
+    "segs": [ {
+      "utf8": "exactly"
+    } ]
+  }, {
+    "tStartMs": 2164699,
+    "dDurationMs": 641,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2166629,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "So if we loop through this entire"
+    } ]
+  }, {
+    "tStartMs": 2169770,
+    "dDurationMs": 790,
+    "segs": [ {
+      "utf8": "string"
+    } ]
+  }, {
+    "tStartMs": 2170939,
+    "dDurationMs": 861,
+    "segs": [ {
+      "utf8": "and we're checking"
+    } ]
+  }, {
+    "tStartMs": 2171939,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "each"
+    } ]
+  }, {
+    "tStartMs": 2172580,
+    "dDurationMs": 1319,
+    "segs": [ {
+      "utf8": "two letters one by one,"
+    } ]
+  }, {
+    "tStartMs": 2174300,
+    "dDurationMs": 2379,
+    "segs": [ {
+      "utf8": "which if they're in alphabetical order"
+    } ]
+  }, {
+    "tStartMs": 2176780,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "and we get through the entire string."
+    } ]
+  }, {
+    "tStartMs": 2180629,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "Then we know"
+    } ]
+  }, {
+    "tStartMs": 2182350,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "that yes."
+    } ]
+  }, {
+    "tStartMs": 2184270,
+    "dDurationMs": 2699,
+    "segs": [ {
+      "utf8": "If you've gotten to this line 17"
+    } ]
+  }, {
+    "tStartMs": 2187350,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "and you haven't returned"
+    } ]
+  }, {
+    "tStartMs": 2189110,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "the program,"
+    } ]
+  }, {
+    "tStartMs": 2190330,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "then we can say yes,"
+    } ]
+  }, {
+    "tStartMs": 2191110,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "it's in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 2194439,
+    "dDurationMs": 510,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2195090,
+    "dDurationMs": 2119,
+    "segs": [ {
+      "utf8": "so let's test this out and see."
+    } ]
+  }, {
+    "tStartMs": 2199169,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "How it goes,"
+    } ]
+  }, {
+    "tStartMs": 2199969,
+    "dDurationMs": 121,
+    "segs": [ {
+      "utf8": "so."
+    } ]
+  }, {
+    "tStartMs": 2202040,
+    "dDurationMs": 679,
+    "segs": [ {
+      "utf8": "Uh,"
+    } ]
+  }, {
+    "tStartMs": 2203010,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "length."
+    } ]
+  }, {
+    "tStartMs": 2204770,
+    "dDurationMs": 490,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2208449,
+    "dDurationMs": 220,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2208750,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "so I'm gonna do ABC."
+    } ]
+  }, {
+    "tStartMs": 2211360,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "Not in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 2213850,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": "Why might that be happening?"
+    } ]
+  }, {
+    "tStartMs": 2221320,
+    "dDurationMs": 3099,
+    "segs": [ {
+      "utf8": "Text I + 1 will not exceed the string boundary,"
+    } ]
+  }, {
+    "tStartMs": 2224479,
+    "dDurationMs": 551,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2225239,
+    "dDurationMs": 271,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2225639,
+    "dDurationMs": 421,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 2226479,
+    "dDurationMs": 1821,
+    "segs": [ {
+      "utf8": "just to show this more visually"
+    } ]
+  }, {
+    "tStartMs": 2228899,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "if I print out."
+    } ]
+  }, {
+    "tStartMs": 2231840,
+    "dDurationMs": 379,
+    "segs": [ {
+      "utf8": "Print off."
+    } ]
+  }, {
+    "tStartMs": 2234040,
+    "dDurationMs": 619,
+    "segs": [ {
+      "utf8": "The"
+    } ]
+  }, {
+    "tStartMs": 2235080,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "character or maybe the integer version."
+    } ]
+  }, {
+    "tStartMs": 2238719,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "Of"
+    } ]
+  }, {
+    "tStartMs": 2241030,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "Um,"
+    } ]
+  }, {
+    "tStartMs": 2242100,
+    "dDurationMs": 510,
+    "segs": [ {
+      "utf8": "text"
+    } ]
+  }, {
+    "tStartMs": 2243070,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "I."
+    } ]
+  }, {
+    "tStartMs": 2245020,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "And then at index"
+    } ]
+  }, {
+    "tStartMs": 2247030,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "1 + 1."
+    } ]
+  }, {
+    "tStartMs": 2248830,
+    "dDurationMs": 1020,
+    "segs": [ {
+      "utf8": "We can see like what"
+    } ]
+  }, {
+    "tStartMs": 2250070,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "values are actually being compared here,"
+    } ]
+  }, {
+    "tStartMs": 2252429,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "so let's make this again."
+    } ]
+  }, {
+    "tStartMs": 2254600,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "ABC oops."
+    } ]
+  }, {
+    "tStartMs": 2257209,
+    "dDurationMs": 480,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2258409,
+    "dDurationMs": 201,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2258689,
+    "dDurationMs": 2311,
+    "segs": [ {
+      "utf8": "so we see these are the first two"
+    } ]
+  }, {
+    "tStartMs": 2261290,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "that we're checking A and B."
+    } ]
+  }, {
+    "tStartMs": 2262850,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "That's in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 2264129,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "The next two A and and S by"
+    } ]
+  }, {
+    "tStartMs": 2266580,
+    "dDurationMs": 1109,
+    "segs": [ {
+      "utf8": "by accident,"
+    } ]
+  }, {
+    "tStartMs": 2267929,
+    "dDurationMs": 121,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 2268129,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "but that's still in alphabetical order."
+    } ]
+  }, {
+    "tStartMs": 2269969,
+    "dDurationMs": 901,
+    "segs": [ {
+      "utf8": "But then it's checking"
+    } ]
+  }, {
+    "tStartMs": 2271250,
+    "dDurationMs": 1939,
+    "segs": [ {
+      "utf8": "S and then 0,"
+    } ]
+  }, {
+    "tStartMs": 2273850,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "which in this case if anyone remembers what,"
+    } ]
+  }, {
+    "tStartMs": 2276090,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "what's this 0."
+    } ]
+  }, {
+    "tStartMs": 2278239,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "Referring to"
+    } ]
+  }, {
+    "tStartMs": 2279840,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "the null character,"
+    } ]
+  }, {
+    "tStartMs": 2280760,
+    "dDurationMs": 119,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2281040,
+    "dDurationMs": 179,
+    "segs": [ {
+      "utf8": "exactly,"
+    } ]
+  }, {
+    "tStartMs": 2281629,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "and the null character at the end of the string is what it's comparing it to,"
+    } ]
+  }, {
+    "tStartMs": 2284919,
+    "dDurationMs": 2861,
+    "segs": [ {
+      "utf8": "so we know that we're going a little bit too far in our comparison"
+    } ]
+  }, {
+    "tStartMs": 2287959,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "that we should actually just stop"
+    } ]
+  }, {
+    "tStartMs": 2289719,
+    "dDurationMs": 361,
+    "segs": [ {
+      "utf8": "here."
+    } ]
+  }, {
+    "tStartMs": 2291889,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "So we can say."
+    } ]
+  }, {
+    "tStartMs": 2296090,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "Finish or continue running this"
+    } ]
+  }, {
+    "tStartMs": 2298209,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "as long as I is less than length minus 1 so it it"
+    } ]
+  }, {
+    "tStartMs": 2302699,
+    "dDurationMs": 1611,
+    "segs": [ {
+      "utf8": "repeats one less time"
+    } ]
+  }, {
+    "tStartMs": 2304689,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "than before."
+    } ]
+  }, {
+    "tStartMs": 2306679,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "So let's try this again."
+    } ]
+  }, {
+    "tStartMs": 2310060,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "ABC,"
+    } ]
+  }, {
+    "tStartMs": 2311679,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "yes,"
+    } ]
+  }, {
+    "tStartMs": 2312270,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "and I can remove these print statements now that I'm done"
+    } ]
+  }, {
+    "tStartMs": 2315540,
+    "dDurationMs": 1070,
+    "segs": [ {
+      "utf8": "debugging,"
+    } ]
+  }, {
+    "tStartMs": 2316979,
+    "dDurationMs": 690,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2318489,
+    "dDurationMs": 1341,
+    "segs": [ {
+      "utf8": "So our last portion"
+    } ]
+  }, {
+    "tStartMs": 2320090,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "is talking about command line arguments."
+    } ]
+  }, {
+    "tStartMs": 2325469,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "So what are some examples of programs that we've seen"
+    } ]
+  }, {
+    "tStartMs": 2328659,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "that take command line arguments?"
+    } ]
+  }, {
+    "tStartMs": 2334209,
+    "dDurationMs": 611,
+    "segs": [ {
+      "utf8": "Cow say,"
+    } ]
+  }, {
+    "tStartMs": 2334889,
+    "dDurationMs": 201,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2335250,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "exactly"
+    } ]
+  }, {
+    "tStartMs": 2336199,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "from lecture"
+    } ]
+  }, {
+    "tStartMs": 2337929,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "cow program so that takes some arguments"
+    } ]
+  }, {
+    "tStartMs": 2340250,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "also."
+    } ]
+  }, {
+    "tStartMs": 2342530,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "Things that you've been doing this past week make Mario"
+    } ]
+  }, {
+    "tStartMs": 2346179,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "Mario in this case is a command line argument make is the command."
+    } ]
+  }, {
+    "tStartMs": 2351489,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "Same with"
+    } ]
+  }, {
+    "tStartMs": 2352610,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "when I run something"
+    } ]
+  }, {
+    "tStartMs": 2354330,
+    "dDurationMs": 2099,
+    "segs": [ {
+      "utf8": "this is something you might encounter this week"
+    } ]
+  }, {
+    "tStartMs": 2356610,
+    "dDurationMs": 2019,
+    "segs": [ {
+      "utf8": "where you actually provide the"
+    } ]
+  }, {
+    "tStartMs": 2359090,
+    "dDurationMs": 859,
+    "segs": [ {
+      "utf8": "program that you're running"
+    } ]
+  }, {
+    "tStartMs": 2360209,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "some input in this case 13."
+    } ]
+  }, {
+    "tStartMs": 2364199,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "So this is no different than the functions that we've seen before,"
+    } ]
+  }, {
+    "tStartMs": 2368060,
+    "dDurationMs": 359,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 2369149,
+    "dDurationMs": 590,
+    "segs": [ {
+      "utf8": "When we had"
+    } ]
+  }, {
+    "tStartMs": 2370199,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "this calculate quarters function from cash,"
+    } ]
+  }, {
+    "tStartMs": 2373120,
+    "dDurationMs": 799,
+    "segs": [ {
+      "utf8": "it takes in"
+    } ]
+  }, {
+    "tStartMs": 2374120,
+    "dDurationMs": 1019,
+    "segs": [ {
+      "utf8": "a function argument"
+    } ]
+  }, {
+    "tStartMs": 2375639,
+    "dDurationMs": 621,
+    "segs": [ {
+      "utf8": "which is"
+    } ]
+  }, {
+    "tStartMs": 2376639,
+    "dDurationMs": 2181,
+    "segs": [ {
+      "utf8": "an integer that we call cents,"
+    } ]
+  }, {
+    "tStartMs": 2379199,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "and then it specifies the type that we're returning."
+    } ]
+  }, {
+    "tStartMs": 2382320,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "So in this case it returned"
+    } ]
+  }, {
+    "tStartMs": 2384159,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "how many quarters"
+    } ]
+  }, {
+    "tStartMs": 2385879,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "that we had."
+    } ]
+  }, {
+    "tStartMs": 2387659,
+    "dDurationMs": 611,
+    "segs": [ {
+      "utf8": "Similarly,"
+    } ]
+  }, {
+    "tStartMs": 2388280,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "we have"
+    } ]
+  }, {
+    "tStartMs": 2389139,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "in Maine void that we've been seeing a lot"
+    } ]
+  }, {
+    "tStartMs": 2391419,
+    "dDurationMs": 2341,
+    "segs": [ {
+      "utf8": "and so up until now we've used void"
+    } ]
+  }, {
+    "tStartMs": 2394100,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "as this input argument."
+    } ]
+  }, {
+    "tStartMs": 2395820,
+    "dDurationMs": 2399,
+    "segs": [ {
+      "utf8": "It means it's not taking anything in"
+    } ]
+  }, {
+    "tStartMs": 2398580,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "and then it's returning an integer"
+    } ]
+  }, {
+    "tStartMs": 2400800,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "which"
+    } ]
+  }, {
+    "tStartMs": 2401560,
+    "dDurationMs": 2079,
+    "segs": [ {
+      "utf8": "like in lecture we talked about yesterday"
+    } ]
+  }, {
+    "tStartMs": 2404340,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "that is the exit status that signals like"
+    } ]
+  }, {
+    "tStartMs": 2408189,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "if it ran successfully like a 0 or if it ran into some"
+    } ]
+  }, {
+    "tStartMs": 2412729,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "error."
+    } ]
+  }, {
+    "tStartMs": 2414709,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "So now"
+    } ]
+  }, {
+    "tStartMs": 2415790,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "rather than taking in no input"
+    } ]
+  }, {
+    "tStartMs": 2417870,
+    "dDurationMs": 2059,
+    "segs": [ {
+      "utf8": "we can try experimenting with"
+    } ]
+  }, {
+    "tStartMs": 2420350,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "including some command line input and so"
+    } ]
+  }, {
+    "tStartMs": 2422989,
+    "dDurationMs": 1301,
+    "segs": [ {
+      "utf8": "that's what this looks like"
+    } ]
+  }, {
+    "tStartMs": 2424629,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "we have in arc,"
+    } ]
+  }, {
+    "tStartMs": 2426540,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "which is like the count of the arguments,"
+    } ]
+  }, {
+    "tStartMs": 2429120,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "how many arguments were put in,"
+    } ]
+  }, {
+    "tStartMs": 2431310,
+    "dDurationMs": 3429,
+    "segs": [ {
+      "utf8": "and then an array of strings"
+    } ]
+  }, {
+    "tStartMs": 2435229,
+    "dDurationMs": 2341,
+    "segs": [ {
+      "utf8": "that's that has the actual"
+    } ]
+  }, {
+    "tStartMs": 2437850,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "um"
+    } ]
+  }, {
+    "tStartMs": 2438500,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "commands that were"
+    } ]
+  }, {
+    "tStartMs": 2440239,
+    "dDurationMs": 811,
+    "segs": [ {
+      "utf8": "put in the"
+    } ]
+  }, {
+    "tStartMs": 2441350,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "in the terminal."
+    } ]
+  }, {
+    "tStartMs": 2445100,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "So a question that might come up for you is like why are we even doing this?"
+    } ]
+  }, {
+    "tStartMs": 2448790,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Why not just use get it or get string?"
+    } ]
+  }, {
+    "tStartMs": 2452320,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 2454090,
+    "dDurationMs": 420,
+    "segs": [ {
+      "utf8": "Any"
+    } ]
+  }, {
+    "tStartMs": 2454969,
+    "dDurationMs": 1591,
+    "segs": [ {
+      "utf8": "thoughts on this in the chat?"
+    } ]
+  }, {
+    "tStartMs": 2458080,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": "Why might you prefer to do it,"
+    } ]
+  }, {
+    "tStartMs": 2460399,
+    "dDurationMs": 1941,
+    "segs": [ {
+      "utf8": "do something with command line arguments,"
+    } ]
+  }, {
+    "tStartMs": 2462929,
+    "dDurationMs": 101,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2463080,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "it saves time."
+    } ]
+  }, {
+    "tStartMs": 2464479,
+    "dDurationMs": 121,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2464719,
+    "dDurationMs": 1101,
+    "segs": [ {
+      "utf8": "so you can think about"
+    } ]
+  }, {
+    "tStartMs": 2466239,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "if I were running"
+    } ]
+  }, {
+    "tStartMs": 2467959,
+    "dDurationMs": 1581,
+    "segs": [ {
+      "utf8": "make Mario"
+    } ]
+  }, {
+    "tStartMs": 2469989,
+    "dDurationMs": 470,
+    "segs": [ {
+      "utf8": "instead of"
+    } ]
+  }, {
+    "tStartMs": 2470679,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "running"
+    } ]
+  }, {
+    "tStartMs": 2471699,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "with a command line argument,"
+    } ]
+  }, {
+    "tStartMs": 2473399,
+    "dDurationMs": 230,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 2473760,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "say you had to type in like"
+    } ]
+  }, {
+    "tStartMs": 2475840,
+    "dDurationMs": 1049,
+    "segs": [ {
+      "utf8": "it asks you,"
+    } ]
+  }, {
+    "tStartMs": 2477080,
+    "dDurationMs": 430,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 2477520,
+    "dDurationMs": 1699,
+    "segs": [ {
+      "utf8": "what program are you trying to make"
+    } ]
+  }, {
+    "tStartMs": 2479600,
+    "dDurationMs": 1139,
+    "segs": [ {
+      "utf8": "when you run make"
+    } ]
+  }, {
+    "tStartMs": 2481120,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "so it saves some time."
+    } ]
+  }, {
+    "tStartMs": 2483120,
+    "dDurationMs": 430,
+    "segs": [ {
+      "utf8": "Yeah."
+    } ]
+  }, {
+    "tStartMs": 2484679,
+    "dDurationMs": 381,
+    "segs": [ {
+      "utf8": "Yeah."
+    } ]
+  }, {
+    "tStartMs": 2486010,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "Great,"
+    } ]
+  }, {
+    "tStartMs": 2486370,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 2487570,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "this is what"
+    } ]
+  }, {
+    "tStartMs": 2488649,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "those arguments are actually gonna look like here"
+    } ]
+  }, {
+    "tStartMs": 2491260,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "if I run Make Mario and Terminal above,"
+    } ]
+  }, {
+    "tStartMs": 2494449,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "then we're gonna have a string"
+    } ]
+  }, {
+    "tStartMs": 2496570,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "array"
+    } ]
+  }, {
+    "tStartMs": 2497610,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "called RV"
+    } ]
+  }, {
+    "tStartMs": 2498639,
+    "dDurationMs": 1151,
+    "segs": [ {
+      "utf8": "that contains the,"
+    } ]
+  }, {
+    "tStartMs": 2499800,
+    "dDurationMs": 2109,
+    "segs": [ {
+      "utf8": "the string make and then the string Mario,"
+    } ]
+  }, {
+    "tStartMs": 2502449,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "and then an argument counter variable which has the count of that"
+    } ]
+  }, {
+    "tStartMs": 2507090,
+    "dDurationMs": 819,
+    "segs": [ {
+      "utf8": "array"
+    } ]
+  }, {
+    "tStartMs": 2508129,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "which in this case is 2."
+    } ]
+  }, {
+    "tStartMs": 2510239,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "Same thing if we had something like slash Caesar and then 13."
+    } ]
+  }, {
+    "tStartMs": 2515090,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "So that has"
+    } ]
+  }, {
+    "tStartMs": 2516590,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "dot slash Caesar"
+    } ]
+  }, {
+    "tStartMs": 2517729,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "as the first string and then 13 as the second string."
+    } ]
+  }, {
+    "tStartMs": 2523429,
+    "dDurationMs": 631,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2524679,
+    "dDurationMs": 4591,
+    "segs": [ {
+      "utf8": "so now let's say we're gonna make a program called Initials that takes"
+    } ]
+  }, {
+    "tStartMs": 2529840,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "the some person's name,"
+    } ]
+  }, {
+    "tStartMs": 2531600,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "in this case my name,"
+    } ]
+  }, {
+    "tStartMs": 2533159,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "and then spits out"
+    } ]
+  }, {
+    "tStartMs": 2534879,
+    "dDurationMs": 981,
+    "segs": [ {
+      "utf8": "the first,"
+    } ]
+  }, {
+    "tStartMs": 2536300,
+    "dDurationMs": 369,
+    "segs": [ {
+      "utf8": "uh,"
+    } ]
+  }, {
+    "tStartMs": 2536679,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "character of each"
+    } ]
+  }, {
+    "tStartMs": 2538120,
+    "dDurationMs": 2759,
+    "segs": [ {
+      "utf8": "giving us like the initials in my case KD."
+    } ]
+  }, {
+    "tStartMs": 2542459,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "Well,"
+    } ]
+  }, {
+    "tStartMs": 2543139,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "with RV"
+    } ]
+  }, {
+    "tStartMs": 2545020,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "we know that"
+    } ]
+  }, {
+    "tStartMs": 2546860,
+    "dDurationMs": 3059,
+    "segs": [ {
+      "utf8": "RV 0 is gonna be this dot slash initials"
+    } ]
+  }, {
+    "tStartMs": 2550100,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "string and then RV1 gives us"
+    } ]
+  }, {
+    "tStartMs": 2553149,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "my first name Kelly,"
+    } ]
+  }, {
+    "tStartMs": 2554659,
+    "dDurationMs": 540,
+    "segs": [ {
+      "utf8": "and then"
+    } ]
+  }, {
+    "tStartMs": 2555300,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "RV2 gives us"
+    } ]
+  }, {
+    "tStartMs": 2556620,
+    "dDurationMs": 539,
+    "segs": [ {
+      "utf8": "ding."
+    } ]
+  }, {
+    "tStartMs": 2558260,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "And then because these are strings we also know that if I wanted to get"
+    } ]
+  }, {
+    "tStartMs": 2561780,
+    "dDurationMs": 2459,
+    "segs": [ {
+      "utf8": "the actual letters within that"
+    } ]
+  }, {
+    "tStartMs": 2564639,
+    "dDurationMs": 661,
+    "segs": [ {
+      "utf8": "string."
+    } ]
+  }, {
+    "tStartMs": 2566600,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "I can do RV at index 1,"
+    } ]
+  }, {
+    "tStartMs": 2569520,
+    "dDurationMs": 629,
+    "segs": [ {
+      "utf8": "which is Kelly,"
+    } ]
+  }, {
+    "tStartMs": 2570159,
+    "dDurationMs": 641,
+    "segs": [ {
+      "utf8": "and then"
+    } ]
+  }, {
+    "tStartMs": 2571120,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "at index 0 it's the first letter which is K and then similarly with"
+    } ]
+  }, {
+    "tStartMs": 2576000,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "D."
+    } ]
+  }, {
+    "tStartMs": 2578100,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2579139,
+    "dDurationMs": 2171,
+    "segs": [ {
+      "utf8": "so any questions about command line arguments?"
+    } ]
+  }, {
+    "tStartMs": 2581379,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "What would RC be?"
+    } ]
+  }, {
+    "tStartMs": 2582219,
+    "dDurationMs": 660,
+    "segs": [ {
+      "utf8": "Great question."
+    } ]
+  }, {
+    "tStartMs": 2583429,
+    "dDurationMs": 1871,
+    "segs": [ {
+      "utf8": "Anyone else in the chat wanna answer that?"
+    } ]
+  }, {
+    "tStartMs": 2587229,
+    "dDurationMs": 2881,
+    "segs": [ {
+      "utf8": "What would RGC be in this scenario?"
+    } ]
+  }, {
+    "tStartMs": 2594040,
+    "dDurationMs": 649,
+    "segs": [ {
+      "utf8": "3,"
+    } ]
+  }, {
+    "tStartMs": 2595080,
+    "dDurationMs": 359,
+    "segs": [ {
+      "utf8": "yeah."
+    } ]
+  }, {
+    "tStartMs": 2596939,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2597300,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "so"
+    } ]
+  }, {
+    "tStartMs": 2597939,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "dot slash initials is 1,"
+    } ]
+  }, {
+    "tStartMs": 2600780,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "Kelly is 2,"
+    } ]
+  }, {
+    "tStartMs": 2602110,
+    "dDurationMs": 1230,
+    "segs": [ {
+      "utf8": "Ding is 3,"
+    } ]
+  }, {
+    "tStartMs": 2603479,
+    "dDurationMs": 1521,
+    "segs": [ {
+      "utf8": "so we have 3 arguments."
+    } ]
+  }, {
+    "tStartMs": 2607280,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2608760,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "So let's move on to this final exercise."
+    } ]
+  }, {
+    "tStartMs": 2611080,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "Why does it count from"
+    } ]
+  }, {
+    "tStartMs": 2612639,
+    "dDurationMs": 401,
+    "segs": [ {
+      "utf8": "one?"
+    } ]
+  }, {
+    "tStartMs": 2613879,
+    "dDurationMs": 131,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2614129,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "great question."
+    } ]
+  }, {
+    "tStartMs": 2614929,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "So RXC is"
+    } ]
+  }, {
+    "tStartMs": 2616850,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "giving you a count of how many"
+    } ]
+  }, {
+    "tStartMs": 2619570,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "arguments there are"
+    } ]
+  }, {
+    "tStartMs": 2621010,
+    "dDurationMs": 919,
+    "segs": [ {
+      "utf8": "rather than"
+    } ]
+  }, {
+    "tStartMs": 2622050,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "when we talk about counting from zero."
+    } ]
+  }, {
+    "tStartMs": 2623689,
+    "dDurationMs": 1661,
+    "segs": [ {
+      "utf8": "It's usually like an index"
+    } ]
+  }, {
+    "tStartMs": 2625649,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "in an array."
+    } ]
+  }, {
+    "tStartMs": 2627689,
+    "dDurationMs": 821,
+    "segs": [ {
+      "utf8": "And so"
+    } ]
+  }, {
+    "tStartMs": 2629090,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "rather than saying so the array still has 3 elements inside of it,"
+    } ]
+  }, {
+    "tStartMs": 2633320,
+    "dDurationMs": 2309,
+    "segs": [ {
+      "utf8": "which is why RXC is 3 in this case."
+    } ]
+  }, {
+    "tStartMs": 2636409,
+    "dDurationMs": 341,
+    "segs": [ {
+      "utf8": "But"
+    } ]
+  }, {
+    "tStartMs": 2637010,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "when we're actually doing the indexing,"
+    } ]
+  }, {
+    "tStartMs": 2639050,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "the first is called 0 index."
+    } ]
+  }, {
+    "tStartMs": 2642840,
+    "dDurationMs": 339,
+    "segs": [ {
+      "utf8": "Great,"
+    } ]
+  }, {
+    "tStartMs": 2643639,
+    "dDurationMs": 320,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2644080,
+    "dDurationMs": 1339,
+    "segs": [ {
+      "utf8": "so let's do this final exercise."
+    } ]
+  }, {
+    "tStartMs": 2646239,
+    "dDurationMs": 1811,
+    "segs": [ {
+      "utf8": "Write a program initials.c"
+    } ]
+  }, {
+    "tStartMs": 2648350,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "just like we saw"
+    } ]
+  }, {
+    "tStartMs": 2649459,
+    "dDurationMs": 2641,
+    "segs": [ {
+      "utf8": "that takes the name as an input"
+    } ]
+  }, {
+    "tStartMs": 2652719,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "and then outputs their initials,"
+    } ]
+  }, {
+    "tStartMs": 2655370,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "so we're gonna accept them as command line arguments"
+    } ]
+  }, {
+    "tStartMs": 2658040,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "and assume that names will be separated by space."
+    } ]
+  }, {
+    "tStartMs": 2663169,
+    "dDurationMs": 361,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2663679,
+    "dDurationMs": 1131,
+    "segs": [ {
+      "utf8": "so let's move over here,"
+    } ]
+  }, {
+    "tStartMs": 2665090,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "clear my terminal"
+    } ]
+  }, {
+    "tStartMs": 2667320,
+    "dDurationMs": 3129,
+    "segs": [ {
+      "utf8": "and code initials.c."
+    } ]
+  }, {
+    "tStartMs": 2672669,
+    "dDurationMs": 510,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2673639,
+    "dDurationMs": 3381,
+    "segs": [ {
+      "utf8": "so I know I'm gonna need some libraries here."
+    } ]
+  }, {
+    "tStartMs": 2678310,
+    "dDurationMs": 1389,
+    "segs": [ {
+      "utf8": "So if you got age for."
+    } ]
+  }, {
+    "tStartMs": 2680850,
+    "dDurationMs": 690,
+    "segs": [ {
+      "utf8": "String"
+    } ]
+  }, {
+    "tStartMs": 2681699,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "since we know we don't have string."
+    } ]
+  }, {
+    "tStartMs": 2684760,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "And standard IO.h."
+    } ]
+  }, {
+    "tStartMs": 2690419,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2691820,
+    "dDurationMs": 680,
+    "segs": [ {
+      "utf8": "We might need some more,"
+    } ]
+  }, {
+    "tStartMs": 2692580,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "but we can always come back."
+    } ]
+  }, {
+    "tStartMs": 2695649,
+    "dDurationMs": 951,
+    "segs": [ {
+      "utf8": "So I'm gonna start with in main"
+    } ]
+  }, {
+    "tStartMs": 2697600,
+    "dDurationMs": 1639,
+    "segs": [ {
+      "utf8": "and then instead of void here I know I'm"
+    } ]
+  }, {
+    "tStartMs": 2699239,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "gonna be taking in some command line arguments."
+    } ]
+  }, {
+    "tStartMs": 2702780,
+    "dDurationMs": 1899,
+    "segs": [ {
+      "utf8": "So I'm gonna have an arg C"
+    } ]
+  }, {
+    "tStartMs": 2705139,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "and then string arg."
+    } ]
+  }, {
+    "tStartMs": 2707510,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "The"
+    } ]
+  }, {
+    "tStartMs": 2709889,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2711840,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "So."
+    } ]
+  }, {
+    "tStartMs": 2714790,
+    "dDurationMs": 2119,
+    "segs": [ {
+      "utf8": "I know that I'm gonna be needing"
+    } ]
+  }, {
+    "tStartMs": 2717350,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "the string in each"
+    } ]
+  }, {
+    "tStartMs": 2719469,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "um command that was inputted."
+    } ]
+  }, {
+    "tStartMs": 2723969,
+    "dDurationMs": 1561,
+    "segs": [ {
+      "utf8": "So I should probably do a loop,"
+    } ]
+  }, {
+    "tStartMs": 2725649,
+    "dDurationMs": 361,
+    "segs": [ {
+      "utf8": "right?"
+    } ]
+  }, {
+    "tStartMs": 2730370,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "What should my loop"
+    } ]
+  }, {
+    "tStartMs": 2732080,
+    "dDurationMs": 599,
+    "segs": [ {
+      "utf8": "start at?"
+    } ]
+  }, {
+    "tStartMs": 2733239,
+    "dDurationMs": 390,
+    "segs": [ {
+      "utf8": "Say"
+    } ]
+  }, {
+    "tStartMs": 2734000,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "I'm given."
+    } ]
+  }, {
+    "tStartMs": 2737110,
+    "dDurationMs": 1309,
+    "segs": [ {
+      "utf8": "Dot slash initials."
+    } ]
+  }, {
+    "tStartMs": 2740300,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "Kelly Dang,"
+    } ]
+  }, {
+    "tStartMs": 2740939,
+    "dDurationMs": 260,
+    "segs": [ {
+      "utf8": "right,"
+    } ]
+  }, {
+    "tStartMs": 2741340,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "so let's say this is my input."
+    } ]
+  }, {
+    "tStartMs": 2746810,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "If I want to loop over just this,"
+    } ]
+  }, {
+    "tStartMs": 2748860,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "these two."
+    } ]
+  }, {
+    "tStartMs": 2750669,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "Strings"
+    } ]
+  }, {
+    "tStartMs": 2752429,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "What should it start at?"
+    } ]
+  }, {
+    "tStartMs": 2754959,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "My for loop."
+    } ]
+  }, {
+    "tStartMs": 2758139,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "RB 1,"
+    } ]
+  }, {
+    "tStartMs": 2758770,
+    "dDurationMs": 50,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2758939,
+    "dDurationMs": 871,
+    "segs": [ {
+      "utf8": "so this is RB 1,"
+    } ]
+  }, {
+    "tStartMs": 2759929,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "this is RB 2."
+    } ]
+  }, {
+    "tStartMs": 2761639,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "So let's start this"
+    } ]
+  }, {
+    "tStartMs": 2763110,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "actually at one."
+    } ]
+  }, {
+    "tStartMs": 2764909,
+    "dDurationMs": 830,
+    "segs": [ {
+      "utf8": "And then"
+    } ]
+  }, {
+    "tStartMs": 2765899,
+    "dDurationMs": 3461,
+    "segs": [ {
+      "utf8": "loop as long as I is less than."
+    } ]
+  }, {
+    "tStartMs": 2773439,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "What should it be looping until"
+    } ]
+  }, {
+    "tStartMs": 2778510,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "3,"
+    } ]
+  }, {
+    "tStartMs": 2779350,
+    "dDurationMs": 119,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2779629,
+    "dDurationMs": 961,
+    "segs": [ {
+      "utf8": "so it could be 3."
+    } ]
+  }, {
+    "tStartMs": 2781729,
+    "dDurationMs": 1041,
+    "segs": [ {
+      "utf8": "I also specified,"
+    } ]
+  }, {
+    "tStartMs": 2782889,
+    "dDurationMs": 151,
+    "segs": [ {
+      "utf8": "you know,"
+    } ]
+  }, {
+    "tStartMs": 2783129,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "and maybe I actually put my middle name in here."
+    } ]
+  }, {
+    "tStartMs": 2786629,
+    "dDurationMs": 1181,
+    "segs": [ {
+      "utf8": "Now this is."
+    } ]
+  }, {
+    "tStartMs": 2789110,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "4"
+    } ]
+  }, {
+    "tStartMs": 2790989,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "So what"
+    } ]
+  }, {
+    "tStartMs": 2792310,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "variable captures like this"
+    } ]
+  }, {
+    "tStartMs": 2794790,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "the number of arguments we're gonna have."
+    } ]
+  }, {
+    "tStartMs": 2810520,
+    "dDurationMs": 439,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2812479,
+    "dDurationMs": 2821,
+    "segs": [ {
+      "utf8": "I'll give it to you for free here RC."
+    } ]
+  }, {
+    "tStartMs": 2816530,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "So RGC as a reminder is the number of"
+    } ]
+  }, {
+    "tStartMs": 2820600,
+    "dDurationMs": 710,
+    "segs": [ {
+      "utf8": "arguments."
+    } ]
+  }, {
+    "tStartMs": 2821570,
+    "dDurationMs": 800,
+    "segs": [ {
+      "utf8": "It's like count."
+    } ]
+  }, {
+    "tStartMs": 2823600,
+    "dDurationMs": 1579,
+    "segs": [ {
+      "utf8": "So in this case it would be 4."
+    } ]
+  }, {
+    "tStartMs": 2826560,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "In this case it would be 3 and so it changes dynamically,"
+    } ]
+  }, {
+    "tStartMs": 2829649,
+    "dDurationMs": 2381,
+    "segs": [ {
+      "utf8": "which is what we want here rather than me just"
+    } ]
+  }, {
+    "tStartMs": 2832330,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "saying it has to be 3."
+    } ]
+  }, {
+    "tStartMs": 2834600,
+    "dDurationMs": 2039,
+    "segs": [ {
+      "utf8": "Some people have multiple middle names maybe you know,"
+    } ]
+  }, {
+    "tStartMs": 2836750,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "so you wanna capture"
+    } ]
+  }, {
+    "tStartMs": 2838120,
+    "dDurationMs": 549,
+    "segs": [ {
+      "utf8": "um"
+    } ]
+  }, {
+    "tStartMs": 2838879,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "different scenarios."
+    } ]
+  }, {
+    "tStartMs": 2841719,
+    "dDurationMs": 601,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 2843290,
+    "dDurationMs": 1949,
+    "segs": [ {
+      "utf8": "So now that we have um"
+    } ]
+  }, {
+    "tStartMs": 2845370,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "this"
+    } ]
+  }, {
+    "tStartMs": 2846649,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "looping over each"
+    } ]
+  }, {
+    "tStartMs": 2848280,
+    "dDurationMs": 709,
+    "segs": [ {
+      "utf8": "part of the name."
+    } ]
+  }, {
+    "tStartMs": 2851139,
+    "dDurationMs": 3361,
+    "segs": [ {
+      "utf8": "How do we print out the first letter of that name?"
+    } ]
+  }, {
+    "tStartMs": 2859679,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "So what should I print out here?"
+    } ]
+  }, {
+    "tStartMs": 2865590,
+    "dDurationMs": 2589,
+    "segs": [ {
+      "utf8": "Possible inn equals arc."
+    } ]
+  }, {
+    "tStartMs": 2868629,
+    "dDurationMs": 161,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2868870,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "so you could do that."
+    } ]
+  }, {
+    "tStartMs": 2870649,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "Um,"
+    } ]
+  }, {
+    "tStartMs": 2871090,
+    "dDurationMs": 839,
+    "segs": [ {
+      "utf8": "but if you're not,"
+    } ]
+  }, {
+    "tStartMs": 2872330,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "if you"
+    } ]
+  }, {
+    "tStartMs": 2874020,
+    "dDurationMs": 1199,
+    "segs": [ {
+      "utf8": "You don't necessarily need"
+    } ]
+  }, {
+    "tStartMs": 2875459,
+    "dDurationMs": 3901,
+    "segs": [ {
+      "utf8": "to save RCC as its own variable as it's already"
+    } ]
+  }, {
+    "tStartMs": 2879820,
+    "dDurationMs": 829,
+    "segs": [ {
+      "utf8": "a variable."
+    } ]
+  }, {
+    "tStartMs": 2882250,
+    "dDurationMs": 179,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2882510,
+    "dDurationMs": 100,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2882709,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "people are saying RVI at index 0."
+    } ]
+  }, {
+    "tStartMs": 2885270,
+    "dDurationMs": 280,
+    "segs": [ {
+      "utf8": "Great,"
+    } ]
+  }, {
+    "tStartMs": 2885949,
+    "dDurationMs": 1381,
+    "segs": [ {
+      "utf8": "so I'm gonna print out a character."
+    } ]
+  }, {
+    "tStartMs": 2888850,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "And that character"
+    } ]
+  }, {
+    "tStartMs": 2890100,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "is going to be."
+    } ]
+  }, {
+    "tStartMs": 2894510,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "Hard to be"
+    } ]
+  }, {
+    "tStartMs": 2896489,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "At index I"
+    } ]
+  }, {
+    "tStartMs": 2898540,
+    "dDurationMs": 1099,
+    "segs": [ {
+      "utf8": "And position"
+    } ]
+  }, {
+    "tStartMs": 2900179,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "0."
+    } ]
+  }, {
+    "tStartMs": 2902419,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "Great."
+    } ]
+  }, {
+    "tStartMs": 2903780,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "So let's try this"
+    } ]
+  }, {
+    "tStartMs": 2905459,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "out here."
+    } ]
+  }, {
+    "tStartMs": 2909000,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "Dot slash initials."
+    } ]
+  }, {
+    "tStartMs": 2912850,
+    "dDurationMs": 1059,
+    "segs": [ {
+      "utf8": "KD great."
+    } ]
+  }, {
+    "tStartMs": 2914850,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "I wanna start it on a new line just for stylistic purposes."
+    } ]
+  }, {
+    "tStartMs": 2919100,
+    "dDurationMs": 849,
+    "segs": [ {
+      "utf8": "Let's just add"
+    } ]
+  }, {
+    "tStartMs": 2920419,
+    "dDurationMs": 861,
+    "segs": [ {
+      "utf8": "a new line there."
+    } ]
+  }, {
+    "tStartMs": 2922899,
+    "dDurationMs": 361,
+    "segs": [ {
+      "utf8": "Oops,"
+    } ]
+  }, {
+    "tStartMs": 2923340,
+    "dDurationMs": 200,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2923659,
+    "dDurationMs": 10,
+    "segs": [ {
+      "utf8": "make,"
+    } ]
+  }, {
+    "tStartMs": 2924219,
+    "dDurationMs": 160,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2924520,
+    "dDurationMs": 619,
+    "segs": [ {
+      "utf8": "and then."
+    } ]
+  }, {
+    "tStartMs": 2926610,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "Great."
+    } ]
+  }, {
+    "tStartMs": 2927810,
+    "dDurationMs": 240,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 2928149,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "what if now"
+    } ]
+  }, {
+    "tStartMs": 2929449,
+    "dDurationMs": 821,
+    "segs": [ {
+      "utf8": "I"
+    } ]
+  }, {
+    "tStartMs": 2931129,
+    "dDurationMs": 3121,
+    "segs": [ {
+      "utf8": "did initials and then just didn't give it any input?"
+    } ]
+  }, {
+    "tStartMs": 2935770,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "It just prints out nothing,"
+    } ]
+  }, {
+    "tStartMs": 2937139,
+    "dDurationMs": 671,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 2938169,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "I might wanna actually handle that right and tell the user"
+    } ]
+  }, {
+    "tStartMs": 2941570,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "you're supposed to give me"
+    } ]
+  }, {
+    "tStartMs": 2943290,
+    "dDurationMs": 839,
+    "segs": [ {
+      "utf8": "some input."
+    } ]
+  }, {
+    "tStartMs": 2945429,
+    "dDurationMs": 2391,
+    "segs": [ {
+      "utf8": "So how might I check that here?"
+    } ]
+  }, {
+    "tStartMs": 2949949,
+    "dDurationMs": 641,
+    "segs": [ {
+      "utf8": "Use an if,"
+    } ]
+  }, {
+    "tStartMs": 2950629,
+    "dDurationMs": 461,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 2951590,
+    "dDurationMs": 1119,
+    "segs": [ {
+      "utf8": "so I should check like."
+    } ]
+  }, {
+    "tStartMs": 2953679,
+    "dDurationMs": 2581,
+    "segs": [ {
+      "utf8": "Did this person input any arguments?"
+    } ]
+  }, {
+    "tStartMs": 2956600,
+    "dDurationMs": 1079,
+    "segs": [ {
+      "utf8": "How might I do that?"
+    } ]
+  }, {
+    "tStartMs": 2959350,
+    "dDurationMs": 1059,
+    "segs": [ {
+      "utf8": "Say I want them"
+    } ]
+  }, {
+    "tStartMs": 2960510,
+    "dDurationMs": 1619,
+    "segs": [ {
+      "utf8": "to have input it at least."
+    } ]
+  }, {
+    "tStartMs": 2964030,
+    "dDurationMs": 480,
+    "segs": [ {
+      "utf8": "2"
+    } ]
+  }, {
+    "tStartMs": 2965659,
+    "dDurationMs": 131,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 2965909,
+    "dDurationMs": 1901,
+    "segs": [ {
+      "utf8": "so if RCC is less than 2,"
+    } ]
+  }, {
+    "tStartMs": 2968350,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "meaning"
+    } ]
+  }, {
+    "tStartMs": 2969550,
+    "dDurationMs": 939,
+    "segs": [ {
+      "utf8": "they either didn't"
+    } ]
+  }, {
+    "tStartMs": 2970590,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "put any"
+    } ]
+  }, {
+    "tStartMs": 2971790,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "arguments after dot slash initials,"
+    } ]
+  }, {
+    "tStartMs": 2974189,
+    "dDurationMs": 200,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 2974510,
+    "dDurationMs": 1110,
+    "segs": [ {
+      "utf8": "or they have nothing,"
+    } ]
+  }, {
+    "tStartMs": 2975669,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "which is not really the case here,"
+    } ]
+  }, {
+    "tStartMs": 2977070,
+    "dDurationMs": 339,
+    "segs": [ {
+      "utf8": "but."
+    } ]
+  }, {
+    "tStartMs": 2979239,
+    "dDurationMs": 121,
+    "segs": [ {
+      "utf8": "Right,"
+    } ]
+  }, {
+    "tStartMs": 2979479,
+    "dDurationMs": 2841,
+    "segs": [ {
+      "utf8": "so if this is not lessened or if it is less than 2,"
+    } ]
+  }, {
+    "tStartMs": 2982649,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "then we should just say."
+    } ]
+  }, {
+    "tStartMs": 2986139,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "The correct usage of this program is initials."
+    } ]
+  }, {
+    "tStartMs": 2991379,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "And then like your first and last name."
+    } ]
+  }, {
+    "tStartMs": 2994969,
+    "dDurationMs": 1851,
+    "segs": [ {
+      "utf8": "And then we should just return one"
+    } ]
+  }, {
+    "tStartMs": 2997219,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "signify"
+    } ]
+  }, {
+    "tStartMs": 2998379,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "there's an error."
+    } ]
+  }, {
+    "tStartMs": 3000620,
+    "dDurationMs": 9,
+    "segs": [ {
+      "utf8": "So"
+    } ]
+  }, {
+    "tStartMs": 3001139,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "let's make again."
+    } ]
+  }, {
+    "tStartMs": 3003639,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "And run"
+    } ]
+  }, {
+    "tStartMs": 3005709,
+    "dDurationMs": 200,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 3005959,
+    "dDurationMs": 460,
+    "segs": [ {
+      "utf8": "great,"
+    } ]
+  }, {
+    "tStartMs": 3006959,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "so now rather than printing out nothing,"
+    } ]
+  }, {
+    "tStartMs": 3008760,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "it actually gives us"
+    } ]
+  }, {
+    "tStartMs": 3010600,
+    "dDurationMs": 529,
+    "segs": [ {
+      "utf8": "this"
+    } ]
+  }, {
+    "tStartMs": 3011310,
+    "dDurationMs": 1349,
+    "segs": [ {
+      "utf8": "error message here."
+    } ]
+  }, {
+    "tStartMs": 3013790,
+    "dDurationMs": 290,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 3014189,
+    "dDurationMs": 1661,
+    "segs": [ {
+      "utf8": "let me make one last time."
+    } ]
+  }, {
+    "tStartMs": 3020179,
+    "dDurationMs": 1161,
+    "segs": [ {
+      "utf8": "And try this,"
+    } ]
+  }, {
+    "tStartMs": 3021419,
+    "dDurationMs": 320,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 3022500,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "David's name?"
+    } ]
+  }, {
+    "tStartMs": 3023620,
+    "dDurationMs": 480,
+    "segs": [ {
+      "utf8": "DJM."
+    } ]
+  }, {
+    "tStartMs": 3024340,
+    "dDurationMs": 349,
+    "segs": [ {
+      "utf8": "Great."
+    } ]
+  }, {
+    "tStartMs": 3025649,
+    "dDurationMs": 641,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 3026399,
+    "dDurationMs": 881,
+    "segs": [ {
+      "utf8": "awesome."
+    } ]
+  }, {
+    "tStartMs": 3027739,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "So any questions on"
+    } ]
+  }, {
+    "tStartMs": 3030540,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "this program?"
+    } ]
+  }, {
+    "tStartMs": 3040620,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "Some people were saying yeah."
+    } ]
+  }, {
+    "tStartMs": 3043419,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "RC does not equal 3."
+    } ]
+  }, {
+    "tStartMs": 3044850,
+    "dDurationMs": 119,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 3045090,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "we could do that too."
+    } ]
+  }, {
+    "tStartMs": 3046250,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "That would just mean changing,"
+    } ]
+  }, {
+    "tStartMs": 3048050,
+    "dDurationMs": 550,
+    "segs": [ {
+      "utf8": "um,"
+    } ]
+  }, {
+    "tStartMs": 3048850,
+    "dDurationMs": 809,
+    "segs": [ {
+      "utf8": "let's say"
+    } ]
+  }, {
+    "tStartMs": 3050169,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "for"
+    } ]
+  }, {
+    "tStartMs": 3050810,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "this case then it wouldn't work"
+    } ]
+  }, {
+    "tStartMs": 3053320,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "since we have 4 arguments."
+    } ]
+  }, {
+    "tStartMs": 3059820,
+    "dDurationMs": 359,
+    "segs": [ {
+      "utf8": "Yeah,"
+    } ]
+  }, {
+    "tStartMs": 3060419,
+    "dDurationMs": 121,
+    "segs": [ {
+      "utf8": "yeah,"
+    } ]
+  }, {
+    "tStartMs": 3060620,
+    "dDurationMs": 1809,
+    "segs": [ {
+      "utf8": "so these are all design decisions that"
+    } ]
+  }, {
+    "tStartMs": 3062590,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "you as a programmer are gonna"
+    } ]
+  }, {
+    "tStartMs": 3064340,
+    "dDurationMs": 1819,
+    "segs": [ {
+      "utf8": "programmer are gonna be thinking about when you're writing"
+    } ]
+  }, {
+    "tStartMs": 3066780,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "your program."
+    } ]
+  }, {
+    "tStartMs": 3069929,
+    "dDurationMs": 641,
+    "segs": [ {
+      "utf8": "OK."
+    } ]
+  }, {
+    "tStartMs": 3072260,
+    "dDurationMs": 1119,
+    "segs": [ {
+      "utf8": "Awesome."
+    } ]
+  }, {
+    "tStartMs": 3075060,
+    "dDurationMs": 210,
+    "segs": [ {
+      "utf8": "OK,"
+    } ]
+  }, {
+    "tStartMs": 3075389,
+    "dDurationMs": 2931,
+    "segs": [ {
+      "utf8": "so that's all of the content for this week."
+    } ]
+  }, {
+    "tStartMs": 3078709,
+    "dDurationMs": 1541,
+    "segs": [ {
+      "utf8": "Thanks for your participation."
+    } ]
+  } ]
+}

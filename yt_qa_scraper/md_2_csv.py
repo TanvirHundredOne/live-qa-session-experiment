@@ -6,7 +6,9 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 from yt_pl import get_video_title
 from yarl import URL
-
+from json3_utils import transcript_window
+import pandas as pd
+from addict import Dict
 
 # %% --------------------------------
 # Helpers
@@ -101,6 +103,7 @@ SEGMENT = re.compile(SEGMENT_SRC)
 ROOT = Path(
     "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2"
 )
+# %%
 for output_folder in ROOT.glob("output_folder/*_md"):
     # %% --------------------------------
     # Configuration (can be overridden: python md_to_csv.py MD_FOLDER VIDEOS_CSV)
@@ -239,4 +242,69 @@ for output_folder in ROOT.glob("output_folder/*_md"):
     print(f"CSV: {MASTER_CSV}")
     print("------------------------------")
 
+# %%
+TRANSCRIPT_ROOT = ROOT / "transcript_folder"
+
+table_1_rows = []
+for all_questions_csv in ROOT.glob("output_folder/*/all_questions.csv"):
+    all_q = pd.read_csv(all_questions_csv)
+    playlist_id = all_questions_csv.parent.name.removesuffix("_md")
+    for i, row in all_q.iterrows():
+        row = Dict(dict(row))
+        Video_ID = row.Video_ID
+
+        transcript_path = TRANSCRIPT_ROOT / f"{playlist_id}/{Video_ID}.en.json3"
+        if not transcript_path.exists():
+            transcript_path = (
+                TRANSCRIPT_ROOT / f"{playlist_id}/{Video_ID}.en-orig.json3"
+            )
+
+        if not transcript_path.exists():
+            continue
+
+        new_row = Dict()
+        new_row.playlist_id = playlist_id
+        new_row.video_id = Video_ID
+        new_row.data_type = "Question"
+        new_row.start_time = row.Q_Start_Sec
+        new_row.end_time = row.Q_End_Sec
+
+        new_row.speaker = row.Q_Speaker
+        new_row.answer_status = row.Answer_Status
+
+        new_row.transcript = transcript_window(
+            transcript_path,
+            row.Q_Start_Sec,
+            row.Q_End_Sec,
+        )
+        new_row.generated = row.Question
+
+        table_1_rows.append(new_row)
+
+        for j in range(row.Num_Segments):
+            new_row = Dict()
+            new_row.playlist_id = playlist_id
+            new_row.video_id = Video_ID
+            new_row.data_type = "Answer"
+            new_row.start_time = row[f"A{j + 1}_Start_Sec"]
+            new_row.end_time = row[f"A{j + 1}_End_Sec"]
+
+            new_row.speaker = row[f"A{j + 1}_Speaker"]
+            new_row.answer_status = row.Answer_Status
+
+            new_row.transcript = transcript_window(
+                transcript_path,
+                new_row.start_time,
+                new_row.end_time,
+            )
+            new_row.generated = row[f"A{j + 1}_Answer"]
+
+            table_1_rows.append(new_row)
+
+        # print(transcript_path.exists(), transcript_path)
+        # break
+# %%
+table_1_rows = [dict(d) for d in table_1_rows]
+table_1_df = pd.DataFrame(table_1_rows)
+table_1_df.to_csv(ROOT / "output_folder" / "table_1.csv")
 # %%

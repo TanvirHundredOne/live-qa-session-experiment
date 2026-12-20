@@ -1,0 +1,4603 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 10904,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "Okay, hi everyone."
+    } ]
+  }, {
+    "tStartMs": 12202,
+    "dDurationMs": 3475,
+    "segs": [ {
+      "utf8": "We're going to talk about\npublic relations today."
+    } ]
+  }, {
+    "tStartMs": 15677,
+    "dDurationMs": 1208,
+    "segs": [ {
+      "utf8": "I'm Sharon."
+    } ]
+  }, {
+    "tStartMs": 16885,
+    "dDurationMs": 3933,
+    "segs": [ {
+      "utf8": "I actually work at Y Combinator, and\nI work on our continuity team which is"
+    } ]
+  }, {
+    "tStartMs": 20818,
+    "dDurationMs": 4582,
+    "segs": [ {
+      "utf8": "the team that does growth stage investing,\nso Series B, Series C investing."
+    } ]
+  }, {
+    "tStartMs": 25400,
+    "dDurationMs": 2198,
+    "segs": [ {
+      "utf8": "And also trying to create programs and"
+    } ]
+  }, {
+    "tStartMs": 27598,
+    "dDurationMs": 4546,
+    "segs": [ {
+      "utf8": "give advice to founders as they enter\ninto a different phase of their startup."
+    } ]
+  }, {
+    "tStartMs": 32144,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "Right after they've built a great product\nthey then have to go build a company."
+    } ]
+  }, {
+    "tStartMs": 35014,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "And make it a really great company so\nthat's what we try to do,"
+    } ]
+  }, {
+    "tStartMs": 38373,
+    "dDurationMs": 2597,
+    "segs": [ {
+      "utf8": "we'll try to help with\non the continuity team."
+    } ]
+  }, {
+    "tStartMs": 40970,
+    "dDurationMs": 3728,
+    "segs": [ {
+      "utf8": "Before I was at YC, I was the Chief\nMarketing Officer at GreenDot which is"
+    } ]
+  }, {
+    "tStartMs": 44698,
+    "dDurationMs": 2812,
+    "segs": [ {
+      "utf8": "a fin tech company that makes\npre-paid debit cards and"
+    } ]
+  }, {
+    "tStartMs": 47510,
+    "dDurationMs": 2645,
+    "segs": [ {
+      "utf8": "checking accounts that\ndon't let you overdraft."
+    } ]
+  }, {
+    "tStartMs": 50155,
+    "dDurationMs": 2476,
+    "segs": [ {
+      "utf8": "They're really targeting\nunder banked population."
+    } ]
+  }, {
+    "tStartMs": 52631,
+    "dDurationMs": 1569,
+    "segs": [ {
+      "utf8": "It's a public company."
+    } ]
+  }, {
+    "tStartMs": 54200,
+    "dDurationMs": 3247,
+    "segs": [ {
+      "utf8": "And I got there by being acquired,\nI was at Looped which is a start-up,"
+    } ]
+  }, {
+    "tStartMs": 57447,
+    "dDurationMs": 1689,
+    "segs": [ {
+      "utf8": "it was actually Sam wass start-up."
+    } ]
+  }, {
+    "tStartMs": 59136,
+    "dDurationMs": 5154,
+    "segs": [ {
+      "utf8": "So I worked with Sam there for two years\nand before that I was at PR agencies."
+    } ]
+  }, {
+    "tStartMs": 64290,
+    "dDurationMs": 5086,
+    "segs": [ {
+      "utf8": "So I was at two different PR agencies,\nprobably had a total of 20 clients over"
+    } ]
+  }, {
+    "tStartMs": 69376,
+    "dDurationMs": 5021,
+    "segs": [ {
+      "utf8": "that period of times, ranging from\nstart-ups to big companies like Intel."
+    } ]
+  }, {
+    "tStartMs": 74397,
+    "dDurationMs": 2819,
+    "segs": [ {
+      "utf8": "So I've done a lot of kind\nof on the ground PR work and"
+    } ]
+  }, {
+    "tStartMs": 77216,
+    "dDurationMs": 2894,
+    "segs": [ {
+      "utf8": "also have thought about it\nfrom a strategic level."
+    } ]
+  }, {
+    "tStartMs": 80110,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "And also get to talk to founders from YC\nabout startups, or about PR and reckoning."
+    } ]
+  }, {
+    "tStartMs": 85640,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "So that's why I'm here talking to you."
+    } ]
+  }, {
+    "tStartMs": 89340,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "And the tough thing is even though"
+    } ]
+  }, {
+    "tStartMs": 93010,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "this is going to be about PR you're not\ngoing to escape the standard waxy advice."
+    } ]
+  }, {
+    "tStartMs": 96140,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "Which is while PR might be interesting and"
+    } ]
+  }, {
+    "tStartMs": 98970,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "something that could help in some ways for\nyour business."
+    } ]
+  }, {
+    "tStartMs": 102590,
+    "dDurationMs": 2579,
+    "segs": [ {
+      "utf8": "Your number one job as a founder\nis to focus on your product and"
+    } ]
+  }, {
+    "tStartMs": 105169,
+    "dDurationMs": 1578,
+    "segs": [ {
+      "utf8": "that's your not going to escape that."
+    } ]
+  }, {
+    "tStartMs": 106747,
+    "dDurationMs": 3356,
+    "segs": [ {
+      "utf8": "So even if PR is interesting\nthat's the key, the key goal."
+    } ]
+  }, {
+    "tStartMs": 110103,
+    "dDurationMs": 3574,
+    "segs": [ {
+      "utf8": "And I bring it up because without\nproduct innovation PR is not going to be"
+    } ]
+  }, {
+    "tStartMs": 113677,
+    "dDurationMs": 963,
+    "segs": [ {
+      "utf8": "an option for you."
+    } ]
+  }, {
+    "tStartMs": 114640,
+    "dDurationMs": 3728,
+    "segs": [ {
+      "utf8": "The startup curve is the one that Paul\nGraham drew way back it probably looks"
+    } ]
+  }, {
+    "tStartMs": 118368,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "familiar."
+    } ]
+  }, {
+    "tStartMs": 118968,
+    "dDurationMs": 4755,
+    "segs": [ {
+      "utf8": "But the fact is you could get some great\narticle written about your product."
+    } ]
+  }, {
+    "tStartMs": 123723,
+    "dDurationMs": 3931,
+    "segs": [ {
+      "utf8": "But if you get people in there and they're\ndisenchanted by it or not impressed,"
+    } ]
+  }, {
+    "tStartMs": 127654,
+    "dDurationMs": 1686,
+    "segs": [ {
+      "utf8": "they're not going to come back."
+    } ]
+  }, {
+    "tStartMs": 129340,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "So your not going to have something that's\nongoing that you can really depend on."
+    } ]
+  }, {
+    "tStartMs": 134550,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "It's not a customer acquisition channel."
+    } ]
+  }, {
+    "tStartMs": 136840,
+    "dDurationMs": 4797,
+    "segs": [ {
+      "utf8": "So if press motivates you, if being on the\ncover of Wired is something that you think"
+    } ]
+  }, {
+    "tStartMs": 141637,
+    "dDurationMs": 1655,
+    "segs": [ {
+      "utf8": "would be cool that's cool."
+    } ]
+  }, {
+    "tStartMs": 143292,
+    "dDurationMs": 5851,
+    "segs": [ {
+      "utf8": "And have that motivate you, and create\na product that press cannot ignore, right."
+    } ]
+  }, {
+    "tStartMs": 149143,
+    "dDurationMs": 4205,
+    "segs": [ {
+      "utf8": "That's how you get great PR results,\nis creating an amazing product."
+    } ]
+  }, {
+    "tStartMs": 153348,
+    "dDurationMs": 2042,
+    "segs": [ {
+      "utf8": "So that's the first thing you can do."
+    } ]
+  }, {
+    "tStartMs": 155390,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "Now that's said."
+    } ]
+  }, {
+    "tStartMs": 156030,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "[LAUGH] You know it's your first job but\nthere are some things,"
+    } ]
+  }, {
+    "tStartMs": 160034,
+    "dDurationMs": 3313,
+    "segs": [ {
+      "utf8": "I am going to actually give\nyou some tangible tools and"
+    } ]
+  }, {
+    "tStartMs": 163347,
+    "dDurationMs": 3443,
+    "segs": [ {
+      "utf8": "steps that you can take\nto start a PR program."
+    } ]
+  }, {
+    "tStartMs": 166790,
+    "dDurationMs": 4016,
+    "segs": [ {
+      "utf8": "My first tip though for\nearly stage founders is don't go and"
+    } ]
+  }, {
+    "tStartMs": 170806,
+    "dDurationMs": 2098,
+    "segs": [ {
+      "utf8": "hire a PR agency or a PR person."
+    } ]
+  }, {
+    "tStartMs": 172904,
+    "dDurationMs": 5323,
+    "segs": [ {
+      "utf8": "I really believe for early stage\nfounders that Founder-Led PR is simply"
+    } ]
+  }, {
+    "tStartMs": 178227,
+    "dDurationMs": 6033,
+    "segs": [ {
+      "utf8": "the only way to go for a lot of reasons,\nbut mainly I think it's actually special."
+    } ]
+  }, {
+    "tStartMs": 184260,
+    "dDurationMs": 2064,
+    "segs": [ {
+      "utf8": "You know reporters like\nhearing from founders,"
+    } ]
+  }, {
+    "tStartMs": 186324,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "that's the end spokesperson for them."
+    } ]
+  }, {
+    "tStartMs": 188044,
+    "dDurationMs": 4203,
+    "segs": [ {
+      "utf8": "So there's not someone going in between\nthere's someone who they genuinely can"
+    } ]
+  }, {
+    "tStartMs": 192247,
+    "dDurationMs": 4033,
+    "segs": [ {
+      "utf8": "learn from and gather information\nfrom knocking right on their door."
+    } ]
+  }, {
+    "tStartMs": 196280,
+    "dDurationMs": 2748,
+    "segs": [ {
+      "utf8": "I guess usually in this forum,\n[LAUGH] an email."
+    } ]
+  }, {
+    "tStartMs": 199028,
+    "dDurationMs": 4292,
+    "segs": [ {
+      "utf8": "But you're getting exposure to someone who\ncould actually be a spokesperson for you."
+    } ]
+  }, {
+    "tStartMs": 203320,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "So it's special and it's something that's\nkind of unique to the vibe that you can"
+    } ]
+  }, {
+    "tStartMs": 207390,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "pull off when you're at an early stage."
+    } ]
+  }, {
+    "tStartMs": 209870,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "And the other side is you\nhave something to offer."
+    } ]
+  }, {
+    "tStartMs": 212060,
+    "dDurationMs": 5573,
+    "segs": [ {
+      "utf8": "You may pitch them reporter today that\nnews may not fit into their coverage for"
+    } ]
+  }, {
+    "tStartMs": 217633,
+    "dDurationMs": 1723,
+    "segs": [ {
+      "utf8": "the day or for the week."
+    } ]
+  }, {
+    "tStartMs": 219356,
+    "dDurationMs": 3075,
+    "segs": [ {
+      "utf8": "But in a month something really\nrelevant to that area could happen and"
+    } ]
+  }, {
+    "tStartMs": 222431,
+    "dDurationMs": 1489,
+    "segs": [ {
+      "utf8": "they'll call you."
+    } ]
+  }, {
+    "tStartMs": 223920,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "Because you're a subject matter expert,\nyou know your domain,"
+    } ]
+  }, {
+    "tStartMs": 226550,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "you know your business."
+    } ]
+  }, {
+    "tStartMs": 227890,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "And that helps them craft the story that\nhelps them give background of the story."
+    } ]
+  }, {
+    "tStartMs": 231470,
+    "dDurationMs": 3815,
+    "segs": [ {
+      "utf8": "So I would kind of think about it as not\nkind of a switch you can flip from the PR"
+    } ]
+  }, {
+    "tStartMs": 235285,
+    "dDurationMs": 3593,
+    "segs": [ {
+      "utf8": "perspective but really you're\ntrying to establish a relationship."
+    } ]
+  }, {
+    "tStartMs": 238878,
+    "dDurationMs": 3355,
+    "segs": [ {
+      "utf8": "And trying to just get ball rolling,\ngetting your company name out there,"
+    } ]
+  }, {
+    "tStartMs": 242233,
+    "dDurationMs": 1126,
+    "segs": [ {
+      "utf8": "your product out there."
+    } ]
+  }, {
+    "tStartMs": 243359,
+    "dDurationMs": 5005,
+    "segs": [ {
+      "utf8": "And just establishing yourself\nis a credible spokesperson."
+    } ]
+  }, {
+    "tStartMs": 248364,
+    "dDurationMs": 3998,
+    "segs": [ {
+      "utf8": "So this is the next question I always\nget when I say that first speech."
+    } ]
+  }, {
+    "tStartMs": 252362,
+    "dDurationMs": 2919,
+    "segs": [ {
+      "utf8": "So I just really want to take a second\nto just knock down these net."
+    } ]
+  }, {
+    "tStartMs": 255281,
+    "dDurationMs": 3996,
+    "segs": [ {
+      "utf8": "And I even sent out some questions to\na lot of folks in startup school and"
+    } ]
+  }, {
+    "tStartMs": 259277,
+    "dDurationMs": 2303,
+    "segs": [ {
+      "utf8": "I got some of these questions."
+    } ]
+  }, {
+    "tStartMs": 261580,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "So questions back about PR agencies."
+    } ]
+  }, {
+    "tStartMs": 265250,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "So first reason why people\nmight think that they really,"
+    } ]
+  }, {
+    "tStartMs": 268660,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "really need the PR person to come\nin right away and help them."
+    } ]
+  }, {
+    "tStartMs": 271580,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "That they might help them define\nthe business and de-jargonize it."
+    } ]
+  }, {
+    "tStartMs": 275440,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "And yes, communications folks\ncan be really good at that."
+    } ]
+  }, {
+    "tStartMs": 279260,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "But you're kind of depriving yourself of\na process that's going to be really useful"
+    } ]
+  }, {
+    "tStartMs": 284230,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "beyond media relations."
+    } ]
+  }, {
+    "tStartMs": 286640,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "Being able to define your\nbusiness in a clear and"
+    } ]
+  }, {
+    "tStartMs": 288310,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "concise way is going to pay back\nin every aspect of your business."
+    } ]
+  }, {
+    "tStartMs": 291960,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "When you're talking to\na potential investor,"
+    } ]
+  }, {
+    "tStartMs": 294162,
+    "dDurationMs": 2153,
+    "segs": [ {
+      "utf8": "when you're talking to\na potential partner."
+    } ]
+  }, {
+    "tStartMs": 296315,
+    "dDurationMs": 3071,
+    "segs": [ {
+      "utf8": "When you're trying to hire\nyour first few engineers"
+    } ]
+  }, {
+    "tStartMs": 299386,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "you need to be able to clearly pitch them\non what makes your business special."
+    } ]
+  }, {
+    "tStartMs": 303936,
+    "dDurationMs": 1914,
+    "segs": [ {
+      "utf8": "And why they should listen to you."
+    } ]
+  }, {
+    "tStartMs": 305850,
+    "dDurationMs": 2881,
+    "segs": [ {
+      "utf8": "So don't deprive yourself of that process."
+    } ]
+  }, {
+    "tStartMs": 308731,
+    "dDurationMs": 3569,
+    "segs": [ {
+      "utf8": "They come up with story angles so\nthey're paying attention to the news."
+    } ]
+  }, {
+    "tStartMs": 313370,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "Well you're a better spokesperson and\nfounder if you follow the news."
+    } ]
+  }, {
+    "tStartMs": 316840,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "You need to understand where\nyour business sits in the news."
+    } ]
+  }, {
+    "tStartMs": 319180,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "I'm not saying you should spend five hours\na day of poring over every news site but"
+    } ]
+  }, {
+    "tStartMs": 322960,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "you should have a good pulse."
+    } ]
+  }, {
+    "tStartMs": 324050,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "You know couple times a day checking and"
+    } ]
+  }, {
+    "tStartMs": 326290,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "look at the stories that\nare relevant to your business and"
+    } ]
+  }, {
+    "tStartMs": 328480,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "just more broadly understand where\nyour business fits in the world."
+    } ]
+  }, {
+    "tStartMs": 332540,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "The third reason and"
+    } ]
+  }, {
+    "tStartMs": 333320,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "the most common reason I get is\nthat they know the reporters."
+    } ]
+  }, {
+    "tStartMs": 337150,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "They hold these relationships."
+    } ]
+  }, {
+    "tStartMs": 338318,
+    "dDurationMs": 1456,
+    "segs": [ {
+      "utf8": "They're the ones that can make it happen."
+    } ]
+  }, {
+    "tStartMs": 339774,
+    "dDurationMs": 4046,
+    "segs": [ {
+      "utf8": "And I'll tell you no\ncredible reporter would ever"
+    } ]
+  }, {
+    "tStartMs": 343820,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "write a story because they like\nwent to drinks with someone."
+    } ]
+  }, {
+    "tStartMs": 349210,
+    "dDurationMs": 2298,
+    "segs": [ {
+      "utf8": "They'll write a story because\nit's a good story, right."
+    } ]
+  }, {
+    "tStartMs": 351508,
+    "dDurationMs": 4202,
+    "segs": [ {
+      "utf8": "So a story always trumps a relationship so\nfocus on that."
+    } ]
+  }, {
+    "tStartMs": 355710,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "Focus on a product that has a story,"
+    } ]
+  }, {
+    "tStartMs": 357780,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "focus on a product that has traction which\nis a story and that's what can pull."
+    } ]
+  }, {
+    "tStartMs": 363240,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "That's what can start creating\nthose relationships for you."
+    } ]
+  }, {
+    "tStartMs": 366610,
+    "dDurationMs": 3295,
+    "segs": [ {
+      "utf8": "It's not a magic kind of\nkey that you can turn."
+    } ]
+  }, {
+    "tStartMs": 369905,
+    "dDurationMs": 1855,
+    "segs": [ {
+      "utf8": "They field media inquiries, right."
+    } ]
+  }, {
+    "tStartMs": 371760,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "So they'll be able to respond\nto press in a timely manner."
+    } ]
+  }, {
+    "tStartMs": 375210,
+    "dDurationMs": 1686,
+    "segs": [ {
+      "utf8": "It's a pretty high-class problem to have."
+    } ]
+  }, {
+    "tStartMs": 376896,
+    "dDurationMs": 3038,
+    "segs": [ {
+      "utf8": "If you're getting tons of media\ninquiries that you can barely,"
+    } ]
+  }, {
+    "tStartMs": 379934,
+    "dDurationMs": 4007,
+    "segs": [ {
+      "utf8": "that you're drowning in them you probably\nhave some pretty good product traction."
+    } ]
+  }, {
+    "tStartMs": 383941,
+    "dDurationMs": 4823,
+    "segs": [ {
+      "utf8": "And maybe you're having a blazing\nsuccess and then you have permission to"
+    } ]
+  }, {
+    "tStartMs": 388764,
+    "dDurationMs": 4759,
+    "segs": [ {
+      "utf8": "hire a strategic communications\npartner who can help you through that."
+    } ]
+  }, {
+    "tStartMs": 393523,
+    "dDurationMs": 2797,
+    "segs": [ {
+      "utf8": "And lastly they're good\nat sending invoices."
+    } ]
+  }, {
+    "tStartMs": 397770,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "Not to minimize that to a PR agency or\na PR professional but"
+    } ]
+  }, {
+    "tStartMs": 402060,
+    "dDurationMs": 3485,
+    "segs": [ {
+      "utf8": "it's essentially overhead in a lot of ways\nbecause there's no guaranteed results."
+    } ]
+  }, {
+    "tStartMs": 405545,
+    "dDurationMs": 2735,
+    "segs": [ {
+      "utf8": "It could be an agency can come in."
+    } ]
+  }, {
+    "tStartMs": 408280,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "They don't know your business,\nthey have to learn your business."
+    } ]
+  }, {
+    "tStartMs": 411910,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "So probably about a month out and\nthen they start pitching."
+    } ]
+  }, {
+    "tStartMs": 414650,
+    "dDurationMs": 950,
+    "segs": [ {
+      "utf8": "It might be two weeks out,"
+    } ]
+  }, {
+    "tStartMs": 415600,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "three weeks out, two months before\nyou even get a story in the news."
+    } ]
+  }, {
+    "tStartMs": 421500,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "And it's even then that's not\nguarantee to drive specific business"
+    } ]
+  }, {
+    "tStartMs": 424450,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "school because it's not an engaged\nmeasurable customer acquisition tactic."
+    } ]
+  }, {
+    "tStartMs": 428490,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "So get to a place where you have\na really good team that can"
+    } ]
+  }, {
+    "tStartMs": 432560,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "build that great product engineering team,\nyour product team, yourself."
+    } ]
+  }, {
+    "tStartMs": 436910,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "And that where you\nshould kind of focus on."
+    } ]
+  }, {
+    "tStartMs": 438820,
+    "dDurationMs": 5232,
+    "segs": [ {
+      "utf8": "So hopefully I've convinced you but\nI do think that there are some simple"
+    } ]
+  }, {
+    "tStartMs": 444052,
+    "dDurationMs": 4822,
+    "segs": [ {
+      "utf8": "things the founders can do to chip\naway at the PR goals themselves."
+    } ]
+  }, {
+    "tStartMs": 448874,
+    "dDurationMs": 4118,
+    "segs": [ {
+      "utf8": "And eventually once you are a success\nyou should hire a PR firm,"
+    } ]
+  }, {
+    "tStartMs": 452992,
+    "dDurationMs": 2498,
+    "segs": [ {
+      "utf8": "they're cool, I used to work in one."
+    } ]
+  }, {
+    "tStartMs": 455490,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "Five steps."
+    } ]
+  }, {
+    "tStartMs": 456570,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "And these are really based\non my experience but"
+    } ]
+  }, {
+    "tStartMs": 458780,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "I'm also leaving some common YC advice\nthat batches receive when they come"
+    } ]
+  }, {
+    "tStartMs": 462680,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "through YC specifically this one,\nstep 1, who are you?"
+    } ]
+  }, {
+    "tStartMs": 467970,
+    "dDurationMs": 5785,
+    "segs": [ {
+      "utf8": "So this long list is a checklist of\na whiteboarding session at Y Combinator."
+    } ]
+  }, {
+    "tStartMs": 473755,
+    "dDurationMs": 4578,
+    "segs": [ {
+      "utf8": "So companies that come through YC will get\nthis great presentation by Kat Manalac"
+    } ]
+  }, {
+    "tStartMs": 478333,
+    "dDurationMs": 1827,
+    "segs": [ {
+      "utf8": "who's a partner at YC."
+    } ]
+  }, {
+    "tStartMs": 480160,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "And then they'll meet with\ntheir group partners,"
+    } ]
+  }, {
+    "tStartMs": 482600,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "and go through each of these questions."
+    } ]
+  }, {
+    "tStartMs": 484840,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "And this is something that I implore\nyou to take time and think about."
+    } ]
+  }, {
+    "tStartMs": 490300,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "So invite a family member or a friend in,\nsomeone who's not steeped in"
+    } ]
+  }, {
+    "tStartMs": 495290,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "your world who can actually kind of\ngive you some real advice on whether or"
+    } ]
+  }, {
+    "tStartMs": 499630,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "not your description is jargon or makes\nsense to the common man in Anytown, USA."
+    } ]
+  }, {
+    "tStartMs": 504760,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "But most importantly,\nwhat does your company do?"
+    } ]
+  }, {
+    "tStartMs": 506120,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "We will talk about that more,\nbeing able to describe your customers."
+    } ]
+  }, {
+    "tStartMs": 510040,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "So how does your product\nlive through your customer."
+    } ]
+  }, {
+    "tStartMs": 512590,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "Through the lens of their customer."
+    } ]
+  }, {
+    "tStartMs": 513730,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "People like stories about people so\nthis is a great one for PR."
+    } ]
+  }, {
+    "tStartMs": 518770,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "What problem are you solving?"
+    } ]
+  }, {
+    "tStartMs": 520620,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "How are you measuring, how you are going?"
+    } ]
+  }, {
+    "tStartMs": 522390,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "And how are you goiing?"
+    } ]
+  }, {
+    "tStartMs": 523870,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "Who your competitors, and\nwhy are you better than your competitors?"
+    } ]
+  }, {
+    "tStartMs": 527380,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "What are your plans for next year?"
+    } ]
+  }, {
+    "tStartMs": 528460,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "And I think one of the more important\nones for PR as well is why you?"
+    } ]
+  }, {
+    "tStartMs": 532830,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "Why did you start this company?"
+    } ]
+  }, {
+    "tStartMs": 534730,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "Why are you uniquely qualified to\nbring this product to the world?"
+    } ]
+  }, {
+    "tStartMs": 538310,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "And that can range from stories of\nsomething you over came that cause"
+    } ]
+  }, {
+    "tStartMs": 543800,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "you to explore this field and to conquer\nthis technology and this innovation."
+    } ]
+  }, {
+    "tStartMs": 548190,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "Or it could be that you came from\na company that has done this kind of and"
+    } ]
+  }, {
+    "tStartMs": 551830,
+    "dDurationMs": 2055,
+    "segs": [ {
+      "utf8": "you're, you broke off and\nare doing it better."
+    } ]
+  }, {
+    "tStartMs": 553885,
+    "dDurationMs": 3415,
+    "segs": [ {
+      "utf8": "So the founder stories are really\ngreat to establish early"
+    } ]
+  }, {
+    "tStartMs": 557300,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "on cause sometimes we could\nforget that about ourselves,"
+    } ]
+  }, {
+    "tStartMs": 559250,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "right that we bring something\nspecial to the table."
+    } ]
+  }, {
+    "tStartMs": 562820,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "So to dive a little bit deeper on,\nwhat does your company do?"
+    } ]
+  }, {
+    "tStartMs": 566860,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "The biggest advice is to lead\nwith the what, not the why."
+    } ]
+  }, {
+    "tStartMs": 570430,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "And what I mean by that,"
+    } ]
+  }, {
+    "tStartMs": 571720,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "is even though we've established\nthat you're all co-founders."
+    } ]
+  }, {
+    "tStartMs": 574010,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "And that you're uniquely\nqualified to start your business."
+    } ]
+  }, {
+    "tStartMs": 577140,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "That's kind of a long story to get,\nall at once."
+    } ]
+  }, {
+    "tStartMs": 580980,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "So instead of some like big paragraph\nwhere I have to really try to navigate to"
+    } ]
+  }, {
+    "tStartMs": 584970,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "understand what your company actually is,\nit's a lot easier for"
+    } ]
+  }, {
+    "tStartMs": 590700,
+    "dDurationMs": 6100,
+    "segs": [ {
+      "utf8": "you to say to me, well, Wright Electric is\nBoeing for electric airplanes, I get that."
+    } ]
+  }, {
+    "tStartMs": 596800,
+    "dDurationMs": 4303,
+    "segs": [ {
+      "utf8": "You're making them, they're electric,\ntell me more, right I want to lean in,"
+    } ]
+  }, {
+    "tStartMs": 601103,
+    "dDurationMs": 1527,
+    "segs": [ {
+      "utf8": "I want to hear more."
+    } ]
+  }, {
+    "tStartMs": 602630,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "Actual company from the last\nbatch of YC by the way."
+    } ]
+  }, {
+    "tStartMs": 607170,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "Dropbox, is synchronizes your file\nacross your and your team's computers."
+    } ]
+  }, {
+    "tStartMs": 612260,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "That's easy to understand,\nit might seem silly now, but"
+    } ]
+  }, {
+    "tStartMs": 615230,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "this is actually their description under\nYC application years and years ago."
+    } ]
+  }, {
+    "tStartMs": 621650,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "So the overall summary here is, make it\nconversational, which means no jargon."
+    } ]
+  }, {
+    "tStartMs": 628010,
+    "dDurationMs": 3927,
+    "segs": [ {
+      "utf8": "No preamble, just get right to it and\nabove all, make it concise."
+    } ]
+  }, {
+    "tStartMs": 635558,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "So step 2, we're going to define\nyour goals and your audience."
+    } ]
+  }, {
+    "tStartMs": 639978,
+    "dDurationMs": 4122,
+    "segs": [ {
+      "utf8": "And this one,\nit's kind of a forced principles type"
+    } ]
+  }, {
+    "tStartMs": 644100,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "process because PR actually isn't a goal."
+    } ]
+  }, {
+    "tStartMs": 648570,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "So, saying my goal is to get a lot of\npress, it actually isn't your goal."
+    } ]
+  }, {
+    "tStartMs": 652040,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "If you really, really step back, you're\nactually striving toward a business goal."
+    } ]
+  }, {
+    "tStartMs": 656800,
+    "dDurationMs": 2022,
+    "segs": [ {
+      "utf8": "So you want to maybe\nrecruit the best talent,"
+    } ]
+  }, {
+    "tStartMs": 658822,
+    "dDurationMs": 4888,
+    "segs": [ {
+      "utf8": "you want to finance your growth,\ndrive trial, land strategic partners."
+    } ]
+  }, {
+    "tStartMs": 663710,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "You have things that you're\ntrying to do with your business."
+    } ]
+  }, {
+    "tStartMs": 665790,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "So you want to ask yourself,\nthis is the business thing I want to do."
+    } ]
+  }, {
+    "tStartMs": 670730,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "Is there a strategic,"
+    } ]
+  }, {
+    "tStartMs": 672320,
+    "dDurationMs": 2985,
+    "segs": [ {
+      "utf8": "is there an audience that I can maybe\ninfluence to help me get there?"
+    } ]
+  }, {
+    "tStartMs": 675305,
+    "dDurationMs": 4465,
+    "segs": [ {
+      "utf8": "Press aren't the audience,\n[LAUGH] they have readers though."
+    } ]
+  }, {
+    "tStartMs": 681590,
+    "dDurationMs": 3161,
+    "segs": [ {
+      "utf8": "So press might be the window\nto your audience, so talking,"
+    } ]
+  }, {
+    "tStartMs": 684751,
+    "dDurationMs": 4119,
+    "segs": [ {
+      "utf8": "getting a story placed or\nworking with press to get some story place"
+    } ]
+  }, {
+    "tStartMs": 688870,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "could be a way to reach\nthis priority audience."
+    } ]
+  }, {
+    "tStartMs": 691530,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "So if your priority or\nyour business goal is to finance growth"
+    } ]
+  }, {
+    "tStartMs": 695250,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "your audience might be investors, right?"
+    } ]
+  }, {
+    "tStartMs": 699290,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "So that's kind of how you need to break\nit down, and really try to prioritize it,"
+    } ]
+  }, {
+    "tStartMs": 703360,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "because if everything's a priority,"
+    } ]
+  }, {
+    "tStartMs": 704760,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "then nothing's a priority,\nso really to focus in."
+    } ]
+  }, {
+    "tStartMs": 707670,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "If your goal of press is investors,"
+    } ]
+  }, {
+    "tStartMs": 710440,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "it's actually going to influence\nthe reporters that you try to talk to,"
+    } ]
+  }, {
+    "tStartMs": 715830,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "and the publications that you try to get\nin and so you want to ask to yourself."
+    } ]
+  }, {
+    "tStartMs": 720550,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "The other, obviously, piece of YC advice,\nthat I'm sure you're all already doing"
+    } ]
+  }, {
+    "tStartMs": 724160,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "is building your product and talking to\ncustomers and repeat, repeat, repeat."
+    } ]
+  }, {
+    "tStartMs": 728580,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "So if you're talking to your customers\nanyway, maybe ask them what they read."
+    } ]
+  }, {
+    "tStartMs": 733420,
+    "dDurationMs": 5547,
+    "segs": [ {
+      "utf8": "That's a good way to kind of get to\nwhat outlets you might want to consider."
+    } ]
+  }, {
+    "tStartMs": 741430,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "So which brings us to our next step,\nstep 3, reading."
+    } ]
+  }, {
+    "tStartMs": 745450,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "Which might seem common sense but, so"
+    } ]
+  }, {
+    "tStartMs": 746880,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "if you all ready read the news,\nprobably you all ready do."
+    } ]
+  }, {
+    "tStartMs": 750290,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "It's just maybe putting a little more\nstructure around how you look at the news."
+    } ]
+  }, {
+    "tStartMs": 753020,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "So if you read a really compelling article\nthat you feel like hit some of the notes"
+    } ]
+  }, {
+    "tStartMs": 757060,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "that you, as a founder, represent or\nthat your product speaks to."
+    } ]
+  }, {
+    "tStartMs": 761420,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "Then look at who wrote it, right?"
+    } ]
+  }, {
+    "tStartMs": 763170,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "That person maybe will interested in\na story about you and your company."
+    } ]
+  }, {
+    "tStartMs": 767780,
+    "dDurationMs": 3983,
+    "segs": [ {
+      "utf8": "So the big tips here, as you kind of\nprepare for, and this is also, I get a lot"
+    } ]
+  }, {
+    "tStartMs": 771763,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "of questions from technical founders on\nlike how to bring efficiency to this."
+    } ]
+  }, {
+    "tStartMs": 775903,
+    "dDurationMs": 4767,
+    "segs": [ {
+      "utf8": "And the real answer is,\nthere's not tons of efficiency in this."
+    } ]
+  }, {
+    "tStartMs": 780670,
+    "dDurationMs": 1878,
+    "segs": [ {
+      "utf8": "This is about relationship-building,"
+    } ]
+  }, {
+    "tStartMs": 782548,
+    "dDurationMs": 1972,
+    "segs": [ {
+      "utf8": "there's not something\nthat can automate it."
+    } ]
+  }, {
+    "tStartMs": 784520,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "But here's some tools,\na Google spreadsheet, so"
+    } ]
+  }, {
+    "tStartMs": 788990,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "that's the biggest tool I think\nthat people might use for PR."
+    } ]
+  }, {
+    "tStartMs": 792290,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "So just kind of organizing your thoughts."
+    } ]
+  }, {
+    "tStartMs": 794390,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "You read a very article, grab the link,\nnote who wrote it and write a little bit"
+    } ]
+  }, {
+    "tStartMs": 798780,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "to yourself, about what was relevant and\nhow you think your story might"
+    } ]
+  }, {
+    "tStartMs": 803310,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "play with that same reporter, given their\ninterest and given their coverage area."
+    } ]
+  }, {
+    "tStartMs": 807680,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "Think about what angle\nmight interest them,"
+    } ]
+  }, {
+    "tStartMs": 809250,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "which we'll talk a little bit more about."
+    } ]
+  }, {
+    "tStartMs": 811340,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "And then think about connections to them."
+    } ]
+  }, {
+    "tStartMs": 814430,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "So we talked about how PR agencies\naren't vital for relationships."
+    } ]
+  }, {
+    "tStartMs": 818240,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "But it is nice to get a warm\nintroduction to a reporter."
+    } ]
+  }, {
+    "tStartMs": 822180,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "So, if you see that that reporter\nhas written about someone you know,"
+    } ]
+  }, {
+    "tStartMs": 826990,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "or an investor might know them."
+    } ]
+  }, {
+    "tStartMs": 828370,
+    "dDurationMs": 2745,
+    "segs": [ {
+      "utf8": "So maybe another founder\nhas appeared in the story?"
+    } ]
+  }, {
+    "tStartMs": 831115,
+    "dDurationMs": 3065,
+    "segs": [ {
+      "utf8": "Seem might reach out to that founder,\ndraft an email up for them and"
+    } ]
+  }, {
+    "tStartMs": 834180,
+    "dDurationMs": 2573,
+    "segs": [ {
+      "utf8": "say hey would you mind\nintroducing me to this reporter,"
+    } ]
+  }, {
+    "tStartMs": 836753,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "I think they might be\ninterested in my product."
+    } ]
+  }, {
+    "tStartMs": 838963,
+    "dDurationMs": 6527,
+    "segs": [ {
+      "utf8": "Right, so that's the connection\nwith the system column."
+    } ]
+  }, {
+    "tStartMs": 845490,
+    "dDurationMs": 4675,
+    "segs": [ {
+      "utf8": "On angle, I think I kind of wanted to\nspecifically point out business press,"
+    } ]
+  }, {
+    "tStartMs": 850165,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "because for an early stage startup, it's\nnot always a relevant target for people."
+    } ]
+  }, {
+    "tStartMs": 854795,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "I'm going to do an audience question now."
+    } ]
+  }, {
+    "tStartMs": 857895,
+    "dDurationMs": 4458,
+    "segs": [ {
+      "utf8": "What would you guess is the most common\ntopic in covered in business outlets?"
+    } ]
+  }, {
+    "tStartMs": 862353,
+    "dDurationMs": 3753,
+    "segs": [ {
+      "utf8": "\u003e\u003e Funding?"
+    } ]
+  }, {
+    "tStartMs": 866106,
+    "dDurationMs": 2913,
+    "segs": [ {
+      "utf8": "\u003e\u003e Maybe, yes for start ups."
+    } ]
+  }, {
+    "tStartMs": 869019,
+    "dDurationMs": 2121,
+    "segs": [ {
+      "utf8": "Yes, so the most top topic is business."
+    } ]
+  }, {
+    "tStartMs": 871140,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "You have to have something that ties like\nmarket moving, commerce, the economy."
+    } ]
+  }, {
+    "tStartMs": 876330,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "So funding is a good example for\nwhere start up might get into this."
+    } ]
+  }, {
+    "tStartMs": 879820,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "Another example where star up might be\nable to get an a story in the business"
+    } ]
+  }, {
+    "tStartMs": 883830,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "press would be if you are really\ngetting a lot attraction and"
+    } ]
+  }, {
+    "tStartMs": 887410,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "like upsetting the stream\nof someone else's business."
+    } ]
+  }, {
+    "tStartMs": 890250,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "So you're taking advertising\ndollars away from Facebook."
+    } ]
+  }, {
+    "tStartMs": 893150,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "Or you have an app that can hail a car."
+    } ]
+  }, {
+    "tStartMs": 898150,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "And it's maybe disrupting a taxi business."
+    } ]
+  }, {
+    "tStartMs": 901230,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "These are kind of things that will get you\ninto this press even before you get big."
+    } ]
+  }, {
+    "tStartMs": 904110,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Because you're showing\nsigns of disruption,"
+    } ]
+  }, {
+    "tStartMs": 906550,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "you're showing signs that there's\nsomething to look at here."
+    } ]
+  }, {
+    "tStartMs": 908785,
+    "dDurationMs": 5045,
+    "segs": [ {
+      "utf8": "So one to kind of cover that one, because\nit's a common question, the other element."
+    } ]
+  }, {
+    "tStartMs": 913830,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "So as you start reaching out to reporters,\nand"
+    } ]
+  }, {
+    "tStartMs": 915770,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "I'll give you some example of\npictures that have actually gone out."
+    } ]
+  }, {
+    "tStartMs": 919730,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "And just a reminder that everything\nyou say is on the record."
+    } ]
+  }, {
+    "tStartMs": 923360,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "The reporters job is to get the story and"
+    } ]
+  }, {
+    "tStartMs": 926340,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "they just tell kind of Gathering\nall the information you give them."
+    } ]
+  }, {
+    "tStartMs": 930160,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "I mean, if you share metrics of your\nbusiness, they may wrote about them."
+    } ]
+  }, {
+    "tStartMs": 935320,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "So it's the common advice we give YC\ncompanies before demo day too, right?"
+    } ]
+  }, {
+    "tStartMs": 939070,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "When they're really excited to share\neverything about their business, and"
+    } ]
+  }, {
+    "tStartMs": 941760,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "they share all their metrics."
+    } ]
+  }, {
+    "tStartMs": 942570,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "And they might be\nsurprised the next day when"
+    } ]
+  }, {
+    "tStartMs": 945470,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "an article talks about\nthe metrics of their business."
+    } ]
+  }, {
+    "tStartMs": 947340,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "So just,\nit might seem like common sense advice."
+    } ]
+  }, {
+    "tStartMs": 949710,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "But it's really easy to\nforget in the moments."
+    } ]
+  }, {
+    "tStartMs": 951440,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "So just keep in mind,\nbe open, be transparent."
+    } ]
+  }, {
+    "tStartMs": 955470,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "Share honestly, but if you don't know your\nmetrics in the news, don't share them."
+    } ]
+  }, {
+    "tStartMs": 963498,
+    "dDurationMs": 1392,
+    "segs": [ {
+      "utf8": "Okay."
+    } ]
+  }, {
+    "tStartMs": 964890,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "So what to say and timed outreach."
+    } ]
+  }, {
+    "tStartMs": 968200,
+    "dDurationMs": 4391,
+    "segs": [ {
+      "utf8": "So going to start reaching out you have\nalready looked at your kind of year ahead"
+    } ]
+  }, {
+    "tStartMs": 972591,
+    "dDurationMs": 2673,
+    "segs": [ {
+      "utf8": "and thought about,\nwhat news your might have?"
+    } ]
+  }, {
+    "tStartMs": 975264,
+    "dDurationMs": 3236,
+    "segs": [ {
+      "utf8": "Maybe it's your actual company launch,\nmaybe it's a product launch."
+    } ]
+  }, {
+    "tStartMs": 979830,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "Maybe you have fund raising."
+    } ]
+  }, {
+    "tStartMs": 981240,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "Maybe you got some investment."
+    } ]
+  }, {
+    "tStartMs": 982550,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "You might hit some milestone."
+    } ]
+  }, {
+    "tStartMs": 984300,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "Maybe you have some\nstatistics that are cool."
+    } ]
+  }, {
+    "tStartMs": 986540,
+    "dDurationMs": 2518,
+    "segs": [ {
+      "utf8": "These are all examples\nof company fueled news."
+    } ]
+  }, {
+    "tStartMs": 989058,
+    "dDurationMs": 3672,
+    "segs": [ {
+      "utf8": "The other type of news\nis trend based news."
+    } ]
+  }, {
+    "tStartMs": 992730,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "How your company fits in a bigger trend?"
+    } ]
+  }, {
+    "tStartMs": 995940,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "Things like a round-up\nof new finance apps."
+    } ]
+  }, {
+    "tStartMs": 1000840,
+    "dDurationMs": 1862,
+    "segs": [ {
+      "utf8": "Maybe you're going to be one\nof those apps, that's name."
+    } ]
+  }, {
+    "tStartMs": 1002702,
+    "dDurationMs": 4637,
+    "segs": [ {
+      "utf8": "I usually say that journals will usually\nonly name three, they're not going to"
+    } ]
+  }, {
+    "tStartMs": 1007339,
+    "dDurationMs": 5653,
+    "segs": [ {
+      "utf8": "spend their day listing an exhaustive list\nthat have all the 15, 20, 30 offset exist."
+    } ]
+  }, {
+    "tStartMs": 1012992,
+    "dDurationMs": 4864,
+    "segs": [ {
+      "utf8": "So to the degree that you have engaged\nwith the reporter in a meaningful way"
+    } ]
+  }, {
+    "tStartMs": 1017856,
+    "dDurationMs": 3773,
+    "segs": [ {
+      "utf8": "it maybe they don't write\nabout your new story one week."
+    } ]
+  }, {
+    "tStartMs": 1021629,
+    "dDurationMs": 2106,
+    "segs": [ {
+      "utf8": "Or maybe three weeks from now\nthey're going to do a round up and"
+    } ]
+  }, {
+    "tStartMs": 1023735,
+    "dDurationMs": 639,
+    "segs": [ {
+      "utf8": "you'll be in it."
+    } ]
+  }, {
+    "tStartMs": 1024374,
+    "dDurationMs": 3588,
+    "segs": [ {
+      "utf8": "So there are some things where\njust the relationship and"
+    } ]
+  }, {
+    "tStartMs": 1027962,
+    "dDurationMs": 3525,
+    "segs": [ {
+      "utf8": "just reaching out is good and\ncan kind of pay back later."
+    } ]
+  }, {
+    "tStartMs": 1031487,
+    "dDurationMs": 2393,
+    "segs": [ {
+      "utf8": "Also politics and entertainment."
+    } ]
+  }, {
+    "tStartMs": 1033880,
+    "dDurationMs": 3562,
+    "segs": [ {
+      "utf8": "When that kind of news happens sometimes\nthere's an opportunity to jump on and"
+    } ]
+  }, {
+    "tStartMs": 1037442,
+    "dDurationMs": 1161,
+    "segs": [ {
+      "utf8": "be included in some way."
+    } ]
+  }, {
+    "tStartMs": 1038603,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "And also contextualizing\nother company announcements."
+    } ]
+  }, {
+    "tStartMs": 1040653,
+    "dDurationMs": 4319,
+    "segs": [ {
+      "utf8": "So if Apple has big developer news then\nmaybe your developer have something to say"
+    } ]
+  }, {
+    "tStartMs": 1044972,
+    "dDurationMs": 4268,
+    "segs": [ {
+      "utf8": "or contribute, or reaching out and\nsaying hey, here's what I think about it."
+    } ]
+  }, {
+    "tStartMs": 1049240,
+    "dDurationMs": 1061,
+    "segs": [ {
+      "utf8": "Let me know if you want to talk."
+    } ]
+  }, {
+    "tStartMs": 1050301,
+    "dDurationMs": 3691,
+    "segs": [ {
+      "utf8": "That can be a way to get your\ncompany into the conversation."
+    } ]
+  }, {
+    "tStartMs": 1053992,
+    "dDurationMs": 3098,
+    "segs": [ {
+      "utf8": "So here's an actually example."
+    } ]
+  }, {
+    "tStartMs": 1057090,
+    "dDurationMs": 5970,
+    "segs": [ {
+      "utf8": "So simple habit within YC last batch, and\nit's essentially Spotify for meditation."
+    } ]
+  }, {
+    "tStartMs": 1064750,
+    "dDurationMs": 5522,
+    "segs": [ {
+      "utf8": "Yunha, the founder specifically wanted\nto get a coverage in indulge it."
+    } ]
+  }, {
+    "tStartMs": 1070272,
+    "dDurationMs": 2438,
+    "segs": [ {
+      "utf8": "So she found this reporter, Nathan."
+    } ]
+  }, {
+    "tStartMs": 1072710,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "He wrote several times about\ndifferent streaming apps and"
+    } ]
+  }, {
+    "tStartMs": 1075750,
+    "dDurationMs": 3048,
+    "segs": [ {
+      "utf8": "we're specifically interested\nin New kinds of content."
+    } ]
+  }, {
+    "tStartMs": 1078798,
+    "dDurationMs": 3618,
+    "segs": [ {
+      "utf8": "So he's written about Spotify,\nwritten about YouTube TV and so"
+    } ]
+  }, {
+    "tStartMs": 1082416,
+    "dDurationMs": 1694,
+    "segs": [ {
+      "utf8": "she approached him."
+    } ]
+  }, {
+    "tStartMs": 1084110,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "She had some seed funding to announce."
+    } ]
+  }, {
+    "tStartMs": 1085980,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "Engadget doesn't actually write that much\nabout fundraising and she knew that."
+    } ]
+  }, {
+    "tStartMs": 1089070,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "So she reached out shared\nthe fundraising news."
+    } ]
+  }, {
+    "tStartMs": 1091590,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "But also shared that they were going to be\ndoing a new release that had a bunch more"
+    } ]
+  }, {
+    "tStartMs": 1095120,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "content coming out and\na few new features and he was interested."
+    } ]
+  }, {
+    "tStartMs": 1098610,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "He asked for more information."
+    } ]
+  }, {
+    "tStartMs": 1100100,
+    "dDurationMs": 3224,
+    "segs": [ {
+      "utf8": "She searched from Visuals and\nthis is the story."
+    } ]
+  }, {
+    "tStartMs": 1103324,
+    "dDurationMs": 1239,
+    "segs": [ {
+      "utf8": "This is the story [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 1104563,
+    "dDurationMs": 5332,
+    "segs": [ {
+      "utf8": "And so that's a great example of\nsomething that simple habit did."
+    } ]
+  }, {
+    "tStartMs": 1109895,
+    "dDurationMs": 3129,
+    "segs": [ {
+      "utf8": "So a relevant pitch to the right\nreporter around a news item."
+    } ]
+  }, {
+    "tStartMs": 1113024,
+    "dDurationMs": 2536,
+    "segs": [ {
+      "utf8": "Here's another example."
+    } ]
+  }, {
+    "tStartMs": 1115560,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "So this is not company milestone-based but\nactually customer-based."
+    } ]
+  }, {
+    "tStartMs": 1120880,
+    "dDurationMs": 3935,
+    "segs": [ {
+      "utf8": "So like we talked about showing\nyour product through the eyes"
+    } ]
+  }, {
+    "tStartMs": 1124815,
+    "dDurationMs": 2392,
+    "segs": [ {
+      "utf8": "of a customer this YC company again,"
+    } ]
+  }, {
+    "tStartMs": 1127207,
+    "dDurationMs": 5030,
+    "segs": [ {
+      "utf8": "Thunkable which lets anybody build\nmobile apps without knowing how to code."
+    } ]
+  }, {
+    "tStartMs": 1132237,
+    "dDurationMs": 3219,
+    "segs": [ {
+      "utf8": "They discovered this customer\nthey had in Yemen who,"
+    } ]
+  }, {
+    "tStartMs": 1135456,
+    "dDurationMs": 2474,
+    "segs": [ {
+      "utf8": "again without knowing how to code."
+    } ]
+  }, {
+    "tStartMs": 1137930,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "Developed a solar app or basically\nan app that brought thousands of people"
+    } ]
+  }, {
+    "tStartMs": 1142650,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "solar power that had lost power\ndue to civil war in Yemen and"
+    } ]
+  }, {
+    "tStartMs": 1146790,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "it's a pretty cool story, right?"
+    } ]
+  }, {
+    "tStartMs": 1148290,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "So they drafted up a pitch."
+    } ]
+  }, {
+    "tStartMs": 1151020,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "They knew someone who knew the reporter."
+    } ]
+  }, {
+    "tStartMs": 1153020,
+    "dDurationMs": 4679,
+    "segs": [ {
+      "utf8": "The founder knew someone who knew\nthe reporter and drafted up an email for"
+    } ]
+  }, {
+    "tStartMs": 1157699,
+    "dDurationMs": 3781,
+    "segs": [ {
+      "utf8": "that person to then send to\na reporter of that's company."
+    } ]
+  }, {
+    "tStartMs": 1161480,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "So this is the email asking if they can\nintro giving a little bit of context,"
+    } ]
+  }, {
+    "tStartMs": 1166850,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "giving that really short\nbusiness description."
+    } ]
+  }, {
+    "tStartMs": 1169010,
+    "dDurationMs": 4979,
+    "segs": [ {
+      "utf8": "And the reporter was interested\nthis is the story of past company."
+    } ]
+  }, {
+    "tStartMs": 1177477,
+    "dDurationMs": 2974,
+    "segs": [ {
+      "utf8": "And here's the example of writing the news\nwave, we talked about politics and"
+    } ]
+  }, {
+    "tStartMs": 1180451,
+    "dDurationMs": 684,
+    "segs": [ {
+      "utf8": "entertainment."
+    } ]
+  }, {
+    "tStartMs": 1181135,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "Approximately being something to jump on."
+    } ]
+  }, {
+    "tStartMs": 1183195,
+    "dDurationMs": 2695,
+    "segs": [ {
+      "utf8": "It's not everyday that\nthis is an opportunity so"
+    } ]
+  }, {
+    "tStartMs": 1185890,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "this is not your common example."
+    } ]
+  }, {
+    "tStartMs": 1187740,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "But we all might remember\nlast October there was some"
+    } ]
+  }, {
+    "tStartMs": 1191360,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "tapes that were leaked of Donald Trump\nsaying lewd things on a bus."
+    } ]
+  }, {
+    "tStartMs": 1195180,
+    "dDurationMs": 5230,
+    "segs": [ {
+      "utf8": "And it was to put it mildly major news\nin the US and probably around the world."
+    } ]
+  }, {
+    "tStartMs": 1200410,
+    "dDurationMs": 3538,
+    "segs": [ {
+      "utf8": "And so this happened October eighth,\nI think."
+    } ]
+  }, {
+    "tStartMs": 1203948,
+    "dDurationMs": 6402,
+    "segs": [ {
+      "utf8": "So deepgram, another YC company their\nproduct is basically search for speech."
+    } ]
+  }, {
+    "tStartMs": 1210350,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "So they can search audio files like\nGoogle searches images, right?"
+    } ]
+  }, {
+    "tStartMs": 1214040,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "And so they saw an opportunity\nwith all this talk about"
+    } ]
+  }, {
+    "tStartMs": 1217520,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "are there more tapes is there\nanything else to discover?"
+    } ]
+  }, {
+    "tStartMs": 1220470,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "Journalists are going down\nthat path of inquiry and so"
+    } ]
+  }, {
+    "tStartMs": 1223230,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "they came in with what I would\nconsider kind of a light stun."
+    } ]
+  }, {
+    "tStartMs": 1226630,
+    "dDurationMs": 4236,
+    "segs": [ {
+      "utf8": "Which is hey, we're making our products\nfree for journalists until election day."
+    } ]
+  }, {
+    "tStartMs": 1230866,
+    "dDurationMs": 1633,
+    "segs": [ {
+      "utf8": "Have at it search for whatever."
+    } ]
+  }, {
+    "tStartMs": 1232499,
+    "dDurationMs": 2581,
+    "segs": [ {
+      "utf8": "And so they got were covered for that."
+    } ]
+  }, {
+    "tStartMs": 1235080,
+    "dDurationMs": 3446,
+    "segs": [ {
+      "utf8": "So they were able to quickly think\nabout it they put up a blog post and"
+    } ]
+  }, {
+    "tStartMs": 1238526,
+    "dDurationMs": 3214,
+    "segs": [ {
+      "utf8": "they jumped on it and\nthis is the story they got in Tech Crunch."
+    } ]
+  }, {
+    "tStartMs": 1244833,
+    "dDurationMs": 2247,
+    "segs": [ {
+      "utf8": "So those are a few examples."
+    } ]
+  }, {
+    "tStartMs": 1247080,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "You saw a few examples of pitches and\nI would say that's your number one tool."
+    } ]
+  }, {
+    "tStartMs": 1250810,
+    "dDurationMs": 2989,
+    "segs": [ {
+      "utf8": "You're very likely not in a place where\nreporters are kind of sitting on your site"
+    } ]
+  }, {
+    "tStartMs": 1253799,
+    "dDurationMs": 903,
+    "segs": [ {
+      "utf8": "refreshing your blog."
+    } ]
+  }, {
+    "tStartMs": 1254702,
+    "dDurationMs": 3857,
+    "segs": [ {
+      "utf8": "Wondering what the next news is going\nto be, so you need to get to them."
+    } ]
+  }, {
+    "tStartMs": 1258559,
+    "dDurationMs": 5891,
+    "segs": [ {
+      "utf8": "And so blog post is helpful to link\nto just to give extra information."
+    } ]
+  }, {
+    "tStartMs": 1264450,
+    "dDurationMs": 4462,
+    "segs": [ {
+      "utf8": "And don't attach like to not attach steps\nso it's a good kind of repository for"
+    } ]
+  }, {
+    "tStartMs": 1268912,
+    "dDurationMs": 4343,
+    "segs": [ {
+      "utf8": "the full story to have that if someone\nis interested they can click through."
+    } ]
+  }, {
+    "tStartMs": 1273255,
+    "dDurationMs": 2545,
+    "segs": [ {
+      "utf8": "I get questions about press releases."
+    } ]
+  }, {
+    "tStartMs": 1275800,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "They're not really for\nstart-ups, that's the truth."
+    } ]
+  }, {
+    "tStartMs": 1277610,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "It's an older medium, gosh it used\nto be even more intense than this."
+    } ]
+  }, {
+    "tStartMs": 1283340,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "I mean, there was faxes coming\ninto the newsroom that used"
+    } ]
+  }, {
+    "tStartMs": 1286650,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "to be the big utility of a press release."
+    } ]
+  }, {
+    "tStartMs": 1288870,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "And then more recently it was a good\nway to get in Google news, right?"
+    } ]
+  }, {
+    "tStartMs": 1292040,
+    "dDurationMs": 5300,
+    "segs": [ {
+      "utf8": "It got you in search results, but\nGoogle has wised up about that a lot."
+    } ]
+  }, {
+    "tStartMs": 1297340,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "So it doesn't really do that anymore."
+    } ]
+  }, {
+    "tStartMs": 1298710,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "So your blog has just as much power\nto get into the search results as"
+    } ]
+  }, {
+    "tStartMs": 1302710,
+    "dDurationMs": 1396,
+    "segs": [ {
+      "utf8": "a press release does."
+    } ]
+  }, {
+    "tStartMs": 1304106,
+    "dDurationMs": 3279,
+    "segs": [ {
+      "utf8": "And press releases if you're\ngoing to put them over the wire,"
+    } ]
+  }, {
+    "tStartMs": 1307385,
+    "dDurationMs": 2245,
+    "segs": [ {
+      "utf8": "cost a couple thousand dollars."
+    } ]
+  }, {
+    "tStartMs": 1309630,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "So it's not worth it for a startup."
+    } ]
+  }, {
+    "tStartMs": 1311600,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "Really they're a tool for public companies\nto make disclosures about market moving"
+    } ]
+  }, {
+    "tStartMs": 1316650,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "news so\nthat's the main folks that'll use it."
+    } ]
+  }, {
+    "tStartMs": 1319420,
+    "dDurationMs": 4088,
+    "segs": [ {
+      "utf8": "I guess the only other exception\nwould be if you are in an industry"
+    } ]
+  }, {
+    "tStartMs": 1323508,
+    "dDurationMs": 4257,
+    "segs": [ {
+      "utf8": "that's an older-fashioned industry\nlike banking or aviation."
+    } ]
+  }, {
+    "tStartMs": 1327765,
+    "dDurationMs": 5182,
+    "segs": [ {
+      "utf8": "Sometimes I go link to a press release on\nyour site can establish credibility for"
+    } ]
+  }, {
+    "tStartMs": 1332947,
+    "dDurationMs": 1343,
+    "segs": [ {
+      "utf8": "partners."
+    } ]
+  }, {
+    "tStartMs": 1334290,
+    "dDurationMs": 4544,
+    "segs": [ {
+      "utf8": "Not press but like partners or other\npeople that you might want to get meetings"
+    } ]
+  }, {
+    "tStartMs": 1338834,
+    "dDurationMs": 2346,
+    "segs": [ {
+      "utf8": "with for lack of other press coverage."
+    } ]
+  }, {
+    "tStartMs": 1341180,
+    "dDurationMs": 1471,
+    "segs": [ {
+      "utf8": "So there's that."
+    } ]
+  }, {
+    "tStartMs": 1342651,
+    "dDurationMs": 3099,
+    "segs": [ {
+      "utf8": "Visuals and\nassets are really great to include."
+    } ]
+  }, {
+    "tStartMs": 1345750,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "Never an attachments because attachments\nare annoying, we all know that."
+    } ]
+  }, {
+    "tStartMs": 1349283,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "But just link to them like\neither in your site or"
+    } ]
+  }, {
+    "tStartMs": 1353163,
+    "dDurationMs": 5507,
+    "segs": [ {
+      "utf8": "at the drop box link because every\nstory will use a visual anyway."
+    } ]
+  }, {
+    "tStartMs": 1358670,
+    "dDurationMs": 3124,
+    "segs": [ {
+      "utf8": "A lot of outlets want to create their\nown visual for bigger feather stories."
+    } ]
+  }, {
+    "tStartMs": 1361794,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "But for like a smaller news item they\nmight just like screenshot your website or"
+    } ]
+  }, {
+    "tStartMs": 1365934,
+    "dDurationMs": 3736,
+    "segs": [ {
+      "utf8": "find a picture of the founder\nlike speaking at some event."
+    } ]
+  }, {
+    "tStartMs": 1369670,
+    "dDurationMs": 2038,
+    "segs": [ {
+      "utf8": "But maybe you don't like that picture,\nmaybe it's not flattering."
+    } ]
+  }, {
+    "tStartMs": 1371708,
+    "dDurationMs": 2352,
+    "segs": [ {
+      "utf8": "So I always just say\nprovide your own visuals so"
+    } ]
+  }, {
+    "tStartMs": 1374060,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "hopefully they'll use one of those and\nyou'll be happy."
+    } ]
+  }, {
+    "tStartMs": 1377980,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "So I don't know why I shoved\nall this in one slide."
+    } ]
+  }, {
+    "tStartMs": 1380540,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "But the other thing I want to talk about\nin terms of official announcements"
+    } ]
+  }, {
+    "tStartMs": 1384660,
+    "dDurationMs": 1966,
+    "segs": [ {
+      "utf8": "are exclusives versus embargos."
+    } ]
+  }, {
+    "tStartMs": 1386626,
+    "dDurationMs": 3876,
+    "segs": [ {
+      "utf8": "Which could be its own slide about\nhow to really, really, really,"
+    } ]
+  }, {
+    "tStartMs": 1390502,
+    "dDurationMs": 4167,
+    "segs": [ {
+      "utf8": "really pissed off a reporter so listen\nclosely because these are important."
+    } ]
+  }, {
+    "tStartMs": 1394669,
+    "dDurationMs": 3424,
+    "segs": [ {
+      "utf8": "These are two tools\nthat are used in the PR"
+    } ]
+  }, {
+    "tStartMs": 1398093,
+    "dDurationMs": 4339,
+    "segs": [ {
+      "utf8": "world to brief a reporter\nin advance of a news date."
+    } ]
+  }, {
+    "tStartMs": 1402432,
+    "dDurationMs": 3168,
+    "segs": [ {
+      "utf8": "So that they can have a full story\nready to go on the day of the news."
+    } ]
+  }, {
+    "tStartMs": 1405600,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "You can't use them both together,\nI'm going to talk about them individually."
+    } ]
+  }, {
+    "tStartMs": 1410050,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "An exclusive is I'm going to talk to you,\nyou one reporter just me and you,"
+    } ]
+  }, {
+    "tStartMs": 1414860,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "you're getting the full story and\nthat's it."
+    } ]
+  }, {
+    "tStartMs": 1417600,
+    "dDurationMs": 4364,
+    "segs": [ {
+      "utf8": "You're the only one I'm talking to about\nthis until after you post your story."
+    } ]
+  }, {
+    "tStartMs": 1421964,
+    "dDurationMs": 1849,
+    "segs": [ {
+      "utf8": "And then if someone calls\nme I can talk to them but"
+    } ]
+  }, {
+    "tStartMs": 1423813,
+    "dDurationMs": 1907,
+    "segs": [ {
+      "utf8": "they're not going to have\nthe story ready to go."
+    } ]
+  }, {
+    "tStartMs": 1425720,
+    "dDurationMs": 1005,
+    "segs": [ {
+      "utf8": "It's yours."
+    } ]
+  }, {
+    "tStartMs": 1426725,
+    "dDurationMs": 2015,
+    "segs": [ {
+      "utf8": "That's an exclusive."
+    } ]
+  }, {
+    "tStartMs": 1428740,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "It's as serious as a monogamous relation\nlike that is you should not mess with"
+    } ]
+  }, {
+    "tStartMs": 1433030,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "an exclusive."
+    } ]
+  }, {
+    "tStartMs": 1433890,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "If you promise to give someone the story,\nit's theirs."
+    } ]
+  }, {
+    "tStartMs": 1438210,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "Got it?\nOkay."
+    } ]
+  }, {
+    "tStartMs": 1439370,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "An embargo is if you have\nbigger news that you think"
+    } ]
+  }, {
+    "tStartMs": 1442970,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "multiple reporters might cover,\nwhich is common, especially for"
+    } ]
+  }, {
+    "tStartMs": 1447130,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "a mid-sized startup that has people\nthat are kind of following their news,"
+    } ]
+  }, {
+    "tStartMs": 1451590,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "you can reach out, and say to each\nof the reporters, I have some news."
+    } ]
+  }, {
+    "tStartMs": 1456420,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "I'd like to pre-brief you on it."
+    } ]
+  }, {
+    "tStartMs": 1458370,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "The news is going out on\nJune 15 at eight AM pacific."
+    } ]
+  }, {
+    "tStartMs": 1461820,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "Would you like the news?"
+    } ]
+  }, {
+    "tStartMs": 1463710,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "Will you agree to embargo?"
+    } ]
+  }, {
+    "tStartMs": 1465230,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "And they say yes."
+    } ]
+  }, {
+    "tStartMs": 1465990,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "There goes the saying, give me the news,"
+    } ]
+  }, {
+    "tStartMs": 1467890,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "if I write a story I will not publish it\nuntil that specific time that you told me."
+    } ]
+  }, {
+    "tStartMs": 1472670,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "So the trick here is, you just need\nmake sure you're being really clear in"
+    } ]
+  }, {
+    "tStartMs": 1476780,
+    "dDurationMs": 5770,
+    "segs": [ {
+      "utf8": "communication with everyone, because if\nyou send one reporter the wrong time and"
+    } ]
+  }, {
+    "tStartMs": 1482550,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "they like post their time earlier,"
+    } ]
+  }, {
+    "tStartMs": 1484030,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "then there are four reporters that are all\nready, but they were supporting your ask."
+    } ]
+  }, {
+    "tStartMs": 1488700,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "So it's kind of a little weird, but these\nare things that exist that are tools."
+    } ]
+  }, {
+    "tStartMs": 1494530,
+    "dDurationMs": 4828,
+    "segs": [ {
+      "utf8": "I would say specifically for an exclusive,\nit's something we use a lot for"
+    } ]
+  }, {
+    "tStartMs": 1499358,
+    "dDurationMs": 3282,
+    "segs": [ {
+      "utf8": "early stage start-ups, because if\nyou're reaching out to a reporter and"
+    } ]
+  }, {
+    "tStartMs": 1502640,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "you have like that, the customer story."
+    } ]
+  }, {
+    "tStartMs": 1504290,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "The one from Funkable?"
+    } ]
+  }, {
+    "tStartMs": 1505930,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "That was actually offered as an exclusive."
+    } ]
+  }, {
+    "tStartMs": 1507810,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "So that was just kind of an extra carrot\nto say 'hey, this is a cool story,"
+    } ]
+  }, {
+    "tStartMs": 1511670,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "and we'll give it to you, just you'."
+    } ]
+  }, {
+    "tStartMs": 1514910,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "So the reporter knows okay,"
+    } ]
+  }, {
+    "tStartMs": 1515890,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "I can either take my time to\nactually talk to the customer."
+    } ]
+  }, {
+    "tStartMs": 1519030,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "And I'm not racing against\nthe clock to see because"
+    } ]
+  }, {
+    "tStartMs": 1521570,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "someone else might write it before I do,\nright?"
+    } ]
+  }, {
+    "tStartMs": 1523340,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "So it allows them to take their time."
+    } ]
+  }, {
+    "tStartMs": 1525510,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "Take a breath and\nwrite the story they want."
+    } ]
+  }, {
+    "tStartMs": 1527920,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "And also it's nice to\nnot have to compete for"
+    } ]
+  }, {
+    "tStartMs": 1529920,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "clicks on the story with other outlets."
+    } ]
+  }, {
+    "tStartMs": 1532670,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "So that's why it's used as a tool, but"
+    } ]
+  }, {
+    "tStartMs": 1536240,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "just make sure to respect it and\nuse it carefully."
+    } ]
+  }, {
+    "tStartMs": 1542710,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "So last of all, listen and be a source."
+    } ]
+  }, {
+    "tStartMs": 1546480,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "So it's one thing to reach\nout when you have news,"
+    } ]
+  }, {
+    "tStartMs": 1550590,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "but kind of on your day to day,\nyou're really just following the news and"
+    } ]
+  }, {
+    "tStartMs": 1555650,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "possibly taking opportunities\nto be a source."
+    } ]
+  }, {
+    "tStartMs": 1557610,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "So these are just a couple of things."
+    } ]
+  }, {
+    "tStartMs": 1559290,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "You guys know about Google Alerts and\nRSS feeds."
+    } ]
+  }, {
+    "tStartMs": 1561810,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "One thing you might not know\nabout is this tool called HARO."
+    } ]
+  }, {
+    "tStartMs": 1564850,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "It's Help a Reporter Out and\nthe website is helpareporter.com."
+    } ]
+  }, {
+    "tStartMs": 1570190,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "And it's free, you can subscribe to it."
+    } ]
+  }, {
+    "tStartMs": 1572410,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "It's kind of a lot,\nyou get three mondo emails every day."
+    } ]
+  }, {
+    "tStartMs": 1577260,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "And basically what it is is reporters\nwill, they're seeking a source for"
+    } ]
+  }, {
+    "tStartMs": 1581480,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "their story, so they'll actually\nsubmit a request for a source."
+    } ]
+  }, {
+    "tStartMs": 1584800,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "So hey I'm looking for"
+    } ]
+  }, {
+    "tStartMs": 1585840,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "an expert on molecular biology,\ndeadline is tomorrow at 5 PM pacific."
+    } ]
+  }, {
+    "tStartMs": 1592360,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "And so you see that."
+    } ]
+  }, {
+    "tStartMs": 1593790,
+    "dDurationMs": 3872,
+    "segs": [ {
+      "utf8": "You're an expert on molecular biology,\nso you can actually reply and"
+    } ]
+  }, {
+    "tStartMs": 1597662,
+    "dDurationMs": 3568,
+    "segs": [ {
+      "utf8": "kind of let them know about yourself and\nmaybe they can use you as a source."
+    } ]
+  }, {
+    "tStartMs": 1601230,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "So, it's a good way sometimes you can\nstrike it big and there's something right"
+    } ]
+  }, {
+    "tStartMs": 1606350,
+    "dDurationMs": 6770,
+    "segs": [ {
+      "utf8": "on the money, but it's not, I you know,\nit's not a guaranteed road to coverage."
+    } ]
+  }, {
+    "tStartMs": 1613120,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "Also some reporters will tweet\nwhen they need a source."
+    } ]
+  }, {
+    "tStartMs": 1616010,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "They'll say hey I'm looking for\nsomeone who's an expert on this."
+    } ]
+  }, {
+    "tStartMs": 1619230,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "So that's another way."
+    } ]
+  }, {
+    "tStartMs": 1620110,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "Also most, a lot of reporters\ntweet their own coverage."
+    } ]
+  }, {
+    "tStartMs": 1623320,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "So again if you're reading a reporter's\ncoverage and kind of understanding what"
+    } ]
+  }, {
+    "tStartMs": 1627220,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "motivates them to write or\nwhat types of stories are cool for them."
+    } ]
+  }, {
+    "tStartMs": 1630120,
+    "dDurationMs": 1622,
+    "segs": [ {
+      "utf8": "Twitter is a great place\nto hang out as well."
+    } ]
+  }, {
+    "tStartMs": 1636149,
+    "dDurationMs": 4308,
+    "segs": [ {
+      "utf8": "A couple quick examples of being a good\nsource I always give, I mean, the one I"
+    } ]
+  }, {
+    "tStartMs": 1640457,
+    "dDurationMs": 4243,
+    "segs": [ {
+      "utf8": "always talk about is Sam Waldman having\nworked with him he just wanted to help"
+    } ]
+  }, {
+    "tStartMs": 1644700,
+    "dDurationMs": 4573,
+    "segs": [ {
+      "utf8": "out, because he was just interested in the\nstory and so this is kind of the true test"
+    } ]
+  }, {
+    "tStartMs": 1649273,
+    "dDurationMs": 4157,
+    "segs": [ {
+      "utf8": "of the founder who gets PR from me is\nsomeone who just thinks story is cool."
+    } ]
+  }, {
+    "tStartMs": 1654440,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "Someone who actually wants reporters to\nhave the tools to put out a great story."
+    } ]
+  }, {
+    "tStartMs": 1658440,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "So he would reach out even if something\nwasn't within the realm of loop like if"
+    } ]
+  }, {
+    "tStartMs": 1661990,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "there was a story about\naugmentative reality or something,"
+    } ]
+  }, {
+    "tStartMs": 1664260,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "he would ping someone and say hey I'm\nreally interested in augmentative reality."
+    } ]
+  }, {
+    "tStartMs": 1667610,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "I know a lot about it and"
+    } ]
+  }, {
+    "tStartMs": 1668930,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "then they would call him even though\nthere wasn't a specific loop tie-in."
+    } ]
+  }, {
+    "tStartMs": 1672990,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "That was a way that he was there for\nthem so"
+    } ]
+  }, {
+    "tStartMs": 1675300,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "when we did have news they at\nleast looked at the email."
+    } ]
+  }, {
+    "tStartMs": 1678040,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "You know, so it helped just\nkind of get that credibility,"
+    } ]
+  }, {
+    "tStartMs": 1681750,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "because they knew he was interested\nin them getting a good story."
+    } ]
+  }, {
+    "tStartMs": 1685440,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "Two recent examples from penny,\nanother YC company in a recent batch."
+    } ]
+  }, {
+    "tStartMs": 1691290,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "This New York Times example was Penny\nsaw this comment that Jamie Diamond,"
+    } ]
+  }, {
+    "tStartMs": 1696750,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "who's the CEO of Chase,\nmade about innovative"
+    } ]
+  }, {
+    "tStartMs": 1701240,
+    "dDurationMs": 4985,
+    "segs": [ {
+      "utf8": "bank start-ups not holding a handle\nto the offerings that Chase has."
+    } ]
+  }, {
+    "tStartMs": 1706225,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "For their own customers, and it's kind of\ncrapping on innovative banking start ups."
+    } ]
+  }, {
+    "tStartMs": 1709455,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "And it wasn't widely covered, like it\nwas only covered in a couple places,"
+    } ]
+  }, {
+    "tStartMs": 1713395,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "I saw it in Forbes, and I noticed\nthe New York Times hadn't covered it."
+    } ]
+  }, {
+    "tStartMs": 1716215,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "And there was a specific reporter who they\nhad been continuing to read his coverage,"
+    } ]
+  }, {
+    "tStartMs": 1720635,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "Ron of the New York Times, Ron Lieber."
+    } ]
+  }, {
+    "tStartMs": 1722565,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "And they felt like Ron would be interested\nin this story, yet he hadn't covered it."
+    } ]
+  }, {
+    "tStartMs": 1725645,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "So they reached out to him,"
+    } ]
+  }, {
+    "tStartMs": 1726805,
+    "dDurationMs": 4085,
+    "segs": [ {
+      "utf8": "said hey, have you seen this news,\nwhat Jamie Diamond said?"
+    } ]
+  }, {
+    "tStartMs": 1730890,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "Here's what we think about it."
+    } ]
+  }, {
+    "tStartMs": 1731870,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "We think that innovative\nstarts do have a place."
+    } ]
+  }, {
+    "tStartMs": 1734190,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "And we have this perspective and\nI'm an expert in this."
+    } ]
+  }, {
+    "tStartMs": 1736910,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "And so he was able to jump on\nthe phone with a reporter,"
+    } ]
+  }, {
+    "tStartMs": 1739580,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "give him context from what he thought."
+    } ]
+  }, {
+    "tStartMs": 1741500,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "And he was in this story in the second\nparagraph and quoted twice."
+    } ]
+  }, {
+    "tStartMs": 1745670,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "So this story that he wouldn't\nhave been in probably, and"
+    } ]
+  }, {
+    "tStartMs": 1748970,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "if the reporter had picked up on his own,\nprobably wouldn't have been in it."
+    } ]
+  }, {
+    "tStartMs": 1752650,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "But he was in it because he was able\nto guide the reporter through it or"
+    } ]
+  }, {
+    "tStartMs": 1755810,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "at least help him get to a place where\nwhere he wanted to write about it."
+    } ]
+  }, {
+    "tStartMs": 1759530,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "And the other thing that Penny worked\non Is, they had talked to a Bloomberg"
+    } ]
+  }, {
+    "tStartMs": 1764240,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "reporter about chatbots, because\nshe had written a story about that."
+    } ]
+  }, {
+    "tStartMs": 1768010,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "And they kind of wanted to\ngive her some more experience."
+    } ]
+  }, {
+    "tStartMs": 1771660,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "I guess I didn't really\nsay what Penny did."
+    } ]
+  }, {
+    "tStartMs": 1773740,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "They're a personal finance app, so"
+    } ]
+  }, {
+    "tStartMs": 1775200,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "it's like a personal finance coach\nin your pocket, and it's a bot."
+    } ]
+  }, {
+    "tStartMs": 1779020,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "So they were talking to her about bots."
+    } ]
+  }, {
+    "tStartMs": 1781200,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "And she mentioned them, and\nthere were two stories she was working on."
+    } ]
+  }, {
+    "tStartMs": 1783970,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "One about equity, grants, and\none about diversity hiring."
+    } ]
+  }, {
+    "tStartMs": 1787890,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "And it was just kind of conversation that"
+    } ]
+  }, {
+    "tStartMs": 1790620,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "they realize they had a friend who\nknew a lot about equity grants."
+    } ]
+  }, {
+    "tStartMs": 1792950,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "They connected her to their friend and"
+    } ]
+  }, {
+    "tStartMs": 1795080,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "that was just kind of\na nice gesture they did."
+    } ]
+  }, {
+    "tStartMs": 1796730,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "And then when they were starting to\nlook for their first engineering hire,"
+    } ]
+  }, {
+    "tStartMs": 1801150,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "these two male founders with an app called\nPenny and and a female bud wanted to"
+    } ]
+  }, {
+    "tStartMs": 1806570,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "hire a female engineer to help to balance\nout their company from the beginning."
+    } ]
+  }, {
+    "tStartMs": 1810800,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "So they reached out to her and\nsaid, hey, just interestingly,"
+    } ]
+  }, {
+    "tStartMs": 1813710,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "I know you were interested in this,\nwe are actually doing this now."
+    } ]
+  }, {
+    "tStartMs": 1816310,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "So anyway, hope you're having a good day,\nthat's what we're doing."
+    } ]
+  }, {
+    "tStartMs": 1819090,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "So she got back with them and said, hey,"
+    } ]
+  }, {
+    "tStartMs": 1820640,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "I want to profile you through\nthe whole hiring process."
+    } ]
+  }, {
+    "tStartMs": 1822710,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "So she shadowed them to this in-depth\npodcast on their hiring process."
+    } ]
+  }, {
+    "tStartMs": 1826730,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "So, this wasn't the story that they dreamt\nof in Bloomberg probably, like a story of"
+    } ]
+  }, {
+    "tStartMs": 1831120,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "the hiring process versus their business,\nbut is was a great way to develop this"
+    } ]
+  }, {
+    "tStartMs": 1835760,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "relationship with this reporter, the piece\nended up turning out really great."
+    } ]
+  }, {
+    "tStartMs": 1838780,
+    "dDurationMs": 5860,
+    "segs": [ {
+      "utf8": "They did end up making a hire, so this to\nme is just a good example of a founder"
+    } ]
+  }, {
+    "tStartMs": 1844640,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "that gets a good story and is like, will\ninvest in just kind of making that happen."
+    } ]
+  }, {
+    "tStartMs": 1852360,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "So this is kind of it, I think some,\nthe other tools that you have"
+    } ]
+  }, {
+    "tStartMs": 1856880,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "are responding to articles, so if there's\nan article that you might even disagree"
+    } ]
+  }, {
+    "tStartMs": 1862200,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "with, or have a different point of view,\nthat's another opportunity to reach out."
+    } ]
+  }, {
+    "tStartMs": 1866030,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "So it's not always just news-driven or\ntrend-driven."
+    } ]
+  }, {
+    "tStartMs": 1868840,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "It could just be, hey, you wrote this."
+    } ]
+  }, {
+    "tStartMs": 1870830,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "I don't know if you ever\nthought about it this way,"
+    } ]
+  }, {
+    "tStartMs": 1872250,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "but if you ever want to explore this side,\nlet me know, I'm here."
+    } ]
+  }, {
+    "tStartMs": 1876960,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "And then also, the media's changing."
+    } ]
+  }, {
+    "tStartMs": 1881510,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "Getting an article written about\nyou isn't the only way for"
+    } ]
+  }, {
+    "tStartMs": 1885580,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "someone to start seeing you\nas an authority, right?"
+    } ]
+  }, {
+    "tStartMs": 1888440,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "So, there are small things you can\ndo like commenting on an article,"
+    } ]
+  }, {
+    "tStartMs": 1892130,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "not self-promotional,\nnot plugging your business in any big way,"
+    } ]
+  }, {
+    "tStartMs": 1895720,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "just as an interested\nperson in this topic."
+    } ]
+  }, {
+    "tStartMs": 1898530,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "Commenting on our article on Reddit,\nQuora,"
+    } ]
+  }, {
+    "tStartMs": 1901420,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "and even creating your own\ncontent on your blog or a medium."
+    } ]
+  }, {
+    "tStartMs": 1905640,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "These are good ways to start just kind\nof dipping your toe in establishing your"
+    } ]
+  }, {
+    "tStartMs": 1909090,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "credibility in the field\nthat you operate in."
+    } ]
+  }, {
+    "tStartMs": 1911420,
+    "dDurationMs": 6590,
+    "segs": [ {
+      "utf8": "So those are some small things you can do,\nand questions?"
+    } ]
+  }, {
+    "tStartMs": 1919200,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "And actually, as a surprise, we have\nSteven Levy here who is at Back Channel."
+    } ]
+  }, {
+    "tStartMs": 1925310,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "Come on up Steven."
+    } ]
+  }, {
+    "tStartMs": 1926410,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "And formerly at Wired and\nNewsweek way back."
+    } ]
+  }, {
+    "tStartMs": 1931050,
+    "dDurationMs": 965,
+    "segs": [ {
+      "utf8": "And he is surprised, so"
+    } ]
+  }, {
+    "tStartMs": 1932015,
+    "dDurationMs": 2185,
+    "segs": [ {
+      "utf8": "this is a journalist you can\nask questions to as well."
+    } ]
+  }, {
+    "tStartMs": 1934200,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "So you can either ask me or the person who\nis on the other line of these questions."
+    } ]
+  }, {
+    "tStartMs": 1938160,
+    "dDurationMs": 3062,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, and actually this was a super\nclueful presentation, I have to say,-"
+    } ]
+  }, {
+    "tStartMs": 1941222,
+    "dDurationMs": 584,
+    "segs": [ {
+      "utf8": "\u003e\u003e Well thank you, Stephen."
+    } ]
+  }, {
+    "tStartMs": 1941806,
+    "dDurationMs": 586,
+    "segs": [ {
+      "utf8": "\u003e\u003e Right."
+    } ]
+  }, {
+    "tStartMs": 1942392,
+    "dDurationMs": 4108,
+    "segs": [ {
+      "utf8": "And you don't hear that from\nall people in the PR district."
+    } ]
+  }, {
+    "tStartMs": 1946500,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think that's true, yeah."
+    } ]
+  }, {
+    "tStartMs": 1948040,
+    "dDurationMs": 725,
+    "segs": [ {
+      "utf8": "\u003e\u003e So very good."
+    } ]
+  }, {
+    "tStartMs": 1948765,
+    "dDurationMs": 2541,
+    "segs": [ {
+      "utf8": "\u003e\u003e We do have a question right back there."
+    } ]
+  }, {
+    "tStartMs": 1951306,
+    "dDurationMs": 3762,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, I was just trying to understand\nlike the advantages of like the exclusive"
+    } ]
+  }, {
+    "tStartMs": 1955068,
+    "dDurationMs": 1282,
+    "segs": [ {
+      "utf8": "versus non-exclusive."
+    } ]
+  }, {
+    "tStartMs": 1956350,
+    "dDurationMs": 3447,
+    "segs": [ {
+      "utf8": "So I imagine that being non-exclusive\ncould potentially lead to more press,"
+    } ]
+  }, {
+    "tStartMs": 1959797,
+    "dDurationMs": 2296,
+    "segs": [ {
+      "utf8": "they can at least indicate like say,\ncomfortable,"
+    } ]
+  }, {
+    "tStartMs": 1962093,
+    "dDurationMs": 3496,
+    "segs": [ {
+      "utf8": "I think comment about it like cool, so\nthere is like getting a better story, but"
+    } ]
+  }, {
+    "tStartMs": 1965589,
+    "dDurationMs": 3021,
+    "segs": [ {
+      "utf8": "what are some of the other\nadvantages of doing exclusive?"
+    } ]
+  }, {
+    "tStartMs": 1968610,
+    "dDurationMs": 1778,
+    "segs": [ {
+      "utf8": "\u003e\u003e Stephen can you repeat the question?"
+    } ]
+  }, {
+    "tStartMs": 1970388,
+    "dDurationMs": 2174,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e Repeat it, so the question is,"
+    } ]
+  }, {
+    "tStartMs": 1972562,
+    "dDurationMs": 3639,
+    "segs": [ {
+      "utf8": "what are the advantages of\ndoing exclusive versus embargo,"
+    } ]
+  }, {
+    "tStartMs": 1976201,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "because what your understanding was that\nif you do an embargo you get more stories."
+    } ]
+  }, {
+    "tStartMs": 1980931,
+    "dDurationMs": 541,
+    "segs": [ {
+      "utf8": "You want to go off that?"
+    } ]
+  }, {
+    "tStartMs": 1981472,
+    "dDurationMs": 5125,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure, yeah I'm dealing with\nthis a lot for what I do."
+    } ]
+  }, {
+    "tStartMs": 1986597,
+    "dDurationMs": 4946,
+    "segs": [ {
+      "utf8": "I much prefer exclusives,\nthe publication I founded and"
+    } ]
+  }, {
+    "tStartMs": 1991543,
+    "dDurationMs": 5357,
+    "segs": [ {
+      "utf8": "write for called Backchannel is\nwe don't do a lot of stories,"
+    } ]
+  }, {
+    "tStartMs": 1996900,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "we're not a trade\npublication like Techfront."
+    } ]
+  }, {
+    "tStartMs": 2001140,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "So we're not going to cover everything."
+    } ]
+  }, {
+    "tStartMs": 2002750,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "We tried to cover things that are special\nand we could tell things in depth."
+    } ]
+  }, {
+    "tStartMs": 2006090,
+    "dDurationMs": 2924,
+    "segs": [ {
+      "utf8": "So for us,\nit's important to have an exclusive."
+    } ]
+  }, {
+    "tStartMs": 2009014,
+    "dDurationMs": 4168,
+    "segs": [ {
+      "utf8": "We don't want to write the generic\nstory that everyone else writes there."
+    } ]
+  }, {
+    "tStartMs": 2013182,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "And the other problem\nwith embargos is that,"
+    } ]
+  }, {
+    "tStartMs": 2017032,
+    "dDurationMs": 4557,
+    "segs": [ {
+      "utf8": "first of what you have has to\nbe important to get a lot of"
+    } ]
+  }, {
+    "tStartMs": 2021589,
+    "dDurationMs": 5013,
+    "segs": [ {
+      "utf8": "reporters involved in there for\na non-exclusive story."
+    } ]
+  }, {
+    "tStartMs": 2026602,
+    "dDurationMs": 4783,
+    "segs": [ {
+      "utf8": "And what often happens is\nthat someone gets wind of it."
+    } ]
+  }, {
+    "tStartMs": 2031385,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "And then someone will tweet, there is\na company that does x and there's four"
+    } ]
+  }, {
+    "tStartMs": 2035575,
+    "dDurationMs": 4518,
+    "segs": [ {
+      "utf8": "reporters sitting there with a story and\none of them will have an editor that says,"
+    } ]
+  }, {
+    "tStartMs": 2040093,
+    "dDurationMs": 3296,
+    "segs": [ {
+      "utf8": "That's it the embargo's broken,\nlet's just go with it."
+    } ]
+  }, {
+    "tStartMs": 2043389,
+    "dDurationMs": 3026,
+    "segs": [ {
+      "utf8": "So I would say well\nover half the embargos,"
+    } ]
+  }, {
+    "tStartMs": 2046415,
+    "dDurationMs": 4891,
+    "segs": [ {
+      "utf8": "I've ever been involved with get\nbroken and there's bad feelings."
+    } ]
+  }, {
+    "tStartMs": 2051306,
+    "dDurationMs": 1458,
+    "segs": [ {
+      "utf8": "\u003e\u003e I would have said 25%."
+    } ]
+  }, {
+    "tStartMs": 2052764,
+    "dDurationMs": 1836,
+    "segs": [ {
+      "utf8": "Half is, wow.\n\u003e\u003e I say over half."
+    } ]
+  }, {
+    "tStartMs": 2054600,
+    "dDurationMs": 2831,
+    "segs": [ {
+      "utf8": "\u003e\u003e Well, I mean,\nyou know better than I do, whoa."
+    } ]
+  }, {
+    "tStartMs": 2057431,
+    "dDurationMs": 4661,
+    "segs": [ {
+      "utf8": "\u003e\u003e And my pet peeve is always if a big\npublication like Business Week or"
+    } ]
+  }, {
+    "tStartMs": 2062092,
+    "dDurationMs": 4414,
+    "segs": [ {
+      "utf8": "the New York Times breaks\nan embargo sometimes accidentally,"
+    } ]
+  }, {
+    "tStartMs": 2066506,
+    "dDurationMs": 4013,
+    "segs": [ {
+      "utf8": "we thought it was west coast time or\nsomething like that."
+    } ]
+  }, {
+    "tStartMs": 2072020,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "They never suffer consequences there."
+    } ]
+  }, {
+    "tStartMs": 2074389,
+    "dDurationMs": 667,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\nExactly."
+    } ]
+  }, {
+    "tStartMs": 2075056,
+    "dDurationMs": 4033,
+    "segs": [ {
+      "utf8": "\u003e\u003e But I think I argue for,\nif you have an important story to tell and"
+    } ]
+  }, {
+    "tStartMs": 2079089,
+    "dDurationMs": 4635,
+    "segs": [ {
+      "utf8": "particularly if it's the complex story\nthat can't be summed up neatly in"
+    } ]
+  }, {
+    "tStartMs": 2083724,
+    "dDurationMs": 2988,
+    "segs": [ {
+      "utf8": "a sentence, but\nwhat you have is really cool and"
+    } ]
+  }, {
+    "tStartMs": 2086712,
+    "dDurationMs": 4418,
+    "segs": [ {
+      "utf8": "needs an explanation,\nthen you really want an exclusive story."
+    } ]
+  }, {
+    "tStartMs": 2091130,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "A reporter who's going to\nfind it worthwhile"
+    } ]
+  }, {
+    "tStartMs": 2094050,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "to spend a lot of time with you and\nyour company and tell a definitive story."
+    } ]
+  }, {
+    "tStartMs": 2098000,
+    "dDurationMs": 4899,
+    "segs": [ {
+      "utf8": "You put it on the Web,\neveryone gets to read it and for example,"
+    } ]
+  }, {
+    "tStartMs": 2102899,
+    "dDurationMs": 4158,
+    "segs": [ {
+      "utf8": "I did a story about this\ncompany called Viv which was,"
+    } ]
+  }, {
+    "tStartMs": 2107057,
+    "dDurationMs": 3249,
+    "segs": [ {
+      "utf8": "people used to do the Siri product there."
+    } ]
+  }, {
+    "tStartMs": 2110306,
+    "dDurationMs": 2831,
+    "segs": [ {
+      "utf8": "I did it for Wired,\nit was actually probably my"
+    } ]
+  }, {
+    "tStartMs": 2113137,
+    "dDurationMs": 4877,
+    "segs": [ {
+      "utf8": "last story in the magazine until this\nweek, actually, was a couple years ago."
+    } ]
+  }, {
+    "tStartMs": 2118014,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "And they actually used that on their\nwebsite to explain themselves for"
+    } ]
+  }, {
+    "tStartMs": 2122454,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "a couple years."
+    } ]
+  }, {
+    "tStartMs": 2123514,
+    "dDurationMs": 1208,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 2124722,
+    "dDurationMs": 5616,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, and I think that's the key point\nabout this is if someone can go deeper,"
+    } ]
+  }, {
+    "tStartMs": 2130338,
+    "dDurationMs": 3232,
+    "segs": [ {
+      "utf8": "then as a business, that's a tool for you."
+    } ]
+  }, {
+    "tStartMs": 2133570,
+    "dDurationMs": 1986,
+    "segs": [ {
+      "utf8": "It's like a part of\na tapestry of your company."
+    } ]
+  }, {
+    "tStartMs": 2135556,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "It's kind of a top of the search results."
+    } ]
+  }, {
+    "tStartMs": 2137990,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "It's something that someone\ncan actually take and read and"
+    } ]
+  }, {
+    "tStartMs": 2140550,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "fall in love with your company."
+    } ]
+  }, {
+    "tStartMs": 2142060,
+    "dDurationMs": 2802,
+    "segs": [ {
+      "utf8": "Especially for recruiting,\npartnerships like"
+    } ]
+  }, {
+    "tStartMs": 2144862,
+    "dDurationMs": 4038,
+    "segs": [ {
+      "utf8": "that story is in your email signature,\nand you can really cherish it."
+    } ]
+  }, {
+    "tStartMs": 2148900,
+    "dDurationMs": 2657,
+    "segs": [ {
+      "utf8": "I think there's a question\nright behind you."
+    } ]
+  }, {
+    "tStartMs": 2151557,
+    "dDurationMs": 4578,
+    "segs": [ {
+      "utf8": "\u003e\u003e Stephen, could you go through some of\nthe major different types of publications?"
+    } ]
+  }, {
+    "tStartMs": 2156135,
+    "dDurationMs": 3988,
+    "segs": [ {
+      "utf8": "There is TechCrunch, there is New York\nTimes and sort of like mainstream media,"
+    } ]
+  }, {
+    "tStartMs": 2160123,
+    "dDurationMs": 4049,
+    "segs": [ {
+      "utf8": "but then there's the new wave of media\ncompanies on media and then there's wait,"
+    } ]
+  }, {
+    "tStartMs": 2164172,
+    "dDurationMs": 2425,
+    "segs": [ {
+      "utf8": "but why because there's\nall these different types?"
+    } ]
+  }, {
+    "tStartMs": 2166597,
+    "dDurationMs": 2223,
+    "segs": [ {
+      "utf8": "Can you sort of go through the pros and"
+    } ]
+  }, {
+    "tStartMs": 2168820,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "cons to the different sort of\nmajor categories that you see?"
+    } ]
+  }, {
+    "tStartMs": 2173540,
+    "dDurationMs": 5495,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, sure, I think ultimately\nwhen you're going to do your pitch"
+    } ]
+  }, {
+    "tStartMs": 2179035,
+    "dDurationMs": 4395,
+    "segs": [ {
+      "utf8": ",you're going to do what Sharon says and\nreally get yourself familiar with them."
+    } ]
+  }, {
+    "tStartMs": 2183430,
+    "dDurationMs": 4971,
+    "segs": [ {
+      "utf8": "But you know, the larger distinctions\nis that a publication like TechCrunch,"
+    } ]
+  }, {
+    "tStartMs": 2188401,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "you know, considers itself almost\ndefinitive to say anything important"
+    } ]
+  }, {
+    "tStartMs": 2193001,
+    "dDurationMs": 2096,
+    "segs": [ {
+      "utf8": "in the industry we're going to do."
+    } ]
+  }, {
+    "tStartMs": 2195097,
+    "dDurationMs": 5138,
+    "segs": [ {
+      "utf8": "So I don't know if YC still does this,\nbut when I last did a dive in"
+    } ]
+  }, {
+    "tStartMs": 2200235,
+    "dDurationMs": 6473,
+    "segs": [ {
+      "utf8": "a batch they had almost an informal\nrelationship that any company's time came,"
+    } ]
+  }, {
+    "tStartMs": 2206708,
+    "dDurationMs": 6681,
+    "segs": [ {
+      "utf8": "you know, TechCrunch would basically run\ntheir verbal press release, you know."
+    } ]
+  }, {
+    "tStartMs": 2213389,
+    "dDurationMs": 2213,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e They have a call scheduled, and"
+    } ]
+  }, {
+    "tStartMs": 2215602,
+    "dDurationMs": 1995,
+    "segs": [ {
+      "utf8": "someone would read it out there."
+    } ]
+  }, {
+    "tStartMs": 2217597,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "I don't know what,\nthere are so many companies-"
+    } ]
+  }, {
+    "tStartMs": 2219097,
+    "dDurationMs": 1667,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, there are so many more companies."
+    } ]
+  }, {
+    "tStartMs": 2220764,
+    "dDurationMs": 1918,
+    "segs": [ {
+      "utf8": "It's a top target for\na lot like you and me."
+    } ]
+  }, {
+    "tStartMs": 2222682,
+    "dDurationMs": 3344,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, yeah, because they're\ngoing to do a lot of stuff there and"
+    } ]
+  }, {
+    "tStartMs": 2226026,
+    "dDurationMs": 2094,
+    "segs": [ {
+      "utf8": "they're interested in the business."
+    } ]
+  }, {
+    "tStartMs": 2228120,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "And other traditional publications,\nagain, they're not going to do as much."
+    } ]
+  }, {
+    "tStartMs": 2233770,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "They're going to figure out,\nis this significant in a business sense?"
+    } ]
+  }, {
+    "tStartMs": 2237500,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "Or a technology sense in which case,\n,actually you might have to"
+    } ]
+  }, {
+    "tStartMs": 2241160,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "consider a different reporter for\none of those publications there, you know."
+    } ]
+  }, {
+    "tStartMs": 2245510,
+    "dDurationMs": 5056,
+    "segs": [ {
+      "utf8": "If your company is an AI company,\nyou're going to talk to the person who"
+    } ]
+  }, {
+    "tStartMs": 2250566,
+    "dDurationMs": 5333,
+    "segs": [ {
+      "utf8": "covers AI as oppose to the retail thing,\nif you're a commerce company."
+    } ]
+  }, {
+    "tStartMs": 2255899,
+    "dDurationMs": 1241,
+    "segs": [ {
+      "utf8": "And a lot of the newer publications."
+    } ]
+  }, {
+    "tStartMs": 2257140,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "My Publications started on Medium,\nwe started actually as part of Medium."
+    } ]
+  }, {
+    "tStartMs": 2262150,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "Again, lots of different kinds of stuff."
+    } ]
+  }, {
+    "tStartMs": 2264760,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "Some of them are really focused\non what startup life is like."
+    } ]
+  }, {
+    "tStartMs": 2268120,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "And then in which case,\nyou might have something unique to offer."
+    } ]
+  }, {
+    "tStartMs": 2271610,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "We do a thing in my publication,"
+    } ]
+  }, {
+    "tStartMs": 2273430,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "because a lot of people in this community\nreads called war stories, that if some,"
+    } ]
+  }, {
+    "tStartMs": 2279540,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "when it's a really interesting story\nto tell, like about what they do,"
+    } ]
+  }, {
+    "tStartMs": 2283930,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "typically actually, people who've already\nestablished themselves and talked about"
+    } ]
+  }, {
+    "tStartMs": 2290780,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "a crucial part in the formation of\ntheir company, but you know, even so,"
+    } ]
+  }, {
+    "tStartMs": 2295130,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "some of the younger companies I've seen\nthere, how the story's interesting enough."
+    } ]
+  }, {
+    "tStartMs": 2301020,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "We did it, we did one with,\nwhat's it, instaArt?"
+    } ]
+  }, {
+    "tStartMs": 2305150,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "\u003e\u003e Instacart?"
+    } ]
+  }, {
+    "tStartMs": 2305790,
+    "dDurationMs": 590,
+    "segs": [ {
+      "utf8": "\u003e\u003e InstaArt."
+    } ]
+  }, {
+    "tStartMs": 2306380,
+    "dDurationMs": 4551,
+    "segs": [ {
+      "utf8": "The art one that does Chris Chan,\nI was somehow captivated with."
+    } ]
+  }, {
+    "tStartMs": 2310931,
+    "dDurationMs": 6597,
+    "segs": [ {
+      "utf8": "He was this young guy from Detroit\nwho wound up being a sole founder,"
+    } ]
+  }, {
+    "tStartMs": 2317528,
+    "dDurationMs": 5786,
+    "segs": [ {
+      "utf8": "did a few pivots and\nwound up to have these people in Hong Kong"
+    } ]
+  }, {
+    "tStartMs": 2323314,
+    "dDurationMs": 5346,
+    "segs": [ {
+      "utf8": "create paintings based on\nyour photographs, right?"
+    } ]
+  }, {
+    "tStartMs": 2328660,
+    "dDurationMs": 2021,
+    "segs": [ {
+      "utf8": "Do you remember that company?"
+    } ]
+  }, {
+    "tStartMs": 2330681,
+    "dDurationMs": 875,
+    "segs": [ {
+      "utf8": "\u003e\u003e Is the painting?"
+    } ]
+  }, {
+    "tStartMs": 2331556,
+    "dDurationMs": 2364,
+    "segs": [ {
+      "utf8": "\u003e\u003e Is the painting, yeah,."
+    } ]
+  }, {
+    "tStartMs": 2333920,
+    "dDurationMs": 3595,
+    "segs": [ {
+      "utf8": "And I followed him, he was helpful,\nagain, against the sewers thing."
+    } ]
+  }, {
+    "tStartMs": 2337515,
+    "dDurationMs": 655,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 2338170,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "\u003e\u003e He was helpful to me,"
+    } ]
+  }, {
+    "tStartMs": 2339490,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "talking about his life as a startup when\nI did a story about that badge and then,"
+    } ]
+  }, {
+    "tStartMs": 2344560,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "later I was connected with him and\nwound up writing about his company."
+    } ]
+  }, {
+    "tStartMs": 2348090,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, that's great."
+    } ]
+  }, {
+    "tStartMs": 2349500,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "I think, and just to add onto\nthe tech crunch element too,"
+    } ]
+  }, {
+    "tStartMs": 2353880,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "when companies are in YC, often times\ntheir goal after YC is to get investment,"
+    } ]
+  }, {
+    "tStartMs": 2358760,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "which is TechCrunch tends\nto be their top target."
+    } ]
+  }, {
+    "tStartMs": 2361550,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "It's not every company that has\nthat as their top target, but"
+    } ]
+  }, {
+    "tStartMs": 2363780,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "if you think about that,\nwho's your audience?"
+    } ]
+  }, {
+    "tStartMs": 2365400,
+    "dDurationMs": 2905,
+    "segs": [ {
+      "utf8": "If your audience is investors,\nmaybe the outlet is TechCrunch."
+    } ]
+  }, {
+    "tStartMs": 2370638,
+    "dDurationMs": 3192,
+    "segs": [ {
+      "utf8": "So, I'm just wondering about the benefits\nof kind of reaching out to reporters"
+    } ]
+  }, {
+    "tStartMs": 2373830,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "versus generating your own\nPR with media articles, or"
+    } ]
+  }, {
+    "tStartMs": 2378130,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "Twitter, or Facebook, or\nother forms of social media."
+    } ]
+  }, {
+    "tStartMs": 2381240,
+    "dDurationMs": 4456,
+    "segs": [ {
+      "utf8": "When you feel like you really need to\nkind of reach out to reporters to kind of"
+    } ]
+  }, {
+    "tStartMs": 2385696,
+    "dDurationMs": 2777,
+    "segs": [ {
+      "utf8": "generate the kind of\npublicity that [INAUDIBLE]"
+    } ]
+  }, {
+    "tStartMs": 2388473,
+    "dDurationMs": 917,
+    "segs": [ {
+      "utf8": "\u003e\u003e The question is,"
+    } ]
+  }, {
+    "tStartMs": 2389390,
+    "dDurationMs": 4159,
+    "segs": [ {
+      "utf8": "how do you weigh reaching out to reporters\nagainst things that you can do yourself"
+    } ]
+  }, {
+    "tStartMs": 2393549,
+    "dDurationMs": 3676,
+    "segs": [ {
+      "utf8": "like writing media articles and\nbeing active on social media?"
+    } ]
+  }, {
+    "tStartMs": 2397225,
+    "dDurationMs": 1495,
+    "segs": [ {
+      "utf8": "I'm sure you have an opinion."
+    } ]
+  }, {
+    "tStartMs": 2398720,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "My opinion is pretty brief,\nit's that they're not mutually exclusive."
+    } ]
+  }, {
+    "tStartMs": 2402500,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "I think that your story through\nyour voice is amazing and"
+    } ]
+  }, {
+    "tStartMs": 2406230,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "if you're able to start developing\ncontent that's on point for"
+    } ]
+  }, {
+    "tStartMs": 2410030,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "your customers, and people who are\nfollowing your company, that's amazing."
+    } ]
+  }, {
+    "tStartMs": 2414630,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "And that's helpful for SEO so"
+    } ]
+  }, {
+    "tStartMs": 2416440,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "from a pure like business standpoint,\nit's helpful but it's also really"
+    } ]
+  }, {
+    "tStartMs": 2421950,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "great to create a dialogue where you can\nactually answer your customer's problems."
+    } ]
+  }, {
+    "tStartMs": 2426400,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "The other thing that's helpful is to have\na third-party validate your business"
+    } ]
+  }, {
+    "tStartMs": 2430230,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "by thinking it's cool right and\nwriting a piece on it."
+    } ]
+  }, {
+    "tStartMs": 2435460,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's generally right, but"
+    } ]
+  }, {
+    "tStartMs": 2436580,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "if everything is out in the medium story-\n\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 2439280,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's a little less delicious for\na reporter to do that."
+    } ]
+  }, {
+    "tStartMs": 2444570,
+    "dDurationMs": 4875,
+    "segs": [ {
+      "utf8": "I did a story about a start-up\ncalled Bonsai recently,"
+    } ]
+  }, {
+    "tStartMs": 2449445,
+    "dDurationMs": 4668,
+    "segs": [ {
+      "utf8": "and interestingly that came\nfrom a relationship I had"
+    } ]
+  }, {
+    "tStartMs": 2454113,
+    "dDurationMs": 3734,
+    "segs": [ {
+      "utf8": "with a PR person who\nreally knows my work and"
+    } ]
+  }, {
+    "tStartMs": 2457847,
+    "dDurationMs": 5289,
+    "segs": [ {
+      "utf8": "knows this is a guy who likes to\ndo that really move the ball and"
+    } ]
+  }, {
+    "tStartMs": 2463136,
+    "dDurationMs": 6874,
+    "segs": [ {
+      "utf8": "this is something different there that I\nthink is going to meet Steven's needs."
+    } ]
+  }, {
+    "tStartMs": 2470010,
+    "dDurationMs": 4595,
+    "segs": [ {
+      "utf8": "And they had those and the stuff are\nmedium, and I look hard at that to say,"
+    } ]
+  }, {
+    "tStartMs": 2474605,
+    "dDurationMs": 2725,
+    "segs": [ {
+      "utf8": "boy, did they give their story away."
+    } ]
+  }, {
+    "tStartMs": 2477330,
+    "dDurationMs": 6342,
+    "segs": [ {
+      "utf8": "Even though obviously if you just put\nup stuff on media, and not necessarily,"
+    } ]
+  }, {
+    "tStartMs": 2483672,
+    "dDurationMs": 5589,
+    "segs": [ {
+      "utf8": "it therefore would be pretty rare\nto get a huge readership from that."
+    } ]
+  }, {
+    "tStartMs": 2489261,
+    "dDurationMs": 4713,
+    "segs": [ {
+      "utf8": "I'd say ultimately then, it doesn't\nreally matter whether many people"
+    } ]
+  }, {
+    "tStartMs": 2493974,
+    "dDurationMs": 3496,
+    "segs": [ {
+      "utf8": "have read it but\nif you got what you wanted and took off,"
+    } ]
+  }, {
+    "tStartMs": 2497470,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "it might make a reporter think twice to\nsay gee that story's been told already."
+    } ]
+  }, {
+    "tStartMs": 2502810,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, I think that might have blown\npast the common sense point of the big"
+    } ]
+  }, {
+    "tStartMs": 2506810,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "part of the news is that it's new."
+    } ]
+  }, {
+    "tStartMs": 2508380,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "Like that someone hasn't\ntalked about it yet."
+    } ]
+  }, {
+    "tStartMs": 2510030,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "And that's a compelling point for\nreporters."
+    } ]
+  }, {
+    "tStartMs": 2514170,
+    "dDurationMs": 1975,
+    "segs": [ {
+      "utf8": "Any other questions?"
+    } ]
+  }, {
+    "tStartMs": 2516145,
+    "dDurationMs": 3627,
+    "segs": [ {
+      "utf8": "\u003e\u003e When you talk about the balance\nbetween sort of like crafting and"
+    } ]
+  }, {
+    "tStartMs": 2519772,
+    "dDurationMs": 4434,
+    "segs": [ {
+      "utf8": "scaffolding a story that you directly\ngive to reporters versus letting them do"
+    } ]
+  }, {
+    "tStartMs": 2524206,
+    "dDurationMs": 1684,
+    "segs": [ {
+      "utf8": "what they want with it."
+    } ]
+  }, {
+    "tStartMs": 2525890,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "Because on one hand,\nit's less work for them."
+    } ]
+  }, {
+    "tStartMs": 2527470,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "But on the other hand, they sort\nof exercise less creativity if you"
+    } ]
+  }, {
+    "tStartMs": 2532220,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "just give them a narrative they can\ncopy and paste into their article."
+    } ]
+  }, {
+    "tStartMs": 2535890,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "\u003e\u003e So the question is, and\nI'm going to ask Steven to answer it,"
+    } ]
+  }, {
+    "tStartMs": 2538790,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "is what's the balance between\ndoing a lot of pre-work and"
+    } ]
+  }, {
+    "tStartMs": 2543360,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "giving kind of like an outline to\na reporter, as you said scaffolding,"
+    } ]
+  }, {
+    "tStartMs": 2547430,
+    "dDurationMs": 4282,
+    "segs": [ {
+      "utf8": "versus just letting\na reporter run with it."
+    } ]
+  }, {
+    "tStartMs": 2551712,
+    "dDurationMs": 5618,
+    "segs": [ {
+      "utf8": "\u003e\u003e You're going to need to focus\nin order to explain what it is,"
+    } ]
+  }, {
+    "tStartMs": 2557330,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "but once the things get rolling,"
+    } ]
+  }, {
+    "tStartMs": 2561250,
+    "dDurationMs": 6830,
+    "segs": [ {
+      "utf8": "the reporter is going to want to\ntake on the thing there."
+    } ]
+  }, {
+    "tStartMs": 2568080,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "And people, reporters,"
+    } ]
+  }, {
+    "tStartMs": 2571000,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "just don't like being directed,\nor saying, this is our story."
+    } ]
+  }, {
+    "tStartMs": 2575550,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "Don't pay attention to that."
+    } ]
+  }, {
+    "tStartMs": 2578250,
+    "dDurationMs": 5713,
+    "segs": [ {
+      "utf8": "So once you open the door, we're in."
+    } ]
+  }, {
+    "tStartMs": 2583963,
+    "dDurationMs": 4717,
+    "segs": [ {
+      "utf8": "I hope what you want to say is\ninteresting enough to keep us from"
+    } ]
+  }, {
+    "tStartMs": 2588680,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "what we find interesting."
+    } ]
+  }, {
+    "tStartMs": 2590870,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "\u003e\u003e And I think pre-work is helpful,\nat least in my luck getting responses from"
+    } ]
+  }, {
+    "tStartMs": 2595870,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "folks, because you have to make sure\nthat they get that it's a cool story."
+    } ]
+  }, {
+    "tStartMs": 2599190,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "So just saying, this is my company, you're\nfat, is maybe not going to be enough."
+    } ]
+  }, {
+    "tStartMs": 2603330,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "You need to talk to them about the cool\nthing you're doing that they might be"
+    } ]
+  }, {
+    "tStartMs": 2605920,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "interested in, and it also brings up\nanother point that there are no rewrites."
+    } ]
+  }, {
+    "tStartMs": 2609960,
+    "dDurationMs": 3886,
+    "segs": [ {
+      "utf8": "[LAUGH] So a reporter gets to have\ntheir time with your story and"
+    } ]
+  }, {
+    "tStartMs": 2613846,
+    "dDurationMs": 3121,
+    "segs": [ {
+      "utf8": "you don't kind of get to review a draft or\nedit it,"
+    } ]
+  }, {
+    "tStartMs": 2616967,
+    "dDurationMs": 3975,
+    "segs": [ {
+      "utf8": "which I know seems common sense but\nit is a question I get a lot."
+    } ]
+  }, {
+    "tStartMs": 2620942,
+    "dDurationMs": 3166,
+    "segs": [ {
+      "utf8": "Any other questions?"
+    } ]
+  }, {
+    "tStartMs": 2624108,
+    "dDurationMs": 2545,
+    "segs": [ {
+      "utf8": "Okay, thank you, and thank you to\nour surprise guest, Steven Levy."
+    } ]
+  }, {
+    "tStartMs": 2626653,
+    "dDurationMs": 512,
+    "segs": [ {
+      "utf8": "Thank you."
+    } ]
+  }, {
+    "tStartMs": 2627165,
+    "dDurationMs": 2776,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]"
+    } ]
+  } ]
+}

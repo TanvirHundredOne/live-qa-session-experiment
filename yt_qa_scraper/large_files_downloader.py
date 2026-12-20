@@ -49,50 +49,52 @@ def download_transcript(url, folder, langs=("en-orig"), max_tries=5):
     vid = video_code(url)
 
     def find():
-        files = sorted(folder.glob(f"{vid}.*.json3"))
+        files = sorted(folder.glob(f"{vid}.en.json3"))
         return files[0] if files else None
 
     if find():
         return find()
 
-    for lang in langs:
-        opts = {
-            "skip_download": True,
-            "writesubtitles": False,
-            "writeautomaticsub": True,
-            "subtitleslangs": ["en-orig"],
-            "subtitlesformat": "json3",
-            "outtmpl": str(folder / "%(id)s"),
-            "quiet": False,
-            "verbose": True,
-            "noplaylist": True,
-        }
+    # for lang in langs:
+    opts = {
+        "skip_download": True,
+        "writesubtitles": True,
+        "writeautomaticsub": False,
+        "subtitleslangs": ["en"],
+        "subtitlesformat": "json3",
+        "outtmpl": str(folder / "%(id)s"),
+        "quiet": False,
+        "verbose": True,
+        "noplaylist": True,
+    }
 
-        for attempt in range(max_tries):
-            try:
-                with YoutubeDL(opts) as ydl:
-                    ydl.download([url])
-                break  # request went through (file may or may not exist)
-            except DownloadError as e:
-                if "429" not in str(e):
-                    print(f"{vid} [{lang}]: {e}")
-                    break  # a different error, so retrying won't help
-                wait = 60 * 2**attempt + random.uniform(0, 10)  # 60s, 120s, 240s...
-                print(
-                    f"{vid}: rate limited, waiting {wait:.0f}s (try {attempt + 1}/{max_tries})"
-                )
-                time.sleep(wait)
-        else:
-            return None  # still blocked after all retries
+    for attempt in range(max_tries):
+        try:
+            with YoutubeDL(opts) as ydl:
+                ydl.download([url])
+            break  # request went through (file may or may not exist)
+        except DownloadError as e:
+            if "429" not in str(e):
+                print(f"{vid} [en]: {e}")
+                break  # a different error, so retrying won't help
+            wait = 60 * 2**attempt + random.uniform(0, 10)  # 60s, 120s, 240s...
+            print(
+                f"{vid}: rate limited, waiting {wait:.0f}s (try {attempt + 1}/{max_tries})"
+            )
+            time.sleep(wait)
+    else:
+        return None  # still blocked after all retries
 
-        if find():
-            return find()
+    if find():
+        return find()
 
     return None
 
 
 # %%
 
+# u = "https://www.youtube.com/watch?v=Dc0sr0kdBVI"
+# download_transcript(u, root_transcript_folder)
 # %%
 root_csv_path = Path(
     "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2/csv_files"
@@ -103,6 +105,7 @@ root_video_folder = Path(
 root_transcript_folder = Path(
     "/home/safi/Desktop/projects/live-qa-session-experiment/yt_qa_scraper/stage2/transcript_folder"
 )
+# %%
 
 # for playlist_url in [
 #     "https://www.youtube.com/playlist?list=PLoROMvodv4rOaMFbaqxPDoLWjDaRAdP9D",

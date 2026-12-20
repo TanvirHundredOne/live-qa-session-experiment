@@ -1,0 +1,4441 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 10540,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "thanks for the intro that was a very\nnice way of saying I have research a DD"
+    } ]
+  }, {
+    "tStartMs": 14590,
+    "dDurationMs": 5669,
+    "segs": [ {
+      "utf8": "and I do all kinds of crazy stuff some\nof it connected some of it less so I do"
+    } ]
+  }, {
+    "tStartMs": 20259,
+    "dDurationMs": 4651,
+    "segs": [ {
+      "utf8": "work at the intersection of AI and HCI\nand what I wanted to talk a little bit"
+    } ]
+  }, {
+    "tStartMs": 24910,
+    "dDurationMs": 4709,
+    "segs": [ {
+      "utf8": "about today was where I saw that working\nwell and where I saw it working less"
+    } ]
+  }, {
+    "tStartMs": 29619,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "well which was more of an opportunity to\ndo better for you guys and for myself as"
+    } ]
+  }, {
+    "tStartMs": 34059,
+    "dDurationMs": 7111,
+    "segs": [ {
+      "utf8": "well what I want to start with is sort\nof the good old days of should say 2018"
+    } ]
+  }, {
+    "tStartMs": 41170,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "but anyway would I want to start with is\nthe good old days of when we started"
+    } ]
+  }, {
+    "tStartMs": 45760,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "thinking about integrating AI subsystems\nwithin different kinds of gooeys and"
+    } ]
+  }, {
+    "tStartMs": 51430,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "frameworks and so let me start with a\ndumb example which is maybe you know"
+    } ]
+  }, {
+    "tStartMs": 55630,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "from 17 years ago of somebody coming in\nand working on designs for word and the"
+    } ]
+  }, {
+    "tStartMs": 61870,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "engineer comes in and says this is the\nHCI designer comes in and says dude like"
+    } ]
+  }, {
+    "tStartMs": 66280,
+    "dDurationMs": 3839,
+    "segs": [ {
+      "utf8": "every every word user what they really\nwant to do is when they make an animal"
+    } ]
+  }, {
+    "tStartMs": 70119,
+    "dDurationMs": 5191,
+    "segs": [ {
+      "utf8": "noise let me ow or whatever we really\nwant clipart to be added into the"
+    } ]
+  }, {
+    "tStartMs": 75310,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "display right so really a great feature\nfor word users you say baa you get a"
+    } ]
+  }, {
+    "tStartMs": 80320,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "sheep and it's great okay this is going\nto be the AI feature that I'm going to"
+    } ]
+  }, {
+    "tStartMs": 83710,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "build in and so the the designer would\ncome to the AI engineer and say can you"
+    } ]
+  }, {
+    "tStartMs": 89620,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "build me a system that does this and the\nAI engineer would say totally like"
+    } ]
+  }, {
+    "tStartMs": 93130,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "here's a black box and just so you know\nit's special it's a magical black box"
+    } ]
+  }, {
+    "tStartMs": 97090,
+    "dDurationMs": 4319,
+    "segs": [ {
+      "utf8": "and it will do exactly what you asked\nfor okay so the magical black box will"
+    } ]
+  }, {
+    "tStartMs": 101409,
+    "dDurationMs": 4381,
+    "segs": [ {
+      "utf8": "do this feature for you you say meow and\nit'll give you a cat and I say I'm the"
+    } ]
+  }, {
+    "tStartMs": 105790,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "HCI designer I say well you know is this\nreally reasonable like are you actually"
+    } ]
+  }, {
+    "tStartMs": 109510,
+    "dDurationMs": 3929,
+    "segs": [ {
+      "utf8": "going to be able to give me a very clean\nAPI for doing this and what I mean by"
+    } ]
+  }, {
+    "tStartMs": 113439,
+    "dDurationMs": 6421,
+    "segs": [ {
+      "utf8": "that is known inputs and very well known\noutputs and you get sure-sure from the"
+    } ]
+  }, {
+    "tStartMs": 119860,
+    "dDurationMs": 4439,
+    "segs": [ {
+      "utf8": "AI person I'm gonna give you this\ninterface where you can make sounds into"
+    } ]
+  }, {
+    "tStartMs": 124299,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "it and out will come you know a great\nthing like a cat okay so this will be"
+    } ]
+  }, {
+    "tStartMs": 129549,
+    "dDurationMs": 5550,
+    "segs": [ {
+      "utf8": "awesome this will work exactly the way\nyou want it but says the AI engineer"
+    } ]
+  }, {
+    "tStartMs": 135099,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "look it'll work almost all the time but\nyou know there are certain situations"
+    } ]
+  }, {
+    "tStartMs": 140319,
+    "dDurationMs": 3631,
+    "segs": [ {
+      "utf8": "where I just want to get a little bit\nmore information"
+    } ]
+  }, {
+    "tStartMs": 143950,
+    "dDurationMs": 4679,
+    "segs": [ {
+      "utf8": "from you like what version of word is it\nare they in a noisy room are not in a"
+    } ]
+  }, {
+    "tStartMs": 148629,
+    "dDurationMs": 4201,
+    "segs": [ {
+      "utf8": "noisy room like a little bit more detail\nwould would be nice so not just saying"
+    } ]
+  }, {
+    "tStartMs": 152830,
+    "dDurationMs": 4019,
+    "segs": [ {
+      "utf8": "meow but can you can you tweak a few\nknobs and levers for me so that I can do"
+    } ]
+  }, {
+    "tStartMs": 156849,
+    "dDurationMs": 5521,
+    "segs": [ {
+      "utf8": "better and the designer says okay fine\nI'll add a control panel into this so"
+    } ]
+  }, {
+    "tStartMs": 162370,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "it's not just gonna be as clean of an\ninterface anymore I'm gonna give up a"
+    } ]
+  }, {
+    "tStartMs": 166090,
+    "dDurationMs": 5580,
+    "segs": [ {
+      "utf8": "little bit of that clarity but look the\ndesigner says the output is gonna be"
+    } ]
+  }, {
+    "tStartMs": 171670,
+    "dDurationMs": 4039,
+    "segs": [ {
+      "utf8": "clear right whatever you tell me like if\nit's a cat you're gonna say cat right"
+    } ]
+  }, {
+    "tStartMs": 175709,
+    "dDurationMs": 6791,
+    "segs": [ {
+      "utf8": "well you know says the AI engineer I can\ntell you that it's 60 percent a cat a 30"
+    } ]
+  }, {
+    "tStartMs": 182500,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "percent chameleon and 10 percent ill\nrole was that going to be good you know"
+    } ]
+  }, {
+    "tStartMs": 187810,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "and that's a little bit of clarity that\nnow I'm going to have to give up so now"
+    } ]
+  }, {
+    "tStartMs": 191500,
+    "dDurationMs": 3569,
+    "segs": [ {
+      "utf8": "I'm starting to get a little bit worried\nas the designer am I really going to get"
+    } ]
+  }, {
+    "tStartMs": 195069,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "what I want like maybe I can take the\nmax value here but this wasn't exactly"
+    } ]
+  }, {
+    "tStartMs": 198940,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "what I was expecting when I was thinking\nabout integrating this AI system okay"
+    } ]
+  }, {
+    "tStartMs": 203680,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "fine fine I say I'm the designer the\nmodels gonna be stable right like the"
+    } ]
+  }, {
+    "tStartMs": 207190,
+    "dDurationMs": 3629,
+    "segs": [ {
+      "utf8": "inside stuff over here in this box\nthat's not gonna change right like"
+    } ]
+  }, {
+    "tStartMs": 210819,
+    "dDurationMs": 3361,
+    "segs": [ {
+      "utf8": "that's going to be consistent you're not\ngonna ask me anything else about"
+    } ]
+  }, {
+    "tStartMs": 214180,
+    "dDurationMs": 5369,
+    "segs": [ {
+      "utf8": "training or anything like that and the\nanswer of course is well you know it'd"
+    } ]
+  }, {
+    "tStartMs": 219549,
+    "dDurationMs": 4381,
+    "segs": [ {
+      "utf8": "be really nice if every once in a while\nI collect a bunch of information like"
+    } ]
+  }, {
+    "tStartMs": 223930,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "training examples like maybe the person\nwants personalized recommendations maybe"
+    } ]
+  }, {
+    "tStartMs": 228190,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "they have really specific differences in\nthe kinds of cats they want to see and"
+    } ]
+  }, {
+    "tStartMs": 232180,
+    "dDurationMs": 4889,
+    "segs": [ {
+      "utf8": "so yeah I can't really say that you\nwon't be required to give me more"
+    } ]
+  }, {
+    "tStartMs": 237069,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "information and so now this this\nnice-looking black box is starting to"
+    } ]
+  }, {
+    "tStartMs": 240639,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "look a little bit more monstrous and so\nnow you have this this demand by the AI"
+    } ]
+  }, {
+    "tStartMs": 245739,
+    "dDurationMs": 6481,
+    "segs": [ {
+      "utf8": "engineer to feed the model in order for\nthe model to work well okay so fine so I"
+    } ]
+  }, {
+    "tStartMs": 252220,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "lose this kind of simplicity as model\nstability and the last thing so the"
+    } ]
+  }, {
+    "tStartMs": 257530,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "designer comes in and says well you've\nyou've forced me into this terrible"
+    } ]
+  }, {
+    "tStartMs": 260410,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "situation I mean look at this thing I\nstarted wanting this nice clean black"
+    } ]
+  }, {
+    "tStartMs": 263500,
+    "dDurationMs": 3479,
+    "segs": [ {
+      "utf8": "box and now I have this thing so at\nleast please please please tell me will"
+    } ]
+  }, {
+    "tStartMs": 266979,
+    "dDurationMs": 3241,
+    "segs": [ {
+      "utf8": "you be able to explain to me why you\nmade the decision that you made like"
+    } ]
+  }, {
+    "tStartMs": 270220,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "will you be able to tell me why it\nsucceeded or failed or whatever it was"
+    } ]
+  }, {
+    "tStartMs": 272890,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "and oh yes so the AI engineer\nI have just the ink for that I'm going"
+    } ]
+  }, {
+    "tStartMs": 278180,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "to put and ruing inside and he's going\nto hallucinate some decision trees for"
+    } ]
+  }, {
+    "tStartMs": 282020,
+    "dDurationMs": 3989,
+    "segs": [ {
+      "utf8": "you okay this is going to be the\nexplanation that you get about the"
+    } ]
+  }, {
+    "tStartMs": 286009,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "decisions that we make and by now if\nyou're the designer you're saying to"
+    } ]
+  }, {
+    "tStartMs": 291949,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "yourself what the what like do I really\nwant this terrible awful thing that I"
+    } ]
+  }, {
+    "tStartMs": 296539,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "thought was going to be a clean black\nbox with this nice interface in the Sun"
+    } ]
+  }, {
+    "tStartMs": 300499,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "I'm gonna get this guy doc - oh it\nlooked too young for cliffy it's so sad"
+    } ]
+  }, {
+    "tStartMs": 305689,
+    "dDurationMs": 8160,
+    "segs": [ {
+      "utf8": "nobody thinks this is funny anymore he\nused to be funny all right so our nice"
+    } ]
+  }, {
+    "tStartMs": 313849,
+    "dDurationMs": 4801,
+    "segs": [ {
+      "utf8": "cute interface now has to be shaped by\nthe constraints of this terrible black"
+    } ]
+  }, {
+    "tStartMs": 318650,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "box which is not actually a black box so\nthe simplicity that one expects as a"
+    } ]
+  }, {
+    "tStartMs": 322340,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "designer is not actually manifested in\nthe way the thing is actually built and"
+    } ]
+  }, {
+    "tStartMs": 325610,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "maybe you're thinking of yourself well\ngee that's that's 18 years ago like you"
+    } ]
+  }, {
+    "tStartMs": 329150,
+    "dDurationMs": 5489,
+    "segs": [ {
+      "utf8": "must have made some progress today like\nwe're looking at today and yeah it'd be"
+    } ]
+  }, {
+    "tStartMs": 334639,
+    "dDurationMs": 4291,
+    "segs": [ {
+      "utf8": "nice if you AI and AI people are on the\nsame page but even two weeks ago you get"
+    } ]
+  }, {
+    "tStartMs": 338930,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "exchanges like this this is from Feifei\nmaking AI more sensitive to the full"
+    } ]
+  }, {
+    "tStartMs": 343250,
+    "dDurationMs": 4289,
+    "segs": [ {
+      "utf8": "scope of human thought is no simple task\nwell some snark from Jeff Bingham who"
+    } ]
+  }, {
+    "tStartMs": 347539,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "does HCI research oh my god if there was\na field that did this already and it was"
+    } ]
+  }, {
+    "tStartMs": 352159,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "well established I mean connecting\ncognitive science with psychology as if"
+    } ]
+  }, {
+    "tStartMs": 355759,
+    "dDurationMs": 6030,
+    "segs": [ {
+      "utf8": "like you know the expectation that\neveryone should be aware of HCI you know"
+    } ]
+  }, {
+    "tStartMs": 361789,
+    "dDurationMs": 6630,
+    "segs": [ {
+      "utf8": "everyone should be aware is is the claim\nhere and some people are not and maybe"
+    } ]
+  }, {
+    "tStartMs": 368419,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "that's reasonable maybe not you know\nwhat is this thing what is this thing"
+    } ]
+  }, {
+    "tStartMs": 373669,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "that we've actually constructed that\nthat is useful from the AI perspective"
+    } ]
+  }, {
+    "tStartMs": 378229,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "like have we actually come up with\nmechanisms to bridge those things when"
+    } ]
+  }, {
+    "tStartMs": 381589,
+    "dDurationMs": 5161,
+    "segs": [ {
+      "utf8": "you have these noisy systems so tell me\nmore about the solution and you you know"
+    } ]
+  }, {
+    "tStartMs": 386750,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "the AI engineer might say you've solved\nthis right and so let me answer in the"
+    } ]
+  }, {
+    "tStartMs": 391370,
+    "dDurationMs": 5219,
+    "segs": [ {
+      "utf8": "way an AI engineer would expect an\nanswer back which is 60% yes 20 30 % no"
+    } ]
+  }, {
+    "tStartMs": 396589,
+    "dDurationMs": 3721,
+    "segs": [ {
+      "utf8": "and 10% phish tahko\nokay so this is this is how close we've"
+    } ]
+  }, {
+    "tStartMs": 400310,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "come to solving this problem but let me\ntalk about what's actually solved and"
+    } ]
+  }, {
+    "tStartMs": 404930,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "what I think still needs to be done I\nthink we've gotten pretty good at some"
+    } ]
+  }, {
+    "tStartMs": 407990,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "specific tactics for hiding\nthe problem and some specific tactics"
+    } ]
+  }, {
+    "tStartMs": 411720,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "for showing and allowing control of the\nunderlying AI subsystem I think we've"
+    } ]
+  }, {
+    "tStartMs": 417060,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "come up with higher-level strategies but\nthey're not perfect especially given the"
+    } ]
+  }, {
+    "tStartMs": 421320,
+    "dDurationMs": 5129,
+    "segs": [ {
+      "utf8": "changes that we're seeing today and the\nway AI systems are constructed and so I"
+    } ]
+  }, {
+    "tStartMs": 426449,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "think we sort of kind of have a design\nlanguage to support this and by design"
+    } ]
+  }, {
+    "tStartMs": 430199,
+    "dDurationMs": 4321,
+    "segs": [ {
+      "utf8": "language what I mean is a set of\npatterns that we will use over and over"
+    } ]
+  }, {
+    "tStartMs": 434520,
+    "dDurationMs": 4709,
+    "segs": [ {
+      "utf8": "and over again in defining user\ninterfaces okay for the use of AI"
+    } ]
+  }, {
+    "tStartMs": 439229,
+    "dDurationMs": 4801,
+    "segs": [ {
+      "utf8": "subsystems okay as well as like specific\nlooks and feels so what does the UI"
+    } ]
+  }, {
+    "tStartMs": 444030,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "actually look like so not just the\npattern but the actual UI and I think"
+    } ]
+  }, {
+    "tStartMs": 447389,
+    "dDurationMs": 2551,
+    "segs": [ {
+      "utf8": "we're getting there\nbut I think there's still a lot of gaps"
+    } ]
+  }, {
+    "tStartMs": 449940,
+    "dDurationMs": 5729,
+    "segs": [ {
+      "utf8": "and I'll come back to that towards the\nend I will say that the thing that will"
+    } ]
+  }, {
+    "tStartMs": 455669,
+    "dDurationMs": 4021,
+    "segs": [ {
+      "utf8": "drive most of the solutions that I'll\ntalk about in a second are two"
+    } ]
+  }, {
+    "tStartMs": 459690,
+    "dDurationMs": 4349,
+    "segs": [ {
+      "utf8": "observations that have been made both by\nAI people and HCI people which is this"
+    } ]
+  }, {
+    "tStartMs": 464039,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "uncertainty sucks and you got to learn\nto deal with it like we are going to be"
+    } ]
+  }, {
+    "tStartMs": 467729,
+    "dDurationMs": 5551,
+    "segs": [ {
+      "utf8": "producing uncertain output from the AI\nsubsystems okay the other thing that you"
+    } ]
+  }, {
+    "tStartMs": 473280,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "have to learn to deal with when you're\ndealing with this is fault tolerance and"
+    } ]
+  }, {
+    "tStartMs": 476639,
+    "dDurationMs": 3721,
+    "segs": [ {
+      "utf8": "this is becomes an important and\ncritical aspect and I think these two"
+    } ]
+  }, {
+    "tStartMs": 480360,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "things are going to drive a lot of the\nsolutions that I'm going to show you"
+    } ]
+  }, {
+    "tStartMs": 484760,
+    "dDurationMs": 5409,
+    "segs": [ {
+      "utf8": "things like explanation by the way fall\ninto specific tactics and strategies for"
+    } ]
+  }, {
+    "tStartMs": 490169,
+    "dDurationMs": 2941,
+    "segs": [ {
+      "utf8": "dealing with us and I'm not talking\nabout explanations for things like bias"
+    } ]
+  }, {
+    "tStartMs": 493110,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "for example which we can come back to\nlater so just to be clear about what I"
+    } ]
+  }, {
+    "tStartMs": 498120,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "mean about uncertainty is if you have a\ncat uncertainty means I tell you it's an"
+    } ]
+  }, {
+    "tStartMs": 502560,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "American Shorthair or an American\nbobtail with a different level of"
+    } ]
+  }, {
+    "tStartMs": 505500,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "confidence but what I mean by failure is\nI tell you it's a fish taco or don't"
+    } ]
+  }, {
+    "tStartMs": 509880,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "give you an answer at all okay so those\nare failures and then there's everything"
+    } ]
+  }, {
+    "tStartMs": 512880,
+    "dDurationMs": 2219,
+    "segs": [ {
+      "utf8": "in between\nokay so there's some combination of"
+    } ]
+  }, {
+    "tStartMs": 515099,
+    "dDurationMs": 4801,
+    "segs": [ {
+      "utf8": "uncertainty and failure that may\nmanifest in the inclusion of the AI"
+    } ]
+  }, {
+    "tStartMs": 519900,
+    "dDurationMs": 7890,
+    "segs": [ {
+      "utf8": "subsystem so this is the the combination\nseparating these two things out this is"
+    } ]
+  }, {
+    "tStartMs": 527790,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "like this is how I like to think about\nthis as being two different things and"
+    } ]
+  }, {
+    "tStartMs": 531750,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "there's some some areas where they\noverlap but not always"
+    } ]
+  }, {
+    "tStartMs": 535140,
+    "dDurationMs": 5590,
+    "segs": [ {
+      "utf8": "there's the uncertainty aspect and\nthe specific strategies that I'll talk"
+    } ]
+  }, {
+    "tStartMs": 540730,
+    "dDurationMs": 4349,
+    "segs": [ {
+      "utf8": "about are either hiding the uncertainty\nor allowing control of the uncertainty"
+    } ]
+  }, {
+    "tStartMs": 545079,
+    "dDurationMs": 4141,
+    "segs": [ {
+      "utf8": "by showing something about it and giving\ninteract interactive elements the other"
+    } ]
+  }, {
+    "tStartMs": 549220,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "dimension is how we deal with failures\nand again we can have the hide in the"
+    } ]
+  }, {
+    "tStartMs": 552760,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "show okay so those are different\nstrategies for doing this and depending"
+    } ]
+  }, {
+    "tStartMs": 557560,
+    "dDurationMs": 5279,
+    "segs": [ {
+      "utf8": "on the specific kind of AI you have the\nspecific interaction of that AI with the"
+    } ]
+  }, {
+    "tStartMs": 562839,
+    "dDurationMs": 3631,
+    "segs": [ {
+      "utf8": "end-user you're going to have different\npoints in this space so sometimes you're"
+    } ]
+  }, {
+    "tStartMs": 566470,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "going to want to show things sometimes\nyou're going to want to hide things but"
+    } ]
+  }, {
+    "tStartMs": 569350,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "is there a regular principle about\ntalking about this let me start with"
+    } ]
+  }, {
+    "tStartMs": 572380,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "this corner over here which is hiding a\nlot okay this is one of the areas that"
+    } ]
+  }, {
+    "tStartMs": 576250,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "I'm actually interested in researching\nand I've done a bunch of work in this"
+    } ]
+  }, {
+    "tStartMs": 579930,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "specifically around benevolent deception\nso we published a paper about this in"
+    } ]
+  }, {
+    "tStartMs": 584290,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "2013 and if you want to see lots and\nlots of great examples I guess I would"
+    } ]
+  }, {
+    "tStartMs": 588130,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "refer you to this paper I'm gonna pick\nout a few of what I call benevolent"
+    } ]
+  }, {
+    "tStartMs": 592570,
+    "dDurationMs": 8940,
+    "segs": [ {
+      "utf8": "deceptions and how you might implement\nthem in the context of AI so what do I"
+    } ]
+  }, {
+    "tStartMs": 601510,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "mean by benevolent deceptions one of the\nexamples that I really like in this"
+    } ]
+  }, {
+    "tStartMs": 605470,
+    "dDurationMs": 4979,
+    "segs": [ {
+      "utf8": "space is this one so yoky Matsuoka who\nwas a professor at u-dub when I worked"
+    } ]
+  }, {
+    "tStartMs": 610449,
+    "dDurationMs": 3901,
+    "segs": [ {
+      "utf8": "for nest\nI had a robotic rehabilitation army and"
+    } ]
+  }, {
+    "tStartMs": 614350,
+    "dDurationMs": 4169,
+    "segs": [ {
+      "utf8": "you would arm wrestle with this thing\nokay basically if you lost motion and"
+    } ]
+  }, {
+    "tStartMs": 618519,
+    "dDurationMs": 3841,
+    "segs": [ {
+      "utf8": "due to an accident due to whatever it\nwould arm wrestle with this robot and it"
+    } ]
+  }, {
+    "tStartMs": 622360,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "would basically improve your strength\nand the way they would measure sort of"
+    } ]
+  }, {
+    "tStartMs": 625870,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "how far you've gone is maybe by degrees\nlet's say so how many degrees have you"
+    } ]
+  }, {
+    "tStartMs": 630370,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "bent your arm it turns out that people\nhave mental blocks around how far"
+    } ]
+  }, {
+    "tStartMs": 636100,
+    "dDurationMs": 6179,
+    "segs": [ {
+      "utf8": "they're willing to go okay so I can go\nmore than 10 degrees but there's"
+    } ]
+  }, {
+    "tStartMs": 642279,
+    "dDurationMs": 4711,
+    "segs": [ {
+      "utf8": "something that says in my mind I really\ncan't I just can't I'm gonna block on"
+    } ]
+  }, {
+    "tStartMs": 646990,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "going this the beyond the 10 degrees\nlike there's no there's no way I'm gonna"
+    } ]
+  }, {
+    "tStartMs": 649990,
+    "dDurationMs": 4589,
+    "segs": [ {
+      "utf8": "push this to 11 so what did the system\ndesigners do the system designers lied"
+    } ]
+  }, {
+    "tStartMs": 654579,
+    "dDurationMs": 4681,
+    "segs": [ {
+      "utf8": "the system designers said when you're\nactually at 10 they've said you're at 9"
+    } ]
+  }, {
+    "tStartMs": 659260,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "degrees and the person would say well ok\nI went to 10 yesterday I'm gonna push it"
+    } ]
+  }, {
+    "tStartMs": 663730,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "one more I'm gonna get back to 10 and\nnow they're at 11 this is an active act"
+    } ]
+  }, {
+    "tStartMs": 668800,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "of deception right the system designers\ndecided to implement their solution in"
+    } ]
+  }, {
+    "tStartMs": 674440,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "this way because they've valued the\nperson's arm motion and they believe the"
+    } ]
+  }, {
+    "tStartMs": 677800,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "person valued their arm motion more than\nthe truth and so there was an active"
+    } ]
+  }, {
+    "tStartMs": 681670,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "deception on the part of the system\ndesigners and the person couldn't tell"
+    } ]
+  }, {
+    "tStartMs": 685480,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "the difference because of physiological\nlimitations like just noticeable"
+    } ]
+  }, {
+    "tStartMs": 689380,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "difference stuff it would not actually\nbe able to tell that you were that the"
+    } ]
+  }, {
+    "tStartMs": 692470,
+    "dDurationMs": 5970,
+    "segs": [ {
+      "utf8": "system was lying to you an act of\ndeception benevolent deception here's"
+    } ]
+  }, {
+    "tStartMs": 698440,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "another one this is one that got me\nthinking about this space Michael may"
+    } ]
+  }, {
+    "tStartMs": 704680,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "know this because this is something that\nwe were taught in systems class at MIT"
+    } ]
+  }, {
+    "tStartMs": 709360,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "like oh three three I don't know if\nyou're taking it but basically we were"
+    } ]
+  }, {
+    "tStartMs": 712750,
+    "dDurationMs": 4139,
+    "segs": [ {
+      "utf8": "we were taught about this this old case\nof a telephone switching system it was"
+    } ]
+  }, {
+    "tStartMs": 716889,
+    "dDurationMs": 5341,
+    "segs": [ {
+      "utf8": "called the number one ESS and the number\none ESS was this huge monstrous beast"
+    } ]
+  }, {
+    "tStartMs": 722230,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "that would basically connect phone calls\nokay and you would dial in and there was"
+    } ]
+  }, {
+    "tStartMs": 727720,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "some mechanical and electronic\ninfrastructure that would make a"
+    } ]
+  }, {
+    "tStartMs": 731920,
+    "dDurationMs": 4529,
+    "segs": [ {
+      "utf8": "connection turned out that every once in\na while well Moe in most cases it would"
+    } ]
+  }, {
+    "tStartMs": 736449,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "connect you to the person you were\nactually calling there were situations"
+    } ]
+  }, {
+    "tStartMs": 740139,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "where would connect you to the wrong\nperson okay and the system knew that it"
+    } ]
+  }, {
+    "tStartMs": 744759,
+    "dDurationMs": 3211,
+    "segs": [ {
+      "utf8": "was making this mistake as it was making\nit okay"
+    } ]
+  }, {
+    "tStartMs": 747970,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "there was actually infrastructure in\nthere to detect those kinds of MIS"
+    } ]
+  }, {
+    "tStartMs": 751000,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "connections but it was really hard to do\nanything about it okay one solution"
+    } ]
+  }, {
+    "tStartMs": 756100,
+    "dDurationMs": 3089,
+    "segs": [ {
+      "utf8": "might have been to hang up another\nsolution may have been to put on a"
+    } ]
+  }, {
+    "tStartMs": 759189,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "different dial tone a third solution may\nhave been to put on an operator saying"
+    } ]
+  }, {
+    "tStartMs": 762459,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "oops sorry can I connect you to the\nright person what they did instead was"
+    } ]
+  }, {
+    "tStartMs": 765819,
+    "dDurationMs": 4861,
+    "segs": [ {
+      "utf8": "just let your call go through okay this\nhappened rarely enough and they did not"
+    } ]
+  }, {
+    "tStartMs": 770680,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "charge you for this phone call so that\nyou were like fine whatever maybe I"
+    } ]
+  }, {
+    "tStartMs": 774310,
+    "dDurationMs": 5969,
+    "segs": [ {
+      "utf8": "misdialed okay it was an act of\ndeception by the system designers that"
+    } ]
+  }, {
+    "tStartMs": 780279,
+    "dDurationMs": 6601,
+    "segs": [ {
+      "utf8": "basically made this push the problem on\nto the end user okay that's a little bit"
+    } ]
+  }, {
+    "tStartMs": 786880,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "of a strange thing to think about but\nthey did this right and so what I"
+    } ]
+  }, {
+    "tStartMs": 791350,
+    "dDurationMs": 3179,
+    "segs": [ {
+      "utf8": "started thinking about is what's the\nspectrum of these things in terms of"
+    } ]
+  }, {
+    "tStartMs": 794529,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "benevolent and malevolent in terms of\ndeception okay this is a little bit of a"
+    } ]
+  }, {
+    "tStartMs": 799449,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "hard line to think about and I would say\nlying to save a life that's probably on"
+    } ]
+  }, {
+    "tStartMs": 804189,
+    "dDurationMs": 3941,
+    "segs": [ {
+      "utf8": "the benevolent side\nmost philosophical thinkers in the space"
+    } ]
+  }, {
+    "tStartMs": 808130,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "would probably agree that lying to save\na life falls into the benevolent side"
+    } ]
+  }, {
+    "tStartMs": 812260,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "there's stuff over here like shopping\ncart manipulation these are what I call"
+    } ]
+  }, {
+    "tStartMs": 815960,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "dark patterns or other people call dark\npatterns this is like shoving something"
+    } ]
+  }, {
+    "tStartMs": 818960,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "into your shopping cart and then you\ndon't know about it and when you hit"
+    } ]
+  }, {
+    "tStartMs": 822410,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "checkout you get charged for it alright\nthat is called a dark pattern and that's"
+    } ]
+  }, {
+    "tStartMs": 826760,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "probably on the malevolent side the\nbenefit to me is is very limited as the"
+    } ]
+  }, {
+    "tStartMs": 830570,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "consumer the benefits of the company is\nclear then there's stuff in between like"
+    } ]
+  }, {
+    "tStartMs": 834440,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "the robotic rehabilitation the number\none ESS which both benefits potentially"
+    } ]
+  }, {
+    "tStartMs": 838820,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "the person because the interface like\nsort of it's it's a smooth thing of the"
+    } ]
+  }, {
+    "tStartMs": 843380,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "the connection to the other to the other\nparty on the phone is smooth but it also"
+    } ]
+  }, {
+    "tStartMs": 846770,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "benefits the provider because they don't\nget annoying calls saying you connected"
+    } ]
+  }, {
+    "tStartMs": 851150,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "me to the wrong person I hope you're not\ncharging me for this bad phone call so"
+    } ]
+  }, {
+    "tStartMs": 854360,
+    "dDurationMs": 6120,
+    "segs": [ {
+      "utf8": "in that situation both the end user and\nATT benefit from from this deception"
+    } ]
+  }, {
+    "tStartMs": 860480,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "things like placebo buttons I don't know\nif you consider those malevolent or"
+    } ]
+  }, {
+    "tStartMs": 864020,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "benevolent buttons that you click to\nmake you feel good about clicking"
+    } ]
+  }, {
+    "tStartMs": 867650,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "something but don't actually do anything\nlike crosswalk signs in some places"
+    } ]
+  }, {
+    "tStartMs": 871390,
+    "dDurationMs": 6790,
+    "segs": [ {
+      "utf8": "temperature gauges you know sometimes\nthose are fake anyway these are examples"
+    } ]
+  }, {
+    "tStartMs": 878180,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "in the spectrum and I would say that\nthere's stuff that's clearly malevolent"
+    } ]
+  }, {
+    "tStartMs": 881240,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "and some stuff that's clearly benevolent\nand some stuff in between that we can"
+    } ]
+  }, {
+    "tStartMs": 884810,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "argue about okay\nI'm mostly going to talk about stuff on"
+    } ]
+  }, {
+    "tStartMs": 888830,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "that side when we talk about benevolent\nand the guests I guess the reason the"
+    } ]
+  }, {
+    "tStartMs": 894110,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "the way I would ask you to think about\nthis is is who benefits from the"
+    } ]
+  }, {
+    "tStartMs": 897560,
+    "dDurationMs": 6480,
+    "segs": [ {
+      "utf8": "particular act of deception okay so why\ndo we think about this and why am I"
+    } ]
+  }, {
+    "tStartMs": 904040,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "thinking about this in the context of AI\nand UI we talk around a deception okay"
+    } ]
+  }, {
+    "tStartMs": 909320,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "most people do not like to think about\nactually deceiving the end user which I"
+    } ]
+  }, {
+    "tStartMs": 913370,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "think raises a bunch of problems we talk\nabout theater we talk about magic like"
+    } ]
+  }, {
+    "tStartMs": 918230,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "those are the things that we use like\nthe metaphors that we use when we talk"
+    } ]
+  }, {
+    "tStartMs": 921589,
+    "dDurationMs": 4591,
+    "segs": [ {
+      "utf8": "about these acts that we do that are\nactually acts of deception I think"
+    } ]
+  }, {
+    "tStartMs": 926180,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "failing to treat it as actual deception\nmakes it hard to design these things"
+    } ]
+  }, {
+    "tStartMs": 930500,
+    "dDurationMs": 6060,
+    "segs": [ {
+      "utf8": "properly effectively and ethically okay\nso my push has been in working on this"
+    } ]
+  }, {
+    "tStartMs": 936560,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "is to stop thinking about these as like\nit's just theater was just magic and"
+    } ]
+  }, {
+    "tStartMs": 941030,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "actually think about it for what it is\nwhich is a little bit of deception the"
+    } ]
+  }, {
+    "tStartMs": 945950,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "reason why deception works and I'm going\nto get to specific examples of"
+    } ]
+  }, {
+    "tStartMs": 950800,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "implementing these in a second is that\nthere's tension between what we want the"
+    } ]
+  }, {
+    "tStartMs": 955790,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "system to do and what it actually does\nso there's a bunch of situations where"
+    } ]
+  }, {
+    "tStartMs": 959030,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "there are these tensions so we've talked\nabout this uncertainty and failure and"
+    } ]
+  }, {
+    "tStartMs": 963320,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "those things create these tensions so\nlet me give you a specific example of"
+    } ]
+  }, {
+    "tStartMs": 967070,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "attention which is that when I implement\nsomething okay I have the system image"
+    } ]
+  }, {
+    "tStartMs": 971690,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "that is the representation as it\nactually is so I am the designer and the"
+    } ]
+  }, {
+    "tStartMs": 977540,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "AI engineer and whatever I'm the person\nbuilding the product we build the system"
+    } ]
+  }, {
+    "tStartMs": 981260,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "and that is the system image the\nindividual the person who is actually"
+    } ]
+  }, {
+    "tStartMs": 985040,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "coming in using this has a mental model\nof what that system is okay and the"
+    } ]
+  }, {
+    "tStartMs": 989600,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "difference between those things is the\ntension okay the way it actually is in"
+    } ]
+  }, {
+    "tStartMs": 994850,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "the way I think it is that difference is\nactually a situation in which people are"
+    } ]
+  }, {
+    "tStartMs": 999110,
+    "dDurationMs": 6870,
+    "segs": [ {
+      "utf8": "often using deception so why do we do it\nlike what are a specific examples in"
+    } ]
+  }, {
+    "tStartMs": 1005980,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "many situations we do it because the\nsystem has uncertainty and the"
+    } ]
+  }, {
+    "tStartMs": 1009640,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "uncertainty may be of a different of\nmany different sorts there may be some"
+    } ]
+  }, {
+    "tStartMs": 1012850,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "problems with how smart the thing is how\nfast it is or slow it is how reliable or"
+    } ]
+  }, {
+    "tStartMs": 1017530,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "not it is and so the things people do\nare as follows in some situations AI"
+    } ]
+  }, {
+    "tStartMs": 1024430,
+    "dDurationMs": 6450,
+    "segs": [ {
+      "utf8": "systems are actually too certain okay\nplaying a game against a virtual"
+    } ]
+  }, {
+    "tStartMs": 1030880,
+    "dDurationMs": 6510,
+    "segs": [ {
+      "utf8": "billiard player is not very much fun the\nAI system can score perfectly every"
+    } ]
+  }, {
+    "tStartMs": 1037390,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "every time right like there is no reason\none would ever lose when playing a game"
+    } ]
+  }, {
+    "tStartMs": 1041080,
+    "dDurationMs": 5129,
+    "segs": [ {
+      "utf8": "like this against a virtual partner and\nso the game designer said yeah this is"
+    } ]
+  }, {
+    "tStartMs": 1046209,
+    "dDurationMs": 4471,
+    "segs": [ {
+      "utf8": "not really fun we're gonna build an\nartificial stupidity okay we're going to"
+    } ]
+  }, {
+    "tStartMs": 1050680,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "actually cheat and we're gonna make the\nsystem's dumber than they are so that"
+    } ]
+  }, {
+    "tStartMs": 1055480,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "they're actually more fun and more\npleasant that is an act of deception"
+    } ]
+  }, {
+    "tStartMs": 1059350,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "okay we are dumbing down the system we\nare not actually making it work as it"
+    } ]
+  }, {
+    "tStartMs": 1064180,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "was implemented to work because we want\nto match the expectations of the end"
+    } ]
+  }, {
+    "tStartMs": 1068170,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "user which is that they're playing a\nhuman being and not a computer"
+    } ]
+  }, {
+    "tStartMs": 1072610,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "this is probably a much more familiar\nexample to you the progress bar and the"
+    } ]
+  }, {
+    "tStartMs": 1077690,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "progress bar of course is a always not\nalways often a active deception because"
+    } ]
+  }, {
+    "tStartMs": 1083510,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "the stuff underneath that's not running\nlike at the rate that that progress bar"
+    } ]
+  }, {
+    "tStartMs": 1087950,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "is moving sometimes the system doesn't\nactually know how long it takes"
+    } ]
+  }, {
+    "tStartMs": 1091220,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "sometimes they do and they just want to\nmake you stick around there very various"
+    } ]
+  }, {
+    "tStartMs": 1095690,
+    "dDurationMs": 6870,
+    "segs": [ {
+      "utf8": "reasons why the progress bar motion does\nnot actually meet the reality of how"
+    } ]
+  }, {
+    "tStartMs": 1102560,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "fast the system underneath is going this\nis another act of deception the third"
+    } ]
+  }, {
+    "tStartMs": 1108410,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "one and people argue with me about this\na little bit but I would say this is"
+    } ]
+  }, {
+    "tStartMs": 1111950,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "this is another example in this case\nengineers designed a car it was an"
+    } ]
+  }, {
+    "tStartMs": 1116240,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "electric car the electric car did not\nmake the same noise as a standard oil"
+    } ]
+  }, {
+    "tStartMs": 1121460,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "based gasoline based automobile ok did\nnot have those engine noises and this is"
+    } ]
+  }, {
+    "tStartMs": 1126380,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "a problem of course if you're backing up\nand no one knows you're there and you"
+    } ]
+  }, {
+    "tStartMs": 1130850,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "know this is an issue right like you\ndon't want to be running over people and"
+    } ]
+  }, {
+    "tStartMs": 1133130,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "things like that you also want to know\nthat the car is running ok and you could"
+    } ]
+  }, {
+    "tStartMs": 1137270,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "engineer a solution to this in a bunch\nof different ways the way they decided"
+    } ]
+  }, {
+    "tStartMs": 1140660,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "to do it was actually implement a\nspeaker that would make noises that made"
+    } ]
+  }, {
+    "tStartMs": 1144050,
+    "dDurationMs": 6090,
+    "segs": [ {
+      "utf8": "it sound like it was a real car ok so\nthe expectation of the end-user that"
+    } ]
+  }, {
+    "tStartMs": 1150140,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "they're driving a car that they're\nfamiliar with or being unmet with the"
+    } ]
+  }, {
+    "tStartMs": 1153710,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "electric engine and so the designers had\nto add a little bit of glue in there to"
+    } ]
+  }, {
+    "tStartMs": 1157460,
+    "dDurationMs": 5580,
+    "segs": [ {
+      "utf8": "make that fit ok the expectation of the\nend user of the person driving the car"
+    } ]
+  }, {
+    "tStartMs": 1163040,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "and the people around the car were\ndifferent than the way the car was"
+    } ]
+  }, {
+    "tStartMs": 1166970,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "actually behaving the other tensions\nthat exists are often in in the design"
+    } ]
+  }, {
+    "tStartMs": 1172790,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "principles that we actually teach so\nthis is I always feel bad when I teach"
+    } ]
+  }, {
+    "tStartMs": 1176450,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "HTI classes because we tell people all\nthese different kinds of things about"
+    } ]
+  }, {
+    "tStartMs": 1180020,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "how they should build their systems and\noftentimes there's a conflict between"
+    } ]
+  }, {
+    "tStartMs": 1183740,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "these different pieces of advice so\nthings like oh you should fail"
+    } ]
+  }, {
+    "tStartMs": 1188000,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "gracefully and oh you should not fail\nsilently like these are things that may"
+    } ]
+  }, {
+    "tStartMs": 1192410,
+    "dDurationMs": 5360,
+    "segs": [ {
+      "utf8": "not work together so these things also\ncreate tensions and sometimes"
+    } ]
+  }, {
+    "tStartMs": 1197770,
+    "dDurationMs": 5620,
+    "segs": [ {
+      "utf8": "necessitate the use of deception\nlet me give you a few more examples"
+    } ]
+  }, {
+    "tStartMs": 1203390,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "about specific strategies and how they\nwork when we choose to deceive in HCI"
+    } ]
+  }, {
+    "tStartMs": 1207680,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "some of the deceptions work based on\npsychological principles so things like"
+    } ]
+  }, {
+    "tStartMs": 1211820,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "just noticeable difference the inability\nof a human being to tell the difference"
+    } ]
+  }, {
+    "tStartMs": 1215030,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "between different shades to tell the\ndifference between different kinds of"
+    } ]
+  }, {
+    "tStartMs": 1219410,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "touch how far they've moved with their\narmwrestling robot things like"
+    } ]
+  }, {
+    "tStartMs": 1224300,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "aesthetics relying on things like change\nblindness all these different aspects"
+    } ]
+  }, {
+    "tStartMs": 1228500,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "are things that we can manipulate and in\nmaking deceptive systems that work this"
+    } ]
+  }, {
+    "tStartMs": 1233420,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "specific one that I want to mention is a\nspeech recognition system this is kind"
+    } ]
+  }, {
+    "tStartMs": 1237050,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "of older there were two systems phone\nslave and grunt it turns out that when"
+    } ]
+  }, {
+    "tStartMs": 1242570,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "you're doing speech recognition this was\none that was specifically intended to"
+    } ]
+  }, {
+    "tStartMs": 1245690,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "answer questions when you're talking to\na computer and know that it's a computer"
+    } ]
+  }, {
+    "tStartMs": 1250760,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "and sort of have that expectation the\ninflection for questions is different"
+    } ]
+  }, {
+    "tStartMs": 1256250,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "than when you believe you're talking to\na human being so when I ask a question"
+    } ]
+  }, {
+    "tStartMs": 1261320,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "like what's the weather today I will say\nit differently to you as a human being"
+    } ]
+  }, {
+    "tStartMs": 1266660,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "and then I might say it to my Alexa\nwhich is what's the weather today all"
+    } ]
+  }, {
+    "tStartMs": 1270350,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "right that that lack of inflection at\nthe end that that tells me that it's a"
+    } ]
+  }, {
+    "tStartMs": 1275510,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "question is problematic it turns out for\nthe speech recognition system so what"
+    } ]
+  }, {
+    "tStartMs": 1279650,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "they did was they actually\nanthropomorphize the system on purpose"
+    } ]
+  }, {
+    "tStartMs": 1282920,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "like they created this thing that said I\nam a human being treat me like a human"
+    } ]
+  }, {
+    "tStartMs": 1287240,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "being talk to me as if I was a human\nbeing because it turned out that the AI"
+    } ]
+  }, {
+    "tStartMs": 1290180,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "system could work better when it\nbelieved or it was when when the person"
+    } ]
+  }, {
+    "tStartMs": 1294830,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "who was interacting with a belief that\nit was human the speech patterns changed"
+    } ]
+  }, {
+    "tStartMs": 1298760,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "in a beneficial way to the AI system\nthat is an act of deception I would"
+    } ]
+  }, {
+    "tStartMs": 1304130,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "argue because that is not the way it\nworks it is not a human being but"
+    } ]
+  }, {
+    "tStartMs": 1306890,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "portraying itself as such got the human\nbeing who it was interacting with to do"
+    } ]
+  }, {
+    "tStartMs": 1312680,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "the right thing in terms of generating\nthe right answer or sorry generating the"
+    } ]
+  }, {
+    "tStartMs": 1317600,
+    "dDurationMs": 6470,
+    "segs": [ {
+      "utf8": "right way of asking the question another\nway that people do this this is"
+    } ]
+  }, {
+    "tStartMs": 1324070,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "something that I call mental model\ndeceptions like manipulating metaphors"
+    } ]
+  }, {
+    "tStartMs": 1328730,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "using things like sewer morphs making\nthem look like the physical analogs"
+    } ]
+  }, {
+    "tStartMs": 1333720,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "which has become less popular but was\npopular for a long time basically making"
+    } ]
+  }, {
+    "tStartMs": 1337710,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "your calendar right in your Mac OS look\nlike a physical paper calendar we don't"
+    } ]
+  }, {
+    "tStartMs": 1343710,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "do that quite as much anymore but that's\na skew more these game designers built a"
+    } ]
+  }, {
+    "tStartMs": 1348570,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "game where you were interacting with\npolice officers okay so you were"
+    } ]
+  }, {
+    "tStartMs": 1353400,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "interacting with a virtual agent that\nwas a police officer turns out that"
+    } ]
+  }, {
+    "tStartMs": 1356460,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "people did not like did not believe this\nwas a police officer I mean for obvious"
+    } ]
+  }, {
+    "tStartMs": 1360900,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "reasons but they sort of were unwilling\nto suspend disbelief they were they were"
+    } ]
+  }, {
+    "tStartMs": 1364620,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "sort of uncomfortable with with\ninteracting with the system it was not"
+    } ]
+  }, {
+    "tStartMs": 1367620,
+    "dDurationMs": 5970,
+    "segs": [ {
+      "utf8": "fun for them so what the system\ndesigners said was fine okay we're gonna"
+    } ]
+  }, {
+    "tStartMs": 1373590,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "tell people this I am NOT a police\nofficer I am an actor playing a police"
+    } ]
+  }, {
+    "tStartMs": 1378900,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "officer when they did that while not\nbelieving in the world being real the"
+    } ]
+  }, {
+    "tStartMs": 1384270,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "user was tricked into believing the\nmetal role was real it's kind of clever"
+    } ]
+  }, {
+    "tStartMs": 1389490,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "right I'm not a police officer I'm an\nactor playing a police officer still I'm"
+    } ]
+  }, {
+    "tStartMs": 1395430,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "telling you I'm a human being of some\nsort I'm an actor and because one"
+    } ]
+  }, {
+    "tStartMs": 1399690,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "expects actors to not be very good in\nsome roles you're like yeah fine"
+    } ]
+  }, {
+    "tStartMs": 1403650,
+    "dDurationMs": 6390,
+    "segs": [ {
+      "utf8": "whatever I'll believe that you're a\npolice officer this is an act of"
+    } ]
+  }, {
+    "tStartMs": 1410040,
+    "dDurationMs": 8160,
+    "segs": [ {
+      "utf8": "deception and one of many that we found\nthese these worked in in our study in in"
+    } ]
+  }, {
+    "tStartMs": 1418200,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "our understanding in these situations\nwhich is that often times users were"
+    } ]
+  }, {
+    "tStartMs": 1421980,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "willing to suspend disbelief so\nend-users were willing to be deceived in"
+    } ]
+  }, {
+    "tStartMs": 1426510,
+    "dDurationMs": 6450,
+    "segs": [ {
+      "utf8": "a way the value of the system was high\nwhen the lie was treated as truth"
+    } ]
+  }, {
+    "tStartMs": 1432960,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "whether they whether it was completely\nhidden from them or whether they"
+    } ]
+  }, {
+    "tStartMs": 1436440,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "understood it to be a lie and we're just\nwilling to go with it an example of that"
+    } ]
+  }, {
+    "tStartMs": 1441570,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "of that point of understanding that it's\na line and going with it is this so you"
+    } ]
+  }, {
+    "tStartMs": 1445500,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "don't know jack is a trivia game that\nused to I don't know if it still exists"
+    } ]
+  }, {
+    "tStartMs": 1449610,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "but people used to play this and this is\nfrom their their manuals a paraphrase"
+    } ]
+  }, {
+    "tStartMs": 1453780,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "the user will spend a few minutes trying\nto identify the limits of the AI so"
+    } ]
+  }, {
+    "tStartMs": 1457560,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "pushing it and then they would get bored\nand go back to enjoying the game this"
+    } ]
+  }, {
+    "tStartMs": 1461670,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "notion of suspending disbelief"
+    } ]
+  }, {
+    "tStartMs": 1465200,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "and so maybe a reasonable question is\nnow that we can deceive as should we"
+    } ]
+  }, {
+    "tStartMs": 1471030,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "well so can we yes should we the the\nargument that we made in the paper when"
+    } ]
+  }, {
+    "tStartMs": 1476670,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "we first talked about this is one should\napply the principle of veracity which is"
+    } ]
+  }, {
+    "tStartMs": 1479970,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "that deception should be a last resort\nokay that is appropriate in some cases"
+    } ]
+  }, {
+    "tStartMs": 1484650,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "but again it should be a last resort"
+    } ]
+  }, {
+    "tStartMs": 1488690,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "okay and the notion is should we try for\nthese reasonable alternatives and so let"
+    } ]
+  }, {
+    "tStartMs": 1493530,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "me give you some of these reasonable\nalternatives at the intersection of UI"
+    } ]
+  }, {
+    "tStartMs": 1497550,
+    "dDurationMs": 7350,
+    "segs": [ {
+      "utf8": "and AI so just to summarize this last\nbit when we choose to hide stuff okay"
+    } ]
+  }, {
+    "tStartMs": 1504900,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "like let's say the AI system says here's\na bunch of different things that I think"
+    } ]
+  }, {
+    "tStartMs": 1508800,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "this image is that's a I think that's a\nkind of dog at the top and a soccer ball"
+    } ]
+  }, {
+    "tStartMs": 1513540,
+    "dDurationMs": 6300,
+    "segs": [ {
+      "utf8": "at the bottom so this is my uncertainty\npresentation and so in the act of hiding"
+    } ]
+  }, {
+    "tStartMs": 1519840,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "what we're going to do is remove the\nuncertainty we're going to block that"
+    } ]
+  }, {
+    "tStartMs": 1522390,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "and also remove all the other choices so\nI'm just going to tell you that it's"
+    } ]
+  }, {
+    "tStartMs": 1525720,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "this kind of dog because that's the best\nguess that I have so this is on the hide"
+    } ]
+  }, {
+    "tStartMs": 1529710,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "side the show control side is basically\nasking can we find a way of presenting"
+    } ]
+  }, {
+    "tStartMs": 1534450,
+    "dDurationMs": 6780,
+    "segs": [ {
+      "utf8": "this information in a way that is useful\nto the end user I'm going to argue that"
+    } ]
+  }, {
+    "tStartMs": 1541230,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "there's three different ways of doing\nthis and there's probably others but"
+    } ]
+  }, {
+    "tStartMs": 1543840,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "this was the easiest for me to think\nabout when I was when I was drafting"
+    } ]
+  }, {
+    "tStartMs": 1547290,
+    "dDurationMs": 6480,
+    "segs": [ {
+      "utf8": "this there are places where you can show\nand control the uncertainty and the"
+    } ]
+  }, {
+    "tStartMs": 1553770,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "failure by changing the entire interface\nso this is at the very high level I'll"
+    } ]
+  }, {
+    "tStartMs": 1557910,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "give you examples of all of these there\nare places where you're going to"
+    } ]
+  }, {
+    "tStartMs": 1560820,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "dynamically change just a piece of the\ninterface to support uncertainty"
+    } ]
+  }, {
+    "tStartMs": 1565050,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "visualization and control and there are\nplaces where you're actually just going"
+    } ]
+  }, {
+    "tStartMs": 1567900,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "to change the widget a very low level so\nthe entire interface some smaller chunk"
+    } ]
+  }, {
+    "tStartMs": 1572310,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "of the interface and some very specific\nchunk of the interface of the widget at"
+    } ]
+  }, {
+    "tStartMs": 1577260,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "the highest level and they're not very\nmany cases of this where we change the"
+    } ]
+  }, {
+    "tStartMs": 1580230,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "entire interface I would argue that\nsearch engines sit in that area and"
+    } ]
+  }, {
+    "tStartMs": 1584660,
+    "dDurationMs": 6730,
+    "segs": [ {
+      "utf8": "companies like Google have trained us\nwell okay we are no longer surprised"
+    } ]
+  }, {
+    "tStartMs": 1591390,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "when we go and type in a query and the\nentire interface looks different than"
+    } ]
+  }, {
+    "tStartMs": 1596430,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "the way it looked last\nit does not you know affect us in any"
+    } ]
+  }, {
+    "tStartMs": 1601430,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "way when we quit click on a link and I\nwould ask you to try this on some of"
+    } ]
+  }, {
+    "tStartMs": 1604730,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "your searches you click on a link you go\nback and all the search results change"
+    } ]
+  }, {
+    "tStartMs": 1609910,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "like do you even know that this is\nhappening the entire interface except"
+    } ]
+  }, {
+    "tStartMs": 1614300,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "with that search bar at the top is being\ndynamically changed even at that level"
+    } ]
+  }, {
+    "tStartMs": 1618350,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "of like going off to a website and\ncoming back just pretty crazy but"
+    } ]
+  }, {
+    "tStartMs": 1623840,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "Google's trained us and so we're fine\nwith it"
+    } ]
+  }, {
+    "tStartMs": 1626030,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "for whatever reason but we're showing\nyou the uncertainty like all the things"
+    } ]
+  }, {
+    "tStartMs": 1629480,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "are being changed dynamically and people\nare sort of ok with it the intermediate"
+    } ]
+  }, {
+    "tStartMs": 1634310,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "stuff which I would argue is is by far\nthe most common are things like this so"
+    } ]
+  }, {
+    "tStartMs": 1637940,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "this is a very nice example erica virtue\nat Facebook wrote this really nice"
+    } ]
+  }, {
+    "tStartMs": 1642170,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "medium post about this talking about\ndesigning this feature this"
+    } ]
+  }, {
+    "tStartMs": 1647450,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "recommendation feature inside of\nFacebook the recommendation feature was"
+    } ]
+  }, {
+    "tStartMs": 1651260,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "you would say give me a recommendations\nof hair salons in San Francisco and the"
+    } ]
+  }, {
+    "tStartMs": 1656390,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "expectation was that a bunch of people\nwould give you recommendations and you"
+    } ]
+  }, {
+    "tStartMs": 1659000,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "could collect it and they started\nthinking about like how could we make"
+    } ]
+  }, {
+    "tStartMs": 1662030,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "this experience better than the way they\nstarted thinking about that is by using"
+    } ]
+  }, {
+    "tStartMs": 1665600,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "something called entity resolution so\nfiguring out which thing is being"
+    } ]
+  }, {
+    "tStartMs": 1669080,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "discussed in the interface like by the\nperson typing the thing so this person"
+    } ]
+  }, {
+    "tStartMs": 1673010,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "down at the bottom is saying I really\nlike the Riverwoods day spa ok"
+    } ]
+  }, {
+    "tStartMs": 1677210,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "Facebook would recognize the Riverwoods\nday spa as being a thing a physical"
+    } ]
+  }, {
+    "tStartMs": 1681440,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "thing a physical business it is in San\nFrancisco because we were talking about"
+    } ]
+  }, {
+    "tStartMs": 1685580,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "San Francisco and so they would create\nthis little box down here where you"
+    } ]
+  }, {
+    "tStartMs": 1690560,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "could go to their page good directions\nfigure out how much they cost look at"
+    } ]
+  }, {
+    "tStartMs": 1694010,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "other reviews and so on okay so the\nperson typing that statement in didn't"
+    } ]
+  }, {
+    "tStartMs": 1699890,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "actually create that link that was done\nthrough the AI and of course entity"
+    } ]
+  }, {
+    "tStartMs": 1705560,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "resolution is imperfect as all AI\ntechnologies are and so what they said"
+    } ]
+  }, {
+    "tStartMs": 1709850,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "they were going to do to deal with this\nproblem is break this apart and they"
+    } ]
+  }, {
+    "tStartMs": 1712970,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "were going to do three different things\nso if they had high confidence and what"
+    } ]
+  }, {
+    "tStartMs": 1715880,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "you were typing there was only one\nRiverwoods day spa anywhere anywhere"
+    } ]
+  }, {
+    "tStartMs": 1719750,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "near San Francisco then we're just going\nto show you this box and it's just going"
+    } ]
+  }, {
+    "tStartMs": 1723350,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "to have all the details and that's it\nwe're done"
+    } ]
+  }, {
+    "tStartMs": 1725320,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "ok if my confidence is medium like maybe\nthere's a bunch of different Riverwood"
+    } ]
+  }, {
+    "tStartMs": 1729770,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "day spas or\nI'm not sure I'm gonna give you"
+    } ]
+  }, {
+    "tStartMs": 1732770,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "something like this so slight\naugmentation of the top level where you"
+    } ]
+  }, {
+    "tStartMs": 1736370,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "can say it's the wrong place or you know\nthis is the right place"
+    } ]
+  }, {
+    "tStartMs": 1739280,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "so getting the feedback that control I'm\npushing that that control back to the"
+    } ]
+  }, {
+    "tStartMs": 1744200,
+    "dDurationMs": 6660,
+    "segs": [ {
+      "utf8": "end-user the else was this I have no\nidea just recommend a place this is a"
+    } ]
+  }, {
+    "tStartMs": 1750860,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "little bit of psychological manipulation\nto get people to actually give them the"
+    } ]
+  }, {
+    "tStartMs": 1754370,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "information like you know getting them\nto actually link to the page but"
+    } ]
+  }, {
+    "tStartMs": 1757610,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "nonetheless even though they had some\nestimate of what should go in here it"
+    } ]
+  }, {
+    "tStartMs": 1761630,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "was too low confidence and so they made\na decision about showing that"
+    } ]
+  }, {
+    "tStartMs": 1766570,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "uncertainty in a very different way so\ndepending on the situation they would"
+    } ]
+  }, {
+    "tStartMs": 1771350,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "use very different techniques the blog\npost is a much better job of talking"
+    } ]
+  }, {
+    "tStartMs": 1776150,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "about the reasoning but that's the\nhigh-level gist of that particular"
+    } ]
+  }, {
+    "tStartMs": 1779150,
+    "dDurationMs": 6330,
+    "segs": [ {
+      "utf8": "decision the other place where we see\nthis a lot and this has been going on"
+    } ]
+  }, {
+    "tStartMs": 1785480,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "for a long time our thinking about\nsplitting the interface between things"
+    } ]
+  }, {
+    "tStartMs": 1789710,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "that are stable and things that are\nhighly unstable so this is an example"
+    } ]
+  }, {
+    "tStartMs": 1795130,
+    "dDurationMs": 6100,
+    "segs": [ {
+      "utf8": "implemented in Emacs 2 any of you use\nEmacs make me feel old okay good a few"
+    } ]
+  }, {
+    "tStartMs": 1801230,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "of you what when no one raises their\nhand I know I'm in trouble anyway so"
+    } ]
+  }, {
+    "tStartMs": 1806540,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "Emacs this particular agent was\nimplemented so as you typed a bunch of"
+    } ]
+  }, {
+    "tStartMs": 1810890,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "stuff it was constantly making\nrecommendation so there was a stable"
+    } ]
+  }, {
+    "tStartMs": 1813650,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "part of the interface the stuff at the\ntop was stable and controlled by the end"
+    } ]
+  }, {
+    "tStartMs": 1817250,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "user the stuff at the bottom was\nunstable and being fed constantly by the"
+    } ]
+  }, {
+    "tStartMs": 1820760,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "AI so you had some notion of like this\nis particularly stable I always know"
+    } ]
+  }, {
+    "tStartMs": 1824600,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "where I'm going to get this particular\npiece of information and then a bunch of"
+    } ]
+  }, {
+    "tStartMs": 1827840,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "uncertain failed whatever stuff was at\nthe bottom placed separately this is"
+    } ]
+  }, {
+    "tStartMs": 1832250,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "maybe a better example a more modern\nexample I would say this is not as"
+    } ]
+  }, {
+    "tStartMs": 1836630,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "popular to do these days but um things\nlike adaptive toolbars were the rage for"
+    } ]
+  }, {
+    "tStartMs": 1840650,
+    "dDurationMs": 5550,
+    "segs": [ {
+      "utf8": "a little while where there was\npersonalized tools being added based on"
+    } ]
+  }, {
+    "tStartMs": 1846200,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "my expectation as the AI designer about\nwhat you were going to do next as well"
+    } ]
+  }, {
+    "tStartMs": 1850850,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "as what you've done in the past so that\npersonalized toolbar was over on the"
+    } ]
+  }, {
+    "tStartMs": 1855410,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "side and it was adaptive and constantly\nchanging but the decision was made and"
+    } ]
+  }, {
+    "tStartMs": 1859250,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "this was turns out to be a reasonable is\nyou always have some stable stuff"
+    } ]
+  }, {
+    "tStartMs": 1863050,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "and then the unstable stuff is always\nover there to the side so it's localized"
+    } ]
+  }, {
+    "tStartMs": 1868240,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "and controlled people know where they\ncan get that information it is often of"
+    } ]
+  }, {
+    "tStartMs": 1873220,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "value but when it fails you can still\nget to what you actually need so this is"
+    } ]
+  }, {
+    "tStartMs": 1880060,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "an example of these split kinds of\ninterfaces where some stuff is stable on"
+    } ]
+  }, {
+    "tStartMs": 1883840,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "some stuff is unstable to deal with\nuncertainty and failures in the"
+    } ]
+  }, {
+    "tStartMs": 1887890,
+    "dDurationMs": 6420,
+    "segs": [ {
+      "utf8": "underlying AI system at the lowest level\nand we don't see much of this these days"
+    } ]
+  }, {
+    "tStartMs": 1894310,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "our actual widget manipulation so\nchanging the look and feel of the"
+    } ]
+  }, {
+    "tStartMs": 1899170,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "widgets to display uncertainty and\nfailure this one probably here is the"
+    } ]
+  }, {
+    "tStartMs": 1904360,
+    "dDurationMs": 5520,
+    "segs": [ {
+      "utf8": "best example as it relates to this thing\nbasically this is Wesley Willett and"
+    } ]
+  }, {
+    "tStartMs": 1909880,
+    "dDurationMs": 7550,
+    "segs": [ {
+      "utf8": "Manish and Jeff hare did this awhile ago\nthey thought about ways of placing"
+    } ]
+  }, {
+    "tStartMs": 1917430,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "additional information like color or\nvisualizations on top of existing"
+    } ]
+  }, {
+    "tStartMs": 1922210,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "widgets so over here you might imagine\nlike I give you a bunch of results back"
+    } ]
+  }, {
+    "tStartMs": 1926050,
+    "dDurationMs": 6210,
+    "segs": [ {
+      "utf8": "and I can encode through color through\nranking the different options based on"
+    } ]
+  }, {
+    "tStartMs": 1932260,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "my level of confidence or uncertainty\nokay so we actually as a research"
+    } ]
+  }, {
+    "tStartMs": 1936370,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "project that I participated and started\nthinking about how to build this in to"
+    } ]
+  }, {
+    "tStartMs": 1941230,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "an actual system and we built something\ncalled data tone which was a natural"
+    } ]
+  }, {
+    "tStartMs": 1945430,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "language interface that would allow you\nto construct visualizations and so you"
+    } ]
+  }, {
+    "tStartMs": 1950530,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "would you would ask a question you could\neither do this through speech or by"
+    } ]
+  }, {
+    "tStartMs": 1953080,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "typing show me metals for hockey and\nskating by country okay so this was an"
+    } ]
+  }, {
+    "tStartMs": 1957370,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "Olympics database we did we had a bunch\nof AI subsystems working on this and"
+    } ]
+  }, {
+    "tStartMs": 1963190,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "I'll talk about why that was a problem\nlater but each of them tried to do a"
+    } ]
+  }, {
+    "tStartMs": 1966070,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "different thing the first one tried to\ndo speech to text the next one tried to"
+    } ]
+  }, {
+    "tStartMs": 1969520,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "do part of speech tagging and in each\nlittle step we were making more"
+    } ]
+  }, {
+    "tStartMs": 1974620,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "uncertainty okay so we had this whole\ncollection of things that could go wrong"
+    } ]
+  }, {
+    "tStartMs": 1979200,
+    "dDurationMs": 8380,
+    "segs": [ {
+      "utf8": "that was being produced by these serially placed AI subsystems what we did"
+    } ]
+  }, {
+    "tStartMs": 1987580,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "is we said okay every widget in our\ninterface is going to have access to"
+    } ]
+  }, {
+    "tStartMs": 1991480,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "that uncertainty space and we were going\nto design bake in what we call uncertainty"
+    } ]
+  }, {
+    "tStartMs": 1996850,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "widgets which is that each widget like\ndrop-down box selection box whatever it"
+    } ]
+  }, {
+    "tStartMs": 2001260,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "was that we were creating was able to\nshow additional information by pulling"
+    } ]
+  }, {
+    "tStartMs": 2004800,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "out relevant things from the uncertainty\nspace okay so users would have control"
+    } ]
+  }, {
+    "tStartMs": 2010590,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "like they would see that there was\nuncertainty and they would also have"
+    } ]
+  }, {
+    "tStartMs": 2012990,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "control over the decision-making process\nand they could tweak and basically"
+    } ]
+  }, {
+    "tStartMs": 2016860,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "select from that list this extended\nbeyond just the parsing to also the"
+    } ]
+  }, {
+    "tStartMs": 2022020,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "visualization generation so making\ndecisions about which visualization was"
+    } ]
+  }, {
+    "tStartMs": 2025530,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "best whatwhat with a particular encoding\nlike this was done through an AI"
+    } ]
+  }, {
+    "tStartMs": 2030570,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "subsystem and again the interface like\nin this case it was a selection box from"
+    } ]
+  }, {
+    "tStartMs": 2035040,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "two different chart types each widget\ncould basically make a decision about"
+    } ]
+  }, {
+    "tStartMs": 2039780,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "what to show so that the user could\ncontrol the underlying uncertainty of"
+    } ]
+  }, {
+    "tStartMs": 2043800,
+    "dDurationMs": 6810,
+    "segs": [ {
+      "utf8": "the of the AI subsystems so let me move\non in the last little bit and hopefully"
+    } ]
+  }, {
+    "tStartMs": 2050610,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "we can have a little bit of a discussion\nabout this at the end so is this good"
+    } ]
+  }, {
+    "tStartMs": 2053940,
+    "dDurationMs": 6030,
+    "segs": [ {
+      "utf8": "enough like are we at the point where we\nhave enough techniques okay as UI"
+    } ]
+  }, {
+    "tStartMs": 2059970,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "designers like we've built enough of\nthese things that we actually can say"
+    } ]
+  }, {
+    "tStartMs": 2063750,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "and we're done okay we've solved this\nproblem just like implement the solution"
+    } ]
+  }, {
+    "tStartMs": 2068220,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "in one of these few different ways and\nwe have examples and they'll be great I"
+    } ]
+  }, {
+    "tStartMs": 2071370,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "would argue that this is not quite that\nthe case okay the first challenge that"
+    } ]
+  }, {
+    "tStartMs": 2075840,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "I'll bring up is this I don't think\nthere's actually a very good workable"
+    } ]
+  }, {
+    "tStartMs": 2079380,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "solution to making these implementation\ndecisions so choosing between a bunch of"
+    } ]
+  }, {
+    "tStartMs": 2083430,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "these different options I think is\nactually very hard to think about Eric"
+    } ]
+  }, {
+    "tStartMs": 2087750,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "Horvitz many years ago hears him holding\na robot came up with mixed initiative"
+    } ]
+  }, {
+    "tStartMs": 2093600,
+    "dDurationMs": 7710,
+    "segs": [ {
+      "utf8": "interactions you guys talk about this do\nthey know what mixed initiative is how"
+    } ]
+  }, {
+    "tStartMs": 2101310,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "many ok how many have heard of mixed\ninitiative user interfaces okay very"
+    } ]
+  }, {
+    "tStartMs": 2107250,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "quickly mixed initiative UI was a way of\nthinking about the interaction between a"
+    } ]
+  }, {
+    "tStartMs": 2112590,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "human and an agent where the agent was\ngoing to make a decision about"
+    } ]
+  }, {
+    "tStartMs": 2116580,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "presenting some information or taking an\naction based on utility okay so what is"
+    } ]
+  }, {
+    "tStartMs": 2122310,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "the expected utility if I act on behalf\nof my user like fill in this form for"
+    } ]
+  }, {
+    "tStartMs": 2127320,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "them interpret and the scribble as a\nspecific"
+    } ]
+  }, {
+    "tStartMs": 2130530,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "word whatever was what is the value to\nthe user if I did that what is the value"
+    } ]
+  }, {
+    "tStartMs": 2135240,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "to the user if I get that wrong okay so\nthere were basically four different"
+    } ]
+  }, {
+    "tStartMs": 2138870,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "points treating the utility like is this\nis this a good decision like was this"
+    } ]
+  }, {
+    "tStartMs": 2143430,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "what the user actually wants and how\nmuch will it benefit them if I make this"
+    } ]
+  }, {
+    "tStartMs": 2147000,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "decision how much will it harm them if I\nmake the wrong decision and so on so"
+    } ]
+  }, {
+    "tStartMs": 2150960,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "people started thinking about this as a\nmodel for deciding when to use a"
+    } ]
+  }, {
+    "tStartMs": 2156810,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "particular AI subsystem like when to\ntrigger it and actually use its output"
+    } ]
+  }, {
+    "tStartMs": 2160920,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "given the underlying uncertainty of the\nthing it was really nice okay it was a"
+    } ]
+  }, {
+    "tStartMs": 2165930,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "really nice way of thinking about the\nproblem because it allowed us to think"
+    } ]
+  }, {
+    "tStartMs": 2169380,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "in terms of decision theoretic terms\nthings like utility like what's the"
+    } ]
+  }, {
+    "tStartMs": 2173430,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "value and what's the cost to the\nend-user if I make a certain kind of"
+    } ]
+  }, {
+    "tStartMs": 2176760,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "mistake or show a certain kind of thing\nit also was able to fold in things like"
+    } ]
+  }, {
+    "tStartMs": 2181530,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "asking the user for input so if the\nsystem failed in some way or it was"
+    } ]
+  }, {
+    "tStartMs": 2186360,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "uncertain in a certain way we could make\na decision based on these in decision"
+    } ]
+  }, {
+    "tStartMs": 2191040,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "theoretic terms should I ask a person\nwhether I should take this action or not"
+    } ]
+  }, {
+    "tStartMs": 2194940,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "or get a little bit more information\nthat would sort of up my confidence in"
+    } ]
+  }, {
+    "tStartMs": 2199050,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "my decision okay so what is the value of\ndoing it what is the value of asking a"
+    } ]
+  }, {
+    "tStartMs": 2204480,
+    "dDurationMs": 5970,
+    "segs": [ {
+      "utf8": "question these things were really really\nreally hard to implement okay they're"
+    } ]
+  }, {
+    "tStartMs": 2210450,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "really hard to think about probably part\nof the reason they're not taught"
+    } ]
+  }, {
+    "tStartMs": 2213480,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "everywhere the specific instances of\nthem like how to actually measure"
+    } ]
+  }, {
+    "tStartMs": 2217980,
+    "dDurationMs": 6540,
+    "segs": [ {
+      "utf8": "utility is tricky and difficult if you\nneed no other example of the you know an"
+    } ]
+  }, {
+    "tStartMs": 2224520,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "argument against this is that one first\npresented like when when Eric first said"
+    } ]
+  }, {
+    "tStartMs": 2228960,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "this would be a great thing the actual\nimplementation was this okay and this is"
+    } ]
+  }, {
+    "tStartMs": 2235860,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "not mixed initiative user interaction\nlike everyone says oh this is like an"
+    } ]
+  }, {
+    "tStartMs": 2239370,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "example of why this is a messed up\nsystem it's actually not that the"
+    } ]
+  }, {
+    "tStartMs": 2243060,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "underlying system is is bad it's just\nnot mixed initiative interaction at all"
+    } ]
+  }, {
+    "tStartMs": 2246780,
+    "dDurationMs": 6330,
+    "segs": [ {
+      "utf8": "what the what the UI designers went and\ndid was actually very different than the"
+    } ]
+  }, {
+    "tStartMs": 2253110,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "conception of the underlying conception\nit was a very different implementation"
+    } ]
+  }, {
+    "tStartMs": 2258000,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "because thinking about the utility and\nall these other things was highly"
+    } ]
+  }, {
+    "tStartMs": 2261690,
+    "dDurationMs": 5660,
+    "segs": [ {
+      "utf8": "problematic and highly difficult\nso the main point I have and this is"
+    } ]
+  }, {
+    "tStartMs": 2267350,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "where I think we need better research is\ngiving some ability to designers to go"
+    } ]
+  }, {
+    "tStartMs": 2272540,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "from thinking about those decisions\ntheoretic things into the actual"
+    } ]
+  }, {
+    "tStartMs": 2276650,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "interface so what does that look like I\nthink this is a really really hard"
+    } ]
+  }, {
+    "tStartMs": 2281150,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "problem and I'd love to see more\nresearch in this area all right second"
+    } ]
+  }, {
+    "tStartMs": 2285740,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "challenge second challenge is this it\nused to be the case that when we built"
+    } ]
+  }, {
+    "tStartMs": 2289670,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "an interface maybe we'd shove in one AI\nfeature yeh one AI feature we can sort"
+    } ]
+  }, {
+    "tStartMs": 2294830,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "of think about what happens when you\nhave a zillion AI features underneath"
+    } ]
+  }, {
+    "tStartMs": 2298150,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "this is more and more of the case\nPhotoshop I'm at Adobe visiting for my"
+    } ]
+  }, {
+    "tStartMs": 2303110,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "sabbatical they have a zillion different\nkinds of AI subsystems that do different"
+    } ]
+  }, {
+    "tStartMs": 2307340,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "kinds of things to the images that\nyou're looking at this particular one"
+    } ]
+  }, {
+    "tStartMs": 2311270,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "came out a few months ago it was\nbasically a really nice technique to"
+    } ]
+  }, {
+    "tStartMs": 2314450,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "figure out foreground from background\nobjects you would click on a button it"
+    } ]
+  }, {
+    "tStartMs": 2317450,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "would find the foreground object the\nrobot and hide the rest of it there were"
+    } ]
+  }, {
+    "tStartMs": 2321170,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "a bunch of controls for this over here\nbunch of sliders that you would use to"
+    } ]
+  }, {
+    "tStartMs": 2325280,
+    "dDurationMs": 6660,
+    "segs": [ {
+      "utf8": "control okay AI system number one AI\nsystem number two Michael you don't"
+    } ]
+  }, {
+    "tStartMs": 2331940,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "smile enough and your head is not big\nenough to contain your brain alright"
+    } ]
+  }, {
+    "tStartMs": 2336080,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "this is called the facial liquify tool\nit is a feature of Photoshop you may not"
+    } ]
+  }, {
+    "tStartMs": 2341060,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "be able to read the sliders over here\nit's a smile upper lip lower look"
+    } ]
+  }, {
+    "tStartMs": 2343910,
+    "dDurationMs": 9040,
+    "segs": [ {
+      "utf8": "whatever and if I manipulate the slider\nand forehead gets a little bigger sorry"
+    } ]
+  }, {
+    "tStartMs": 2353010,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "this is another AI ish feature basically\nit figures out what the face is builds"
+    } ]
+  }, {
+    "tStartMs": 2358300,
+    "dDurationMs": 7890,
+    "segs": [ {
+      "utf8": "anchor points and Lois I got to\nembarrass you a little bit continue so"
+    } ]
+  }, {
+    "tStartMs": 2366190,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "here's the thing\nthere are probably much more appropriate"
+    } ]
+  }, {
+    "tStartMs": 2368530,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "ways to do this kind of facial\nmanipulation rather than using these"
+    } ]
+  }, {
+    "tStartMs": 2371860,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "sliders\nokay there's probably other kinds of"
+    } ]
+  }, {
+    "tStartMs": 2373840,
+    "dDurationMs": 5820,
+    "segs": [ {
+      "utf8": "interfaces that are much more natural in\norder to manipulate these things but you"
+    } ]
+  }, {
+    "tStartMs": 2379660,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "have to think about the fact that you\nhave many many of these things built"
+    } ]
+  }, {
+    "tStartMs": 2382690,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "into the actual product and so the\nquestion is what trade-off am I willing"
+    } ]
+  }, {
+    "tStartMs": 2387400,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "to make between the best interface for a\nparticular AI feature and the best"
+    } ]
+  }, {
+    "tStartMs": 2391270,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "interfaces across all the different AI\nfeatures that I have in this particular"
+    } ]
+  }, {
+    "tStartMs": 2395740,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "case I would argue that they've went for\nconsistency right like it's a bunch of"
+    } ]
+  }, {
+    "tStartMs": 2399310,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "slider sitting on the side and that's a\nconsistent interface to the underlying"
+    } ]
+  }, {
+    "tStartMs": 2402940,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "little bells and whistles of the model\nand this is going to become more and"
+    } ]
+  }, {
+    "tStartMs": 2407770,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "more of a problem not just within a\nproduct but across all products so we"
+    } ]
+  }, {
+    "tStartMs": 2411400,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "have to think about sort of the\necosystem of AI subsystems not just"
+    } ]
+  }, {
+    "tStartMs": 2415390,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "within our particular designed product\nbut also what everyone else is doing I"
+    } ]
+  }, {
+    "tStartMs": 2420070,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "think an inconsistent design language in\nfact not having any design language at"
+    } ]
+  }, {
+    "tStartMs": 2423910,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "all about how one should interface with\nAI subsystems is going to be problematic"
+    } ]
+  }, {
+    "tStartMs": 2427600,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "and I don't think we're thinking about\nthis the next problem is is what I call"
+    } ]
+  }, {
+    "tStartMs": 2433510,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "AI chaining and I mentioned this before\nthis was in that data tone system that"
+    } ]
+  }, {
+    "tStartMs": 2436840,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "we built turns out that AI systems are\nnot just working in parallel or one-offs"
+    } ]
+  }, {
+    "tStartMs": 2441640,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "you're actually chaining a bunch of\nthese together so the input of one"
+    } ]
+  }, {
+    "tStartMs": 2444640,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "becomes the oh sorry the output of one\nbecomes the input of the other so in"
+    } ]
+  }, {
+    "tStartMs": 2448060,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "this particular case speech-to-text\nfeeds two NLP NLP feeds to like a DB mapper"
+    } ]
+  }, {
+    "tStartMs": 2452410,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "DB mapper feeds into\nvisualization generator okay so all"
+    } ]
+  }, {
+    "tStartMs": 2457900,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "these things are being chained and\nuncertainty sort of builds up and"
+    } ]
+  }, {
+    "tStartMs": 2460300,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "failures and build up as it goes and\nthinking about what that would look like"
+    } ]
+  }, {
+    "tStartMs": 2463210,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "in the interface and I think is a hard\nproblem this is one way of doing it I"
+    } ]
+  }, {
+    "tStartMs": 2466540,
+    "dDurationMs": 6570,
+    "segs": [ {
+      "utf8": "would love to see more challenge for\nwhat are we explaining there's a lot of"
+    } ]
+  }, {
+    "tStartMs": 2473110,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "interest right now in explaining sort of\nhow the AI subsystems work this is a"
+    } ]
+  }, {
+    "tStartMs": 2477580,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "really nice example if you're a machine\nlearning person"
+    } ]
+  }, {
+    "tStartMs": 2481090,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "okay I don't know if you've seen this\nthis is Chris Ola and a bunch of other"
+    } ]
+  }, {
+    "tStartMs": 2484300,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "people at Google they have this\ndistilled out pub which is a website"
+    } ]
+  }, {
+    "tStartMs": 2488650,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "that has really cool things for\nexplaining how machine learning and"
+    } ]
+  }, {
+    "tStartMs": 2494040,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "natural nets and things like that work\nyou have a dog and this is like the"
+    } ]
+  }, {
+    "tStartMs": 2498220,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "hallucinations and whatever like I'm not\ngonna get into it it's really cool it's"
+    } ]
+  }, {
+    "tStartMs": 2503020,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "really cool if you're an AI person I\ncan't imagine anyone wanting this okay"
+    } ]
+  }, {
+    "tStartMs": 2507430,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "like an actual end user I don't think\nthis is like the right way to explain"
+    } ]
+  }, {
+    "tStartMs": 2511000,
+    "dDurationMs": 6390,
+    "segs": [ {
+      "utf8": "anything I'd also argue that the number\nof end users who actually want object"
+    } ]
+  }, {
+    "tStartMs": 2517390,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "recognition at this kind of level that's\nlimited okay so I think the AI focus"
+    } ]
+  }, {
+    "tStartMs": 2522730,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "right now has been a lot on things like\nobject recognition and I think that"
+    } ]
+  }, {
+    "tStartMs": 2527920,
+    "dDurationMs": 7440,
+    "segs": [ {
+      "utf8": "actually does not have a very good basis\nfor use in most end-user applications"
+    } ]
+  }, {
+    "tStartMs": 2535360,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "but we can get into that I think the\nother extreme this is what other people"
+    } ]
+  }, {
+    "tStartMs": 2538810,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "do this is a system a clinical support\nsystem for sepsis patients this is the"
+    } ]
+  }, {
+    "tStartMs": 2544300,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "explanation okay here's a bunch of\nreasons why I think this patient has"
+    } ]
+  }, {
+    "tStartMs": 2547210,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "sepsis and this is pretty crazy like\nthis is like nice and friendly this is"
+    } ]
+  }, {
+    "tStartMs": 2551260,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "like pretty insane right like that's the\nother way of going both these things I"
+    } ]
+  }, {
+    "tStartMs": 2554710,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "would argue yay puppies and yay sepsis\nwhich are neither which are particularly"
+    } ]
+  }, {
+    "tStartMs": 2558370,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "well maybe puppies these are expert\nsystems where I think we're failing and"
+    } ]
+  }, {
+    "tStartMs": 2563530,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "I think I'd like to see us doing more is\nmaking a helping people make AI"
+    } ]
+  }, {
+    "tStartMs": 2566920,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "decisions and explaining AI decisions\naround things that people do all the"
+    } ]
+  }, {
+    "tStartMs": 2569980,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "time\nso figuring out your retirement"
+    } ]
+  }, {
+    "tStartMs": 2571990,
+    "dDurationMs": 5100,
+    "segs": [ {
+      "utf8": "portfolio picking between a bunch of\ninsurance companies car making car"
+    } ]
+  }, {
+    "tStartMs": 2577090,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "recommendations and so on things that\nnon-experts need to do how do we explain"
+    } ]
+  }, {
+    "tStartMs": 2580720,
+    "dDurationMs": 7470,
+    "segs": [ {
+      "utf8": "to those people the underlying AI\nsuggestion I think that's hard challenge"
+    } ]
+  }, {
+    "tStartMs": 2588190,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "number five is these guys hopefully I\ndon't need to say too much about that"
+    } ]
+  }, {
+    "tStartMs": 2591280,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "the expectation like a lot of the\npatterns the design patterns that we've"
+    } ]
+  }, {
+    "tStartMs": 2594760,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "built so far have assumed a big display\na big screen they don't really work when"
+    } ]
+  }, {
+    "tStartMs": 2599950,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "you have no screen at all or when your\nscreen pixels are limited so what is the"
+    } ]
+  }, {
+    "tStartMs": 2604120,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "design language look like when you shift\nto a lot of these devices and there's"
+    } ]
+  }, {
+    "tStartMs": 2608470,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "many of them and they're all acting\ndifferently this is going to be a"
+    } ]
+  }, {
+    "tStartMs": 2612700,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "problem because again this\necosystem of AI enabled things that are not"
+    } ]
+  }, {
+    "tStartMs": 2617770,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "displaying information in the same way\nthe last one that I'll bring up is this"
+    } ]
+  }, {
+    "tStartMs": 2622540,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "which is that I think the models are\nactually changing a lot it used to be"
+    } ]
+  }, {
+    "tStartMs": 2625690,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "that I would give you a model the AI\nsystem would sit on your desktop and it"
+    } ]
+  }, {
+    "tStartMs": 2629530,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "would never change and that was nice and\ngreat because you had a lot of control"
+    } ]
+  }, {
+    "tStartMs": 2633970,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "like there was some certainty about what\nit was that that black box actually"
+    } ]
+  }, {
+    "tStartMs": 2637180,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "represented today because we can have\nthese AI subsystems elsewhere and it's"
+    } ]
+  }, {
+    "tStartMs": 2642190,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "easy to deploy and change them what\nwe're actually seeing is a lot of people"
+    } ]
+  }, {
+    "tStartMs": 2645670,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "making changes to their services quickly\nok and they don't have to wait to deploy"
+    } ]
+  }, {
+    "tStartMs": 2651610,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "the next version of word they can just\nmake the change whenever they want"
+    } ]
+  }, {
+    "tStartMs": 2654730,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "thinking about what that means in terms\nof the interface I don't think we're"
+    } ]
+  }, {
+    "tStartMs": 2658420,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "quite there yet ok I think that's\nanother challenge that I'd like to see"
+    } ]
+  }, {
+    "tStartMs": 2661540,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "us working on so where does this leave\nus I think we've gotten better I think"
+    } ]
+  }, {
+    "tStartMs": 2666400,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "we realized that AI subsystems look more\nlike this and are not as friendly and"
+    } ]
+  }, {
+    "tStartMs": 2671050,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "we're not building these anymore which\nis also good I think we've we've come up"
+    } ]
+  }, {
+    "tStartMs": 2674110,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "with good tricks we have lots of great\nexamples and strategies and tactics and"
+    } ]
+  }, {
+    "tStartMs": 2678010,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "in other words I think we have the start\nof what I would call it design language"
+    } ]
+  }, {
+    "tStartMs": 2681040,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "in this space and here's the butts the\nbutts are this I think we and the HCI"
+    } ]
+  }, {
+    "tStartMs": 2685000,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "side aren't really keeping up I think\nwe're sort of struggling to keep up and"
+    } ]
+  }, {
+    "tStartMs": 2688690,
+    "dDurationMs": 7380,
+    "segs": [ {
+      "utf8": "not not really understanding the the\nnature of the the room how fast changes"
+    } ]
+  }, {
+    "tStartMs": 2696070,
+    "dDurationMs": 6390,
+    "segs": [ {
+      "utf8": "happening in the space ok so this kind\nof parallel AI is in the interface"
+    } ]
+  }, {
+    "tStartMs": 2702460,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "things like that we're not really\nthinking about that either in the"
+    } ]
+  }, {
+    "tStartMs": 2705280,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "research or in development I think on\nthe AI side there's also lots of"
+    } ]
+  }, {
+    "tStartMs": 2709630,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "problems like the AI side we on the AI\nside are not really keeping up with new"
+    } ]
+  }, {
+    "tStartMs": 2713440,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "developments and HCI not really thinking\nabout these so you can ask me about"
+    } ]
+  }, {
+    "tStartMs": 2716260,
+    "dDurationMs": 6570,
+    "segs": [ {
+      "utf8": "active learning later this is like one\nof my mmm key triggers in AI and I think"
+    } ]
+  }, {
+    "tStartMs": 2722830,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "in both cases we're definitely not\ngetting head so we're definitely not"
+    } ]
+  }, {
+    "tStartMs": 2725110,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "thinking 5 years ahead about what this\nis going to look like and I think we"
+    } ]
+  }, {
+    "tStartMs": 2728350,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "could do better there so the takeaway is\nthe what I will leave you with is AI is"
+    } ]
+  }, {
+    "tStartMs": 2733300,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "not a simple black box uncertainty and\nfailure are the things that I would"
+    } ]
+  }, {
+    "tStartMs": 2737470,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "focus on when thinking about these I\nthink that most patterns roughly fit"
+    } ]
+  }, {
+    "tStartMs": 2742450,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "into the\nnotion of showing and controlling versus"
+    } ]
+  }, {
+    "tStartMs": 2746210,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "hiding and I think that's a that's a\nuseful way of thinking about this again"
+    } ]
+  }, {
+    "tStartMs": 2750650,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "as I said lots of good examples no\nrobust design language that I would say"
+    } ]
+  }, {
+    "tStartMs": 2754190,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "this is what you should do over and over\nand over again well I'd like to see if"
+    } ]
+  }, {
+    "tStartMs": 2758600,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "more work is in this helping people\nactually make decisions designers make"
+    } ]
+  }, {
+    "tStartMs": 2762620,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "decisions about which AI features to\nimplement and how to think about them"
+    } ]
+  }, {
+    "tStartMs": 2765980,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "and then dealing with the current trends\nin AI architectures I think is the other"
+    } ]
+  }, {
+    "tStartMs": 2770840,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "direction that I'd like to see us do\nanymore in and with that I will let you"
+    } ]
+  }, {
+    "tStartMs": 2775760,
+    "dDurationMs": 15120,
+    "segs": [ {
+      "utf8": "guys ask questions thank you you can\ntell that's fine no one's willing to"
+    } ]
+  }, {
+    "tStartMs": 2790880,
+    "dDurationMs": 16680,
+    "segs": [ {
+      "utf8": "raise their hand now for example\nExpensify I was using Mechanical Turk to"
+    } ]
+  }, {
+    "tStartMs": 2807560,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "classified people's Lucy absolutely\nactually involving a team in the process"
+    } ]
+  }, {
+    "tStartMs": 2812510,
+    "dDurationMs": 7060,
+    "segs": [ {
+      "utf8": "when you would assume it\nright that that is a pattern so we"
+    } ]
+  }, {
+    "tStartMs": 2819570,
+    "dDurationMs": 2759,
+    "segs": [ {
+      "utf8": "talked a little bit about not that\nspecific example but we talked a little"
+    } ]
+  }, {
+    "tStartMs": 2822329,
+    "dDurationMs": 5161,
+    "segs": [ {
+      "utf8": "bit about like security theater this\nhappens like making you think that it's"
+    } ]
+  }, {
+    "tStartMs": 2827490,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "doing something more sophisticated there\nis a dumb example this is a it I think"
+    } ]
+  }, {
+    "tStartMs": 2833670,
+    "dDurationMs": 6419,
+    "segs": [ {
+      "utf8": "it fits these machines where you go and\ndump your change into them like at the"
+    } ]
+  }, {
+    "tStartMs": 2840089,
+    "dDurationMs": 4141,
+    "segs": [ {
+      "utf8": "grocery store and they give you back you\nknow receipt or whatever those things"
+    } ]
+  }, {
+    "tStartMs": 2844230,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "make a lot of noise and that noise is\nunnecessary right it is this very"
+    } ]
+  }, {
+    "tStartMs": 2848880,
+    "dDurationMs": 4229,
+    "segs": [ {
+      "utf8": "theatrical thing that makes you feel\ngood about putting your money into the"
+    } ]
+  }, {
+    "tStartMs": 2853109,
+    "dDurationMs": 5970,
+    "segs": [ {
+      "utf8": "black box okay so you feel comfortable\nmore comfortable in using this thing"
+    } ]
+  }, {
+    "tStartMs": 2859079,
+    "dDurationMs": 4111,
+    "segs": [ {
+      "utf8": "because it makes a big show of doing\nthis I would argue that this is a little"
+    } ]
+  }, {
+    "tStartMs": 2863190,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "bit the same situation I don't think\nthey want to acknowledge that there are"
+    } ]
+  }, {
+    "tStartMs": 2865920,
+    "dDurationMs": 3659,
+    "segs": [ {
+      "utf8": "human beings looking at receipts like\nthat would make me uncomfortable in"
+    } ]
+  }, {
+    "tStartMs": 2869579,
+    "dDurationMs": 4231,
+    "segs": [ {
+      "utf8": "terms of privacy and whatever but\ntelling you and it's an AI system then"
+    } ]
+  }, {
+    "tStartMs": 2873810,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "you become more comfortable I think in\nthat particular case I would say that"
+    } ]
+  }, {
+    "tStartMs": 2877530,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "they were a little bit more malevolent\nthan benevolent because I think the"
+    } ]
+  }, {
+    "tStartMs": 2880380,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "benefit to them was much more high like\nI think they actually did not have a"
+    } ]
+  }, {
+    "tStartMs": 2884040,
+    "dDurationMs": 13970,
+    "segs": [ {
+      "utf8": "very good AI solution and we're hiding\nthat point you mentioned you're not"
+    } ]
+  }, {
+    "tStartMs": 2898010,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "giving a line for saving life you know\nand how at that point you might actually"
+    } ]
+  }, {
+    "tStartMs": 2902550,
+    "dDurationMs": 6960,
+    "segs": [ {
+      "utf8": "be tolerant of the namja exception and\nhow do we know that we're in that space"
+    } ]
+  }, {
+    "tStartMs": 2909510,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "because you know let's say you know\nobesity keeps growing and you know"
+    } ]
+  }, {
+    "tStartMs": 2912930,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "diabetes keeps growing and all these\ndevices for these things are just"
+    } ]
+  }, {
+    "tStartMs": 2916050,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "failing and we're trying to give like\nhonest feedback to people and it just"
+    } ]
+  }, {
+    "tStartMs": 2919800,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "doesn't work should we start doing when\nI will have this edge whenever deception"
+    } ]
+  }, {
+    "tStartMs": 2926160,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "to like people who might be at least for\nlike"
+    } ]
+  }, {
+    "tStartMs": 2932540,
+    "dDurationMs": 8289,
+    "segs": [ {
+      "utf8": "that's a hard question I would I'm\ngenerally against lying to people in"
+    } ]
+  }, {
+    "tStartMs": 2940829,
+    "dDurationMs": 5161,
+    "segs": [ {
+      "utf8": "that situation but you can reframe the\nquestion in a slightly different way you"
+    } ]
+  }, {
+    "tStartMs": 2945990,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "can ask the patient do you want to lose\nweight do you want to stop smoking do"
+    } ]
+  }, {
+    "tStartMs": 2951990,
+    "dDurationMs": 5129,
+    "segs": [ {
+      "utf8": "you want to your health to be better on\nthese particular dimensions and the next"
+    } ]
+  }, {
+    "tStartMs": 2957119,
+    "dDurationMs": 6480,
+    "segs": [ {
+      "utf8": "question is do you care about how I get\nyou to that point so if the person says"
+    } ]
+  }, {
+    "tStartMs": 2963599,
+    "dDurationMs": 5131,
+    "segs": [ {
+      "utf8": "I want to stop smoking and you know you\nyou the system designer do whatever you"
+    } ]
+  }, {
+    "tStartMs": 2968730,
+    "dDurationMs": 4139,
+    "segs": [ {
+      "utf8": "want to to make that happen at that\npoint I think lying might be okay so"
+    } ]
+  }, {
+    "tStartMs": 2972869,
+    "dDurationMs": 4441,
+    "segs": [ {
+      "utf8": "when you go and try and charge a\ncigarette pack at the store and the eye"
+    } ]
+  }, {
+    "tStartMs": 2977310,
+    "dDurationMs": 5039,
+    "segs": [ {
+      "utf8": "system says I'm gonna lie and decline\nyour credit card for you you know that's"
+    } ]
+  }, {
+    "tStartMs": 2982349,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "a that's a that's a solution but the\nperson has bought into it right they've"
+    } ]
+  }, {
+    "tStartMs": 2986099,
+    "dDurationMs": 4411,
+    "segs": [ {
+      "utf8": "said I want to stop smoking and so in\nthat case like deception might be a"
+    } ]
+  }, {
+    "tStartMs": 2990510,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "little bit more appropriate it's a it's\na value system like I don't know I don't"
+    } ]
+  }, {
+    "tStartMs": 2994290,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "know the answer to that and different\npeople will draw the line in very"
+    } ]
+  }, {
+    "tStartMs": 2996690,
+    "dDurationMs": 19730,
+    "segs": [ {
+      "utf8": "different places strong experience to\nmaximize the effectiveness of learning"
+    } ]
+  }, {
+    "tStartMs": 3016420,
+    "dDurationMs": 7480,
+    "segs": [ {
+      "utf8": "right like are people aware of this to\nbe care mind so with active learning so"
+    } ]
+  }, {
+    "tStartMs": 3023900,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "this is this is my little my issue with\nwith some AI designs there's an"
+    } ]
+  }, {
+    "tStartMs": 3028760,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "assumption by a lot of AI engineers that\nlike people are willing to sit there in"
+    } ]
+  }, {
+    "tStartMs": 3032000,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "and do these labeling tasks is this\nbetter than this is this better than"
+    } ]
+  }, {
+    "tStartMs": 3035720,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "this is this better than this and the\nproblem is like people are sometimes"
+    } ]
+  }, {
+    "tStartMs": 3038810,
+    "dDurationMs": 3539,
+    "segs": [ {
+      "utf8": "willing to do that because it improves\ntheir situation the kind of questions"
+    } ]
+  }, {
+    "tStartMs": 3042349,
+    "dDurationMs": 5071,
+    "segs": [ {
+      "utf8": "most of these AI systems ask are not\nlike is this very clearly different"
+    } ]
+  }, {
+    "tStartMs": 3047420,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "thing you know are these two things very\nclearly different okay the AI system"
+    } ]
+  }, {
+    "tStartMs": 3051740,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "knows the answer to that the places\nwhere it's confused"
+    } ]
+  }, {
+    "tStartMs": 3054920,
+    "dDurationMs": 7179,
+    "segs": [ {
+      "utf8": "are these really hard borders between I\nthink ahead see if I have this"
+    } ]
+  }, {
+    "tStartMs": 3062099,
+    "dDurationMs": 9031,
+    "segs": [ {
+      "utf8": "ah right this is this is easy to\ndistinguish which is clear they are be"
+    } ]
+  }, {
+    "tStartMs": 3071130,
+    "dDurationMs": 5399,
+    "segs": [ {
+      "utf8": "right you can tell me which one is\neasier to tell the difference this is"
+    } ]
+  }, {
+    "tStartMs": 3076529,
+    "dDurationMs": 3901,
+    "segs": [ {
+      "utf8": "hard and this is the kind of thing that\nactive learning systems are often asking"
+    } ]
+  }, {
+    "tStartMs": 3080430,
+    "dDurationMs": 3059,
+    "segs": [ {
+      "utf8": "people to do is this one different than\nthis is this one different this is this"
+    } ]
+  }, {
+    "tStartMs": 3083489,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "one different is that that's a pain in\nthe butt people aren't willing to sit"
+    } ]
+  }, {
+    "tStartMs": 3086729,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "and do that so I think that's where like\nthe engineering expectation that people"
+    } ]
+  }, {
+    "tStartMs": 3090359,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "will actually give you this kind of\nfeedback it just doesn't hold water like"
+    } ]
+  }, {
+    "tStartMs": 3093539,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "I think people get frustrated and\nannoyed and there's some research"
+    } ]
+  }, {
+    "tStartMs": 3097410,
+    "dDurationMs": 6209,
+    "segs": [ {
+      "utf8": "Salima Amash i my chalk mock\nthey've looked at this kind of problem"
+    } ]
+  }, {
+    "tStartMs": 3103619,
+    "dDurationMs": 4531,
+    "segs": [ {
+      "utf8": "and have basically done different kinds\nof studies to find better ways of"
+    } ]
+  }, {
+    "tStartMs": 3108150,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "presenting active learning decisions so\nthat people are actually willing to"
+    } ]
+  }, {
+    "tStartMs": 3112200,
+    "dDurationMs": 3659,
+    "segs": [ {
+      "utf8": "tolerate it so actually asking so even\nthough the computer knows the answer to"
+    } ]
+  }, {
+    "tStartMs": 3115859,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "this I'm gonna ask you this kind of\nthing because sometimes making easy"
+    } ]
+  }, {
+    "tStartMs": 3119819,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "decisions is actually nice for the\ninterface for like for the experience"
+    } ]
+  }, {
+    "tStartMs": 3123989,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "like you don't want to constantly be\nchallenges but challenged by these hard"
+    } ]
+  }, {
+    "tStartMs": 3127589,
+    "dDurationMs": 6831,
+    "segs": [ {
+      "utf8": "borders or hard edges that are hard to\ndistinguish that make sense"
+    } ]
+  }, {
+    "tStartMs": 3135460,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "this is the major category of AI that's\nalready in use inside of cases"
+    } ]
+  }, {
+    "tStartMs": 3141370,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "essentially accelerators at some level\nyouyou gesture to this Christoph's"
+    } ]
+  }, {
+    "tStartMs": 3146380,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "project on the bar but if you think\nabout let's say the Google will"
+    } ]
+  }, {
+    "tStartMs": 3151660,
+    "dDurationMs": 8610,
+    "segs": [ {
+      "utf8": "autocomplete those or when you double\ntap switching to these are all"
+    } ]
+  }, {
+    "tStartMs": 3160270,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "essentially you know in that makes\ninitiative framework like low cost of"
+    } ]
+  }, {
+    "tStartMs": 3163870,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "failure high possible benefits and it\nseems like those were neither about"
+    } ]
+  }, {
+    "tStartMs": 3168790,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "showing or hiding control and\nuncertainty and so on it seemed like"
+    } ]
+  }, {
+    "tStartMs": 3173140,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "they would trump maybe their goal is\ndifferent like how does that fit into"
+    } ]
+  }, {
+    "tStartMs": 3175750,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "this framework you're trying to pitch um\nI I'm not sure that they're different I"
+    } ]
+  }, {
+    "tStartMs": 3181000,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "would actually say that those are\nthey're making a hiding decision they"
+    } ]
+  }, {
+    "tStartMs": 3185350,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "they have high confidence and there's a\nlow cost to being wrong so there's a"
+    } ]
+  }, {
+    "tStartMs": 3191350,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "bunch of different things you might type\nor might want to do and I'm just gonna"
+    } ]
+  }, {
+    "tStartMs": 3194020,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "pick the top three because it's fine or\njust do the thing for you because it's"
+    } ]
+  }, {
+    "tStartMs": 3198220,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "fine I think from the mixed initiative\nframework that is a situation where the"
+    } ]
+  }, {
+    "tStartMs": 3202150,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "value is high the cost of failure is low\nand I'm just going to do it right so"
+    } ]
+  }, {
+    "tStartMs": 3207400,
+    "dDurationMs": 5550,
+    "segs": [ {
+      "utf8": "that's a situation where just like the\nAI is good enough that like it can sort"
+    } ]
+  }, {
+    "tStartMs": 3212950,
+    "dDurationMs": 10650,
+    "segs": [ {
+      "utf8": "of mask out the uncertainty right but in\nsome in some right this is a design"
+    } ]
+  }, {
+    "tStartMs": 3223600,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "decision do I want to show the top end\nor do I just want to show the top one or"
+    } ]
+  }, {
+    "tStartMs": 3227140,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "do I just want to do the top one and I\nthink that's a design decision that is I"
+    } ]
+  }, {
+    "tStartMs": 3231850,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "think at all these cases like it's a\nfunction of the actual use of this"
+    } ]
+  }, {
+    "tStartMs": 3236710,
+    "dDurationMs": 6170,
+    "segs": [ {
+      "utf8": "technology like what is how is the AI\nsub system being used and how good is it"
+    } ]
+  }, {
+    "tStartMs": 3247740,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "right yeah because you're always right\nno and I don't think like these are"
+    } ]
+  }, {
+    "tStartMs": 3253470,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "these don't need to be mutually\nexclusive like there's some there's some"
+    } ]
+  }, {
+    "tStartMs": 3256360,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "things in between right like you can\nmake you can think of interfaces that"
+    } ]
+  }, {
+    "tStartMs": 3260860,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "combine features of both showing and\nhiding I don't I don't mean to argue"
+    } ]
+  }, {
+    "tStartMs": 3265030,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "that there's exclusively one and\nexclusively the other"
+    } ]
+  }, {
+    "tStartMs": 3269740,
+    "dDurationMs": 5859,
+    "segs": [ {
+      "utf8": "go back so on the show/hide spectrum\nwhere does metacognition come into play"
+    } ]
+  }, {
+    "tStartMs": 3275599,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "and I asked that because it could play\ninto concealment and the fact that"
+    } ]
+  }, {
+    "tStartMs": 3279109,
+    "dDurationMs": 4381,
+    "segs": [ {
+      "utf8": "you're driving the patterns under\nservice that you show look there's data"
+    } ]
+  }, {
+    "tStartMs": 3283490,
+    "dDurationMs": 5580,
+    "segs": [ {
+      "utf8": "visualization of your habits but also\nfrom from a showing perspective by doing"
+    } ]
+  }, {
+    "tStartMs": 3289070,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "little essentially formative assessments\nall the way this is your patterns along"
+    } ]
+  }, {
+    "tStartMs": 3292490,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "the way you can have something to tweak\nwhat they're doing I come from an"
+    } ]
+  }, {
+    "tStartMs": 3295820,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "educational perspective so if you want\nprevent to a bucket in education or a"
+    } ]
+  }, {
+    "tStartMs": 3299570,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "learning experience\nthe AI is helping you to derive better"
+    } ]
+  }, {
+    "tStartMs": 3302540,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "patterns or habits at the end where is\nanother cognition play in that is your"
+    } ]
+  }, {
+    "tStartMs": 3306050,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "hide"
+    } ]
+  }, {
+    "tStartMs": 3310330,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "that's a great question I don't know to\nbe honest I haven't thought about it"
+    } ]
+  }, {
+    "tStartMs": 3313210,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "that much\ndid you have some some insight or"
+    } ]
+  }, {
+    "tStartMs": 3316450,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "instinct around this depends on the\naudience as it always does if you're"
+    } ]
+  }, {
+    "tStartMs": 3321220,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "dealing with what they call\nmission-driven learners which are"
+    } ]
+  }, {
+    "tStartMs": 3323680,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "usually adults they really know what\nthey want at the end and the conceal"
+    } ]
+  }, {
+    "tStartMs": 3326590,
+    "dDurationMs": 17580,
+    "segs": [ {
+      "utf8": "that's really great because they okay I\nbuy that yeah I mean I buy that there's"
+    } ]
+  }, {
+    "tStartMs": 3344170,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "differences in pedagogy and andragogy\nyeah I mean I think that's that's"
+    } ]
+  }, {
+    "tStartMs": 3347170,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "reasonable so yeah I guess that's true\nin all these cases you might factor in"
+    } ]
+  }, {
+    "tStartMs": 3351130,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "the end user and sort of their\nexpectations and yes the the motivation"
+    } ]
+  }, {
+    "tStartMs": 3355330,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "and incentive structures are quite\ndifferent so it's a good point I haven't"
+    } ]
+  }, {
+    "tStartMs": 3358930,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "thought about it that much\nwell you know hope the other questions"
+    } ]
+  }, {
+    "tStartMs": 3361810,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "you know Bob it's on after a friendly\nway Bob"
+    } ]
+  }, {
+    "tStartMs": 3377829,
+    "dDurationMs": 2061,
+    "segs": [ {
+      "utf8": "you"
+    } ]
+  } ]
+}
