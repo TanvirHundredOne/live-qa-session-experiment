@@ -1,0 +1,5305 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 6707,
+    "dDurationMs": 929,
+    "segs": [ {
+      "utf8": "Welcome."
+    } ]
+  }, {
+    "tStartMs": 7636,
+    "dDurationMs": 5304,
+    "segs": [ {
+      "utf8": "This is CS183F, thank you all for coming,\nwe hope to make a really great class."
+    } ]
+  }, {
+    "tStartMs": 12940,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "So, we're going to try to teach you what\nyou need to know for the first 100 days"
+    } ]
+  }, {
+    "tStartMs": 17540,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "of a startup, basically how do you go\nfrom a very raw idea to a company."
+    } ]
+  }, {
+    "tStartMs": 22130,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "I'm the president of Y Combinator,\nI'm Sam Altman, I've been teaching these"
+    } ]
+  }, {
+    "tStartMs": 26710,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "people for a while and so hopefully, we'll\nbe able to make this make a lot of sense."
+    } ]
+  }, {
+    "tStartMs": 32680,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "Today our guest speaker besides\nme is Dustin Moskovitz."
+    } ]
+  }, {
+    "tStartMs": 36130,
+    "dDurationMs": 6910,
+    "segs": [ {
+      "utf8": "Dustin was the co-founder of Facebook and\nCTO MVP engineering, I just learned."
+    } ]
+  }, {
+    "tStartMs": 43040,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "And is now the co-founder and\nCEO of Asana."
+    } ]
+  }, {
+    "tStartMs": 45670,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "Dustin give a talk at the first person of\nthis class that is still the one I refer"
+    } ]
+  }, {
+    "tStartMs": 49040,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "other people to the most."
+    } ]
+  }, {
+    "tStartMs": 50590,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "And it's about a why to start a startup,\nwhich is"
+    } ]
+  }, {
+    "tStartMs": 53840,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "actually a really important question and\none that people don't think about enough."
+    } ]
+  }, {
+    "tStartMs": 56610,
+    "dDurationMs": 4403,
+    "segs": [ {
+      "utf8": "So, he was kind enough to come back and\ndo that again."
+    } ]
+  }, {
+    "tStartMs": 61013,
+    "dDurationMs": 3807,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]\n\u003e\u003e So, if you're here today,"
+    } ]
+  }, {
+    "tStartMs": 64820,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "you're watching the video later, you're\nprobably planning to start a company."
+    } ]
+  }, {
+    "tStartMs": 67410,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "That's why you're taking the course."
+    } ]
+  }, {
+    "tStartMs": 69070,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "Most of the class is going to be\nabout how to go about doing that and"
+    } ]
+  }, {
+    "tStartMs": 71430,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "achieving success."
+    } ]
+  }, {
+    "tStartMs": 72990,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "But, before you dive into\nthe how of being entrepreneur,"
+    } ]
+  }, {
+    "tStartMs": 74960,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "I'm here to help you think about the why."
+    } ]
+  }, {
+    "tStartMs": 77400,
+    "dDurationMs": 2861,
+    "segs": [ {
+      "utf8": "So, it's important to know\nwhich reason is yours, so"
+    } ]
+  }, {
+    "tStartMs": 80261,
+    "dDurationMs": 2678,
+    "segs": [ {
+      "utf8": "that you think through\nthe decision correctly, so"
+    } ]
+  }, {
+    "tStartMs": 82939,
+    "dDurationMs": 3631,
+    "segs": [ {
+      "utf8": "I hear a variety of common motivators\nfrom potential entrepeneurs."
+    } ]
+  }, {
+    "tStartMs": 86570,
+    "dDurationMs": 2091,
+    "segs": [ {
+      "utf8": "But, I found that once they\nfully considered the trade off,"
+    } ]
+  }, {
+    "tStartMs": 88661,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "they often decided starting a company\nisn't actually the best way to achieve"
+    } ]
+  }, {
+    "tStartMs": 91326,
+    "dDurationMs": 504,
+    "segs": [ {
+      "utf8": "their goals."
+    } ]
+  }, {
+    "tStartMs": 93240,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "So, I'll hope you make sure you're\nchoosing the best solution."
+    } ]
+  }, {
+    "tStartMs": 95430,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "And, I also explain the reason I like\nto hear best from people about why"
+    } ]
+  }, {
+    "tStartMs": 97770,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "they want to start a company, what I hear\nwhen I think someone's really set up for"
+    } ]
+  }, {
+    "tStartMs": 100460,
+    "dDurationMs": 580,
+    "segs": [ {
+      "utf8": "success."
+    } ]
+  }, {
+    "tStartMs": 102470,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "So, I've given this talk before,\nas Sam said."
+    } ]
+  }, {
+    "tStartMs": 104110,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "And a bunch of people have\ncome up to me after and"
+    } ]
+  }, {
+    "tStartMs": 105990,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "said it really helped\nthem with their decision."
+    } ]
+  }, {
+    "tStartMs": 107570,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "In a few cases, they decided that\nthey shouldn't start a company,"
+    } ]
+  }, {
+    "tStartMs": 110210,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "that they should join an established one."
+    } ]
+  }, {
+    "tStartMs": 112850,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "But, I know a lot of you\nare resolved on what you're doing."
+    } ]
+  }, {
+    "tStartMs": 115060,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "If that's true, no problem."
+    } ]
+  }, {
+    "tStartMs": 116540,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "I think this will still be useful for\nyou because you'll get a better sense"
+    } ]
+  }, {
+    "tStartMs": 119360,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "of the reality of what\nyou're about to go through."
+    } ]
+  }, {
+    "tStartMs": 121450,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "So it's not a long talk."
+    } ]
+  }, {
+    "tStartMs": 123380,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "It's just about ten slides and I've\nleft some time for questions at the end."
+    } ]
+  }, {
+    "tStartMs": 128440,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "Great.\nSo it's called Spade to Spade."
+    } ]
+  }, {
+    "tStartMs": 131020,
+    "dDurationMs": 3164,
+    "segs": [ {
+      "utf8": "A lot of people become entrepreneurs\nspecifically as a way to try to become"
+    } ]
+  }, {
+    "tStartMs": 134184,
+    "dDurationMs": 926,
+    "segs": [ {
+      "utf8": "extremely wealthy."
+    } ]
+  }, {
+    "tStartMs": 136360,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "So, they see themselves starting\nthe next Facebook, or Google."
+    } ]
+  }, {
+    "tStartMs": 140820,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "However, the odds of being, that\nsuccessful, are actually incredibly small."
+    } ]
+  }, {
+    "tStartMs": 144110,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "So, only a handful of an entire\ngeneration of companies,"
+    } ]
+  }, {
+    "tStartMs": 146380,
+    "dDurationMs": 1330,
+    "segs": [ {
+      "utf8": "actually end up getting to, that scale."
+    } ]
+  }, {
+    "tStartMs": 149380,
+    "dDurationMs": 2222,
+    "segs": [ {
+      "utf8": "So, here's a funnel from\nthe CBN site actually."
+    } ]
+  }, {
+    "tStartMs": 151602,
+    "dDurationMs": 2898,
+    "segs": [ {
+      "utf8": "It shows how many seed funded"
+    } ]
+  }, {
+    "tStartMs": 154500,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "tech companies get through\neach round of funding."
+    } ]
+  }, {
+    "tStartMs": 157250,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "So, even if we reduce our ambitions a bit\nto becoming unicorns, so a company with"
+    } ]
+  }, {
+    "tStartMs": 160200,
+    "dDurationMs": 2588,
+    "segs": [ {
+      "utf8": "a billion dollar evaluation,\nwe still have incredibly long odds."
+    } ]
+  }, {
+    "tStartMs": 162788,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "So, only 1% of seed funded companies\nget all the way through this funnel."
+    } ]
+  }, {
+    "tStartMs": 167350,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "Now, getting to six rounds of funding,"
+    } ]
+  }, {
+    "tStartMs": 168530,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "it's not exactly the same as becoming\nunicorn, but it's pretty well correlated."
+    } ]
+  }, {
+    "tStartMs": 171410,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "Most of the unicorns I know, had to have\nat least that many rounds of funding."
+    } ]
+  }, {
+    "tStartMs": 175350,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "So, to get there you have\nto have a truly great idea."
+    } ]
+  }, {
+    "tStartMs": 177830,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "It's got to be unique, defensible,\ngoing after a large market."
+    } ]
+  }, {
+    "tStartMs": 181760,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "You have to execute it Oop, sorry."
+    } ]
+  }, {
+    "tStartMs": 183570,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "You have to execute extremely well so\nthat means you have to work hard,"
+    } ]
+  }, {
+    "tStartMs": 186250,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "you have to attract the right people and"
+    } ]
+  }, {
+    "tStartMs": 187960,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "you have to have a better\nstrategy than your competitors."
+    } ]
+  }, {
+    "tStartMs": 191300,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "And you also have to just be really,\nreally lucky."
+    } ]
+  }, {
+    "tStartMs": 192740,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "because there's a lot of things\nthat can get in your way and"
+    } ]
+  }, {
+    "tStartMs": 194710,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "a lot of them are not\neven in your control."
+    } ]
+  }, {
+    "tStartMs": 198170,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "So, I talked too much of investors and\nentrepreneurs, and"
+    } ]
+  }, {
+    "tStartMs": 201140,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "the sense is it's actually getting harder\nover time we get through this funnel."
+    } ]
+  }, {
+    "tStartMs": 203770,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "So, not only are more\npeople starting companies,"
+    } ]
+  }, {
+    "tStartMs": 206040,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "we need to have more\npeople to compete with."
+    } ]
+  }, {
+    "tStartMs": 208090,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "But they're becoming more expensive\nto operate for a lot of reasons,"
+    } ]
+  }, {
+    "tStartMs": 210550,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "particularly here in the bay area."
+    } ]
+  }, {
+    "tStartMs": 212680,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "And investors have higher\nexpectations too so"
+    } ]
+  }, {
+    "tStartMs": 214630,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "you have seen valuation multiples start to\ndecline particularly on the public market."
+    } ]
+  }, {
+    "tStartMs": 219170,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "Perhaps most importantly it's becoming\nharder to disrupt incumbents."
+    } ]
+  }, {
+    "tStartMs": 222280,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "They're not the slow moving giants that\nthey were ten or twenty years ago."
+    } ]
+  }, {
+    "tStartMs": 225020,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "They know how to take advantage\nof their market position."
+    } ]
+  }, {
+    "tStartMs": 229880,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "Some of you are thinking sure it's hard\nbut you get so much more equity as"
+    } ]
+  }, {
+    "tStartMs": 233790,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "a founder, that it's clearly\nthe only way to make a lot of money."
+    } ]
+  }, {
+    "tStartMs": 236980,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "So, let's talk about two different\nways you might get to a great"
+    } ]
+  }, {
+    "tStartMs": 239070,
+    "dDurationMs": 730,
+    "segs": [ {
+      "utf8": "financial outcome."
+    } ]
+  }, {
+    "tStartMs": 241790,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "So story one, you're the founder,\nyou started a company that does Uber for"
+    } ]
+  }, {
+    "tStartMs": 246040,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "pet sitting."
+    } ]
+  }, {
+    "tStartMs": 247100,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "So, in this picture this is\nthe customer not the founder."
+    } ]
+  }, {
+    "tStartMs": 252340,
+    "dDurationMs": 660,
+    "segs": [ {
+      "utf8": "It's a great idea and"
+    } ]
+  }, {
+    "tStartMs": 253000,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "you executed it well, so you sell the\ncompany at some point for $100 million."
+    } ]
+  }, {
+    "tStartMs": 256590,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "And if you've been really successful\nlimiting dilution, your equity might be"
+    } ]
+  }, {
+    "tStartMs": 260340,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "as high as 10% of the company at that\npoint by the time it becomes liquid."
+    } ]
+  }, {
+    "tStartMs": 263750,
+    "dDurationMs": 1150,
+    "segs": [ {
+      "utf8": "So, you're walking away with $10 million."
+    } ]
+  }, {
+    "tStartMs": 264900,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "Pretty great outcome."
+    } ]
+  }, {
+    "tStartMs": 267020,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "However, I just showed you only a small\nportion of starters that make it that far,"
+    } ]
+  }, {
+    "tStartMs": 269490,
+    "dDurationMs": 1195,
+    "segs": [ {
+      "utf8": "so this is the lucky case."
+    } ]
+  }, {
+    "tStartMs": 270685,
+    "dDurationMs": 3905,
+    "segs": [ {
+      "utf8": "$100 million a little easier than $1\nbillion but it's still extremely rare."
+    } ]
+  }, {
+    "tStartMs": 276310,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "And it's actually most likely that\nyou end up with nothing on this path,"
+    } ]
+  }, {
+    "tStartMs": 279630,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "because you just end up shutting down\nthe company for whatever reason."
+    } ]
+  }, {
+    "tStartMs": 282500,
+    "dDurationMs": 5585,
+    "segs": [ {
+      "utf8": "And oftentimes you see a company sell to\nan acquirer this kind of range evaluation."
+    } ]
+  }, {
+    "tStartMs": 288085,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "In a lot of those cases,"
+    } ]
+  }, {
+    "tStartMs": 289735,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "the founder still ends up with nothing\nbecause of investor liquidity preference."
+    } ]
+  }, {
+    "tStartMs": 293515,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "So, it depends a lot on how much\nmoney you've raised to get there."
+    } ]
+  }, {
+    "tStartMs": 297225,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "So this is definitely the high risk path."
+    } ]
+  }, {
+    "tStartMs": 299795,
+    "dDurationMs": 3765,
+    "segs": [ {
+      "utf8": "But another way to make a similar amount\nof money, so join a later stage company"
+    } ]
+  }, {
+    "tStartMs": 303560,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "and help them scale from say 500\nmillion evaluation to 20 billion."
+    } ]
+  }, {
+    "tStartMs": 307710,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "So, even straight out college,"
+    } ]
+  }, {
+    "tStartMs": 309460,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "you can do really well financially\nby joining a company at that stage."
+    } ]
+  }, {
+    "tStartMs": 312610,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "But, especially if you have\nfew years of experience,"
+    } ]
+  }, {
+    "tStartMs": 314420,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "you're going to get a really\ngood options package and"
+    } ]
+  }, {
+    "tStartMs": 316150,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "you'll going to have\na very high salary too."
+    } ]
+  }, {
+    "tStartMs": 317920,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "So, I just sort of swag five basis\npoint here, if you joined earlier"
+    } ]
+  }, {
+    "tStartMs": 321200,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "might be more than that, if you have more\nexperience it might be more than, but"
+    } ]
+  }, {
+    "tStartMs": 325100,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "this is a good sort of benchmark."
+    } ]
+  }, {
+    "tStartMs": 328660,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "And you probably know the market for\nexperienced tech workers is"
+    } ]
+  }, {
+    "tStartMs": 332490,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "extremely competitive right now,\nparticularly for product roles."
+    } ]
+  }, {
+    "tStartMs": 336270,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "If you choose well,"
+    } ]
+  }, {
+    "tStartMs": 337230,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "you can also walk away with ten\nmillion dollars by taking this path."
+    } ]
+  }, {
+    "tStartMs": 339780,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "And if you choose really well, and\nyou do find that next Facebook or Google,"
+    } ]
+  }, {
+    "tStartMs": 342330,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "while it's still not yet a unicorn,\nyou can do extremely well."
+    } ]
+  }, {
+    "tStartMs": 345570,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "So, the 100th engineer at Facebook\nhad a way better financial outcome"
+    } ]
+  }, {
+    "tStartMs": 348840,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "than the vast majority of entrepreneurs."
+    } ]
+  }, {
+    "tStartMs": 351850,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "So, of course, it's still possible\nyou'll choose the wrong company."
+    } ]
+  }, {
+    "tStartMs": 354350,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "Won't grow enough, for\nthis kind of outcome."
+    } ]
+  }, {
+    "tStartMs": 355690,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "This is actually 40x growth,\nwhich is pretty impressive."
+    } ]
+  }, {
+    "tStartMs": 358830,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "But the key is, you get to join\nit much later in its life cycle."
+    } ]
+  }, {
+    "tStartMs": 360970,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "So you have a lot more information."
+    } ]
+  }, {
+    "tStartMs": 362060,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "You can see the performance so far,"
+    } ]
+  }, {
+    "tStartMs": 363780,
+    "dDurationMs": 3159,
+    "segs": [ {
+      "utf8": "you can meet some of the team, you can\nunderstand the competitive landscape."
+    } ]
+  }, {
+    "tStartMs": 368090,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "And even if you don't find a company\nthat's going to grow this much,"
+    } ]
+  }, {
+    "tStartMs": 370220,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "you've got a good chance of picking\none that's going to grow some."
+    } ]
+  }, {
+    "tStartMs": 372430,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "In fact your equity value's\nprobably already non-zero."
+    } ]
+  }, {
+    "tStartMs": 375450,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "So, you've got a pretty good chance\nof having a positive outcome in that"
+    } ]
+  }, {
+    "tStartMs": 378480,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "situation and\nmaybe a really great outcome."
+    } ]
+  }, {
+    "tStartMs": 380020,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "And then finally, if you've found a\ncompany, you have a long-term commitment."
+    } ]
+  }, {
+    "tStartMs": 383650,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "There's a good chance you're\ngoing to be putting ten years or"
+    } ]
+  }, {
+    "tStartMs": 385560,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "more into making it scale, and\nyou still may fail in the end."
+    } ]
+  }, {
+    "tStartMs": 389700,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "Where as if you join an established\ncompany, you can work there for"
+    } ]
+  }, {
+    "tStartMs": 392070,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "a couple years, you can get\na sense of whether it's growing."
+    } ]
+  }, {
+    "tStartMs": 395040,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "If not you can easily leave and try again."
+    } ]
+  }, {
+    "tStartMs": 397010,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "So, you can actually work for\nseveral different ones in that same"
+    } ]
+  }, {
+    "tStartMs": 399840,
+    "dDurationMs": 3284,
+    "segs": [ {
+      "utf8": "ten year period, and that really\nincreases your chances of a homerun."
+    } ]
+  }, {
+    "tStartMs": 404220,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "So, the ultimate takeaway here is\nthere are multiple ways to get a great"
+    } ]
+  }, {
+    "tStartMs": 407330,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "financial outcome, but it's a lot lower\nrisk to join an established company."
+    } ]
+  }, {
+    "tStartMs": 412370,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Don't worry, not all of these will be\narguments about why your should join"
+    } ]
+  }, {
+    "tStartMs": 414970,
+    "dDurationMs": 1145,
+    "segs": [ {
+      "utf8": "an established company."
+    } ]
+  }, {
+    "tStartMs": 416115,
+    "dDurationMs": 1925,
+    "segs": [ {
+      "utf8": "[LAUGH] So similarly,"
+    } ]
+  }, {
+    "tStartMs": 418040,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "a lot of people want to start a company\nin order to maximize their impact."
+    } ]
+  }, {
+    "tStartMs": 421690,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "So usually, financial outcomes\nare pretty well correlated with that, so"
+    } ]
+  }, {
+    "tStartMs": 424230,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "a lot of the arguments that\nI made apply here as well."
+    } ]
+  }, {
+    "tStartMs": 427980,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "But when you join a company that's already\nestablished, you get some big advantages."
+    } ]
+  }, {
+    "tStartMs": 431820,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "So you get to access\ntheir existing user base."
+    } ]
+  }, {
+    "tStartMs": 433950,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "It might be hundreds of billions,\nsometimes a billion people."
+    } ]
+  }, {
+    "tStartMs": 436780,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "You get the ability to work on top of\ninfrastructure that's already been"
+    } ]
+  }, {
+    "tStartMs": 439850,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "built out and scaled."
+    } ]
+  }, {
+    "tStartMs": 441480,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "And you're collaborating\nwith an established team."
+    } ]
+  }, {
+    "tStartMs": 443410,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "So, they're going to help you succeed."
+    } ]
+  }, {
+    "tStartMs": 446350,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "So I want to give some concrete examples\nof massive impact that people achieved"
+    } ]
+  }, {
+    "tStartMs": 449910,
+    "dDurationMs": 630,
+    "segs": [ {
+      "utf8": "as an employee."
+    } ]
+  }, {
+    "tStartMs": 451900,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "So, Bret Taylor, who's the head of Quip,\nbefore he became an entrepreneur,"
+    } ]
+  }, {
+    "tStartMs": 456740,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "he joined Google after,\nit already had over 1,000 employees."
+    } ]
+  }, {
+    "tStartMs": 459550,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "And there, he was able to spearhead\nthe creation of Google Maps,"
+    } ]
+  }, {
+    "tStartMs": 461970,
+    "dDurationMs": 4318,
+    "segs": [ {
+      "utf8": "which is used by hundreds of millions of\npeople, including me on my way here today."
+    } ]
+  }, {
+    "tStartMs": 466288,
+    "dDurationMs": 3402,
+    "segs": [ {
+      "utf8": "Similarly my co-founder of Asana,\nJustin Rosenstein,"
+    } ]
+  }, {
+    "tStartMs": 469690,
+    "dDurationMs": 5110,
+    "segs": [ {
+      "utf8": "he joined Google at the similar time and\nthere he prototyped Gchat inside Gmail."
+    } ]
+  }, {
+    "tStartMs": 474800,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "This was over ten years ago,\nstill used by a ton of people."
+    } ]
+  }, {
+    "tStartMs": 479440,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "And then shortly after that, he went\nto Facebook, after he had a few hundred"
+    } ]
+  }, {
+    "tStartMs": 483170,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "employees, and he led the Hackathon\nproject that created the Like button."
+    } ]
+  }, {
+    "tStartMs": 486890,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "Some of you have probably used it once or\ntwice."
+    } ]
+  }, {
+    "tStartMs": 490650,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "So, you can still join teams at\nFacebook and Google today, and"
+    } ]
+  }, {
+    "tStartMs": 494140,
+    "dDurationMs": 2325,
+    "segs": [ {
+      "utf8": "work on something that literally\nmight reach a billion people."
+    } ]
+  }, {
+    "tStartMs": 496465,
+    "dDurationMs": 2665,
+    "segs": [ {
+      "utf8": "Set a lot of impact, even if your"
+    } ]
+  }, {
+    "tStartMs": 499130,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "contributions are relatively a small\nportion of the product surface area."
+    } ]
+  }, {
+    "tStartMs": 502530,
+    "dDurationMs": 3312,
+    "segs": [ {
+      "utf8": "So, if you want to become an entrepreneur\nand maximize impact, these are the types"
+    } ]
+  }, {
+    "tStartMs": 505842,
+    "dDurationMs": 2598,
+    "segs": [ {
+      "utf8": "of stories that I think you should\nbe comparing opportunity to."
+    } ]
+  }, {
+    "tStartMs": 510550,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "So next there's lifestyle, so"
+    } ]
+  }, {
+    "tStartMs": 513420,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "everyone's got their own story about\nwhat it means to be an entrepreneur."
+    } ]
+  }, {
+    "tStartMs": 517090,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "So in general, the media likes to make it\nseem glamorous, emphasizing launches, and"
+    } ]
+  }, {
+    "tStartMs": 521400,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "funding milestones."
+    } ]
+  }, {
+    "tStartMs": 523320,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "They tend to talk about success cases and\nignore failures."
+    } ]
+  }, {
+    "tStartMs": 526380,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "And the entrepreneurs,\nthemselves, are like ducks."
+    } ]
+  }, {
+    "tStartMs": 528480,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "They're calm on the surface, but\nthey're paddling like hell underneath."
+    } ]
+  }, {
+    "tStartMs": 531440,
+    "dDurationMs": 4213,
+    "segs": [ {
+      "utf8": "But you only get to see them on that\nsurface, looking passionate and focused."
+    } ]
+  }, {
+    "tStartMs": 536790,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "So the first image here is\nfrom The Social Network,"
+    } ]
+  }, {
+    "tStartMs": 539120,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "which is a fictional movie\nabout the founding of Facebook."
+    } ]
+  }, {
+    "tStartMs": 542840,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "It looks pretty fun, and"
+    } ]
+  }, {
+    "tStartMs": 544960,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "the last image is an actual photo from\nthe founding of Facebook [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 548460,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "They're a little different."
+    } ]
+  }, {
+    "tStartMs": 549760,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "So, reality is a lot of heads\ndown time doing hard work."
+    } ]
+  }, {
+    "tStartMs": 553690,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "We hardly had any time to\nbust open champagne and"
+    } ]
+  }, {
+    "tStartMs": 555900,
+    "dDurationMs": 1325,
+    "segs": [ {
+      "utf8": "spray it all over our laptops."
+    } ]
+  }, {
+    "tStartMs": 557225,
+    "dDurationMs": 7795,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e All right, so in practice,"
+    } ]
+  }, {
+    "tStartMs": 565020,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "tech is a little less like The Social\nNetwork, and more like Silicon Valley."
+    } ]
+  }, {
+    "tStartMs": 568240,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "It's actually really stressful."
+    } ]
+  }, {
+    "tStartMs": 570770,
+    "dDurationMs": 690,
+    "segs": [ {
+      "utf8": "So why is that?"
+    } ]
+  }, {
+    "tStartMs": 571460,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Well, a few reasons."
+    } ]
+  }, {
+    "tStartMs": 572940,
+    "dDurationMs": 1390,
+    "segs": [ {
+      "utf8": "One, your team is relying on you, so"
+    } ]
+  }, {
+    "tStartMs": 574330,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "they're betting some of their best\nyears on the story you've told them."
+    } ]
+  }, {
+    "tStartMs": 577080,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "And the recruiters pinging them\nconstantly many times a week."
+    } ]
+  }, {
+    "tStartMs": 580200,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "So you're always worried\nyou're going to lose them."
+    } ]
+  }, {
+    "tStartMs": 582230,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "Each round of fundraising feels\na little like life and death, and"
+    } ]
+  }, {
+    "tStartMs": 585280,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "your competitors are actually\ntrying to kill you."
+    } ]
+  }, {
+    "tStartMs": 587580,
+    "dDurationMs": 2831,
+    "segs": [ {
+      "utf8": "And you always feel stretched thin,\nbecause it's hard to make time for"
+    } ]
+  }, {
+    "tStartMs": 590411,
+    "dDurationMs": 2943,
+    "segs": [ {
+      "utf8": "the company, you're significant other,\nyour family, and yourself."
+    } ]
+  }, {
+    "tStartMs": 594533,
+    "dDurationMs": 2581,
+    "segs": [ {
+      "utf8": "So of course, my title here is\nreference to Ben Horowitz's book,"
+    } ]
+  }, {
+    "tStartMs": 597114,
+    "dDurationMs": 1346,
+    "segs": [ {
+      "utf8": "The Hard Thing About Hard Things."
+    } ]
+  }, {
+    "tStartMs": 598460,
+    "dDurationMs": 1545,
+    "segs": [ {
+      "utf8": "If you want to go way\ndeep on this subject,"
+    } ]
+  }, {
+    "tStartMs": 600005,
+    "dDurationMs": 1688,
+    "segs": [ {
+      "utf8": "I definitely recommend giving that a read."
+    } ]
+  }, {
+    "tStartMs": 604489,
+    "dDurationMs": 3599,
+    "segs": [ {
+      "utf8": "So relatedly, people also think being a\nfounder will give you control over how you"
+    } ]
+  }, {
+    "tStartMs": 608088,
+    "dDurationMs": 1682,
+    "segs": [ {
+      "utf8": "spend your time."
+    } ]
+  }, {
+    "tStartMs": 609770,
+    "dDurationMs": 3928,
+    "segs": [ {
+      "utf8": "Here's a great quote from Phil Libin here,\ngive you a sec to read it."
+    } ]
+  }, {
+    "tStartMs": 618315,
+    "dDurationMs": 2274,
+    "segs": [ {
+      "utf8": "So, Phil and\nI both learned this the hard way, but"
+    } ]
+  }, {
+    "tStartMs": 620589,
+    "dDurationMs": 2801,
+    "segs": [ {
+      "utf8": "you don't actually have\ncontrol in practice."
+    } ]
+  }, {
+    "tStartMs": 623390,
+    "dDurationMs": 3501,
+    "segs": [ {
+      "utf8": "So, I spend most of my time working on\nthe problems I just couldn't delegate,"
+    } ]
+  }, {
+    "tStartMs": 626891,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "reacting to issues that are popping up,\nor resolving conflicts, and"
+    } ]
+  }, {
+    "tStartMs": 630021,
+    "dDurationMs": 1127,
+    "segs": [ {
+      "utf8": "you're always on call."
+    } ]
+  }, {
+    "tStartMs": 631148,
+    "dDurationMs": 4188,
+    "segs": [ {
+      "utf8": "So, it makes it hard to really unplug\nduring a vacation, or on the weekends, and"
+    } ]
+  }, {
+    "tStartMs": 635336,
+    "dDurationMs": 1684,
+    "segs": [ {
+      "utf8": "you're role model too."
+    } ]
+  }, {
+    "tStartMs": 637020,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "So, if you take your foot off the gas,\nthen so will your team."
+    } ]
+  }, {
+    "tStartMs": 641390,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "So that said, this one really doesn't\napply if you want to have a lifestyle"
+    } ]
+  }, {
+    "tStartMs": 645460,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "business, you'd be like\na small business entrepreneur."
+    } ]
+  }, {
+    "tStartMs": 647600,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "If you do that, then you actually do have\na lot of control over your lifestyle, but"
+    } ]
+  }, {
+    "tStartMs": 651170,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "the financial and\nimpact outcomes are going to be smaller."
+    } ]
+  }, {
+    "tStartMs": 655590,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "All right, so this is a recap\nof those first four topics."
+    } ]
+  }, {
+    "tStartMs": 659440,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "So these are the top reasons\nI usually hear from people."
+    } ]
+  }, {
+    "tStartMs": 662050,
+    "dDurationMs": 4344,
+    "segs": [ {
+      "utf8": "So the success funnel that I showed you\nin practice suggests that startups aren't"
+    } ]
+  }, {
+    "tStartMs": 666394,
+    "dDurationMs": 3726,
+    "segs": [ {
+      "utf8": "clearly the best way to maximize\nfinancial impacts, sorry,"
+    } ]
+  }, {
+    "tStartMs": 670120,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "financial reward or impacts."
+    } ]
+  }, {
+    "tStartMs": 671520,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "So you might do better by\njoining an established company."
+    } ]
+  }, {
+    "tStartMs": 674530,
+    "dDurationMs": 880,
+    "segs": [ {
+      "utf8": "And then similarly,"
+    } ]
+  }, {
+    "tStartMs": 675410,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "the reality of entrepreneurship doesn't\nusually match what you see on the media."
+    } ]
+  }, {
+    "tStartMs": 679800,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "So, if you want to aim for a home run,"
+    } ]
+  }, {
+    "tStartMs": 681460,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "you should feel committed to putting in\nthe many years of effort and discipline"
+    } ]
+  }, {
+    "tStartMs": 685380,
+    "dDurationMs": 3945,
+    "segs": [ {
+      "utf8": "that it takes to become a professional\nathlete, and you still may fail [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 690740,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "So now that I've given\nyou a bunch of bad news,"
+    } ]
+  }, {
+    "tStartMs": 693310,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "let's talk about what I see as the best\nreason for starting a company."
+    } ]
+  }, {
+    "tStartMs": 697190,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "So basically, you can't not do it."
+    } ]
+  }, {
+    "tStartMs": 699450,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "So, this has two roots,\nthe first is passion."
+    } ]
+  }, {
+    "tStartMs": 703500,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "So passion is really important since\nwe just talked about how hard it"
+    } ]
+  }, {
+    "tStartMs": 706420,
+    "dDurationMs": 780,
+    "segs": [ {
+      "utf8": "is to start a company."
+    } ]
+  }, {
+    "tStartMs": 707200,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "So, you're going to need that\npassion to power through, and"
+    } ]
+  }, {
+    "tStartMs": 709550,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "you also need it to recruit great\npeople to follow you as a leader."
+    } ]
+  }, {
+    "tStartMs": 713100,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "And then, the second part of this is that\nyou're the right person to make this"
+    } ]
+  }, {
+    "tStartMs": 715950,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "happen by starting a company."
+    } ]
+  }, {
+    "tStartMs": 717960,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "So, if you fail to do it you're actually"
+    } ]
+  }, {
+    "tStartMs": 719445,
+    "dDurationMs": 2235,
+    "segs": [ {
+      "utf8": "going to be depriving\nthe world of something great."
+    } ]
+  }, {
+    "tStartMs": 721680,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "So this implies that the idea\nitself is really valuable,"
+    } ]
+  }, {
+    "tStartMs": 724640,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "and it also implies that you're the best\nperson to bring that idea into the world."
+    } ]
+  }, {
+    "tStartMs": 727750,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "If you're not the best person, and\nthat best person's out there, and"
+    } ]
+  }, {
+    "tStartMs": 730030,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "they're probably going to outcompete you,\nand create something even more valuable."
+    } ]
+  }, {
+    "tStartMs": 734300,
+    "dDurationMs": 2527,
+    "segs": [ {
+      "utf8": "So one twist on this is maybe\nyou're the best person, but"
+    } ]
+  }, {
+    "tStartMs": 736827,
+    "dDurationMs": 2646,
+    "segs": [ {
+      "utf8": "you should do it within the context\nof an existing company."
+    } ]
+  }, {
+    "tStartMs": 739473,
+    "dDurationMs": 2925,
+    "segs": [ {
+      "utf8": "And so, I often feel this way when I hear\nsomeone describe something to me that"
+    } ]
+  }, {
+    "tStartMs": 742398,
+    "dDurationMs": 2172,
+    "segs": [ {
+      "utf8": "really sounds like a feature\nof an existing product."
+    } ]
+  }, {
+    "tStartMs": 744570,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "So, if you want to have the next twist\non photo sharing, I definitely recommend"
+    } ]
+  }, {
+    "tStartMs": 748280,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "considering Instagram, or Snapchat, and\nhelping them build it into their products."
+    } ]
+  }, {
+    "tStartMs": 752540,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "So, you can go entrepreneurial inside\nthe context of an existing company."
+    } ]
+  }, {
+    "tStartMs": 757270,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "So I've twice chosen to become\nan entrepreneur myself, and"
+    } ]
+  }, {
+    "tStartMs": 759370,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "both of the times were motivated\nby this reason exactly."
+    } ]
+  }, {
+    "tStartMs": 761780,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "So, for Facebook,\nwe actually continue to be students at"
+    } ]
+  }, {
+    "tStartMs": 766140,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "Harvard until the site had over\n100,000 monthly active users."
+    } ]
+  }, {
+    "tStartMs": 770070,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "So we had cognitive dissonance, we're kind\nof on an embarrassing long period of time"
+    } ]
+  }, {
+    "tStartMs": 772840,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "that we could just be students, and\nhave this little side project on the side."
+    } ]
+  }, {
+    "tStartMs": 776830,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "But eventually, it pulled us out because\nwe couldn't bear the idea of it not"
+    } ]
+  }, {
+    "tStartMs": 780590,
+    "dDurationMs": 1114,
+    "segs": [ {
+      "utf8": "living up to its full potential."
+    } ]
+  }, {
+    "tStartMs": 781704,
+    "dDurationMs": 4922,
+    "segs": [ {
+      "utf8": "And then somewhere we, the Justin and\nI were both reluctant entrepreneurs,"
+    } ]
+  }, {
+    "tStartMs": 786626,
+    "dDurationMs": 3272,
+    "segs": [ {
+      "utf8": "but we thought the problem\nwas really important."
+    } ]
+  }, {
+    "tStartMs": 789898,
+    "dDurationMs": 2922,
+    "segs": [ {
+      "utf8": "And that the other people working on\nit were going to develop incremental"
+    } ]
+  }, {
+    "tStartMs": 792820,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "solutions, leave a lot\nof value on the table."
+    } ]
+  }, {
+    "tStartMs": 795290,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "So we couldn't stop working on it."
+    } ]
+  }, {
+    "tStartMs": 797170,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "Eventually, we decided to leave Facebook,\nand focus on it full time."
+    } ]
+  }, {
+    "tStartMs": 801130,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "So when I meet entrepreneurs that\nreally seem set up for success."
+    } ]
+  }, {
+    "tStartMs": 803390,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "This is usually the reason\nI'm hearing from them."
+    } ]
+  }, {
+    "tStartMs": 805630,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "They're starting a company\nbecause it felt like really,"
+    } ]
+  }, {
+    "tStartMs": 808530,
+    "dDurationMs": 1959,
+    "segs": [ {
+      "utf8": "the only thing that they could do next."
+    } ]
+  }, {
+    "tStartMs": 810489,
+    "dDurationMs": 3127,
+    "segs": [ {
+      "utf8": "So, that's it, short and sweet,\nwe have time for questions."
+    } ]
+  }, {
+    "tStartMs": 813616,
+    "dDurationMs": 2549,
+    "segs": [ {
+      "utf8": "I don't know what my cutoff time is."
+    } ]
+  }, {
+    "tStartMs": 816165,
+    "dDurationMs": 742,
+    "segs": [ {
+      "utf8": "\u003e\u003e Few minutes."
+    } ]
+  }, {
+    "tStartMs": 816907,
+    "dDurationMs": 1017,
+    "segs": [ {
+      "utf8": "\u003e\u003e Few minutes, all right, cool."
+    } ]
+  }, {
+    "tStartMs": 817924,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "So, feel free to just raise your hands,\nand I'll call on you, and"
+    } ]
+  }, {
+    "tStartMs": 820724,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "repeat the question for the mic."
+    } ]
+  }, {
+    "tStartMs": 824352,
+    "dDurationMs": 2216,
+    "segs": [ {
+      "utf8": "Someone always has to break the bubble,\nby the way, kind of view."
+    } ]
+  }, {
+    "tStartMs": 826568,
+    "dDurationMs": 764,
+    "segs": [ {
+      "utf8": "\u003e\u003e I have one."
+    } ]
+  }, {
+    "tStartMs": 827332,
+    "dDurationMs": 1886,
+    "segs": [ {
+      "utf8": "\u003e\u003e Okay [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 829218,
+    "dDurationMs": 4716,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do you decide if it's, or how do\nyou advise people to decide if the best"
+    } ]
+  }, {
+    "tStartMs": 833934,
+    "dDurationMs": 4286,
+    "segs": [ {
+      "utf8": "way is to go do this at some other\ncompany, or do it themselves?"
+    } ]
+  }, {
+    "tStartMs": 838220,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "It's easy in the photo sharing example,\nbut"
+    } ]
+  }, {
+    "tStartMs": 839810,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "in the real world, most of the time\nit's a little bit murkier."
+    } ]
+  }, {
+    "tStartMs": 842470,
+    "dDurationMs": 2694,
+    "segs": [ {
+      "utf8": "So what's the framework\nyou think through about?"
+    } ]
+  }, {
+    "tStartMs": 845164,
+    "dDurationMs": 4946,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so two things, one is just the\nsort of feature-not-company distinction"
+    } ]
+  }, {
+    "tStartMs": 850110,
+    "dDurationMs": 2445,
+    "segs": [ {
+      "utf8": "like Mark and Tristan has talked about."
+    } ]
+  }, {
+    "tStartMs": 852555,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "So, I don't know how make that concrete,\nbut"
+    } ]
+  }, {
+    "tStartMs": 855157,
+    "dDurationMs": 2483,
+    "segs": [ {
+      "utf8": "it's just sort of thinking about the idea."
+    } ]
+  }, {
+    "tStartMs": 857640,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "Is this a separate product, that it feels\nlike somebody's going to sign up for,"
+    } ]
+  }, {
+    "tStartMs": 860960,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "can it have its own monetization model?"
+    } ]
+  }, {
+    "tStartMs": 862960,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "Are people really going to invest\nin learning a new system, or"
+    } ]
+  }, {
+    "tStartMs": 865360,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "does it really feel like the add\non on top of some existing model."
+    } ]
+  }, {
+    "tStartMs": 869040,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "And very related to that I think are just\ngoing to be the competitive nature."
+    } ]
+  }, {
+    "tStartMs": 873320,
+    "dDurationMs": 3342,
+    "segs": [ {
+      "utf8": "So, if you have to introduce a whole\nnew photo sharing app, right, and"
+    } ]
+  }, {
+    "tStartMs": 876662,
+    "dDurationMs": 2342,
+    "segs": [ {
+      "utf8": "then you have to compete\nwith the distribution and"
+    } ]
+  }, {
+    "tStartMs": 879004,
+    "dDurationMs": 3401,
+    "segs": [ {
+      "utf8": "network effects of the existing ones,\nthat's a huge barrier to entry,"
+    } ]
+  }, {
+    "tStartMs": 882405,
+    "dDurationMs": 2981,
+    "segs": [ {
+      "utf8": "and there's sort of similar metaphors,\nand other products."
+    } ]
+  }, {
+    "tStartMs": 885386,
+    "dDurationMs": 797,
+    "segs": [ {
+      "utf8": "Does that makes sense?"
+    } ]
+  }, {
+    "tStartMs": 886183,
+    "dDurationMs": 1192,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 887375,
+    "dDurationMs": 1334,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's part of product judgement."
+    } ]
+  }, {
+    "tStartMs": 888709,
+    "dDurationMs": 3171,
+    "segs": [ {
+      "utf8": "Go, you and then, you."
+    } ]
+  }, {
+    "tStartMs": 891880,
+    "dDurationMs": 4712,
+    "segs": [ {
+      "utf8": "\u003e\u003e I was wondering what's your thought\non the challenges starting a company"
+    } ]
+  }, {
+    "tStartMs": 896592,
+    "dDurationMs": 4256,
+    "segs": [ {
+      "utf8": "when you started a company, and\nstarting a company, [INAUDIBLE]?"
+    } ]
+  }, {
+    "tStartMs": 900848,
+    "dDurationMs": 3298,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so I sort of briefly outlined\nthem when I was talking about the funnel."
+    } ]
+  }, {
+    "tStartMs": 904146,
+    "dDurationMs": 4345,
+    "segs": [ {
+      "utf8": "Sorry, yeah, the question was about the\ndifference in challenges between starting"
+    } ]
+  }, {
+    "tStartMs": 908491,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "a company basically in 2004\nversus starting a company today,"
+    } ]
+  }, {
+    "tStartMs": 911871,
+    "dDurationMs": 1644,
+    "segs": [ {
+      "utf8": "or the second time in 2009."
+    } ]
+  }, {
+    "tStartMs": 913515,
+    "dDurationMs": 2985,
+    "segs": [ {
+      "utf8": "So I sort of outlined them when\nI was talking about the funnel."
+    } ]
+  }, {
+    "tStartMs": 916500,
+    "dDurationMs": 1296,
+    "segs": [ {
+      "utf8": "But I definitely think,"
+    } ]
+  }, {
+    "tStartMs": 917796,
+    "dDurationMs": 4135,
+    "segs": [ {
+      "utf8": "it's just a lot of more competitive in\nterms of the other businesses out there,"
+    } ]
+  }, {
+    "tStartMs": 921931,
+    "dDurationMs": 4759,
+    "segs": [ {
+      "utf8": "so there's just like most of the valuable\nmarkets have interesting players already."
+    } ]
+  }, {
+    "tStartMs": 926690,
+    "dDurationMs": 2035,
+    "segs": [ {
+      "utf8": "And it's also very competitive\nin the recruiting markets."
+    } ]
+  }, {
+    "tStartMs": 928725,
+    "dDurationMs": 3852,
+    "segs": [ {
+      "utf8": "So, it's really hard to get a big enough\nteam of sufficiently talented people, and"
+    } ]
+  }, {
+    "tStartMs": 932577,
+    "dDurationMs": 2273,
+    "segs": [ {
+      "utf8": "those people are going to\nbe more expensive."
+    } ]
+  }, {
+    "tStartMs": 934850,
+    "dDurationMs": 3586,
+    "segs": [ {
+      "utf8": "So, it's one of the ways that costs have\ngone up, there's also a bunch of other"
+    } ]
+  }, {
+    "tStartMs": 938436,
+    "dDurationMs": 3815,
+    "segs": [ {
+      "utf8": "ways including just like real estate and\nthe really expensive right now."
+    } ]
+  }, {
+    "tStartMs": 942251,
+    "dDurationMs": 5324,
+    "segs": [ {
+      "utf8": "Some other costs have come down like\ndata center costs, but in general,"
+    } ]
+  }, {
+    "tStartMs": 947575,
+    "dDurationMs": 5005,
+    "segs": [ {
+      "utf8": "it just feels higher for and\nharder to get going, yeah?"
+    } ]
+  }, {
+    "tStartMs": 952580,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "\u003e\u003e So I've mentioned the comparison\nbetween start up, being a founder,"
+    } ]
+  }, {
+    "tStartMs": 957150,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "and being for you."
+    } ]
+  }, {
+    "tStartMs": 958800,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "So how do position or is that maybe\ntheir first attempt kind of people,"
+    } ]
+  }, {
+    "tStartMs": 964750,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Where on that spectrum."
+    } ]
+  }, {
+    "tStartMs": 967190,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "So, sorry the question is what's\nthe difference between being a sort of"
+    } ]
+  }, {
+    "tStartMs": 971490,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "a later employee at an established\ncompany versus being an early employee?"
+    } ]
+  }, {
+    "tStartMs": 975090,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "Is that the question?"
+    } ]
+  }, {
+    "tStartMs": 977130,
+    "dDurationMs": 3059,
+    "segs": [ {
+      "utf8": "So I think of it as just\na spectrum on the risk scale,"
+    } ]
+  }, {
+    "tStartMs": 980189,
+    "dDurationMs": 2784,
+    "segs": [ {
+      "utf8": "between founder and 1,000th employee."
+    } ]
+  }, {
+    "tStartMs": 982973,
+    "dDurationMs": 2785,
+    "segs": [ {
+      "utf8": "So if you're in the first 10,\nyou have a little bit more information,"
+    } ]
+  }, {
+    "tStartMs": 985758,
+    "dDurationMs": 2682,
+    "segs": [ {
+      "utf8": "you know who the founders are,\nyou know who the leaders are."
+    } ]
+  }, {
+    "tStartMs": 988440,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "You can meet some of the investors."
+    } ]
+  }, {
+    "tStartMs": 989950,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "Hopefully they've already done\na seed round or an A round."
+    } ]
+  }, {
+    "tStartMs": 992880,
+    "dDurationMs": 5742,
+    "segs": [ {
+      "utf8": "But usually you still don't have evidence\nyet about the revenue or the monetization."
+    } ]
+  }, {
+    "tStartMs": 998622,
+    "dDurationMs": 2028,
+    "segs": [ {
+      "utf8": "And probably a product\nthat isn't scaling yet."
+    } ]
+  }, {
+    "tStartMs": 1000650,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "So it's just sort of\na continuous spectrum and"
+    } ]
+  }, {
+    "tStartMs": 1002760,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "the earlier you are,\nthe lower your salary is going to be,"
+    } ]
+  }, {
+    "tStartMs": 1006730,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "the lower the sort of probability of\na positive outcome is going to be."
+    } ]
+  }, {
+    "tStartMs": 1010160,
+    "dDurationMs": 3622,
+    "segs": [ {
+      "utf8": "But you also have a possibility of a\nreally big outcome, because you might have"
+    } ]
+  }, {
+    "tStartMs": 1013782,
+    "dDurationMs": 4042,
+    "segs": [ {
+      "utf8": "50 basis points, or 100 basis points\nif you're one of the first employees."
+    } ]
+  }, {
+    "tStartMs": 1017824,
+    "dDurationMs": 836,
+    "segs": [ {
+      "utf8": "Does that make sense?"
+    } ]
+  }, {
+    "tStartMs": 1018660,
+    "dDurationMs": 9560,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE]\n\u003e\u003e Again it's on the spectrum, right?"
+    } ]
+  }, {
+    "tStartMs": 1028220,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "So maybe the second employee,"
+    } ]
+  }, {
+    "tStartMs": 1030500,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "so the question was is in the probability\nof success basically equal?"
+    } ]
+  }, {
+    "tStartMs": 1034390,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "Yeah, for the second employee, yes."
+    } ]
+  }, {
+    "tStartMs": 1035930,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "For the 10th employee, no,\nthey've got a lot more information."
+    } ]
+  }, {
+    "tStartMs": 1038520,
+    "dDurationMs": 997,
+    "segs": [ {
+      "utf8": "For the 20th employee,"
+    } ]
+  }, {
+    "tStartMs": 1039517,
+    "dDurationMs": 3133,
+    "segs": [ {
+      "utf8": "they've got even more information so it's\njust going to be a continuous spectrum."
+    } ]
+  }, {
+    "tStartMs": 1043670,
+    "dDurationMs": 871,
+    "segs": [ {
+      "utf8": "Question over here?"
+    } ]
+  }, {
+    "tStartMs": 1044541,
+    "dDurationMs": 3599,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, how do you find your core team\nwhen you were founding on Facebook?"
+    } ]
+  }, {
+    "tStartMs": 1048140,
+    "dDurationMs": 5459,
+    "segs": [ {
+      "utf8": "Was it a natural process or did you go\nabout selecting the best of each areas?"
+    } ]
+  }, {
+    "tStartMs": 1053599,
+    "dDurationMs": 1985,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure, so\nhow did we go about finding the core team?"
+    } ]
+  }, {
+    "tStartMs": 1057115,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "At Facebook, pretty organic so really a\nlot of people are just like the people in"
+    } ]
+  }, {
+    "tStartMs": 1061885,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "our network at Harvard that we\nmoved out to Palo Alto west."
+    } ]
+  }, {
+    "tStartMs": 1065435,
+    "dDurationMs": 4425,
+    "segs": [ {
+      "utf8": "And then very early on, we hired\nMatt Collier and he sort of took over"
+    } ]
+  }, {
+    "tStartMs": 1069860,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "recruiting and helped us get in\nnetworking to Standford actually and"
+    } ]
+  }, {
+    "tStartMs": 1072960,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "a lot of people we hired\nwere recent graduates here."
+    } ]
+  }, {
+    "tStartMs": 1076070,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "And we really focused on\nthe product team first."
+    } ]
+  }, {
+    "tStartMs": 1078270,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "But yeah, a lot of it was very path\ndependent and organic, working networks."
+    } ]
+  }, {
+    "tStartMs": 1082510,
+    "dDurationMs": 4608,
+    "segs": [ {
+      "utf8": "Things are little different now, in small\ncompany, you can't work with contractor,"
+    } ]
+  }, {
+    "tStartMs": 1087118,
+    "dDurationMs": 3932,
+    "segs": [ {
+      "utf8": "recruiters, and even with some of\nthe services that help connect people."
+    } ]
+  }, {
+    "tStartMs": 1091050,
+    "dDurationMs": 4246,
+    "segs": [ {
+      "utf8": "And I think those are pretty good."
+    } ]
+  }, {
+    "tStartMs": 1095296,
+    "dDurationMs": 1161,
+    "segs": [ {
+      "utf8": "Go and call on someone, yeah."
+    } ]
+  }, {
+    "tStartMs": 1096457,
+    "dDurationMs": 743,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure."
+    } ]
+  }, {
+    "tStartMs": 1097200,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "\u003e\u003e I was thinking along\nthe passion dimension."
+    } ]
+  }, {
+    "tStartMs": 1099140,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "What are your thoughts\nalong the lines from, say,"
+    } ]
+  }, {
+    "tStartMs": 1103140,
+    "dDurationMs": 3082,
+    "segs": [ {
+      "utf8": "interest to pathological obsession?"
+    } ]
+  }, {
+    "tStartMs": 1106222,
+    "dDurationMs": 1883,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 1108105,
+    "dDurationMs": 1304,
+    "segs": [ {
+      "utf8": "\u003e\u003e The question is when"
+    } ]
+  }, {
+    "tStartMs": 1109409,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "I talked about passion, am I talking\njust about an interest in the subject or"
+    } ]
+  }, {
+    "tStartMs": 1114314,
+    "dDurationMs": 2356,
+    "segs": [ {
+      "utf8": "pathological obsession?"
+    } ]
+  }, {
+    "tStartMs": 1116670,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "Again, it's a spectrum but probably more\ntowards the pathological obsession like"
+    } ]
+  }, {
+    "tStartMs": 1120860,
+    "dDurationMs": 4248,
+    "segs": [ {
+      "utf8": "when I say you cannot do it, it's like one\nof these things where you'll look back 20"
+    } ]
+  }, {
+    "tStartMs": 1125108,
+    "dDurationMs": 3676,
+    "segs": [ {
+      "utf8": "years from now and be like man,\nI really should have gone after that idea."
+    } ]
+  }, {
+    "tStartMs": 1128784,
+    "dDurationMs": 1376,
+    "segs": [ {
+      "utf8": "It was really important to me."
+    } ]
+  }, {
+    "tStartMs": 1130160,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Whereas interest,\nI have a lot of interest in the world."
+    } ]
+  }, {
+    "tStartMs": 1132860,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "They're not all necessarily important and\nthey're not all going to keep my attention"
+    } ]
+  }, {
+    "tStartMs": 1136730,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "for the 10 or\n20 years that you need to focus."
+    } ]
+  }, {
+    "tStartMs": 1139990,
+    "dDurationMs": 1076,
+    "segs": [ {
+      "utf8": "How are we doing on time?"
+    } ]
+  }, {
+    "tStartMs": 1141066,
+    "dDurationMs": 835,
+    "segs": [ {
+      "utf8": "\u003e\u003e One more.\n\u003e\u003e One more?"
+    } ]
+  }, {
+    "tStartMs": 1141901,
+    "dDurationMs": 1349,
+    "segs": [ {
+      "utf8": "Okay, here."
+    } ]
+  }, {
+    "tStartMs": 1143250,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "\u003e\u003e I am building not a product or idea,\nshould you always have a co-founder and"
+    } ]
+  }, {
+    "tStartMs": 1146920,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "if so, how should you look for\nthat co-founder?"
+    } ]
+  }, {
+    "tStartMs": 1150140,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "\u003e\u003e So the question is about, should you\nalways have a co-founder, and if so,"
+    } ]
+  }, {
+    "tStartMs": 1154290,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "how should you look for that co-founder?"
+    } ]
+  }, {
+    "tStartMs": 1156120,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "This is a really tough one."
+    } ]
+  }, {
+    "tStartMs": 1157060,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "I happened to have a pretty strong opinion\nthat co-founders are super important."
+    } ]
+  }, {
+    "tStartMs": 1160510,
+    "dDurationMs": 4771,
+    "segs": [ {
+      "utf8": "Again, because this is really hard and\nthat's your buddy that you get to lean on."
+    } ]
+  }, {
+    "tStartMs": 1165281,
+    "dDurationMs": 1829,
+    "segs": [ {
+      "utf8": "And they're kind of in\nthe trenches with you."
+    } ]
+  }, {
+    "tStartMs": 1167110,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "But if you don't have someone who's\nsort of the obvious person you want to"
+    } ]
+  }, {
+    "tStartMs": 1170820,
+    "dDurationMs": 5035,
+    "segs": [ {
+      "utf8": "work with, I don't have good advice on\nhow to do that in both of my cases."
+    } ]
+  }, {
+    "tStartMs": 1175855,
+    "dDurationMs": 3105,
+    "segs": [ {
+      "utf8": "We're starting a company together and\ndiscussing it together the whole time."
+    } ]
+  }, {
+    "tStartMs": 1178960,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "This sort of founder dating thing\ndoesn't make as much sense to me."
+    } ]
+  }, {
+    "tStartMs": 1182530,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "I actually think starting a company is\nan even more important relationship than"
+    } ]
+  }, {
+    "tStartMs": 1187500,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "getting married or"
+    } ]
+  }, {
+    "tStartMs": 1188100,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "something because financial issues enter\nthe conversation even more often [LAUGH]."
+    } ]
+  }, {
+    "tStartMs": 1192640,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "And found out that\nbreakups are really bad."
+    } ]
+  }, {
+    "tStartMs": 1195460,
+    "dDurationMs": 4938,
+    "segs": [ {
+      "utf8": "So, I highly recommend working with\nsomeone that you've known a long time, and"
+    } ]
+  }, {
+    "tStartMs": 1200398,
+    "dDurationMs": 3472,
+    "segs": [ {
+      "utf8": "really just discussing as many\nof the details as possible"
+    } ]
+  }, {
+    "tStartMs": 1203870,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "to make sure you're on the same page."
+    } ]
+  }, {
+    "tStartMs": 1205080,
+    "dDurationMs": 2749,
+    "segs": [ {
+      "utf8": "because those conversations\nget a lot harder later."
+    } ]
+  }, {
+    "tStartMs": 1207829,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "All right, so we're going to wrap up?"
+    } ]
+  }, {
+    "tStartMs": 1209069,
+    "dDurationMs": 512,
+    "segs": [ {
+      "utf8": "\u003e\u003e Thank you Dustin."
+    } ]
+  }, {
+    "tStartMs": 1209581,
+    "dDurationMs": 523,
+    "segs": [ {
+      "utf8": "That was great."
+    } ]
+  }, {
+    "tStartMs": 1210104,
+    "dDurationMs": 708,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 1210812,
+    "dDurationMs": 5396,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]"
+    } ]
+  }, {
+    "tStartMs": 1221580,
+    "dDurationMs": 948,
+    "segs": [ {
+      "utf8": "\u003e\u003e Can I get that clicker?"
+    } ]
+  }, {
+    "tStartMs": 1225712,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "All right, so I wanted to use today to\nsort of summarize other things we'll be"
+    } ]
+  }, {
+    "tStartMs": 1229432,
+    "dDurationMs": 1208,
+    "segs": [ {
+      "utf8": "touching on the class."
+    } ]
+  }, {
+    "tStartMs": 1230640,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "And since it's mostly guest lectures,"
+    } ]
+  }, {
+    "tStartMs": 1232190,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "this my chance to say\nthe things that I believe."
+    } ]
+  }, {
+    "tStartMs": 1236440,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "And I wanted to start off by talking\nabout what makes Silicon Valley special,"
+    } ]
+  }, {
+    "tStartMs": 1239380,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "there are 100 people in the room\nin the class here at Stanford."
+    } ]
+  }, {
+    "tStartMs": 1242020,
+    "dDurationMs": 1936,
+    "segs": [ {
+      "utf8": "There will be hundreds of thousands or"
+    } ]
+  }, {
+    "tStartMs": 1243956,
+    "dDurationMs": 3334,
+    "segs": [ {
+      "utf8": "millions of people that watch this\nonline from around the world."
+    } ]
+  }, {
+    "tStartMs": 1247290,
+    "dDurationMs": 2838,
+    "segs": [ {
+      "utf8": "And as I travel around the world\ntalking about startups,"
+    } ]
+  }, {
+    "tStartMs": 1250128,
+    "dDurationMs": 2659,
+    "segs": [ {
+      "utf8": "the most common question I\nget is why Silicon Valley,"
+    } ]
+  }, {
+    "tStartMs": 1252787,
+    "dDurationMs": 3383,
+    "segs": [ {
+      "utf8": "what happens there that's\ndifferent than everywhere else?"
+    } ]
+  }, {
+    "tStartMs": 1256170,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "Why can't we do this where I'm from?"
+    } ]
+  }, {
+    "tStartMs": 1258320,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "And I think it's an instructive question,\neven for people living here."
+    } ]
+  }, {
+    "tStartMs": 1261600,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "Because you want to find out what this is,\nand"
+    } ]
+  }, {
+    "tStartMs": 1264090,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "surround yourself with the most\nconcentrated version of it."
+    } ]
+  }, {
+    "tStartMs": 1267570,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "The thing that I think is\nmost important of all is that"
+    } ]
+  }, {
+    "tStartMs": 1270640,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "there is a relentless\nbelief in the future here."
+    } ]
+  }, {
+    "tStartMs": 1273580,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "There are people here who will take your\nwild idea seriously instead of mocking"
+    } ]
+  }, {
+    "tStartMs": 1277490,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "you, and that's because they've learned\nit's very expensive to just pass and"
+    } ]
+  }, {
+    "tStartMs": 1281300,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "say every idea is stupid."
+    } ]
+  }, {
+    "tStartMs": 1283070,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "So if you have someone that's like, I'm\ngoing to start an electric car company,"
+    } ]
+  }, {
+    "tStartMs": 1286150,
+    "dDurationMs": 2575,
+    "segs": [ {
+      "utf8": "and they don't know much about batteries,\neven less about cars,"
+    } ]
+  }, {
+    "tStartMs": 1288725,
+    "dDurationMs": 2275,
+    "segs": [ {
+      "utf8": "it'd be very easy to write that off."
+    } ]
+  }, {
+    "tStartMs": 1291000,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "And yesterday Tesla passed\nFord in the market cap."
+    } ]
+  }, {
+    "tStartMs": 1293870,
+    "dDurationMs": 4418,
+    "segs": [ {
+      "utf8": "And so people have learned that\nthese wild ideas about the future,"
+    } ]
+  }, {
+    "tStartMs": 1298288,
+    "dDurationMs": 2832,
+    "segs": [ {
+      "utf8": "you don't want to write\nthem off too quickly."
+    } ]
+  }, {
+    "tStartMs": 1301120,
+    "dDurationMs": 1349,
+    "segs": [ {
+      "utf8": "You want to give them a real chance."
+    } ]
+  }, {
+    "tStartMs": 1302469,
+    "dDurationMs": 1245,
+    "segs": [ {
+      "utf8": "You want to think about them."
+    } ]
+  }, {
+    "tStartMs": 1303714,
+    "dDurationMs": 3878,
+    "segs": [ {
+      "utf8": "And in most of the world and\nin most other work contexts,"
+    } ]
+  }, {
+    "tStartMs": 1307592,
+    "dDurationMs": 6036,
+    "segs": [ {
+      "utf8": "people will just mock you behind your\nback to your face, whatever it is."
+    } ]
+  }, {
+    "tStartMs": 1313628,
+    "dDurationMs": 4887,
+    "segs": [ {
+      "utf8": "You really want to find the small number\nof people in your life that will support"
+    } ]
+  }, {
+    "tStartMs": 1318515,
+    "dDurationMs": 3097,
+    "segs": [ {
+      "utf8": "your ambitions,\nnot belittle your ambitions."
+    } ]
+  }, {
+    "tStartMs": 1321612,
+    "dDurationMs": 1388,
+    "segs": [ {
+      "utf8": "And this is hard to find."
+    } ]
+  }, {
+    "tStartMs": 1323000,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "This is not the default state."
+    } ]
+  }, {
+    "tStartMs": 1325160,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "We don't realize how rare it is\nthat we're in an environment where"
+    } ]
+  }, {
+    "tStartMs": 1328770,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "that's the most people are like."
+    } ]
+  }, {
+    "tStartMs": 1330580,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "There's no tall poppy syndrome."
+    } ]
+  }, {
+    "tStartMs": 1332470,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "In many other countries,\nmany other cultures, there's a word for"
+    } ]
+  }, {
+    "tStartMs": 1336440,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "what it is when if a person gets too tall,\ntoo ambitious, thinking too big,"
+    } ]
+  }, {
+    "tStartMs": 1340370,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "you cut them down."
+    } ]
+  }, {
+    "tStartMs": 1342090,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "There's not even really a phrase\nlike that in America, but"
+    } ]
+  }, {
+    "tStartMs": 1344870,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "there is one in most other cultures."
+    } ]
+  }, {
+    "tStartMs": 1346810,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "There's also a very high density of\npeople working on startups here,"
+    } ]
+  }, {
+    "tStartMs": 1349250,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "and there's culture of paying it forward."
+    } ]
+  }, {
+    "tStartMs": 1351420,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "People helped me on my startup,\nI'm going to help them on theirs."
+    } ]
+  }, {
+    "tStartMs": 1354650,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "And so you want to surround yourself with\nthis no matter where you are in the world."
+    } ]
+  }, {
+    "tStartMs": 1357470,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "You may find that you have to go\nonline to find that community."
+    } ]
+  }, {
+    "tStartMs": 1360460,
+    "dDurationMs": 2444,
+    "segs": [ {
+      "utf8": "You still want to do it."
+    } ]
+  }, {
+    "tStartMs": 1362904,
+    "dDurationMs": 2171,
+    "segs": [ {
+      "utf8": "This is my old version of slides."
+    } ]
+  }, {
+    "tStartMs": 1365075,
+    "dDurationMs": 705,
+    "segs": [ {
+      "utf8": "Did I send you a new one?"
+    } ]
+  }, {
+    "tStartMs": 1367360,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "We're just going to go with this."
+    } ]
+  }, {
+    "tStartMs": 1368860,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "All right."
+    } ]
+  }, {
+    "tStartMs": 1372590,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "So one of the things that startups\nreally have to go right is the idea."
+    } ]
+  }, {
+    "tStartMs": 1377790,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "There's become this myth in Silicon Valley\nthat the idea doesn't matter."
+    } ]
+  }, {
+    "tStartMs": 1381570,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "That you should start a startup and"
+    } ]
+  }, {
+    "tStartMs": 1382980,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "just sort of pivot your way on this random\nwalk and hope you get something big."
+    } ]
+  }, {
+    "tStartMs": 1386820,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "But as Dustin said,"
+    } ]
+  }, {
+    "tStartMs": 1388790,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "all of the best startups that\nwe have funded at Y Combinator,"
+    } ]
+  }, {
+    "tStartMs": 1394620,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "it was an idea first and the startup\nsecond, it was not a bunch of pivots."
+    } ]
+  }, {
+    "tStartMs": 1399350,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "The very few pivots that were successful"
+    } ]
+  }, {
+    "tStartMs": 1402110,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "where when the founders\ndiscovered along the way that"
+    } ]
+  }, {
+    "tStartMs": 1404590,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "there was some other idea they were more\npassionate about than their first one."
+    } ]
+  }, {
+    "tStartMs": 1408310,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "Or they just learned some new problem."
+    } ]
+  }, {
+    "tStartMs": 1412260,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "Original thought is really hard to\nget good at, but really important."
+    } ]
+  }, {
+    "tStartMs": 1416010,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "The most successful startups\nare not derivatives."
+    } ]
+  }, {
+    "tStartMs": 1418790,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "They are not a copy of something\nelse that was working pretty well."
+    } ]
+  }, {
+    "tStartMs": 1421690,
+    "dDurationMs": 2952,
+    "segs": [ {
+      "utf8": "Most people try to start a copy\nof whatever worked last year."
+    } ]
+  }, {
+    "tStartMs": 1424642,
+    "dDurationMs": 3268,
+    "segs": [ {
+      "utf8": "I don't know how many people started a\nFacebook Clone in the year after Facebook."
+    } ]
+  }, {
+    "tStartMs": 1427910,
+    "dDurationMs": 669,
+    "segs": [ {
+      "utf8": "Had to be a lot?"
+    } ]
+  }, {
+    "tStartMs": 1428579,
+    "dDurationMs": 941,
+    "segs": [ {
+      "utf8": "\u003e\u003e A lot.\n\u003e\u003e A lot, and"
+    } ]
+  }, {
+    "tStartMs": 1429520,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "none of those went on to really matter."
+    } ]
+  }, {
+    "tStartMs": 1432190,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "The next Facebook never\nlooks like Facebook,"
+    } ]
+  }, {
+    "tStartMs": 1434290,
+    "dDurationMs": 1422,
+    "segs": [ {
+      "utf8": "it looks like something totally different."
+    } ]
+  }, {
+    "tStartMs": 1435712,
+    "dDurationMs": 4548,
+    "segs": [ {
+      "utf8": "And the way to get good at this is to\nstart noticing problems in your own life."
+    } ]
+  }, {
+    "tStartMs": 1440260,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "And the great advantage that you\nhave As students is that students,"
+    } ]
+  }, {
+    "tStartMs": 1444160,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "young people in general,\ntend to be on the forefront of technology."
+    } ]
+  }, {
+    "tStartMs": 1447720,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "You can predict the great\nwave before it happens."
+    } ]
+  }, {
+    "tStartMs": 1450150,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "And this idea of the great wave,"
+    } ]
+  }, {
+    "tStartMs": 1452430,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "I think this is the most important\nconcept to find good idea's out there."
+    } ]
+  }, {
+    "tStartMs": 1457280,
+    "dDurationMs": 3847,
+    "segs": [ {
+      "utf8": "People wonder why startups\ncluster in small periods of time."
+    } ]
+  }, {
+    "tStartMs": 1461127,
+    "dDurationMs": 3459,
+    "segs": [ {
+      "utf8": "Why were there a bunch of startups\nthat were companies that started"
+    } ]
+  }, {
+    "tStartMs": 1464586,
+    "dDurationMs": 3472,
+    "segs": [ {
+      "utf8": "in the late 90s,\nearly 2000s that were really successful?"
+    } ]
+  }, {
+    "tStartMs": 1468058,
+    "dDurationMs": 2397,
+    "segs": [ {
+      "utf8": "Why were there a bunch of\nstart-ups between, sort of,"
+    } ]
+  }, {
+    "tStartMs": 1470455,
+    "dDurationMs": 3745,
+    "segs": [ {
+      "utf8": "2009 to 2011 that started\nthat were really successful?"
+    } ]
+  }, {
+    "tStartMs": 1474200,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "And the reason is that there are these\ngreat waves, the Internet and mobile,"
+    } ]
+  }, {
+    "tStartMs": 1478070,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "in those two cases, smartphones."
+    } ]
+  }, {
+    "tStartMs": 1480110,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "That all of a sudden, new things are\npossible that were never possible before."
+    } ]
+  }, {
+    "tStartMs": 1484020,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "And when that happens, because startups\ncan move so quickly, you can do things"
+    } ]
+  }, {
+    "tStartMs": 1489230,
+    "dDurationMs": 6570,
+    "segs": [ {
+      "utf8": "that otherwise would never happen, or\nthat otherwise a big company would win on."
+    } ]
+  }, {
+    "tStartMs": 1495800,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "And you want to think about\nwhat the next great wave is."
+    } ]
+  }, {
+    "tStartMs": 1498980,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "My personal best guess is that\nit will be machine learning, and"
+    } ]
+  }, {
+    "tStartMs": 1502860,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "just applied to every vertical."
+    } ]
+  }, {
+    "tStartMs": 1504660,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "I think that's the easiest layup right\nnow if I were going to start a company."
+    } ]
+  }, {
+    "tStartMs": 1507580,
+    "dDurationMs": 2518,
+    "segs": [ {
+      "utf8": "But you all probably know what\nthat is much better than I do."
+    } ]
+  }, {
+    "tStartMs": 1510098,
+    "dDurationMs": 3342,
+    "segs": [ {
+      "utf8": "Whatever your peers are doing,\nwhatever your peers are excited about,"
+    } ]
+  }, {
+    "tStartMs": 1513440,
+    "dDurationMs": 3391,
+    "segs": [ {
+      "utf8": "even if it looks like a toy today,\nespecially if it looks like a toy today,"
+    } ]
+  }, {
+    "tStartMs": 1516831,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "that's probably the next great wave."
+    } ]
+  }, {
+    "tStartMs": 1518659,
+    "dDurationMs": 1045,
+    "segs": [ {
+      "utf8": "But you want to identify this."
+    } ]
+  }, {
+    "tStartMs": 1519704,
+    "dDurationMs": 2709,
+    "segs": [ {
+      "utf8": "What is the big\ntechnological tectonic shift"
+    } ]
+  }, {
+    "tStartMs": 1522413,
+    "dDurationMs": 3001,
+    "segs": [ {
+      "utf8": "that's going to happen in\nthe next couple of years?"
+    } ]
+  }, {
+    "tStartMs": 1525414,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "And do something that's enabled by that,\nand built on that platform."
+    } ]
+  }, {
+    "tStartMs": 1529924,
+    "dDurationMs": 3533,
+    "segs": [ {
+      "utf8": "It's also easier to start a hard\ncompany than an easy company."
+    } ]
+  }, {
+    "tStartMs": 1533457,
+    "dDurationMs": 1861,
+    "segs": [ {
+      "utf8": "Most people, especially young people,"
+    } ]
+  }, {
+    "tStartMs": 1535318,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "want to pick something that doesn't sound\ntoo ambitious, doesn't sound too hard."
+    } ]
+  }, {
+    "tStartMs": 1539158,
+    "dDurationMs": 5187,
+    "segs": [ {
+      "utf8": "Because they're like, well,\nstarting a company sounds really hard."
+    } ]
+  }, {
+    "tStartMs": 1544345,
+    "dDurationMs": 2865,
+    "segs": [ {
+      "utf8": "I better pick the easiest\npossible company."
+    } ]
+  }, {
+    "tStartMs": 1547210,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "But actually starting\na company is always hard and"
+    } ]
+  }, {
+    "tStartMs": 1549660,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "it's about equally hard\nno matter what you do."
+    } ]
+  }, {
+    "tStartMs": 1551910,
+    "dDurationMs": 4505,
+    "segs": [ {
+      "utf8": "If you start a hard company though,\nif you inspire passionate people,"
+    } ]
+  }, {
+    "tStartMs": 1556415,
+    "dDurationMs": 4054,
+    "segs": [ {
+      "utf8": "if you are building like general AI,\nor supersonic airplanes or"
+    } ]
+  }, {
+    "tStartMs": 1560469,
+    "dDurationMs": 4954,
+    "segs": [ {
+      "utf8": "nuclear power, you'll have a lot more\npeople that are excited about that than"
+    } ]
+  }, {
+    "tStartMs": 1565423,
+    "dDurationMs": 3105,
+    "segs": [ {
+      "utf8": "another derivative idea, Facebook 1952."
+    } ]
+  }, {
+    "tStartMs": 1568528,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "So, this idea that it's easier to start\na hard company than an easy company,"
+    } ]
+  }, {
+    "tStartMs": 1573598,
+    "dDurationMs": 2656,
+    "segs": [ {
+      "utf8": "I think is a big secret in startup still."
+    } ]
+  }, {
+    "tStartMs": 1576254,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "But it's one that I see again and\nagain play out."
+    } ]
+  }, {
+    "tStartMs": 1580170,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "As Dustin mentioned in answering\na question, co-founders are really good."
+    } ]
+  }, {
+    "tStartMs": 1584690,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "But a bad co-founder is way\nworse than no co-founder."
+    } ]
+  }, {
+    "tStartMs": 1588280,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "Because so many people say you need\na co-founder, there are a lot of people"
+    } ]
+  }, {
+    "tStartMs": 1592290,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "that will pull some random person off\nthe street and make her their co-founder."
+    } ]
+  }, {
+    "tStartMs": 1596180,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "This is really bad."
+    } ]
+  }, {
+    "tStartMs": 1597600,
+    "dDurationMs": 5294,
+    "segs": [ {
+      "utf8": "In fact, we did a little analysis of our\ndata at Y Combinator of this once and"
+    } ]
+  }, {
+    "tStartMs": 1602894,
+    "dDurationMs": 5478,
+    "segs": [ {
+      "utf8": "these glommed on random co-founders,\n100% failure rate, 100%."
+    } ]
+  }, {
+    "tStartMs": 1608372,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "You really need a shared history."
+    } ]
+  }, {
+    "tStartMs": 1610062,
+    "dDurationMs": 3487,
+    "segs": [ {
+      "utf8": "You want someone who you know is good,\nyou know you can work with and"
+    } ]
+  }, {
+    "tStartMs": 1613549,
+    "dDurationMs": 1687,
+    "segs": [ {
+      "utf8": "that you have an obligation to."
+    } ]
+  }, {
+    "tStartMs": 1615236,
+    "dDurationMs": 4355,
+    "segs": [ {
+      "utf8": "There are many times in the course of\nthe startup where the expected value dips"
+    } ]
+  }, {
+    "tStartMs": 1619591,
+    "dDurationMs": 1839,
+    "segs": [ {
+      "utf8": "below the X axis."
+    } ]
+  }, {
+    "tStartMs": 1621430,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "Just temporarily."
+    } ]
+  }, {
+    "tStartMs": 1622710,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "And it's not rational to keep going."
+    } ]
+  }, {
+    "tStartMs": 1624590,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "And if you have a shared history and a\nbond with someone, you keep going anyway,"
+    } ]
+  }, {
+    "tStartMs": 1628210,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "because you don't want\nto let your friend down."
+    } ]
+  }, {
+    "tStartMs": 1630250,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "This is really important."
+    } ]
+  }, {
+    "tStartMs": 1631930,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "You want to select for determination."
+    } ]
+  }, {
+    "tStartMs": 1634190,
+    "dDurationMs": 4945,
+    "segs": [ {
+      "utf8": "Determination is the most important\nvalue in a co-founder I've ever"
+    } ]
+  }, {
+    "tStartMs": 1639135,
+    "dDurationMs": 1687,
+    "segs": [ {
+      "utf8": "been able to identify."
+    } ]
+  }, {
+    "tStartMs": 1640822,
+    "dDurationMs": 2686,
+    "segs": [ {
+      "utf8": "And it's not the thing that\npeople look for the most."
+    } ]
+  }, {
+    "tStartMs": 1643508,
+    "dDurationMs": 2007,
+    "segs": [ {
+      "utf8": "Startup's are really, really hard."
+    } ]
+  }, {
+    "tStartMs": 1645515,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "Determined people are the ones\nthat make it work."
+    } ]
+  }, {
+    "tStartMs": 1647415,
+    "dDurationMs": 1645,
+    "segs": [ {
+      "utf8": "Startups are about not giving up."
+    } ]
+  }, {
+    "tStartMs": 1649060,
+    "dDurationMs": 6240,
+    "segs": [ {
+      "utf8": "When we talk to our best founders, the\nthings that they say are things like, I"
+    } ]
+  }, {
+    "tStartMs": 1655300,
+    "dDurationMs": 4890,
+    "segs": [ {
+      "utf8": "always figure it out, I never give up, and\nthese are the traits that actually works."
+    } ]
+  }, {
+    "tStartMs": 1660190,
+    "dDurationMs": 4482,
+    "segs": [ {
+      "utf8": "It's not that picture that Dustin showed\nfrom the movie of a Beautiful Mind style,"
+    } ]
+  }, {
+    "tStartMs": 1664672,
+    "dDurationMs": 1741,
+    "segs": [ {
+      "utf8": "writing equations on a window."
+    } ]
+  }, {
+    "tStartMs": 1666413,
+    "dDurationMs": 1993,
+    "segs": [ {
+      "utf8": "It's just dogged persistence."
+    } ]
+  }, {
+    "tStartMs": 1668406,
+    "dDurationMs": 2503,
+    "segs": [ {
+      "utf8": "And you keep going, and\nit eventually works."
+    } ]
+  }, {
+    "tStartMs": 1670909,
+    "dDurationMs": 2411,
+    "segs": [ {
+      "utf8": "It's co-founders that need to have that."
+    } ]
+  }, {
+    "tStartMs": 1673320,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "So, when I think about co-founders I\ntell people to think values first,"
+    } ]
+  }, {
+    "tStartMs": 1677610,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "aptitude second, and\nspecific skills third."
+    } ]
+  }, {
+    "tStartMs": 1680250,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "I think most people go\nin the opposite order."
+    } ]
+  }, {
+    "tStartMs": 1681980,
+    "dDurationMs": 5092,
+    "segs": [ {
+      "utf8": "They are like, I need a co-founder\nwho knows JavaScript and x and y."
+    } ]
+  }, {
+    "tStartMs": 1687072,
+    "dDurationMs": 4498,
+    "segs": [ {
+      "utf8": "And really you want to find\nsomeone that matches your values,"
+    } ]
+  }, {
+    "tStartMs": 1691570,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "especially this value determination."
+    } ]
+  }, {
+    "tStartMs": 1693550,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "You want someone that just has a lot\nof potential and aptitude, and"
+    } ]
+  }, {
+    "tStartMs": 1697630,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "then finally you can think\nabout specific skills."
+    } ]
+  }, {
+    "tStartMs": 1700930,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "And finally, you want someone\nthat is humble and not entitled."
+    } ]
+  }, {
+    "tStartMs": 1704050,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "When someone asked Dustin the question\nabout what has changed in startups from"
+    } ]
+  }, {
+    "tStartMs": 1708010,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "2004 to 2017, my answer to that\nquestion is that there are more"
+    } ]
+  }, {
+    "tStartMs": 1713540,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "people than ever before that want to get\ninto startups for the wrong reasons."
+    } ]
+  }, {
+    "tStartMs": 1717640,
+    "dDurationMs": 1566,
+    "segs": [ {
+      "utf8": "That want to do it because\nit's the cool thing to do."
+    } ]
+  }, {
+    "tStartMs": 1719206,
+    "dDurationMs": 4654,
+    "segs": [ {
+      "utf8": "These are the people that would have\ngone into investment banking in 2004."
+    } ]
+  }, {
+    "tStartMs": 1723860,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "And you want people that are humble,\nthat are not entitled,"
+    } ]
+  }, {
+    "tStartMs": 1726860,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "that are willing to do whatever it takes."
+    } ]
+  }, {
+    "tStartMs": 1729210,
+    "dDurationMs": 4843,
+    "segs": [ {
+      "utf8": "And they're doing this because\nthey want to create this thing."
+    } ]
+  }, {
+    "tStartMs": 1734053,
+    "dDurationMs": 1826,
+    "segs": [ {
+      "utf8": "They have this idea\nthat they can't let go."
+    } ]
+  }, {
+    "tStartMs": 1738288,
+    "dDurationMs": 4564,
+    "segs": [ {
+      "utf8": "We have five lectures in this course\ndevoted to the product because a great"
+    } ]
+  }, {
+    "tStartMs": 1742852,
+    "dDurationMs": 3473,
+    "segs": [ {
+      "utf8": "product is the single most\nimportant thing that you do."
+    } ]
+  }, {
+    "tStartMs": 1746325,
+    "dDurationMs": 1656,
+    "segs": [ {
+      "utf8": "The one thing I want to mention for"
+    } ]
+  }, {
+    "tStartMs": 1747981,
+    "dDurationMs": 4142,
+    "segs": [ {
+      "utf8": "now as you're thinking about the product\nyou build, is that is it more important to"
+    } ]
+  }, {
+    "tStartMs": 1752123,
+    "dDurationMs": 3812,
+    "segs": [ {
+      "utf8": "have a small number of users that love\nyou, than a lot of users that like you."
+    } ]
+  }, {
+    "tStartMs": 1755935,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "And almost all start-ups get this wrong."
+    } ]
+  }, {
+    "tStartMs": 1758069,
+    "dDurationMs": 2193,
+    "segs": [ {
+      "utf8": "Eventually what you want of course,"
+    } ]
+  }, {
+    "tStartMs": 1760262,
+    "dDurationMs": 2838,
+    "segs": [ {
+      "utf8": "is a lot of users that\nreally love your product."
+    } ]
+  }, {
+    "tStartMs": 1764310,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "That's almost impossible to do."
+    } ]
+  }, {
+    "tStartMs": 1765850,
+    "dDurationMs": 1898,
+    "segs": [ {
+      "utf8": "In practice, you have two choices."
+    } ]
+  }, {
+    "tStartMs": 1767748,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "You can go deep and narrow,"
+    } ]
+  }, {
+    "tStartMs": 1769328,
+    "dDurationMs": 3314,
+    "segs": [ {
+      "utf8": "you can have a small number of\nusers that really love you."
+    } ]
+  }, {
+    "tStartMs": 1772642,
+    "dDurationMs": 3481,
+    "segs": [ {
+      "utf8": "And then you can find out how to find\nmore and more of these users and"
+    } ]
+  }, {
+    "tStartMs": 1776123,
+    "dDurationMs": 1911,
+    "segs": [ {
+      "utf8": "broaden the appeal of the product."
+    } ]
+  }, {
+    "tStartMs": 1778034,
+    "dDurationMs": 3939,
+    "segs": [ {
+      "utf8": "Or you can have a lot of people that\nkind of used the product once or twice,"
+    } ]
+  }, {
+    "tStartMs": 1781973,
+    "dDurationMs": 4017,
+    "segs": [ {
+      "utf8": "kind of like it and try to figure out\nhow to get them more engaged over time."
+    } ]
+  }, {
+    "tStartMs": 1787180,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "With high confidence I can say,"
+    } ]
+  }, {
+    "tStartMs": 1788900,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "you want to start with a small number\nof users that really love you."
+    } ]
+  }, {
+    "tStartMs": 1793150,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "Almost all great companies have\nproducts that start this way."
+    } ]
+  }, {
+    "tStartMs": 1796460,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "Think about the ones in your own life,\nthe products that are so"
+    } ]
+  }, {
+    "tStartMs": 1798920,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "good that you're spontaneous to\ntell your friends about them."
+    } ]
+  }, {
+    "tStartMs": 1801760,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "The products that are so good,"
+    } ]
+  }, {
+    "tStartMs": 1803070,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "that if they went away you would\nwrite the company in protest."
+    } ]
+  }, {
+    "tStartMs": 1806310,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "That's what it means to\nreally love a product."
+    } ]
+  }, {
+    "tStartMs": 1808980,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "A good indicator of that is retention and\nfrequency of use."
+    } ]
+  }, {
+    "tStartMs": 1813280,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "So, if you have, and in fact, I think\nthis is so important that you actually"
+    } ]
+  }, {
+    "tStartMs": 1818650,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "shouldn't track absolute growth and number\nof users in the early days of a startup."
+    } ]
+  }, {
+    "tStartMs": 1822830,
+    "dDurationMs": 2827,
+    "segs": [ {
+      "utf8": "You should just track how\noften they're using it and"
+    } ]
+  }, {
+    "tStartMs": 1825657,
+    "dDurationMs": 2191,
+    "segs": [ {
+      "utf8": "we'll have a session on metrics later."
+    } ]
+  }, {
+    "tStartMs": 1827848,
+    "dDurationMs": 3003,
+    "segs": [ {
+      "utf8": "But you really want to get good\nat analyzing your metrics and"
+    } ]
+  }, {
+    "tStartMs": 1830851,
+    "dDurationMs": 3747,
+    "segs": [ {
+      "utf8": "saying is this a user that I'm\nretaining and it's using it frequently?"
+    } ]
+  }, {
+    "tStartMs": 1834598,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "How do I compare to other\nproducts in my space?"
+    } ]
+  }, {
+    "tStartMs": 1838148,
+    "dDurationMs": 4182,
+    "segs": [ {
+      "utf8": "And that's a good early indicator\nof users that love you."
+    } ]
+  }, {
+    "tStartMs": 1842330,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "Better still is them spontaneously telling\ntheir friends to buy your product."
+    } ]
+  }, {
+    "tStartMs": 1846060,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "But the important point here is this."
+    } ]
+  }, {
+    "tStartMs": 1849150,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "Nothing but a great product will save you."
+    } ]
+  }, {
+    "tStartMs": 1850460,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "We're going to talk a lot of\nother things in this course and"
+    } ]
+  }, {
+    "tStartMs": 1853480,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "they all kind of matter."
+    } ]
+  }, {
+    "tStartMs": 1854920,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "But if you don't get this one right,\nif you don't make a great product,"
+    } ]
+  }, {
+    "tStartMs": 1857950,
+    "dDurationMs": 1554,
+    "segs": [ {
+      "utf8": "the thing is still not going to work."
+    } ]
+  }, {
+    "tStartMs": 1862261,
+    "dDurationMs": 2739,
+    "segs": [ {
+      "utf8": "So, you need to get some users\nto build a great product."
+    } ]
+  }, {
+    "tStartMs": 1865000,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "You can't do this in a vacuum."
+    } ]
+  }, {
+    "tStartMs": 1866210,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "You need people to talk to and\nto iterate with."
+    } ]
+  }, {
+    "tStartMs": 1869690,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "And so, you need to find a small number\nof users that will help you build"
+    } ]
+  }, {
+    "tStartMs": 1872800,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "this great product."
+    } ]
+  }, {
+    "tStartMs": 1874300,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "And one of the most common\ncliches in all of startup advice"
+    } ]
+  }, {
+    "tStartMs": 1877700,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "is to talk to your users."
+    } ]
+  }, {
+    "tStartMs": 1879720,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "One thing I've learned is that most people\ndon't know what that actually means."
+    } ]
+  }, {
+    "tStartMs": 1883070,
+    "dDurationMs": 4511,
+    "segs": [ {
+      "utf8": "Most people will say, I'm supposed to talk\nto my users, so they call up a user and"
+    } ]
+  }, {
+    "tStartMs": 1887581,
+    "dDurationMs": 2521,
+    "segs": [ {
+      "utf8": "say, hey, it's Sam,\ndo you like my product?"
+    } ]
+  }, {
+    "tStartMs": 1890102,
+    "dDurationMs": 2643,
+    "segs": [ {
+      "utf8": "And the user says, yeah, I do, it's fine."
+    } ]
+  }, {
+    "tStartMs": 1892745,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "People kind of generally\ndon't want to disappoint you."
+    } ]
+  }, {
+    "tStartMs": 1895435,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "And so you say, great thanks,\nand you hang up the phone."
+    } ]
+  }, {
+    "tStartMs": 1898525,
+    "dDurationMs": 3957,
+    "segs": [ {
+      "utf8": "And this is what most founders do\nwhen you say talk to your users."
+    } ]
+  }, {
+    "tStartMs": 1902482,
+    "dDurationMs": 1748,
+    "segs": [ {
+      "utf8": "This is not what it means."
+    } ]
+  }, {
+    "tStartMs": 1904230,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "Emmett Shear,\nwho's one of our lecturers later,"
+    } ]
+  }, {
+    "tStartMs": 1906432,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "is really good at doing user interviews\nand he'll talk about this in more detail."
+    } ]
+  }, {
+    "tStartMs": 1910322,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "But you really need to drill in."
+    } ]
+  }, {
+    "tStartMs": 1912122,
+    "dDurationMs": 2434,
+    "segs": [ {
+      "utf8": "And remember,\npeople are going to be too nice to you."
+    } ]
+  }, {
+    "tStartMs": 1914556,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "So you need to find out exactly\nwhat they like about it."
+    } ]
+  }, {
+    "tStartMs": 1916386,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "You need to watch them use it."
+    } ]
+  }, {
+    "tStartMs": 1918016,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "You need to try to figure out where\nthey're doing things that seem weird to"
+    } ]
+  }, {
+    "tStartMs": 1921186,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "you, because they're trying\nto accomplish something else."
+    } ]
+  }, {
+    "tStartMs": 1923996,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "You should ask them,\nhave you recommended this to anyone else?"
+    } ]
+  }, {
+    "tStartMs": 1926846,
+    "dDurationMs": 1344,
+    "segs": [ {
+      "utf8": "If not, why not?"
+    } ]
+  }, {
+    "tStartMs": 1928190,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "Have you paid me yet, if not,\nwhy not, what would that take?"
+    } ]
+  }, {
+    "tStartMs": 1930780,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "You really have to dig in and"
+    } ]
+  }, {
+    "tStartMs": 1932200,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "talk about specific features,\nthings that used to use instead."
+    } ]
+  }, {
+    "tStartMs": 1935560,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "Times when they stopped using your\nproduct and use some other product."
+    } ]
+  }, {
+    "tStartMs": 1939330,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "The top level questions\nhere don't help you."
+    } ]
+  }, {
+    "tStartMs": 1942710,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "In terms of getting those users, everyone\nthings that they're just going to put up"
+    } ]
+  }, {
+    "tStartMs": 1946030,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "this website tell one persons about it and\nit's going to take off."
+    } ]
+  }, {
+    "tStartMs": 1948650,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "Like wildfire,\nthat's not what usually happens."
+    } ]
+  }, {
+    "tStartMs": 1952210,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "So there are four common strategies\nto get your first hundred users."
+    } ]
+  }, {
+    "tStartMs": 1955780,
+    "dDurationMs": 3498,
+    "segs": [ {
+      "utf8": "I'm going to go through them in\norder of roughly best to worst."
+    } ]
+  }, {
+    "tStartMs": 1959278,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "You can e-mail people you already know and\nyou can ask them to be your customers."
+    } ]
+  }, {
+    "tStartMs": 1963840,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "You can call in all the favors\nof anyone you can think of,"
+    } ]
+  }, {
+    "tStartMs": 1966520,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "someone you took a random class with."
+    } ]
+  }, {
+    "tStartMs": 1968610,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Someone you were friends\nwith in highschool."
+    } ]
+  }, {
+    "tStartMs": 1970490,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "You should actually if it's a paid\nproduct, you should actually charge."
+    } ]
+  }, {
+    "tStartMs": 1974020,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "This is important, remember, people\nare going to be inclined to do you favors,"
+    } ]
+  }, {
+    "tStartMs": 1977360,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "they're going to be too\nnice in what they tell you."
+    } ]
+  }, {
+    "tStartMs": 1979940,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "So, if it's a paid project, charge them."
+    } ]
+  }, {
+    "tStartMs": 1982260,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "Another strategy is to research people\nthat you think might use your product, and"
+    } ]
+  }, {
+    "tStartMs": 1985750,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "then email them or whatever and\nask them to try it."
+    } ]
+  }, {
+    "tStartMs": 1988540,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "Conversion rates here are low,\nmaybe 2%, 3%."
+    } ]
+  }, {
+    "tStartMs": 1990150,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "So you'll have to do this to more."
+    } ]
+  }, {
+    "tStartMs": 1992310,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "But you can send target emails and say,\nhey, I just made this new product,"
+    } ]
+  }, {
+    "tStartMs": 1995590,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "I'd really appreciate it\nif you would try it out."
+    } ]
+  }, {
+    "tStartMs": 1997810,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "Most people, want to be helpful."
+    } ]
+  }, {
+    "tStartMs": 1998730,
+    "dDurationMs": 740,
+    "segs": [ {
+      "utf8": "They probably will."
+    } ]
+  }, {
+    "tStartMs": 2000990,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "You can do social media, Hacker News,\nforums, press, whatever."
+    } ]
+  }, {
+    "tStartMs": 2005960,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "If this is going to be your growth\nstrategy, you need to figure out a way for"
+    } ]
+  }, {
+    "tStartMs": 2009050,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "it to be ongoing."
+    } ]
+  }, {
+    "tStartMs": 2010550,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "Not a one big pop and then go away."
+    } ]
+  }, {
+    "tStartMs": 2012540,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "Most people who do this\nfind that it works once."
+    } ]
+  }, {
+    "tStartMs": 2015890,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "Then, they call up the journalists and\nsay, will you write about me again."
+    } ]
+  }, {
+    "tStartMs": 2018130,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "And the journalist says, anything changed?"
+    } ]
+  }, {
+    "tStartMs": 2020330,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "No, but I really need users,\nwill you please write?"
+    } ]
+  }, {
+    "tStartMs": 2022430,
+    "dDurationMs": 1632,
+    "segs": [ {
+      "utf8": "The journalist still says no."
+    } ]
+  }, {
+    "tStartMs": 2024062,
+    "dDurationMs": 4458,
+    "segs": [ {
+      "utf8": "Air BnB is an example of a company that\nmade this work as an ongoing process."
+    } ]
+  }, {
+    "tStartMs": 2028520,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "And they would do the craziest things."
+    } ]
+  }, {
+    "tStartMs": 2030830,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "They just kept coming up with\npress stunt after press stunt."
+    } ]
+  }, {
+    "tStartMs": 2033280,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "They would mail journalists giant boxes\nof cereal so they got on their desk."
+    } ]
+  }, {
+    "tStartMs": 2037730,
+    "dDurationMs": 1330,
+    "segs": [ {
+      "utf8": "And they were able to\nget it to keep going."
+    } ]
+  }, {
+    "tStartMs": 2040520,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "But that's hard."
+    } ]
+  }, {
+    "tStartMs": 2041610,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "And finally, the laziest and\nleast impressive thing you can do"
+    } ]
+  }, {
+    "tStartMs": 2045230,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "is to just buy ads on Facebook or\nGoogle and point people to your website."
+    } ]
+  }, {
+    "tStartMs": 2049100,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "This is not what I recommend."
+    } ]
+  }, {
+    "tStartMs": 2050880,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "I don't know of any startup that's\ngotten a big starting this way."
+    } ]
+  }, {
+    "tStartMs": 2053670,
+    "dDurationMs": 3032,
+    "segs": [ {
+      "utf8": "I include it because it's\nthe idea that most people try."
+    } ]
+  }, {
+    "tStartMs": 2058901,
+    "dDurationMs": 4013,
+    "segs": [ {
+      "utf8": "I want to wrap this up before I take\na few questions by talking about building"
+    } ]
+  }, {
+    "tStartMs": 2062914,
+    "dDurationMs": 966,
+    "segs": [ {
+      "utf8": "a great company."
+    } ]
+  }, {
+    "tStartMs": 2063880,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "We talked about this earlier."
+    } ]
+  }, {
+    "tStartMs": 2067410,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "Getting to know your users\nreally well is important."
+    } ]
+  }, {
+    "tStartMs": 2069580,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "The best founders,"
+    } ]
+  }, {
+    "tStartMs": 2070760,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "they do customer's support themselves,\nthey go visit their users."
+    } ]
+  }, {
+    "tStartMs": 2074110,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "They sit in their office if they can."
+    } ]
+  }, {
+    "tStartMs": 2076050,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "In the case of AirBnB,\nthey go live with them."
+    } ]
+  }, {
+    "tStartMs": 2078320,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "You want to get to know your users really,\nreally well."
+    } ]
+  }, {
+    "tStartMs": 2081370,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "They have a short cycle plan."
+    } ]
+  }, {
+    "tStartMs": 2083670,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "The cycle here is basically like,\ntalk to customer, understand pain point,"
+    } ]
+  }, {
+    "tStartMs": 2087730,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "build product to address that,\nget that in front of the user, ask them,"
+    } ]
+  }, {
+    "tStartMs": 2091970,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "see what they do, and\nthen repeat the cycle."
+    } ]
+  }, {
+    "tStartMs": 2095180,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "And this cycle is how you iterate and\nimprove."
+    } ]
+  }, {
+    "tStartMs": 2098140,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "The law of compound\ngrowth being what it is,"
+    } ]
+  }, {
+    "tStartMs": 2100400,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "if you can get 2% better every iteration\ncycle, and you have a chance of having"
+    } ]
+  }, {
+    "tStartMs": 2104710,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "an iteration cycle be every four hours or\nevery four weeks, and you compound"
+    } ]
+  }, {
+    "tStartMs": 2109080,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "that over the course of a few years,\nyou get in very, very different places."
+    } ]
+  }, {
+    "tStartMs": 2113110,
+    "dDurationMs": 4568,
+    "segs": [ {
+      "utf8": "So make it one of your top goals to\nbuild the fastest iterating company"
+    } ]
+  }, {
+    "tStartMs": 2117678,
+    "dDurationMs": 1665,
+    "segs": [ {
+      "utf8": "the world has ever seen."
+    } ]
+  }, {
+    "tStartMs": 2120591,
+    "dDurationMs": 1589,
+    "segs": [ {
+      "utf8": "You want to make a long term commitment."
+    } ]
+  }, {
+    "tStartMs": 2122180,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "Most companies don't do this most\ncompanies especially if they're trying to"
+    } ]
+  }, {
+    "tStartMs": 2125310,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "start the easy company,\nthink in a two or three year time frame."
+    } ]
+  }, {
+    "tStartMs": 2129970,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "These things always\njust take a lot longer,"
+    } ]
+  }, {
+    "tStartMs": 2131490,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "it's always somehow almost a 10 tear\nproject, if it's going to work."
+    } ]
+  }, {
+    "tStartMs": 2135030,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "And if you think about that\nway from the very beginning,"
+    } ]
+  }, {
+    "tStartMs": 2137310,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "you will make very different and\nmuch better decisions."
+    } ]
+  }, {
+    "tStartMs": 2140420,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "I think this is the only arbitrage\nopportunity left in the market."
+    } ]
+  }, {
+    "tStartMs": 2143700,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "Almost no one makes a very long\nterm commitment to a new project."
+    } ]
+  }, {
+    "tStartMs": 2147640,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "And if you do that,\nyou will think in a different way."
+    } ]
+  }, {
+    "tStartMs": 2149500,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "You will hire different people,\nand that'll work really well."
+    } ]
+  }, {
+    "tStartMs": 2153460,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "Speaking of hiring, stay lean until\neverything's working really well,"
+    } ]
+  }, {
+    "tStartMs": 2157160,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "I think this is somewhat bimodal."
+    } ]
+  }, {
+    "tStartMs": 2158970,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "In the early days,\nwhen you're experimenting and"
+    } ]
+  }, {
+    "tStartMs": 2161000,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "zigzagging you want to be like\na fast little speedboat, and"
+    } ]
+  }, {
+    "tStartMs": 2163580,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "you want to be able to turn\nthe whole company on a dime."
+    } ]
+  }, {
+    "tStartMs": 2166130,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "And you can't do that if\nyou have a big company."
+    } ]
+  }, {
+    "tStartMs": 2168300,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "Cash burn aside, which is another problem."
+    } ]
+  }, {
+    "tStartMs": 2171500,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "The flexibility of a company basically\ndecreases with the square of the number of"
+    } ]
+  }, {
+    "tStartMs": 2175860,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "employees."
+    } ]
+  }, {
+    "tStartMs": 2177000,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "So you want to stay really small\nuntil you're sure things are working."
+    } ]
+  }, {
+    "tStartMs": 2180930,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "Once things are working,\nthen you can get really big."
+    } ]
+  }, {
+    "tStartMs": 2183680,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "And in fact, then you need to."
+    } ]
+  }, {
+    "tStartMs": 2185400,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "And so\nonce you switch into hyperscale mode,"
+    } ]
+  }, {
+    "tStartMs": 2188090,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "you want to just get as big as\nfast as you can with great people."
+    } ]
+  }, {
+    "tStartMs": 2191210,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "Because then,\nyou don't want to be a speedboat."
+    } ]
+  }, {
+    "tStartMs": 2192660,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "You want to be an aircraft carrier."
+    } ]
+  }, {
+    "tStartMs": 2194240,
+    "dDurationMs": 820,
+    "segs": [ {
+      "utf8": "You want to be a battleship."
+    } ]
+  }, {
+    "tStartMs": 2195060,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "And you don't care about the fact\nthat you can't turn as fast."
+    } ]
+  }, {
+    "tStartMs": 2197570,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "You just want to steam roll everything."
+    } ]
+  }, {
+    "tStartMs": 2199980,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "But you really want to be in one mode or\nthe other and, and you'll know."
+    } ]
+  }, {
+    "tStartMs": 2205310,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "Once users are just begging for\nyour product and"
+    } ]
+  }, {
+    "tStartMs": 2208380,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "you'll be convinced you have\ngreat product market fit."
+    } ]
+  }, {
+    "tStartMs": 2211800,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "That is when you can really\nstart to scale up the company."
+    } ]
+  }, {
+    "tStartMs": 2215870,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "Even when you get there though,\nresist the urge to hire mediocre people."
+    } ]
+  }, {
+    "tStartMs": 2219990,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "Linnet Khosla who is speaking later in\nthe course has a saying that I love"
+    } ]
+  }, {
+    "tStartMs": 2223710,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "which is the team you build\nis the company you build."
+    } ]
+  }, {
+    "tStartMs": 2227100,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "And this is really true."
+    } ]
+  }, {
+    "tStartMs": 2228510,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "I didn't appreciate how true this was for\na long time."
+    } ]
+  }, {
+    "tStartMs": 2232130,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "But if you build a team of great people\nand you have a product that people love,"
+    } ]
+  }, {
+    "tStartMs": 2236590,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "you have a 90 something\npercent chance of success."
+    } ]
+  }, {
+    "tStartMs": 2239270,
+    "dDurationMs": 4112,
+    "segs": [ {
+      "utf8": "Those are both really hard to do and\nthey're independent variables,"
+    } ]
+  }, {
+    "tStartMs": 2243382,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "but don't ignore the team point."
+    } ]
+  }, {
+    "tStartMs": 2245412,
+    "dDurationMs": 4194,
+    "segs": [ {
+      "utf8": "The best CEOs I know spend huge\namounts of their time recruiting, and"
+    } ]
+  }, {
+    "tStartMs": 2249606,
+    "dDurationMs": 1603,
+    "segs": [ {
+      "utf8": "retaining their talent."
+    } ]
+  }, {
+    "tStartMs": 2251209,
+    "dDurationMs": 2849,
+    "segs": [ {
+      "utf8": "How much of your time would\nyou say you spend on this?"
+    } ]
+  }, {
+    "tStartMs": 2254058,
+    "dDurationMs": 1981,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE] 40, 50%."
+    } ]
+  }, {
+    "tStartMs": 2256039,
+    "dDurationMs": 1866,
+    "segs": [ {
+      "utf8": "\u003e\u003e 40, 50%.."
+    } ]
+  }, {
+    "tStartMs": 2257905,
+    "dDurationMs": 4809,
+    "segs": [ {
+      "utf8": "This is Dustin Moskovitz, doesn't need to\ndo anything he doesn't want to do, and"
+    } ]
+  }, {
+    "tStartMs": 2262714,
+    "dDurationMs": 4796,
+    "segs": [ {
+      "utf8": "he chooses to spend Half of his time\nrecruiting and retaining employees."
+    } ]
+  }, {
+    "tStartMs": 2267510,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "So if Dustin can do that, you all probably\nshould really be doing that as well."
+    } ]
+  }, {
+    "tStartMs": 2270930,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "Every CEO I've met has an excuse for"
+    } ]
+  }, {
+    "tStartMs": 2273230,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "why they only spend 5% of their\ntime on building their team."
+    } ]
+  }, {
+    "tStartMs": 2277850,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "And it always sounds really good, and\nthen they always turn out to fail."
+    } ]
+  }, {
+    "tStartMs": 2281280,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "Really, really invest in this."
+    } ]
+  }, {
+    "tStartMs": 2284780,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "Relentless execution."
+    } ]
+  }, {
+    "tStartMs": 2286220,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "So, this is a theme\nwe'll talk about a lot."
+    } ]
+  }, {
+    "tStartMs": 2290100,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "But you have to keep going, and\nkeep going, and keep going."
+    } ]
+  }, {
+    "tStartMs": 2293590,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "And you have to do things perfectly."
+    } ]
+  }, {
+    "tStartMs": 2294780,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "And you have to get all the details right."
+    } ]
+  }, {
+    "tStartMs": 2296690,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "You have to care too much\nabout every experience,"
+    } ]
+  }, {
+    "tStartMs": 2299640,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "that a customer has with your company."
+    } ]
+  }, {
+    "tStartMs": 2301930,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "There's this book,\nThe Score Takes Care of Itself,"
+    } ]
+  }, {
+    "tStartMs": 2305820,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "something like that,\nread it, it's really good."
+    } ]
+  }, {
+    "tStartMs": 2307750,
+    "dDurationMs": 3008,
+    "segs": [ {
+      "utf8": "But it's about how important it\nis to get all the details right,"
+    } ]
+  }, {
+    "tStartMs": 2310758,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "and just move forward relentlessly and\nas quickly as you can."
+    } ]
+  }, {
+    "tStartMs": 2316218,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "Startups are about not giving up to a\ndegree that most people don't have a good"
+    } ]
+  }, {
+    "tStartMs": 2320248,
+    "dDurationMs": 2177,
+    "segs": [ {
+      "utf8": "intuitive understanding for."
+    } ]
+  }, {
+    "tStartMs": 2322425,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "One of the very best companies\nin the last YC batch,"
+    } ]
+  }, {
+    "tStartMs": 2327265,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "he applied seven times before he got in."
+    } ]
+  }, {
+    "tStartMs": 2330575,
+    "dDurationMs": 3973,
+    "segs": [ {
+      "utf8": "Most people you reject them six times\nthey're not going to apply again on"
+    } ]
+  }, {
+    "tStartMs": 2334548,
+    "dDurationMs": 4573,
+    "segs": [ {
+      "utf8": "the seventh and this is just a version of\nwhat happens in startups all of the time,"
+    } ]
+  }, {
+    "tStartMs": 2339121,
+    "dDurationMs": 2896,
+    "segs": [ {
+      "utf8": "where you get beat down again and\nagain and again and"
+    } ]
+  }, {
+    "tStartMs": 2342017,
+    "dDurationMs": 2961,
+    "segs": [ {
+      "utf8": "it's like that last time\nwhen you get pushed down and"
+    } ]
+  }, {
+    "tStartMs": 2344978,
+    "dDurationMs": 4946,
+    "segs": [ {
+      "utf8": "you don't think you have enough energy to\nget back up, that's when it finally works."
+    } ]
+  }, {
+    "tStartMs": 2349924,
+    "dDurationMs": 2716,
+    "segs": [ {
+      "utf8": "And this is what you sign up for\nif you're going to start a start up."
+    } ]
+  }, {
+    "tStartMs": 2354667,
+    "dDurationMs": 2176,
+    "segs": [ {
+      "utf8": "Remember if this is like\na ten year marathon,"
+    } ]
+  }, {
+    "tStartMs": 2356843,
+    "dDurationMs": 3507,
+    "segs": [ {
+      "utf8": "you have a fiduciary duty to your\nshareholders to take care of yourself."
+    } ]
+  }, {
+    "tStartMs": 2360350,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "So some people treat a start\nup as an all nighter."
+    } ]
+  }, {
+    "tStartMs": 2363150,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "They don't do a good job\ntaking care of their health."
+    } ]
+  }, {
+    "tStartMs": 2365280,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "They don't sleep, they don't maintain\ntheir personal relationships."
+    } ]
+  }, {
+    "tStartMs": 2367780,
+    "dDurationMs": 3538,
+    "segs": [ {
+      "utf8": "It is true that startups are a bad\nchoice for work life balance."
+    } ]
+  }, {
+    "tStartMs": 2371318,
+    "dDurationMs": 2592,
+    "segs": [ {
+      "utf8": "They always have these posts about how I\nchanged the world with my startup only"
+    } ]
+  }, {
+    "tStartMs": 2373910,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "working two hours of the day, and\nkite surfing the rest of the time."
+    } ]
+  }, {
+    "tStartMs": 2377010,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "Some of these people are never the ones\nthat actually make a big impact,"
+    } ]
+  }, {
+    "tStartMs": 2381080,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "they just talk a lot."
+    } ]
+  }, {
+    "tStartMs": 2382600,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "So, startups are really hard."
+    } ]
+  }, {
+    "tStartMs": 2384900,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "But you have a duty to yourself,"
+    } ]
+  }, {
+    "tStartMs": 2386820,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "your team, your investors to take care of\nyourself and not to neglect your health,"
+    } ]
+  }, {
+    "tStartMs": 2390940,
+    "dDurationMs": 2584,
+    "segs": [ {
+      "utf8": "your well-being, the rest of your life,\nyour personal relationships."
+    } ]
+  }, {
+    "tStartMs": 2393524,
+    "dDurationMs": 2036,
+    "segs": [ {
+      "utf8": "And then, finally a clear mission."
+    } ]
+  }, {
+    "tStartMs": 2395560,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "You don't have to figure\nthis out on day one, but"
+    } ]
+  }, {
+    "tStartMs": 2399020,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "all of the most successful startups I've\nbeen fortunate enough to be a part of."
+    } ]
+  }, {
+    "tStartMs": 2402840,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "Pretty quickly,\nfirst year two years at the outside."
+    } ]
+  }, {
+    "tStartMs": 2405620,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "They figure out a really\nimportant mission."
+    } ]
+  }, {
+    "tStartMs": 2407950,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "And it is this mission that\ngets you to join them to"
+    } ]
+  }, {
+    "tStartMs": 2410650,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "drive them that drive the founders."
+    } ]
+  }, {
+    "tStartMs": 2412450,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "That gets the media to write about them."
+    } ]
+  }, {
+    "tStartMs": 2414430,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "And even if you start off building\na project that's just interesting to you,"
+    } ]
+  }, {
+    "tStartMs": 2417860,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "and solves a problem in your own life,"
+    } ]
+  }, {
+    "tStartMs": 2419340,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "which is how you should start, remember\nto at some point have a clear mission."
+    } ]
+  }, {
+    "tStartMs": 2424720,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "You have to become a great evangelist for\nthis mission."
+    } ]
+  }, {
+    "tStartMs": 2427230,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "One other skill that I didn't make\nit into this version of the deck,"
+    } ]
+  }, {
+    "tStartMs": 2430950,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "is being a great communicator."
+    } ]
+  }, {
+    "tStartMs": 2432560,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "But you need to clearly communicate and\nclearly think,"
+    } ]
+  }, {
+    "tStartMs": 2436990,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "clearly communicate this clear mission."
+    } ]
+  }, {
+    "tStartMs": 2439610,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "And that is what will convince\npeople to come help you."
+    } ]
+  }, {
+    "tStartMs": 2442710,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "And that is how you will build\nthis idea into this giant set of,"
+    } ]
+  }, {
+    "tStartMs": 2447920,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "this huge company and all these\npeople that really love your product."
+    } ]
+  }, {
+    "tStartMs": 2451700,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "All right, I talked a little\nlonger than I was hoping to."
+    } ]
+  }, {
+    "tStartMs": 2453680,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "I've got about two minutes left for\nquestions if anyone has one."
+    } ]
+  }, {
+    "tStartMs": 2458120,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "\u003e\u003e I was wondering so like,\nthere are two people you can hire."
+    } ]
+  }, {
+    "tStartMs": 2461056,
+    "dDurationMs": 4462,
+    "segs": [ {
+      "utf8": "One person is very passionate\nabout the things you're doing but"
+    } ]
+  }, {
+    "tStartMs": 2465518,
+    "dDurationMs": 2212,
+    "segs": [ {
+      "utf8": "lack the skill that you need."
+    } ]
+  }, {
+    "tStartMs": 2467730,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "But the other person is really, really\ngood at the things you're not good at,"
+    } ]
+  }, {
+    "tStartMs": 2472640,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "but they are not very\npassionate about your idea."
+    } ]
+  }, {
+    "tStartMs": 2476850,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "Which one would you [INAUDIBLE]?"
+    } ]
+  }, {
+    "tStartMs": 2478210,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "\u003e\u003e All right, so\nyou have a choice to hire people."
+    } ]
+  }, {
+    "tStartMs": 2480240,
+    "dDurationMs": 3161,
+    "segs": [ {
+      "utf8": "One is passionate and value aligned,\nbut not a good skills match."
+    } ]
+  }, {
+    "tStartMs": 2483401,
+    "dDurationMs": 4029,
+    "segs": [ {
+      "utf8": "The other one is a great skills match but\nnot passionately."
+    } ]
+  }, {
+    "tStartMs": 2487430,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "Values first, aptitude second,\nspecific skills third."
+    } ]
+  }, {
+    "tStartMs": 2490970,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "If you can get a really smart person\nwho really shares your values and"
+    } ]
+  }, {
+    "tStartMs": 2494510,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "your mission, and\nbelieves in what you're doing."
+    } ]
+  }, {
+    "tStartMs": 2496300,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "They can learn the skills."
+    } ]
+  }, {
+    "tStartMs": 2497920,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "I think this is a framework that\nhas not let me down many times."
+    } ]
+  }, {
+    "tStartMs": 2502320,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "Sure."
+    } ]
+  }, {
+    "tStartMs": 2503130,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do you get good\nat getting good ideas?"
+    } ]
+  }, {
+    "tStartMs": 2505140,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do you get good\nat getting good ideas?"
+    } ]
+  }, {
+    "tStartMs": 2507570,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "One thing is to just practice a lot, and"
+    } ]
+  }, {
+    "tStartMs": 2511510,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "tell people your ideas and be willing for\nthem to tell you why it's terrible."
+    } ]
+  }, {
+    "tStartMs": 2514810,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "But I think good ideas\nare not a solo endeavor."
+    } ]
+  }, {
+    "tStartMs": 2519970,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "You want to find a group of smart people\nthat you can start bouncing things off of"
+    } ]
+  }, {
+    "tStartMs": 2523630,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "and say, hey, I noticed this thing and\nit kind of sucked."
+    } ]
+  }, {
+    "tStartMs": 2526720,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "What could we do about it?"
+    } ]
+  }, {
+    "tStartMs": 2528560,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "And you don't just sit in the room and"
+    } ]
+  }, {
+    "tStartMs": 2530990,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "write on the window with the white board\npen, and have the good ideas come to you."
+    } ]
+  }, {
+    "tStartMs": 2534940,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "Good ideas come because\nyou talk to people."
+    } ]
+  }, {
+    "tStartMs": 2537400,
+    "dDurationMs": 2285,
+    "segs": [ {
+      "utf8": "You have smart friends,\nyou have colleagues, and"
+    } ]
+  }, {
+    "tStartMs": 2539685,
+    "dDurationMs": 1795,
+    "segs": [ {
+      "utf8": "you spit ball ideas around."
+    } ]
+  }, {
+    "tStartMs": 2541480,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "So I would say,\nnotice problems in your life."
+    } ]
+  }, {
+    "tStartMs": 2544650,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "Even if you don't have a solution,\nstill talk, just about the problem."
+    } ]
+  }, {
+    "tStartMs": 2548770,
+    "dDurationMs": 2732,
+    "segs": [ {
+      "utf8": "And see if you can come up with something."
+    } ]
+  }, {
+    "tStartMs": 2551502,
+    "dDurationMs": 7538,
+    "segs": [ {
+      "utf8": "This is, One more thing on that,\nideas are very fragile."
+    } ]
+  }, {
+    "tStartMs": 2559040,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "So when you find the set of people to\nstart talking about ideas with, you want"
+    } ]
+  }, {
+    "tStartMs": 2563140,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "people that don't immediately shoot a bad,\nhalf baked, half formed idea down."
+    } ]
+  }, {
+    "tStartMs": 2567610,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "You want people who will say, well,\nyes, what if we did this other thing?"
+    } ]
+  }, {
+    "tStartMs": 2572930,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "You don't want people like,\nyeah, that sounds stupid."
+    } ]
+  }, {
+    "tStartMs": 2575130,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "You want people who will say,\nwell, that sounds crazy and"
+    } ]
+  }, {
+    "tStartMs": 2578630,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "unlikely to work, but\nthink how big it could be if it did work."
+    } ]
+  }, {
+    "tStartMs": 2582160,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "That's the spirit of the kind of person."
+    } ]
+  }, {
+    "tStartMs": 2585010,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "And then how can we figure out how\nto make it work that you want?"
+    } ]
+  }, {
+    "tStartMs": 2587470,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "But I'd say, notice problems."
+    } ]
+  }, {
+    "tStartMs": 2590320,
+    "dDurationMs": 2709,
+    "segs": [ {
+      "utf8": "Have people to talk with,\nanything you'd add to that?"
+    } ]
+  }, {
+    "tStartMs": 2593029,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "All right,\nlet me do one more question, yes."
+    } ]
+  }, {
+    "tStartMs": 2595309,
+    "dDurationMs": 4146,
+    "segs": [ {
+      "utf8": "\u003e\u003e Thoughts around fundraising,\nhow do you know when to start fundraising?"
+    } ]
+  }, {
+    "tStartMs": 2599455,
+    "dDurationMs": 1842,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do we know when\nto start fundraising?"
+    } ]
+  }, {
+    "tStartMs": 2601297,
+    "dDurationMs": 2359,
+    "segs": [ {
+      "utf8": "We're going to have a whole class on that."
+    } ]
+  }, {
+    "tStartMs": 2603656,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "But in general, if you can raise money and\nit's easy, so if people are desperate to"
+    } ]
+  }, {
+    "tStartMs": 2608626,
+    "dDurationMs": 4254,
+    "segs": [ {
+      "utf8": "give you money on good terms that\nmight be a good time to take it."
+    } ]
+  }, {
+    "tStartMs": 2612880,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "And the other one, of course,\nis if you need the money, and"
+    } ]
+  }, {
+    "tStartMs": 2615340,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "then you kind of may need to do\nit no matter what the terms are."
+    } ]
+  }, {
+    "tStartMs": 2617920,
+    "dDurationMs": 6920,
+    "segs": [ {
+      "utf8": "In general, you want to have progress\nto warrant the funding you need."
+    } ]
+  }, {
+    "tStartMs": 2624840,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "And so it's kind of when you have enough\nprogress that you're able to fairly easily"
+    } ]
+  }, {
+    "tStartMs": 2629130,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "raise money and you need it,\nthat's the best of all possible times."
+    } ]
+  }, {
+    "tStartMs": 2632540,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "But again, that's a complicated question."
+    } ]
+  }, {
+    "tStartMs": 2633850,
+    "dDurationMs": 1694,
+    "segs": [ {
+      "utf8": "We'll do a full lecture on it."
+    } ]
+  }, {
+    "tStartMs": 2635544,
+    "dDurationMs": 1316,
+    "segs": [ {
+      "utf8": "All right, one more."
+    } ]
+  }, {
+    "tStartMs": 2636860,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "\u003e\u003e So how do you decide when to\nturn from the searching mode and"
+    } ]
+  }, {
+    "tStartMs": 2640640,
+    "dDurationMs": 2174,
+    "segs": [ {
+      "utf8": "stay in to the risk getting mode?"
+    } ]
+  }, {
+    "tStartMs": 2642814,
+    "dDurationMs": 3988,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do you decide when to switch\nfrom when you're kind of tacking around"
+    } ]
+  }, {
+    "tStartMs": 2646802,
+    "dDurationMs": 5118,
+    "segs": [ {
+      "utf8": "trying to get good product market fit,\nand when to really scale up the company?"
+    } ]
+  }, {
+    "tStartMs": 2651920,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "You will know."
+    } ]
+  }, {
+    "tStartMs": 2652960,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "Everyone wonders how they\nknow when it's time for that."
+    } ]
+  }, {
+    "tStartMs": 2655570,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "And it's like when you are running around\nthe office 80 hours a week, pulling your"
+    } ]
+  }, {
+    "tStartMs": 2660400,
+    "dDurationMs": 5110,
+    "segs": [ {
+      "utf8": "hairs out, and people love your product so\nmuch you just can't build it fast enough."
+    } ]
+  }, {
+    "tStartMs": 2665510,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "That's when."
+    } ]
+  }, {
+    "tStartMs": 2666550,
+    "dDurationMs": 5011,
+    "segs": [ {
+      "utf8": "I have never seen someone not been able\nto figure out when this moment is."
+    } ]
+  }, {
+    "tStartMs": 2671561,
+    "dDurationMs": 3429,
+    "segs": [ {
+      "utf8": "All right, on Thursday, we will have\na session on startup mechanics."
+    } ]
+  }, {
+    "tStartMs": 2674990,
+    "dDurationMs": 1658,
+    "segs": [ {
+      "utf8": "And thank you very much."
+    } ]
+  }, {
+    "tStartMs": 2676648,
+    "dDurationMs": 1679,
+    "segs": [ {
+      "utf8": "[APPLAUSE]"
+    } ]
+  } ]
+}

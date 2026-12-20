@@ -1,0 +1,5713 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 11160,
+    "dDurationMs": 989,
+    "segs": [ {
+      "utf8": "How's everybody doing?"
+    } ]
+  }, {
+    "tStartMs": 12149,
+    "dDurationMs": 3576,
+    "segs": [ {
+      "utf8": "Is everybody really pumped up to\ntalk about enterprise software?"
+    } ]
+  }, {
+    "tStartMs": 15725,
+    "dDurationMs": 1753,
+    "segs": [ {
+      "utf8": "Good, that's what you want to do today."
+    } ]
+  }, {
+    "tStartMs": 17478,
+    "dDurationMs": 4793,
+    "segs": [ {
+      "utf8": "So I'm Aaron Levie CEO, co-founder of Box."
+    } ]
+  }, {
+    "tStartMs": 22271,
+    "dDurationMs": 5432,
+    "segs": [ {
+      "utf8": "And what I wanted to do was share\na little bit about our story at Box,"
+    } ]
+  }, {
+    "tStartMs": 27703,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "and how we started building our company."
+    } ]
+  }, {
+    "tStartMs": 31170,
+    "dDurationMs": 2743,
+    "segs": [ {
+      "utf8": "We actually didn't start as\nan enterprise software company,"
+    } ]
+  }, {
+    "tStartMs": 33913,
+    "dDurationMs": 2443,
+    "segs": [ {
+      "utf8": "we eventually changed our\nbusiness model and our path."
+    } ]
+  }, {
+    "tStartMs": 36356,
+    "dDurationMs": 3928,
+    "segs": [ {
+      "utf8": "But I want to talk a little bit about\nhow we got to that decision, and"
+    } ]
+  }, {
+    "tStartMs": 40284,
+    "dDurationMs": 3374,
+    "segs": [ {
+      "utf8": "how we started building up our product and\nour company."
+    } ]
+  }, {
+    "tStartMs": 43658,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "And then, if, and I really hope this\nis true, if many of you go out and"
+    } ]
+  }, {
+    "tStartMs": 47608,
+    "dDurationMs": 2331,
+    "segs": [ {
+      "utf8": "build enterprise software companies."
+    } ]
+  }, {
+    "tStartMs": 49939,
+    "dDurationMs": 4318,
+    "segs": [ {
+      "utf8": "Maybe there's some lessons that we've\nlearned that it took us a long time to"
+    } ]
+  }, {
+    "tStartMs": 54257,
+    "dDurationMs": 3034,
+    "segs": [ {
+      "utf8": "learn, that maybe you can\nlearn a little bit faster,"
+    } ]
+  }, {
+    "tStartMs": 57291,
+    "dDurationMs": 3199,
+    "segs": [ {
+      "utf8": "because of some of the things\nthat we've gone through."
+    } ]
+  }, {
+    "tStartMs": 60490,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "So and I think that with some time,\nwe can open up for questions or what not."
+    } ]
+  }, {
+    "tStartMs": 64410,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "So is that all cool?"
+    } ]
+  }, {
+    "tStartMs": 66370,
+    "dDurationMs": 1008,
+    "segs": [ {
+      "utf8": "Agree with that?\nOkay, this is going to be highly"
+    } ]
+  }, {
+    "tStartMs": 67378,
+    "dDurationMs": 2582,
+    "segs": [ {
+      "utf8": "interactive, so we've gotta talk to\neach other, you know what I'm saying?"
+    } ]
+  }, {
+    "tStartMs": 71530,
+    "dDurationMs": 1039,
+    "segs": [ {
+      "utf8": "\u003e\u003e Gotcha.\n\u003e\u003e Good, okay."
+    } ]
+  }, {
+    "tStartMs": 72569,
+    "dDurationMs": 2276,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I love it when the least interactive"
+    } ]
+  }, {
+    "tStartMs": 74845,
+    "dDurationMs": 2117,
+    "segs": [ {
+      "utf8": "part is when I call out that\nwe need to be interactive."
+    } ]
+  }, {
+    "tStartMs": 76962,
+    "dDurationMs": 3492,
+    "segs": [ {
+      "utf8": "But okay, so\nhere's how we have been building for"
+    } ]
+  }, {
+    "tStartMs": 80454,
+    "dDurationMs": 5086,
+    "segs": [ {
+      "utf8": "the modern enterprise and maybe some\nlessons that you can take with you."
+    } ]
+  }, {
+    "tStartMs": 85540,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "So we started Box in 2005,\nand we were actually"
+    } ]
+  }, {
+    "tStartMs": 92180,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "sophomores and freshman in college at\nthe time when the idea got started."
+    } ]
+  }, {
+    "tStartMs": 95870,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "So this was about 12 years ago."
+    } ]
+  }, {
+    "tStartMs": 97780,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "And what was happening was everywhere\nthat we were working from,"
+    } ]
+  }, {
+    "tStartMs": 103460,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "everywhere that we were\ntrying to access files from,"
+    } ]
+  }, {
+    "tStartMs": 107950,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "anybody we were trying to share data with,\nwas just too hard to do this."
+    } ]
+  }, {
+    "tStartMs": 111500,
+    "dDurationMs": 2601,
+    "segs": [ {
+      "utf8": "So we had to have these USB thumb drives,"
+    } ]
+  }, {
+    "tStartMs": 114101,
+    "dDurationMs": 3439,
+    "segs": [ {
+      "utf8": "hopefully you've never\nhad to use one before."
+    } ]
+  }, {
+    "tStartMs": 117540,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "You have USB thumb drives, you're emailing\nyourself files, you have FTP accounts."
+    } ]
+  }, {
+    "tStartMs": 121490,
+    "dDurationMs": 4094,
+    "segs": [ {
+      "utf8": "And it was just way too complicated for\njust getting daily work done,"
+    } ]
+  }, {
+    "tStartMs": 125584,
+    "dDurationMs": 2196,
+    "segs": [ {
+      "utf8": "just way too slow, too cumbersome."
+    } ]
+  }, {
+    "tStartMs": 127780,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "And at the time, I actually did an\ninternship with a company that also used"
+    } ]
+  }, {
+    "tStartMs": 132120,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "enterprise software, for sharing and\ncollaborating and managing content, and"
+    } ]
+  }, {
+    "tStartMs": 136950,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "that technology was also way\ntoo complicated and complex."
+    } ]
+  }, {
+    "tStartMs": 140460,
+    "dDurationMs": 3473,
+    "segs": [ {
+      "utf8": "And so this is back in, really we\ngot the idea in kind of late 2004."
+    } ]
+  }, {
+    "tStartMs": 143933,
+    "dDurationMs": 4202,
+    "segs": [ {
+      "utf8": "And what was happening was we saw this\nconfluence of major technology trends,"
+    } ]
+  }, {
+    "tStartMs": 148135,
+    "dDurationMs": 3118,
+    "segs": [ {
+      "utf8": "that we felt could go and\nsolve this problem of, why is it so"
+    } ]
+  }, {
+    "tStartMs": 151253,
+    "dDurationMs": 3263,
+    "segs": [ {
+      "utf8": "hard just to share files and\nget work done with other people?"
+    } ]
+  }, {
+    "tStartMs": 154516,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "And so we saw that there would be\na handful of major technology trends that"
+    } ]
+  }, {
+    "tStartMs": 158996,
+    "dDurationMs": 4554,
+    "segs": [ {
+      "utf8": "could ultimately solve this problem of,\nworking with our information,"
+    } ]
+  }, {
+    "tStartMs": 163550,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "working with our data from anywhere."
+    } ]
+  }, {
+    "tStartMs": 165910,
+    "dDurationMs": 5384,
+    "segs": [ {
+      "utf8": "So the big three,\nthough that we focused in on, the first"
+    } ]
+  }, {
+    "tStartMs": 171294,
+    "dDurationMs": 4856,
+    "segs": [ {
+      "utf8": "was mobile ubiquity, and\nnow obviously this is a standard trend."
+    } ]
+  }, {
+    "tStartMs": 176150,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "No software company would start without\na mobile strategy, but back in 2004 and"
+    } ]
+  }, {
+    "tStartMs": 180890,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "2005, it wasn't the case."
+    } ]
+  }, {
+    "tStartMs": 181930,
+    "dDurationMs": 3809,
+    "segs": [ {
+      "utf8": "But we had this vision, and we had this\nforesight where we thought back in"
+    } ]
+  }, {
+    "tStartMs": 185739,
+    "dDurationMs": 2624,
+    "segs": [ {
+      "utf8": "2004 and 2005 that over the next decade,"
+    } ]
+  }, {
+    "tStartMs": 188363,
+    "dDurationMs": 3574,
+    "segs": [ {
+      "utf8": "the entire planet would start to\nbe using Blackberrys everywhere."
+    } ]
+  }, {
+    "tStartMs": 191937,
+    "dDurationMs": 7593,
+    "segs": [ {
+      "utf8": "So that was our vision, and so we were\nwrong, fortunately, we got better devices."
+    } ]
+  }, {
+    "tStartMs": 199530,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "But we knew that mobile was certainly\ngoing to be a really powerful opportunity"
+    } ]
+  }, {
+    "tStartMs": 203180,
+    "dDurationMs": 3719,
+    "segs": [ {
+      "utf8": "in the future, and was going to change\nthe way people worked with information."
+    } ]
+  }, {
+    "tStartMs": 206899,
+    "dDurationMs": 3814,
+    "segs": [ {
+      "utf8": "So we're glad that it ended up being\na little bit of a better platform."
+    } ]
+  }, {
+    "tStartMs": 210713,
+    "dDurationMs": 3573,
+    "segs": [ {
+      "utf8": "We also saw this trend of\nthe cost of computing and"
+    } ]
+  }, {
+    "tStartMs": 214286,
+    "dDurationMs": 3674,
+    "segs": [ {
+      "utf8": "the cost of storage was\ndropping pretty rapidly."
+    } ]
+  }, {
+    "tStartMs": 217960,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "So it wasn't called cloud\ncomputing at the time."
+    } ]
+  }, {
+    "tStartMs": 221430,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "But you could see that there was\nthis ability to buy lots and"
+    } ]
+  }, {
+    "tStartMs": 224750,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "lots of infrastructure at scale,\ncentralize it in one place, and"
+    } ]
+  }, {
+    "tStartMs": 228170,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "then be able to build applications\non it over the Internet."
+    } ]
+  }, {
+    "tStartMs": 230310,
+    "dDurationMs": 2762,
+    "segs": [ {
+      "utf8": "And so we sort of figure why is\nit that people are going out and"
+    } ]
+  }, {
+    "tStartMs": 233072,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "building their own infrastructure and\ntheir own data center,"
+    } ]
+  }, {
+    "tStartMs": 236002,
+    "dDurationMs": 2501,
+    "segs": [ {
+      "utf8": "when a software provider\ncan do this all themselves?"
+    } ]
+  }, {
+    "tStartMs": 238503,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "And get the economies of\nscale to serve lots and"
+    } ]
+  }, {
+    "tStartMs": 241573,
+    "dDurationMs": 3297,
+    "segs": [ {
+      "utf8": "lots of customers with that technology?"
+    } ]
+  }, {
+    "tStartMs": 244870,
+    "dDurationMs": 2002,
+    "segs": [ {
+      "utf8": "So we said okay, at some point in time,"
+    } ]
+  }, {
+    "tStartMs": 246872,
+    "dDurationMs": 3766,
+    "segs": [ {
+      "utf8": "computing is going to reach this point\nwhere it's really, really cheap and"
+    } ]
+  }, {
+    "tStartMs": 250638,
+    "dDurationMs": 3294,
+    "segs": [ {
+      "utf8": "inexpensive for anybody, and so\nthus it should be in the cloud."
+    } ]
+  }, {
+    "tStartMs": 253932,
+    "dDurationMs": 2745,
+    "segs": [ {
+      "utf8": "And then finally,\nwe figured that as more and"
+    } ]
+  }, {
+    "tStartMs": 256677,
+    "dDurationMs": 2753,
+    "segs": [ {
+      "utf8": "more people were connected\nto the Internet."
+    } ]
+  }, {
+    "tStartMs": 259430,
+    "dDurationMs": 2714,
+    "segs": [ {
+      "utf8": "As more and more people and businesses\nwere working on mobile devices, and"
+    } ]
+  }, {
+    "tStartMs": 262144,
+    "dDurationMs": 2901,
+    "segs": [ {
+      "utf8": "collaborating more and more, that we\nwould become much more interconnected."
+    } ]
+  }, {
+    "tStartMs": 265045,
+    "dDurationMs": 4328,
+    "segs": [ {
+      "utf8": "And so businesses that once had to\nhave all of their own people, and"
+    } ]
+  }, {
+    "tStartMs": 269373,
+    "dDurationMs": 4424,
+    "segs": [ {
+      "utf8": "infrastructure and competencies\nwithin their own organization."
+    } ]
+  }, {
+    "tStartMs": 273797,
+    "dDurationMs": 3518,
+    "segs": [ {
+      "utf8": "Would eventually be able to be networked\nwith partners, and clients, and vendors"
+    } ]
+  }, {
+    "tStartMs": 277315,
+    "dDurationMs": 3285,
+    "segs": [ {
+      "utf8": "and colleagues all around the world,\nand be able to get value from everyone."
+    } ]
+  }, {
+    "tStartMs": 280600,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "Which would mean, that you'd need\nsoftware that would be better at"
+    } ]
+  }, {
+    "tStartMs": 283960,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "letting us interact with one\nanother over the Internet."
+    } ]
+  }, {
+    "tStartMs": 286040,
+    "dDurationMs": 2895,
+    "segs": [ {
+      "utf8": "As opposed to just people with\nour own corporate network,"
+    } ]
+  }, {
+    "tStartMs": 288935,
+    "dDurationMs": 3436,
+    "segs": [ {
+      "utf8": "which is where our market had\ntraditionally kind of been focused on."
+    } ]
+  }, {
+    "tStartMs": 292371,
+    "dDurationMs": 3066,
+    "segs": [ {
+      "utf8": "And so we took these three big trends,\neverybody on the Internet,"
+    } ]
+  }, {
+    "tStartMs": 295437,
+    "dDurationMs": 3313,
+    "segs": [ {
+      "utf8": "everybody on mobile and really,\nreally cheap computing and storage."
+    } ]
+  }, {
+    "tStartMs": 298750,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "And we said, what would we design if\nthose conditions were true in the future?"
+    } ]
+  }, {
+    "tStartMs": 303470,
+    "dDurationMs": 2588,
+    "segs": [ {
+      "utf8": "What would we design to build a really,\nreally simple way for"
+    } ]
+  }, {
+    "tStartMs": 306058,
+    "dDurationMs": 2707,
+    "segs": [ {
+      "utf8": "people to share files and\nsecurely access their information?"
+    } ]
+  }, {
+    "tStartMs": 308765,
+    "dDurationMs": 3345,
+    "segs": [ {
+      "utf8": "And so we launched this thing, it was\nactually called Box.net at the time."
+    } ]
+  }, {
+    "tStartMs": 313840,
+    "dDurationMs": 4288,
+    "segs": [ {
+      "utf8": "And we launched this site, and the idea\nwas really simple, you could upload your"
+    } ]
+  }, {
+    "tStartMs": 318128,
+    "dDurationMs": 4053,
+    "segs": [ {
+      "utf8": "files, and you could access them from\nany web browser, any mobile device."
+    } ]
+  }, {
+    "tStartMs": 322181,
+    "dDurationMs": 1876,
+    "segs": [ {
+      "utf8": "And within a few months of launching,"
+    } ]
+  }, {
+    "tStartMs": 324057,
+    "dDurationMs": 2383,
+    "segs": [ {
+      "utf8": "thousands of people were signing up for\nit."
+    } ]
+  }, {
+    "tStartMs": 326440,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "And we had worked on some mechanics to\nmake sure that was as simple as possible,"
+    } ]
+  }, {
+    "tStartMs": 330610,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "so we had way easier sign up flow."
+    } ]
+  }, {
+    "tStartMs": 332540,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "It was just focused on the end user,\nso in traditional IT environments,"
+    } ]
+  }, {
+    "tStartMs": 336480,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "you usually had to go to corporate IT, or\nyou had go to corporate security to be"
+    } ]
+  }, {
+    "tStartMs": 339600,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "able to be able to get\naccess to technology."
+    } ]
+  }, {
+    "tStartMs": 341480,
+    "dDurationMs": 3637,
+    "segs": [ {
+      "utf8": "We just let anybody sign up with their\nown information, their own email address,"
+    } ]
+  }, {
+    "tStartMs": 345117,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "which was actually pretty disruptive\nat the time to traditional IT."
+    } ]
+  }, {
+    "tStartMs": 348186,
+    "dDurationMs": 4402,
+    "segs": [ {
+      "utf8": "So anybody could go online, they could get\na couple gigabytes of storage space, and"
+    } ]
+  }, {
+    "tStartMs": 352588,
+    "dDurationMs": 3352,
+    "segs": [ {
+      "utf8": "be able to share and\naccess their information from anywhere."
+    } ]
+  }, {
+    "tStartMs": 355940,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "And that was the original idea."
+    } ]
+  }, {
+    "tStartMs": 358190,
+    "dDurationMs": 4345,
+    "segs": [ {
+      "utf8": "And what we sort of ultimately realized,\nthat we actually had no clue about,"
+    } ]
+  }, {
+    "tStartMs": 362535,
+    "dDurationMs": 2025,
+    "segs": [ {
+      "utf8": "because we were just in\ncollege at the time."
+    } ]
+  }, {
+    "tStartMs": 364560,
+    "dDurationMs": 4614,
+    "segs": [ {
+      "utf8": "Was that enterprises all around the world,\nand companies of all sizes,"
+    } ]
+  }, {
+    "tStartMs": 369174,
+    "dDurationMs": 3262,
+    "segs": [ {
+      "utf8": "were just used to really,\nreally bad technology."
+    } ]
+  }, {
+    "tStartMs": 372436,
+    "dDurationMs": 3536,
+    "segs": [ {
+      "utf8": "And the bar was just really,\nreally low for what you could do."
+    } ]
+  }, {
+    "tStartMs": 375972,
+    "dDurationMs": 5051,
+    "segs": [ {
+      "utf8": "Our first application was\npretty horrendous, but"
+    } ]
+  }, {
+    "tStartMs": 381023,
+    "dDurationMs": 6823,
+    "segs": [ {
+      "utf8": "the bar was so low that all you had\nto do was solve some basic problems."
+    } ]
+  }, {
+    "tStartMs": 387846,
+    "dDurationMs": 1166,
+    "segs": [ {
+      "utf8": "And then end users within those IT\nenvironments, within those enterprises,"
+    } ]
+  }, {
+    "tStartMs": 389012,
+    "dDurationMs": 774,
+    "segs": [ {
+      "utf8": "would all of a sudden want to\nadopt your technology."
+    } ]
+  }, {
+    "tStartMs": 389786,
+    "dDurationMs": 3375,
+    "segs": [ {
+      "utf8": "And so what we discovered was that\npeople all around the world, and"
+    } ]
+  }, {
+    "tStartMs": 393161,
+    "dDurationMs": 1274,
+    "segs": [ {
+      "utf8": "companies of all sizes."
+    } ]
+  }, {
+    "tStartMs": 394435,
+    "dDurationMs": 4151,
+    "segs": [ {
+      "utf8": "Whether it was a Fortune 500 company that\nwas spending hundreds of millions of"
+    } ]
+  }, {
+    "tStartMs": 398586,
+    "dDurationMs": 2442,
+    "segs": [ {
+      "utf8": "dollars on technology,\nor small businesses,"
+    } ]
+  }, {
+    "tStartMs": 401028,
+    "dDurationMs": 3862,
+    "segs": [ {
+      "utf8": "everybody had this interest and\ndemand for really, really simple tools."
+    } ]
+  }, {
+    "tStartMs": 404890,
+    "dDurationMs": 3843,
+    "segs": [ {
+      "utf8": "So one of our competitors at the time,\nthe primary product you had to use for"
+    } ]
+  }, {
+    "tStartMs": 408733,
+    "dDurationMs": 3051,
+    "segs": [ {
+      "utf8": "sharing information looked\na little something like this."
+    } ]
+  }, {
+    "tStartMs": 411784,
+    "dDurationMs": 2887,
+    "segs": [ {
+      "utf8": "This is a screenshot from\none of the products, and"
+    } ]
+  }, {
+    "tStartMs": 414671,
+    "dDurationMs": 3389,
+    "segs": [ {
+      "utf8": "it's pretty horribly designed technology."
+    } ]
+  }, {
+    "tStartMs": 418060,
+    "dDurationMs": 3133,
+    "segs": [ {
+      "utf8": "I don't know even what it says,\nit's just a screen grab from the Internet."
+    } ]
+  }, {
+    "tStartMs": 421193,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "But really not elegant software for\nworking with other people and"
+    } ]
+  }, {
+    "tStartMs": 425263,
+    "dDurationMs": 1467,
+    "segs": [ {
+      "utf8": "collaborating."
+    } ]
+  }, {
+    "tStartMs": 426730,
+    "dDurationMs": 5039,
+    "segs": [ {
+      "utf8": "And so what sort of started out for\nus as a really simple way to share files,"
+    } ]
+  }, {
+    "tStartMs": 431769,
+    "dDurationMs": 4958,
+    "segs": [ {
+      "utf8": "it was that dead simple of a proposition,\nactually turned out that it was"
+    } ]
+  }, {
+    "tStartMs": 436727,
+    "dDurationMs": 4313,
+    "segs": [ {
+      "utf8": "the sort of crux of how people\ncould be working in the future."
+    } ]
+  }, {
+    "tStartMs": 441040,
+    "dDurationMs": 2407,
+    "segs": [ {
+      "utf8": "And it was a much easier way for\npeople to be able to work."
+    } ]
+  }, {
+    "tStartMs": 443447,
+    "dDurationMs": 6693,
+    "segs": [ {
+      "utf8": "And so, we're getting a little security\nprompt, of course that has to happen."
+    } ]
+  }, {
+    "tStartMs": 450140,
+    "dDurationMs": 4172,
+    "segs": [ {
+      "utf8": "Okay, so what started out as\na really simple way to share files,"
+    } ]
+  }, {
+    "tStartMs": 454312,
+    "dDurationMs": 2408,
+    "segs": [ {
+      "utf8": "turned into this new way of working."
+    } ]
+  }, {
+    "tStartMs": 456720,
+    "dDurationMs": 4096,
+    "segs": [ {
+      "utf8": "And we weren't trying to solve this vast\nproblem of how can companies work in"
+    } ]
+  }, {
+    "tStartMs": 460816,
+    "dDurationMs": 775,
+    "segs": [ {
+      "utf8": "a modern way?"
+    } ]
+  }, {
+    "tStartMs": 461591,
+    "dDurationMs": 3917,
+    "segs": [ {
+      "utf8": "All we were trying to do was build really\nsimple technology that makes it easy for"
+    } ]
+  }, {
+    "tStartMs": 465508,
+    "dDurationMs": 3052,
+    "segs": [ {
+      "utf8": "people to share files and\naccess information from anywhere."
+    } ]
+  }, {
+    "tStartMs": 468560,
+    "dDurationMs": 1361,
+    "segs": [ {
+      "utf8": "And then we eventually\nevolved the strategy."
+    } ]
+  }, {
+    "tStartMs": 469921,
+    "dDurationMs": 5205,
+    "segs": [ {
+      "utf8": "And things were growing so\nquickly that we basically decided,"
+    } ]
+  }, {
+    "tStartMs": 475126,
+    "dDurationMs": 6124,
+    "segs": [ {
+      "utf8": "like any classic start-up story,\nwe decided to get in a minivan"
+    } ]
+  }, {
+    "tStartMs": 481250,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "And drop out of college and move to\nthe Bay Area to go and build the company."
+    } ]
+  }, {
+    "tStartMs": 485550,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "And there's always this part in the story,\nwhere if you kind of roll back in time, so"
+    } ]
+  }, {
+    "tStartMs": 490080,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "this was us living and\nworking out of a renovated garage."
+    } ]
+  }, {
+    "tStartMs": 495870,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "So that thing behind us is actually,\ntechnically, actually zoned as a garage,"
+    } ]
+  }, {
+    "tStartMs": 501200,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "but we were living out of it, so\nit was actually pretty illegal."
+    } ]
+  }, {
+    "tStartMs": 505150,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "But we were just the four founders,\njust going out, and"
+    } ]
+  }, {
+    "tStartMs": 508940,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "we had all dropped out of college and\nbuilding at this."
+    } ]
+  }, {
+    "tStartMs": 511400,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "What we didn't yet fully now was this\nenterprise software company that"
+    } ]
+  }, {
+    "tStartMs": 514720,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "eventually would become a whole\nenterprise software platform."
+    } ]
+  }, {
+    "tStartMs": 517330,
+    "dDurationMs": 2774,
+    "segs": [ {
+      "utf8": "And it's funny because\nwhen you're dropping out,"
+    } ]
+  }, {
+    "tStartMs": 520104,
+    "dDurationMs": 4434,
+    "segs": [ {
+      "utf8": "what you imagine the glory of, okay I'm\nleaving school, this is going to be so"
+    } ]
+  }, {
+    "tStartMs": 524538,
+    "dDurationMs": 3903,
+    "segs": [ {
+      "utf8": "glorious, think about all the people\nthat dropped out before us."
+    } ]
+  }, {
+    "tStartMs": 528441,
+    "dDurationMs": 4904,
+    "segs": [ {
+      "utf8": "You have Bill Gates, Bill Gates dropped\nout and this is going to be so exciting."
+    } ]
+  }, {
+    "tStartMs": 533345,
+    "dDurationMs": 4595,
+    "segs": [ {
+      "utf8": "And then, you've got Steve Jobs and\nhe dropped out and this is super exciting,"
+    } ]
+  }, {
+    "tStartMs": 537940,
+    "dDurationMs": 3361,
+    "segs": [ {
+      "utf8": "and Michael Dell dropped out and\nthat's super exciting,"
+    } ]
+  }, {
+    "tStartMs": 541301,
+    "dDurationMs": 2552,
+    "segs": [ {
+      "utf8": "but nobody ever really remembers this guy."
+    } ]
+  }, {
+    "tStartMs": 543853,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e And so we always sort of think about"
+    } ]
+  }, {
+    "tStartMs": 546455,
+    "dDurationMs": 4431,
+    "segs": [ {
+      "utf8": "the glorious stories of dropping out,\nbut actually, I don't even know this guy"
+    } ]
+  }, {
+    "tStartMs": 550886,
+    "dDurationMs": 3676,
+    "segs": [ {
+      "utf8": "dropped out, but it looks like he\nmust have or had to do something."
+    } ]
+  }, {
+    "tStartMs": 554562,
+    "dDurationMs": 3781,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e But we were so pumped, we were like,"
+    } ]
+  }, {
+    "tStartMs": 558343,
+    "dDurationMs": 3135,
+    "segs": [ {
+      "utf8": "we're dropping out of college,\n**** this, and"
+    } ]
+  }, {
+    "tStartMs": 561478,
+    "dDurationMs": 2758,
+    "segs": [ {
+      "utf8": "we're going to go start\na software company."
+    } ]
+  }, {
+    "tStartMs": 564236,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "And we were in this position where,\nwe were living and working, and"
+    } ]
+  }, {
+    "tStartMs": 568796,
+    "dDurationMs": 5134,
+    "segs": [ {
+      "utf8": "all together, and we were iterating\non our business, over and over again."
+    } ]
+  }, {
+    "tStartMs": 573930,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "We were pivoting almost\nevery every single day."
+    } ]
+  }, {
+    "tStartMs": 577220,
+    "dDurationMs": 4624,
+    "segs": [ {
+      "utf8": "So if you've ever done a startup, what you\nfind is like maybe every 24 hours you're"
+    } ]
+  }, {
+    "tStartMs": 581844,
+    "dDurationMs": 3359,
+    "segs": [ {
+      "utf8": "sort of reflecting on your\nbusiness model and your strategy."
+    } ]
+  }, {
+    "tStartMs": 585203,
+    "dDurationMs": 2674,
+    "segs": [ {
+      "utf8": "And is it going to work,\ndo you think it's going to scale,"
+    } ]
+  }, {
+    "tStartMs": 587877,
+    "dDurationMs": 2733,
+    "segs": [ {
+      "utf8": "are the economics actually\ngoing to play out?"
+    } ]
+  }, {
+    "tStartMs": 590610,
+    "dDurationMs": 5610,
+    "segs": [ {
+      "utf8": "And so, we got to this juncture where we\nbasically had to say: do we want to be"
+    } ]
+  }, {
+    "tStartMs": 596220,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "a company that serves consumers or"
+    } ]
+  }, {
+    "tStartMs": 598360,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "do we want to be a company\nthat serves businesses?"
+    } ]
+  }, {
+    "tStartMs": 599960,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "And the reason that we got to that\njuncture was we had consumers"
+    } ]
+  }, {
+    "tStartMs": 603540,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "that were spending, I think at the time,"
+    } ]
+  }, {
+    "tStartMs": 605760,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "I think the most you could spend\non our product was $9.99 a month."
+    } ]
+  }, {
+    "tStartMs": 609910,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "So pretty standard consumer\nsoftware payment structure,"
+    } ]
+  }, {
+    "tStartMs": 615740,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "so about ten bucks a month."
+    } ]
+  }, {
+    "tStartMs": 617010,
+    "dDurationMs": 4528,
+    "segs": [ {
+      "utf8": "But what we saw was that companies like\nGoogle, and Facebook, and Apple, and"
+    } ]
+  }, {
+    "tStartMs": 621538,
+    "dDurationMs": 4597,
+    "segs": [ {
+      "utf8": "Microsoft eventually would be giving\neverybody free storage on the internet,"
+    } ]
+  }, {
+    "tStartMs": 626135,
+    "dDurationMs": 3362,
+    "segs": [ {
+      "utf8": "and that you really wouldn't\nwant to be spending money for"
+    } ]
+  }, {
+    "tStartMs": 629497,
+    "dDurationMs": 1526,
+    "segs": [ {
+      "utf8": "storage on the internet."
+    } ]
+  }, {
+    "tStartMs": 631023,
+    "dDurationMs": 3388,
+    "segs": [ {
+      "utf8": "And let's maybe as just a quick survey,\nwho actually pays for"
+    } ]
+  }, {
+    "tStartMs": 634411,
+    "dDurationMs": 3739,
+    "segs": [ {
+      "utf8": "more storage in one of the storage\nsolutions that you're using?"
+    } ]
+  }, {
+    "tStartMs": 638150,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "Maybe you can get a, wow, okay, all right,\nyou guys just create a lot of data or"
+    } ]
+  }, {
+    "tStartMs": 641740,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "something, what's going on here?"
+    } ]
+  }, {
+    "tStartMs": 643340,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "Okay, so who doesn't pay?"
+    } ]
+  }, {
+    "tStartMs": 644970,
+    "dDurationMs": 3465,
+    "segs": [ {
+      "utf8": "Let's just see the, okay, right,\nso not a great business model,"
+    } ]
+  }, {
+    "tStartMs": 648435,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "when you only have about maybe 35%, or so,"
+    } ]
+  }, {
+    "tStartMs": 652005,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "of the market that's willing\nto upgrade for your solution."
+    } ]
+  }, {
+    "tStartMs": 654505,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "You want to be able to reach\na broader population than that."
+    } ]
+  }, {
+    "tStartMs": 657215,
+    "dDurationMs": 2948,
+    "segs": [ {
+      "utf8": "So what we said was at some point Google,\nFacebook, and"
+    } ]
+  }, {
+    "tStartMs": 660163,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "others were going to give away unlimited\nspace, and it was going to be really,"
+    } ]
+  }, {
+    "tStartMs": 664053,
+    "dDurationMs": 3915,
+    "segs": [ {
+      "utf8": "really hard to upsell people over time,\nso that was on the consumer side."
+    } ]
+  }, {
+    "tStartMs": 667968,
+    "dDurationMs": 5381,
+    "segs": [ {
+      "utf8": "On the enterprise side though,\nwhat we realized was, actually, companies"
+    } ]
+  }, {
+    "tStartMs": 673349,
+    "dDurationMs": 5217,
+    "segs": [ {
+      "utf8": "were spending millions and millions of\ndollars on software that we thought"
+    } ]
+  }, {
+    "tStartMs": 678566,
+    "dDurationMs": 5844,
+    "segs": [ {
+      "utf8": "we could do with at a smaller amount of\nspend and for a fraction of the price."
+    } ]
+  }, {
+    "tStartMs": 684410,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "So companies on one hand\nwere spending millions or"
+    } ]
+  }, {
+    "tStartMs": 686740,
+    "dDurationMs": 1130,
+    "segs": [ {
+      "utf8": "tens of millions of dollars, and"
+    } ]
+  }, {
+    "tStartMs": 687870,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "we thought we could deliver it to them for\nmaybe hundreds of thousands of dollars."
+    } ]
+  }, {
+    "tStartMs": 691240,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "So you could have almost a ten or"
+    } ]
+  }, {
+    "tStartMs": 692960,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "20x improvement on sort of\nthe cost of the service."
+    } ]
+  }, {
+    "tStartMs": 696680,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "On the other hand,"
+    } ]
+  }, {
+    "tStartMs": 697720,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "we felt that at most we could charge\nconsumers maybe $10 per month."
+    } ]
+  }, {
+    "tStartMs": 701600,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "And that would actually have\ndownward pressure over time,"
+    } ]
+  }, {
+    "tStartMs": 704810,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "just because of the economics of the space\nwhere storage is getting cheaper."
+    } ]
+  }, {
+    "tStartMs": 708550,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "So, it actually took us a surprising\namount of time to come to the conclusion"
+    } ]
+  }, {
+    "tStartMs": 712640,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "that we needed to go in the enterprise\nbecause we still were like, well yeah, but"
+    } ]
+  }, {
+    "tStartMs": 716210,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "what if we could serve advertising\non the files, or something?"
+    } ]
+  }, {
+    "tStartMs": 719750,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "And it just turns out that, you really\ndon't want to see ads when you're"
+    } ]
+  }, {
+    "tStartMs": 723420,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "looking at your tax documents,\nor your photos."
+    } ]
+  }, {
+    "tStartMs": 727160,
+    "dDurationMs": 3937,
+    "segs": [ {
+      "utf8": "And so, we didn't think that the\nadvertising model was going to work for"
+    } ]
+  }, {
+    "tStartMs": 731097,
+    "dDurationMs": 742,
+    "segs": [ {
+      "utf8": "consumers."
+    } ]
+  }, {
+    "tStartMs": 731839,
+    "dDurationMs": 3551,
+    "segs": [ {
+      "utf8": "But we did decide that, actually,\nif you could build really,"
+    } ]
+  }, {
+    "tStartMs": 735390,
+    "dDurationMs": 4154,
+    "segs": [ {
+      "utf8": "really great enterprise software that\ncould solve all of the enterprises"
+    } ]
+  }, {
+    "tStartMs": 739544,
+    "dDurationMs": 4157,
+    "segs": [ {
+      "utf8": "problems around managing information and\ncollaborating around files."
+    } ]
+  }, {
+    "tStartMs": 743701,
+    "dDurationMs": 2787,
+    "segs": [ {
+      "utf8": "And you can build one platform for\nbeing able to do that,"
+    } ]
+  }, {
+    "tStartMs": 746488,
+    "dDurationMs": 3856,
+    "segs": [ {
+      "utf8": "that maybe you could actually compress\nsome of the economics in the market and"
+    } ]
+  }, {
+    "tStartMs": 750344,
+    "dDurationMs": 3276,
+    "segs": [ {
+      "utf8": "be fairly disruptive to\nthe traditional players."
+    } ]
+  }, {
+    "tStartMs": 753620,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "But we sort of stepped back and we said,\nokay, if we're going to do this,"
+    } ]
+  }, {
+    "tStartMs": 758400,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "are we really going to build\nan enterprise software company?"
+    } ]
+  }, {
+    "tStartMs": 761560,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "We were 23 and 22 at the time,\nthe founding team, and"
+    } ]
+  }, {
+    "tStartMs": 765280,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "we had a few other employees."
+    } ]
+  }, {
+    "tStartMs": 766630,
+    "dDurationMs": 3536,
+    "segs": [ {
+      "utf8": "But, it's really like, there actually\nlike a long list of things that you could"
+    } ]
+  }, {
+    "tStartMs": 770166,
+    "dDurationMs": 3172,
+    "segs": [ {
+      "utf8": "do that aren't very cool, like\nsomewhere near the bottom of that list,"
+    } ]
+  }, {
+    "tStartMs": 773338,
+    "dDurationMs": 3286,
+    "segs": [ {
+      "utf8": "when you're 23 and 22, is starting\nan enterprise software company."
+    } ]
+  }, {
+    "tStartMs": 776624,
+    "dDurationMs": 5124,
+    "segs": [ {
+      "utf8": "So literally, if you just had a quadrant,\na McKinsey quadrant,"
+    } ]
+  }, {
+    "tStartMs": 781748,
+    "dDurationMs": 6722,
+    "segs": [ {
+      "utf8": "of the lamous thing possible to do, it's\nstarting an enterprise software company."
+    } ]
+  }, {
+    "tStartMs": 788470,
+    "dDurationMs": 4738,
+    "segs": [ {
+      "utf8": "So we were pretty sort of\ndistraught of this idea,"
+    } ]
+  }, {
+    "tStartMs": 793208,
+    "dDurationMs": 4112,
+    "segs": [ {
+      "utf8": "we were really going to go and build\na company, like an Oracle or an SAP or"
+    } ]
+  }, {
+    "tStartMs": 797320,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "something, is that really going to be fun?"
+    } ]
+  }, {
+    "tStartMs": 798730,
+    "dDurationMs": 6750,
+    "segs": [ {
+      "utf8": "Because think about what we think about,\nwhen I say the words enterprise and B2B,"
+    } ]
+  }, {
+    "tStartMs": 805480,
+    "dDurationMs": 4555,
+    "segs": [ {
+      "utf8": "what you should be thinking of, if you\nhave some experience in the spaces, you"
+    } ]
+  }, {
+    "tStartMs": 810035,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "should be thinking like, okay, it's slow\ncompanies that don't innovate quickly."
+    } ]
+  }, {
+    "tStartMs": 814835,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "The technologies way to expensive,\nlike you're just selling to the buyer,"
+    } ]
+  }, {
+    "tStartMs": 819425,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "you're not really selling to the user."
+    } ]
+  }, {
+    "tStartMs": 821475,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "The technology itself is super complex, so"
+    } ]
+  }, {
+    "tStartMs": 824265,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "there's really no incentive structure to\nmake really simple enterprise software."
+    } ]
+  }, {
+    "tStartMs": 827555,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "The reason for that is that because the\npeople who have the budget don't actually"
+    } ]
+  }, {
+    "tStartMs": 830785,
+    "dDurationMs": 3035,
+    "segs": [ {
+      "utf8": "have to deal with the complexity of\nthe technology, so they don't actually"
+    } ]
+  }, {
+    "tStartMs": 833820,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "prioritize simplicity and user experience\nwhen they're making buying decisions."
+    } ]
+  }, {
+    "tStartMs": 838300,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "You have all this, you have to deal\nwith frustrating sales reps, so"
+    } ]
+  }, {
+    "tStartMs": 841090,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "if you're on the other end of\nbuying enterprise software,"
+    } ]
+  }, {
+    "tStartMs": 843580,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "what ends up happening is you're just\ngetting called all day long by sales reps,"
+    } ]
+  }, {
+    "tStartMs": 847100,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "and for\nsoftware that you basically don't want."
+    } ]
+  }, {
+    "tStartMs": 850150,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "There's unfriendly sort of policy terms,\nso"
+    } ]
+  }, {
+    "tStartMs": 853530,
+    "dDurationMs": 5560,
+    "segs": [ {
+      "utf8": "it's always sort of terms of services that\nfavor the vendor, not favor the customer."
+    } ]
+  }, {
+    "tStartMs": 859090,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "So the very structure of the contracts"
+    } ]
+  }, {
+    "tStartMs": 862570,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "in this industry are totally\nnot favorable to the client."
+    } ]
+  }, {
+    "tStartMs": 866610,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "Software design is pretty horrible,"
+    } ]
+  }, {
+    "tStartMs": 868280,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "because again, if you don't have a market\nthat is prioritizing user experience or"
+    } ]
+  }, {
+    "tStartMs": 872940,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "simplicity, then you can't get the best\ndesigners, because the best designers"
+    } ]
+  }, {
+    "tStartMs": 876860,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "don't want to work at companies that\naren't building really simple software."
+    } ]
+  }, {
+    "tStartMs": 879980,
+    "dDurationMs": 4584,
+    "segs": [ {
+      "utf8": "And so, then what's the point\nof having great design?"
+    } ]
+  }, {
+    "tStartMs": 884564,
+    "dDurationMs": 2238,
+    "segs": [ {
+      "utf8": "And so, then the design ends up sucking."
+    } ]
+  }, {
+    "tStartMs": 886802,
+    "dDurationMs": 3619,
+    "segs": [ {
+      "utf8": "You get really infrequent updates, so\nit turns out when you sell to enterprises,"
+    } ]
+  }, {
+    "tStartMs": 890421,
+    "dDurationMs": 3509,
+    "segs": [ {
+      "utf8": "this actually makes sense,\nenterprises want a lot of predictability."
+    } ]
+  }, {
+    "tStartMs": 893930,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "They don't want their technology changing\non them at the same rate that Snapchat or"
+    } ]
+  }, {
+    "tStartMs": 897670,
+    "dDurationMs": 1588,
+    "segs": [ {
+      "utf8": "Facebook is able to change\ntheir software for us."
+    } ]
+  }, {
+    "tStartMs": 899258,
+    "dDurationMs": 4927,
+    "segs": [ {
+      "utf8": "Because if I'm a CIO,\nChief Information Officer, of a 20 or"
+    } ]
+  }, {
+    "tStartMs": 904185,
+    "dDurationMs": 2995,
+    "segs": [ {
+      "utf8": "50,000 person company, and my software\nvendor is changing all the time,"
+    } ]
+  }, {
+    "tStartMs": 907180,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "that's going to make it so\nI have to go retrain my employees."
+    } ]
+  }, {
+    "tStartMs": 909550,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "And so, what that then means is that\nthe vendors, the software vendors, don't"
+    } ]
+  }, {
+    "tStartMs": 913940,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "want to update their software and don't\nwant to update their technology a lot,"
+    } ]
+  }, {
+    "tStartMs": 916610,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "because the customers want\nto be infrequently updated."
+    } ]
+  }, {
+    "tStartMs": 919370,
+    "dDurationMs": 2438,
+    "segs": [ {
+      "utf8": "And so, that then slows down\nall of your innovation."
+    } ]
+  }, {
+    "tStartMs": 921808,
+    "dDurationMs": 4192,
+    "segs": [ {
+      "utf8": "Imagine working at a company where you\nship product updates maybe once a year, or"
+    } ]
+  }, {
+    "tStartMs": 926000,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "once every three years,\nthat's pretty annoying, so"
+    } ]
+  }, {
+    "tStartMs": 928050,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "you're not going to get\nthe best innovation."
+    } ]
+  }, {
+    "tStartMs": 929860,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "You have all this downtime,"
+    } ]
+  }, {
+    "tStartMs": 931270,
+    "dDurationMs": 3352,
+    "segs": [ {
+      "utf8": "just cause it's like really creaky\ntechnology that always has like"
+    } ]
+  }, {
+    "tStartMs": 934622,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "these wierd problems that you run into,\ncorrupted data, so these are the things."
+    } ]
+  }, {
+    "tStartMs": 938762,
+    "dDurationMs": 3379,
+    "segs": [ {
+      "utf8": "The list could be about five times longer,\nif you were to make a list,"
+    } ]
+  }, {
+    "tStartMs": 942141,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "of like what words describe\nthe enterprise software industry,"
+    } ]
+  }, {
+    "tStartMs": 945291,
+    "dDurationMs": 2249,
+    "segs": [ {
+      "utf8": "this is just sort of getting started."
+    } ]
+  }, {
+    "tStartMs": 947540,
+    "dDurationMs": 2751,
+    "segs": [ {
+      "utf8": "And it all sort of comes,\nif you kind of took it all together,"
+    } ]
+  }, {
+    "tStartMs": 950291,
+    "dDurationMs": 1881,
+    "segs": [ {
+      "utf8": "and you sort of rounded it all together."
+    } ]
+  }, {
+    "tStartMs": 952172,
+    "dDurationMs": 3185,
+    "segs": [ {
+      "utf8": "Basically like the picture that\npeople have in their head,"
+    } ]
+  }, {
+    "tStartMs": 955357,
+    "dDurationMs": 3122,
+    "segs": [ {
+      "utf8": "when you say enterprise software\nis basically like this,"
+    } ]
+  }, {
+    "tStartMs": 958479,
+    "dDurationMs": 2721,
+    "segs": [ {
+      "utf8": "it's just your vendor\njust being angry at you."
+    } ]
+  }, {
+    "tStartMs": 961200,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "Actually, it looks a little\nbit more like this,"
+    } ]
+  }, {
+    "tStartMs": 962460,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "it's a little bit more pirate-oriented."
+    } ]
+  }, {
+    "tStartMs": 964150,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "And this is basically what"
+    } ]
+  }, {
+    "tStartMs": 967320,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "enterprises think of when they think\nof enterprise software companies."
+    } ]
+  }, {
+    "tStartMs": 970930,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "When they think about\nenterprise technology vendors,"
+    } ]
+  }, {
+    "tStartMs": 972480,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "at least ten years ago."
+    } ]
+  }, {
+    "tStartMs": 974440,
+    "dDurationMs": 3596,
+    "segs": [ {
+      "utf8": "So we said, okay, if we're going to\npivot the company and we're going to"
+    } ]
+  }, {
+    "tStartMs": 978036,
+    "dDurationMs": 4352,
+    "segs": [ {
+      "utf8": "forego all the fun, and all the exciting\ntimes we would have as a consumer company."
+    } ]
+  }, {
+    "tStartMs": 982388,
+    "dDurationMs": 4598,
+    "segs": [ {
+      "utf8": "Then we have to find a way to build\nan enterprise software company that"
+    } ]
+  }, {
+    "tStartMs": 986986,
+    "dDurationMs": 4764,
+    "segs": [ {
+      "utf8": "operates and acts and innovates and\nmoves like a consumer company."
+    } ]
+  }, {
+    "tStartMs": 991750,
+    "dDurationMs": 3241,
+    "segs": [ {
+      "utf8": "If we're going to forgo the consumer side,\nand"
+    } ]
+  }, {
+    "tStartMs": 994991,
+    "dDurationMs": 3414,
+    "segs": [ {
+      "utf8": "serving just consumers\nin their personal lives."
+    } ]
+  }, {
+    "tStartMs": 998405,
+    "dDurationMs": 4375,
+    "segs": [ {
+      "utf8": "We still have to find a way to build a\ncompany that feels like a consumer company"
+    } ]
+  }, {
+    "tStartMs": 1002780,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "that just happens to sell to enterprises."
+    } ]
+  }, {
+    "tStartMs": 1005220,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "And so then we made a list of basically,\nwhat are the things that are changing in"
+    } ]
+  }, {
+    "tStartMs": 1010640,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "the technology world that allow for you to\nbuild a company in a very different way?"
+    } ]
+  }, {
+    "tStartMs": 1016150,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "And this is, I think what makes enterprise\nsoftware so exciting for all of us today."
+    } ]
+  }, {
+    "tStartMs": 1020021,
+    "dDurationMs": 4167,
+    "segs": [ {
+      "utf8": "Which is why it might not still be\nthe number one coolest thing to"
+    } ]
+  }, {
+    "tStartMs": 1024188,
+    "dDurationMs": 4582,
+    "segs": [ {
+      "utf8": "do of all time, but it's at least\ngetting in the top 300 options."
+    } ]
+  }, {
+    "tStartMs": 1028770,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "So, we said, okay, if we're going to build\na different enterprise software company,"
+    } ]
+  }, {
+    "tStartMs": 1033050,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "what is true today?"
+    } ]
+  }, {
+    "tStartMs": 1034520,
+    "dDurationMs": 3422,
+    "segs": [ {
+      "utf8": "And this is back in 2006 and\n2007, what is true in 2006 and"
+    } ]
+  }, {
+    "tStartMs": 1037942,
+    "dDurationMs": 3726,
+    "segs": [ {
+      "utf8": "7 that allows us to build a different\nkind of enterprise software company?"
+    } ]
+  }, {
+    "tStartMs": 1041668,
+    "dDurationMs": 1632,
+    "segs": [ {
+      "utf8": "Well the first is,\nlet's look at the old way."
+    } ]
+  }, {
+    "tStartMs": 1043300,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "So the old way was,\nyou had really complex technology."
+    } ]
+  }, {
+    "tStartMs": 1046440,
+    "dDurationMs": 4405,
+    "segs": [ {
+      "utf8": "It was all about the sales,\nwhat was your distribution channel."
+    } ]
+  }, {
+    "tStartMs": 1050845,
+    "dDurationMs": 3785,
+    "segs": [ {
+      "utf8": "So you had to have salespeople as your\nprimary way into getting into customers."
+    } ]
+  }, {
+    "tStartMs": 1054630,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "Because customers couldn't access\nyour technology on their own,"
+    } ]
+  }, {
+    "tStartMs": 1057580,
+    "dDurationMs": 1160,
+    "segs": [ {
+      "utf8": "they had to install it."
+    } ]
+  }, {
+    "tStartMs": 1058740,
+    "dDurationMs": 2429,
+    "segs": [ {
+      "utf8": "To install it, you had to have\na salesperson go out and try and"
+    } ]
+  }, {
+    "tStartMs": 1061169,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "pitch to the customer that\nthey should start using it."
+    } ]
+  }, {
+    "tStartMs": 1063371,
+    "dDurationMs": 4784,
+    "segs": [ {
+      "utf8": "And so all of your distribution was\nconstrained by the number of sales reps"
+    } ]
+  }, {
+    "tStartMs": 1068155,
+    "dDurationMs": 937,
+    "segs": [ {
+      "utf8": "that you had."
+    } ]
+  }, {
+    "tStartMs": 1069092,
+    "dDurationMs": 3128,
+    "segs": [ {
+      "utf8": "Technology was only available\nto the biggest companies."
+    } ]
+  }, {
+    "tStartMs": 1072220,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "And so\nthis ends up being a pretty big flop,"
+    } ]
+  }, {
+    "tStartMs": 1073890,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "because if you're trying to go have\na massive impact on the world."
+    } ]
+  }, {
+    "tStartMs": 1078580,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "But only the Fortune 500 can actually\nafford to use your technology."
+    } ]
+  }, {
+    "tStartMs": 1083220,
+    "dDurationMs": 2693,
+    "segs": [ {
+      "utf8": "Because nobody else has\nthe infrastructure, or"
+    } ]
+  }, {
+    "tStartMs": 1085913,
+    "dDurationMs": 4343,
+    "segs": [ {
+      "utf8": "the apparatus to be able to serve large,\nto be able to install the technology."
+    } ]
+  }, {
+    "tStartMs": 1090256,
+    "dDurationMs": 2766,
+    "segs": [ {
+      "utf8": "Then really you're not having that\nbig of an impact on the world,"
+    } ]
+  }, {
+    "tStartMs": 1093022,
+    "dDurationMs": 3188,
+    "segs": [ {
+      "utf8": "you're just having a big impact on\nthe top enterprises that are out there."
+    } ]
+  }, {
+    "tStartMs": 1098320,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "We saw a lot of flaws with how technology\nsort of solved the security problem."
+    } ]
+  }, {
+    "tStartMs": 1102670,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "So, when you buy enterprise software ten\nyears ago, you bought the infrastructure,"
+    } ]
+  }, {
+    "tStartMs": 1107320,
+    "dDurationMs": 1090,
+    "segs": [ {
+      "utf8": "or the hardware."
+    } ]
+  }, {
+    "tStartMs": 1108410,
+    "dDurationMs": 1244,
+    "segs": [ {
+      "utf8": "Then you bought software,"
+    } ]
+  }, {
+    "tStartMs": 1109654,
+    "dDurationMs": 3472,
+    "segs": [ {
+      "utf8": "then you bought security software to\nsecure the software and the hardware."
+    } ]
+  }, {
+    "tStartMs": 1113126,
+    "dDurationMs": 3966,
+    "segs": [ {
+      "utf8": "[SOUND] Bless you, and so you had all\nthis technology that you had to have,"
+    } ]
+  }, {
+    "tStartMs": 1117092,
+    "dDurationMs": 2029,
+    "segs": [ {
+      "utf8": "buy from lots of different vendors."
+    } ]
+  }, {
+    "tStartMs": 1119121,
+    "dDurationMs": 2579,
+    "segs": [ {
+      "utf8": "And it was the customer's responsibility\nfor putting it all together."
+    } ]
+  }, {
+    "tStartMs": 1121700,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "And so that meant that there was a lot\nof security vulnerability inside of"
+    } ]
+  }, {
+    "tStartMs": 1125290,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "those platforms."
+    } ]
+  }, {
+    "tStartMs": 1126300,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "There's also a thing where\nthe customer's bearing the risk."
+    } ]
+  }, {
+    "tStartMs": 1128800,
+    "dDurationMs": 3498,
+    "segs": [ {
+      "utf8": "Because what happens is the customer\nis buying the licenses for"
+    } ]
+  }, {
+    "tStartMs": 1132298,
+    "dDurationMs": 2976,
+    "segs": [ {
+      "utf8": "the software up front,\nregardless of what they use."
+    } ]
+  }, {
+    "tStartMs": 1135274,
+    "dDurationMs": 3006,
+    "segs": [ {
+      "utf8": "And so you have this sort of asymmetry\nwhere the vendor always wins because"
+    } ]
+  }, {
+    "tStartMs": 1138280,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "the customer is buying the software\nin perpetuity essentially."
+    } ]
+  }, {
+    "tStartMs": 1141480,
+    "dDurationMs": 4825,
+    "segs": [ {
+      "utf8": "And what's happening is even if\nthe software doesn't work for them,"
+    } ]
+  }, {
+    "tStartMs": 1146305,
+    "dDurationMs": 2605,
+    "segs": [ {
+      "utf8": "the customer's already paid."
+    } ]
+  }, {
+    "tStartMs": 1148910,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "So you'd see all the time, you'd have\nthese software projects that enterprises"
+    } ]
+  }, {
+    "tStartMs": 1152890,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "would have where they'd spend $10 million\non software and they'd never install it."
+    } ]
+  }, {
+    "tStartMs": 1157320,
+    "dDurationMs": 2835,
+    "segs": [ {
+      "utf8": "Because, it wasn't what they wanted and\nthere's no recourse."
+    } ]
+  }, {
+    "tStartMs": 1160155,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "Once they bought it they\ncan't do anything about it."
+    } ]
+  }, {
+    "tStartMs": 1162615,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "So pretty fundamental\nbroken business model."
+    } ]
+  }, {
+    "tStartMs": 1166725,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "And then finally, the platforms\nthemselves were fairly proprietary."
+    } ]
+  }, {
+    "tStartMs": 1170165,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "So they were closed systems,\nthey weren't integrated and"
+    } ]
+  }, {
+    "tStartMs": 1173325,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "open to other platforms, and so\nit was very proprietary technology."
+    } ]
+  }, {
+    "tStartMs": 1176825,
+    "dDurationMs": 4035,
+    "segs": [ {
+      "utf8": "And so we said well, what if there's\na new version of each of these things?"
+    } ]
+  }, {
+    "tStartMs": 1180860,
+    "dDurationMs": 3671,
+    "segs": [ {
+      "utf8": "What if you could make it so\nthe technology was simple and elegant?"
+    } ]
+  }, {
+    "tStartMs": 1184531,
+    "dDurationMs": 2383,
+    "segs": [ {
+      "utf8": "And we always focused on the end user, and"
+    } ]
+  }, {
+    "tStartMs": 1186914,
+    "dDurationMs": 3106,
+    "segs": [ {
+      "utf8": "we never lost sight of\nthe power of the end user?"
+    } ]
+  }, {
+    "tStartMs": 1190020,
+    "dDurationMs": 5810,
+    "segs": [ {
+      "utf8": "What if the product was actually pulled\ninto organizations by those end users,"
+    } ]
+  }, {
+    "tStartMs": 1195830,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "as opposed to you having to\nonly do tops down in sales?"
+    } ]
+  }, {
+    "tStartMs": 1198930,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "What if the software was so good and so"
+    } ]
+  }, {
+    "tStartMs": 1200870,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "freely available that anyone could bring\nit into the workplace on their own?"
+    } ]
+  }, {
+    "tStartMs": 1205180,
+    "dDurationMs": 4919,
+    "segs": [ {
+      "utf8": "What if it was available to people\ninside of organizations of all sizes."
+    } ]
+  }, {
+    "tStartMs": 1210099,
+    "dDurationMs": 2621,
+    "segs": [ {
+      "utf8": "What if it could be a small\nbusiness anywhere around the world?"
+    } ]
+  }, {
+    "tStartMs": 1212720,
+    "dDurationMs": 1425,
+    "segs": [ {
+      "utf8": "What if it could be a large enterprise?"
+    } ]
+  }, {
+    "tStartMs": 1214145,
+    "dDurationMs": 1485,
+    "segs": [ {
+      "utf8": "What if it could be\na three person startup?"
+    } ]
+  }, {
+    "tStartMs": 1215630,
+    "dDurationMs": 4253,
+    "segs": [ {
+      "utf8": "So how could you make that technology\navailable to anybody of all size?"
+    } ]
+  }, {
+    "tStartMs": 1219883,
+    "dDurationMs": 4031,
+    "segs": [ {
+      "utf8": "How could you make sure that security was\nbaked in, so the customer doesn't have to"
+    } ]
+  }, {
+    "tStartMs": 1223914,
+    "dDurationMs": 3176,
+    "segs": [ {
+      "utf8": "buy all this other technology and\nwrap it around these tools."
+    } ]
+  }, {
+    "tStartMs": 1227090,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "What if the vendor could\nbear more of the risk?"
+    } ]
+  }, {
+    "tStartMs": 1229960,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "So if you're a customer of ours and"
+    } ]
+  }, {
+    "tStartMs": 1231590,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "the technology is not working,\nyou're not going to renew."
+    } ]
+  }, {
+    "tStartMs": 1233980,
+    "dDurationMs": 3754,
+    "segs": [ {
+      "utf8": "So what if more of that risk to making\nsure you're successful is actually"
+    } ]
+  }, {
+    "tStartMs": 1237734,
+    "dDurationMs": 2224,
+    "segs": [ {
+      "utf8": "something that the vendor has to focus on?"
+    } ]
+  }, {
+    "tStartMs": 1239958,
+    "dDurationMs": 1472,
+    "segs": [ {
+      "utf8": "And then finally,\nwhat if you had to open systems?"
+    } ]
+  }, {
+    "tStartMs": 1241430,
+    "dDurationMs": 3852,
+    "segs": [ {
+      "utf8": "What if you connected to all the different\nenterprise software that people were"
+    } ]
+  }, {
+    "tStartMs": 1245282,
+    "dDurationMs": 3289,
+    "segs": [ {
+      "utf8": "using, and you didn't have a closed\nplatform that locked in data?"
+    } ]
+  }, {
+    "tStartMs": 1248571,
+    "dDurationMs": 1210,
+    "segs": [ {
+      "utf8": "So we kind of said, okay,"
+    } ]
+  }, {
+    "tStartMs": 1249781,
+    "dDurationMs": 3699,
+    "segs": [ {
+      "utf8": "there's this old way that the Oracles\nof the world built their technology."
+    } ]
+  }, {
+    "tStartMs": 1253480,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "And then there's a new way, and\nwhat if we could describe each"
+    } ]
+  }, {
+    "tStartMs": 1256340,
+    "dDurationMs": 2979,
+    "segs": [ {
+      "utf8": "of these new things that was\ndifferent about technology today?"
+    } ]
+  }, {
+    "tStartMs": 1259319,
+    "dDurationMs": 3906,
+    "segs": [ {
+      "utf8": "And go build an enterprise software\ncompany that really solved this core set"
+    } ]
+  }, {
+    "tStartMs": 1263225,
+    "dDurationMs": 625,
+    "segs": [ {
+      "utf8": "of issues."
+    } ]
+  }, {
+    "tStartMs": 1263850,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "And that's essentially what we've\nbeen working on for the past decade."
+    } ]
+  }, {
+    "tStartMs": 1266970,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "So we said, here are the new\nconditions of this landscape."
+    } ]
+  }, {
+    "tStartMs": 1270680,
+    "dDurationMs": 4567,
+    "segs": [ {
+      "utf8": "Let's build a software company for\nthe enterprise that is built and"
+    } ]
+  }, {
+    "tStartMs": 1275247,
+    "dDurationMs": 6025,
+    "segs": [ {
+      "utf8": "operates like a consumer company, and\nthat's been our strategy since about 2007."
+    } ]
+  }, {
+    "tStartMs": 1281272,
+    "dDurationMs": 4899,
+    "segs": [ {
+      "utf8": "And fortunately, what's cool is that\nit has played out in favor of a lot of"
+    } ]
+  }, {
+    "tStartMs": 1286171,
+    "dDurationMs": 4359,
+    "segs": [ {
+      "utf8": "the things that we've been talking\nabout or that we identified."
+    } ]
+  }, {
+    "tStartMs": 1290530,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "So we now have about 71,000 customers."
+    } ]
+  }, {
+    "tStartMs": 1293270,
+    "dDurationMs": 2813,
+    "segs": [ {
+      "utf8": "We're in about 63% of the Fortune 500."
+    } ]
+  }, {
+    "tStartMs": 1296083,
+    "dDurationMs": 4396,
+    "segs": [ {
+      "utf8": "And this was generated mostly because\npeople just at work wanted to bring in"
+    } ]
+  }, {
+    "tStartMs": 1300479,
+    "dDurationMs": 1421,
+    "segs": [ {
+      "utf8": "better technology."
+    } ]
+  }, {
+    "tStartMs": 1301900,
+    "dDurationMs": 3332,
+    "segs": [ {
+      "utf8": "And then we eventually were able to\nsell to the broader organization."
+    } ]
+  }, {
+    "tStartMs": 1305232,
+    "dDurationMs": 2448,
+    "segs": [ {
+      "utf8": "But it was really about solving for\nthat user."
+    } ]
+  }, {
+    "tStartMs": 1307680,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Pulling the technology into the workplace,\nand"
+    } ]
+  }, {
+    "tStartMs": 1309680,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "then ultimately solving a bunch\nof problems from there."
+    } ]
+  }, {
+    "tStartMs": 1312270,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "And the exciting thing about what"
+    } ]
+  }, {
+    "tStartMs": 1315230,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "has played out in the cloud is that you\nhave companies of all sizes and in all"
+    } ]
+  }, {
+    "tStartMs": 1320180,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "industries that are now transforming\nthe way they work, because of the cloud."
+    } ]
+  }, {
+    "tStartMs": 1324130,
+    "dDurationMs": 3758,
+    "segs": [ {
+      "utf8": "And so we can work with companies\nas wide ranging as Pixar,"
+    } ]
+  }, {
+    "tStartMs": 1327888,
+    "dDurationMs": 4463,
+    "segs": [ {
+      "utf8": "where they use Box to be able to share and\ncollaborate around movies."
+    } ]
+  }, {
+    "tStartMs": 1332351,
+    "dDurationMs": 5629,
+    "segs": [ {
+      "utf8": "To Nike, where they use Box for\nproduct and marketing."
+    } ]
+  }, {
+    "tStartMs": 1337980,
+    "dDurationMs": 4676,
+    "segs": [ {
+      "utf8": "All the way to Eli Lilly where\nyou have things like R\u0026D and"
+    } ]
+  }, {
+    "tStartMs": 1342656,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "drug discovery and\nvarious medical discoveries happening."
+    } ]
+  }, {
+    "tStartMs": 1347736,
+    "dDurationMs": 2224,
+    "segs": [ {
+      "utf8": "And collaborating around\nthrough Box as well."
+    } ]
+  }, {
+    "tStartMs": 1349960,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "So what's cool is,\nit doesn't matter the industry."
+    } ]
+  }, {
+    "tStartMs": 1352790,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "Companies of all sizes have realized all\nof this potential for moving to the cloud."
+    } ]
+  }, {
+    "tStartMs": 1358290,
+    "dDurationMs": 5553,
+    "segs": [ {
+      "utf8": "And we are one of many companies that\nare benefitting from this set of trends."
+    } ]
+  }, {
+    "tStartMs": 1363843,
+    "dDurationMs": 2681,
+    "segs": [ {
+      "utf8": "And the cool thing, I think,\nfor all of us and for"
+    } ]
+  }, {
+    "tStartMs": 1366524,
+    "dDurationMs": 2882,
+    "segs": [ {
+      "utf8": "anybody starting a company\nin this space is really,"
+    } ]
+  }, {
+    "tStartMs": 1369406,
+    "dDurationMs": 4144,
+    "segs": [ {
+      "utf8": "this is just the beginning of a whole\nsignificant change in this industry."
+    } ]
+  }, {
+    "tStartMs": 1373550,
+    "dDurationMs": 3246,
+    "segs": [ {
+      "utf8": "So going back ten years,\nI thought it was the beginning but"
+    } ]
+  }, {
+    "tStartMs": 1376796,
+    "dDurationMs": 3658,
+    "segs": [ {
+      "utf8": "it was still pretty slow start to\nkind of get to where we are today."
+    } ]
+  }, {
+    "tStartMs": 1380454,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "But if I look at all of the trends\nthat are happening in the enterprise,"
+    } ]
+  }, {
+    "tStartMs": 1384584,
+    "dDurationMs": 4006,
+    "segs": [ {
+      "utf8": "I think the sort of best opportunities\nare actually yet to come."
+    } ]
+  }, {
+    "tStartMs": 1388590,
+    "dDurationMs": 860,
+    "segs": [ {
+      "utf8": "And so"
+    } ]
+  }, {
+    "tStartMs": 1389450,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "this means there's going to be more growth\nand more opportunity than ever before."
+    } ]
+  }, {
+    "tStartMs": 1393100,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "And the reason for this is\nbasically you have two big factors."
+    } ]
+  }, {
+    "tStartMs": 1397060,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "First is, most of the technology\nstill used by enterprises"
+    } ]
+  }, {
+    "tStartMs": 1400470,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "is still that legacy technology."
+    } ]
+  }, {
+    "tStartMs": 1402420,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "It's still old, it's slow,\nit's complex, it's expensive,"
+    } ]
+  }, {
+    "tStartMs": 1405160,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "it's sold by the legacy vendors."
+    } ]
+  }, {
+    "tStartMs": 1406540,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "And so on one hand you just have\nthis gigantic market of old stuff"
+    } ]
+  }, {
+    "tStartMs": 1411120,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "that is going to have to get retired,\nshut down, and moved to the cloud."
+    } ]
+  }, {
+    "tStartMs": 1414920,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "That's the first thing."
+    } ]
+  }, {
+    "tStartMs": 1416104,
+    "dDurationMs": 4726,
+    "segs": [ {
+      "utf8": "But the other trend is that every business\non the planet is recognizing that that"
+    } ]
+  }, {
+    "tStartMs": 1420830,
+    "dDurationMs": 4444,
+    "segs": [ {
+      "utf8": "legacy technology is not going to let\nthem transform their business models,"
+    } ]
+  }, {
+    "tStartMs": 1425274,
+    "dDurationMs": 2485,
+    "segs": [ {
+      "utf8": "the way that they serve their customers."
+    } ]
+  }, {
+    "tStartMs": 1427759,
+    "dDurationMs": 4748,
+    "segs": [ {
+      "utf8": "The way that they operate and you're\nprobably familiar with the fact that"
+    } ]
+  }, {
+    "tStartMs": 1432507,
+    "dDurationMs": 4902,
+    "segs": [ {
+      "utf8": "every single company on the planet at\nthis point knows they need to modernize"
+    } ]
+  }, {
+    "tStartMs": 1437409,
+    "dDurationMs": 3002,
+    "segs": [ {
+      "utf8": "their organization in\nsome significant way."
+    } ]
+  }, {
+    "tStartMs": 1440411,
+    "dDurationMs": 3559,
+    "segs": [ {
+      "utf8": "So if you're a media company You're\nfreaking out because of Netflix."
+    } ]
+  }, {
+    "tStartMs": 1443970,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "If you're a life sciences company,\nyou're freaking out because of 23andMe."
+    } ]
+  }, {
+    "tStartMs": 1447820,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "If you're a financial services company,\nyou're freaking out because of Stripe."
+    } ]
+  }, {
+    "tStartMs": 1451310,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "If you're a hospitality company,\nyou're freaking out because of Airbnb."
+    } ]
+  }, {
+    "tStartMs": 1454640,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "So every single company, in every single\nindustry recognizes that you have"
+    } ]
+  }, {
+    "tStartMs": 1459620,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "all of these disruptive forces coming\nfrom the digital industries and"
+    } ]
+  }, {
+    "tStartMs": 1464870,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "Silicon Valley and\nbroader than Silicon Valley."
+    } ]
+  }, {
+    "tStartMs": 1468070,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "And that every single company\nis going to have to operate and"
+    } ]
+  }, {
+    "tStartMs": 1471010,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "upgrade both the technology that they use,"
+    } ]
+  }, {
+    "tStartMs": 1473390,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "as well as the sort of business\nmodels that they have."
+    } ]
+  }, {
+    "tStartMs": 1475880,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "And what's cool is if you're building for\nenterprises,"
+    } ]
+  }, {
+    "tStartMs": 1478650,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "that means there's an unbelievable amount\nof opportunity because all those companies"
+    } ]
+  }, {
+    "tStartMs": 1482340,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "All the Fortune 500 and all the other\ncompanies that need to be transforming"
+    } ]
+  }, {
+    "tStartMs": 1485570,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "are going to need modern software to be\nable to work and operate in this new way."
+    } ]
+  }, {
+    "tStartMs": 1490470,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "They're going to need new\ntechnology that allows them"
+    } ]
+  }, {
+    "tStartMs": 1493600,
+    "dDurationMs": 5630,
+    "segs": [ {
+      "utf8": "to be able to actually compete\neffectively with the digital economy."
+    } ]
+  }, {
+    "tStartMs": 1499230,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "So that means for all of us that there's\nmore opportunity than ever before."
+    } ]
+  }, {
+    "tStartMs": 1503910,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "Because if I go back ten years ago, there\nwasn't actually a significant catalyst for"
+    } ]
+  }, {
+    "tStartMs": 1510070,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "enterprises to go upgrade their IT\nsystems and their technology systems."
+    } ]
+  }, {
+    "tStartMs": 1514250,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "But today, that catalyst is just the fact\nthat every company is being disrupted"
+    } ]
+  }, {
+    "tStartMs": 1519410,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "in sort of every single way\nthat they look at the market."
+    } ]
+  }, {
+    "tStartMs": 1522460,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "And so that just means that you have this\ncowless which is If I'm a General Electric"
+    } ]
+  }, {
+    "tStartMs": 1527450,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "or I'm a Walmart or I'm a Proctor and\nGamble, I need to be working with start"
+    } ]
+  }, {
+    "tStartMs": 1531400,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "ups and new suppliers that are going to\nmake me more effective and more"
+    } ]
+  }, {
+    "tStartMs": 1534790,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "competitive, which means that then there's\nopportunity if you're building for B2B."
+    } ]
+  }, {
+    "tStartMs": 1538870,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "So if I can convince you to\nbuild an enterprise software"
+    } ]
+  }, {
+    "tStartMs": 1542660,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "company here are some\nlessons that we have learned."
+    } ]
+  }, {
+    "tStartMs": 1545050,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "And a lot of these actually\napply probably for most markets."
+    } ]
+  }, {
+    "tStartMs": 1549350,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "The ones that we've specifically taken\nfrom building from the B2B market but"
+    } ]
+  }, {
+    "tStartMs": 1553550,
+    "dDurationMs": 4115,
+    "segs": [ {
+      "utf8": "certainly a lot of these apply whether\nyou're building a consumer app or"
+    } ]
+  }, {
+    "tStartMs": 1557665,
+    "dDurationMs": 4225,
+    "segs": [ {
+      "utf8": "a medical device company or\nany kind of entrepreneurial activity."
+    } ]
+  }, {
+    "tStartMs": 1561890,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "But here are sort of I think eight lessons\nthat we've taken from our journey."
+    } ]
+  }, {
+    "tStartMs": 1566830,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "And a few that I've learned from other\ncompanies over the years as well"
+    } ]
+  }, {
+    "tStartMs": 1570870,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "that I'll try and weave in."
+    } ]
+  }, {
+    "tStartMs": 1572160,
+    "dDurationMs": 4361,
+    "segs": [ {
+      "utf8": "So some of the things that\nwe've been thinking about."
+    } ]
+  }, {
+    "tStartMs": 1576521,
+    "dDurationMs": 6467,
+    "segs": [ {
+      "utf8": "The first is, and this one has just been\nthe foundational way that we got started,"
+    } ]
+  }, {
+    "tStartMs": 1582988,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "which is start with something\ninsanely simple and"
+    } ]
+  }, {
+    "tStartMs": 1586928,
+    "dDurationMs": 3752,
+    "segs": [ {
+      "utf8": "then focus on expanding it over time."
+    } ]
+  }, {
+    "tStartMs": 1590680,
+    "dDurationMs": 6310,
+    "segs": [ {
+      "utf8": "When we got started,\nif you were in enterprise IT or"
+    } ]
+  }, {
+    "tStartMs": 1596990,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "you worked at one of our competitors\nlike Microsoft or SAP or at Oracle."
+    } ]
+  }, {
+    "tStartMs": 1601500,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "And you looked at our software you\nliterally would have died laughing."
+    } ]
+  }, {
+    "tStartMs": 1605310,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "You would have looked\nat our technology and"
+    } ]
+  }, {
+    "tStartMs": 1607070,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "you would be like that is\nthe stupidest thing I've ever seen,"
+    } ]
+  }, {
+    "tStartMs": 1610720,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "like all it does is you upload\nthe file and the you access the file."
+    } ]
+  }, {
+    "tStartMs": 1614030,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "And it was that simplicity that was\nactually why it was so disruptive,"
+    } ]
+  }, {
+    "tStartMs": 1618460,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "because all of those vendors thought\nthat the problem was we just need to jam"
+    } ]
+  }, {
+    "tStartMs": 1623460,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "in as many features as humanly possible\ninto one piece of software, and"
+    } ]
+  }, {
+    "tStartMs": 1628330,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "that was correlated with\nour value proposition."
+    } ]
+  }, {
+    "tStartMs": 1630930,
+    "dDurationMs": 4257,
+    "segs": [ {
+      "utf8": "That was sort of how enterprise\nsoftware companies operated."
+    } ]
+  }, {
+    "tStartMs": 1635187,
+    "dDurationMs": 2973,
+    "segs": [ {
+      "utf8": "Mostly because we weren't\nfocused on the enterprise."
+    } ]
+  }, {
+    "tStartMs": 1638160,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "We just took the opposite approach,"
+    } ]
+  }, {
+    "tStartMs": 1640230,
+    "dDurationMs": 4141,
+    "segs": [ {
+      "utf8": "we said actually the fewer features,\nthe simpler set of functionality in"
+    } ]
+  }, {
+    "tStartMs": 1644371,
+    "dDurationMs": 3092,
+    "segs": [ {
+      "utf8": "one place is actually going to\nbe our value proposition."
+    } ]
+  }, {
+    "tStartMs": 1647463,
+    "dDurationMs": 2577,
+    "segs": [ {
+      "utf8": "And If you were in classic enterprise\nsoftware, you would have looked"
+    } ]
+  }, {
+    "tStartMs": 1650040,
+    "dDurationMs": 2445,
+    "segs": [ {
+      "utf8": "at our product and you would have\nthought it was a toy essentially,"
+    } ]
+  }, {
+    "tStartMs": 1652485,
+    "dDurationMs": 2794,
+    "segs": [ {
+      "utf8": "you would have been like, that is never\ngoing to serve enterprises, it's not"
+    } ]
+  }, {
+    "tStartMs": 1655279,
+    "dDurationMs": 3221,
+    "segs": [ {
+      "utf8": "going to serve regulated businesses, it's\nnot going to serve complex work flows."
+    } ]
+  }, {
+    "tStartMs": 1658500,
+    "dDurationMs": 3315,
+    "segs": [ {
+      "utf8": "And what they didn't recognize\nwas that was just the start,"
+    } ]
+  }, {
+    "tStartMs": 1661815,
+    "dDurationMs": 1965,
+    "segs": [ {
+      "utf8": "that was just our day one use case."
+    } ]
+  }, {
+    "tStartMs": 1663780,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "That was the day one thing\nwe were trying to solve."
+    } ]
+  }, {
+    "tStartMs": 1665880,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "So, the instinct and the tendency,\nand this still happens today"
+    } ]
+  }, {
+    "tStartMs": 1670680,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "like at our company 12 years later when\nwe've learned this, I think so directly."
+    } ]
+  }, {
+    "tStartMs": 1674800,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "You still have this tendency,\nanybody in this room that goes out and"
+    } ]
+  }, {
+    "tStartMs": 1677870,
+    "dDurationMs": 3122,
+    "segs": [ {
+      "utf8": "brainstorms, how can we build\na big enterprise software company?"
+    } ]
+  }, {
+    "tStartMs": 1680992,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "You're going to brainstorm by listing\nout lots and lots and lots of things."
+    } ]
+  }, {
+    "tStartMs": 1684732,
+    "dDurationMs": 1818,
+    "segs": [ {
+      "utf8": "You're going to list out lots and\nlots and lots of features,"
+    } ]
+  }, {
+    "tStartMs": 1686550,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "like this wish list of what if you\ncould just build all this cool ****?"
+    } ]
+  }, {
+    "tStartMs": 1689750,
+    "dDurationMs": 1678,
+    "segs": [ {
+      "utf8": "But that is not actually how\nyou are going to be successful."
+    } ]
+  }, {
+    "tStartMs": 1691428,
+    "dDurationMs": 2271,
+    "segs": [ {
+      "utf8": "You are going to be successful\nby nailing one use case"
+    } ]
+  }, {
+    "tStartMs": 1694710,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "that just happens to be a use case that\neverybody has a massive problem with."
+    } ]
+  }, {
+    "tStartMs": 1699280,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "And you can nail that one use case,\nthat becomes essentially the wedge"
+    } ]
+  }, {
+    "tStartMs": 1702810,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "to then use to expand out to all the other\nuse cases that you want to go and solve."
+    } ]
+  }, {
+    "tStartMs": 1707120,
+    "dDurationMs": 3705,
+    "segs": [ {
+      "utf8": "And so you have to sort of resist\nthe natural instinct, which is that more"
+    } ]
+  }, {
+    "tStartMs": 1710825,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "functionality, more powerful software is\nbetter, and really make sure that you're"
+    } ]
+  }, {
+    "tStartMs": 1715263,
+    "dDurationMs": 4167,
+    "segs": [ {
+      "utf8": "focused on one thing that you're\ngoing to do better than everybody else."
+    } ]
+  }, {
+    "tStartMs": 1719430,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "A great example that I've been\nre-reminded of this over and"
+    } ]
+  }, {
+    "tStartMs": 1723610,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "over from is a company called Gusto\nthat was previously called Zen Payroll."
+    } ]
+  }, {
+    "tStartMs": 1728300,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "And what they did was,\nthey just said that payroll software and"
+    } ]
+  }, {
+    "tStartMs": 1732300,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "payroll services sucks in small\nbusinesses, as an example."
+    } ]
+  }, {
+    "tStartMs": 1736550,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "And so, they built a software\napplication that was just about"
+    } ]
+  }, {
+    "tStartMs": 1739810,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "making sure your employees get\npaid as efficiently as possible."
+    } ]
+  }, {
+    "tStartMs": 1743470,
+    "dDurationMs": 3984,
+    "segs": [ {
+      "utf8": "And then eventually that was so\nsuccessful, and they got embedded into so"
+    } ]
+  }, {
+    "tStartMs": 1747454,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "many businesses that they could eventually\nexpand to more and more HR services, and"
+    } ]
+  }, {
+    "tStartMs": 1752016,
+    "dDurationMs": 3615,
+    "segs": [ {
+      "utf8": "more and more things that an HR team\nhas to do with their employees."
+    } ]
+  }, {
+    "tStartMs": 1755631,
+    "dDurationMs": 3859,
+    "segs": [ {
+      "utf8": "But they started with that one use case\nwhich is, let's just get payroll right."
+    } ]
+  }, {
+    "tStartMs": 1759490,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "Make it so successful, so simple, so"
+    } ]
+  }, {
+    "tStartMs": 1761850,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "effective that then you\ncan build up over time."
+    } ]
+  }, {
+    "tStartMs": 1764460,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "So again, when you're starting out,"
+    } ]
+  }, {
+    "tStartMs": 1766030,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "you have to resist the urge to want\nto build a lot of functionality."
+    } ]
+  }, {
+    "tStartMs": 1770080,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "And really focus on one use case\nthat people are going to be able to"
+    } ]
+  }, {
+    "tStartMs": 1773150,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "easily describe to other people and\nthen be able to go from there."
+    } ]
+  }, {
+    "tStartMs": 1776040,
+    "dDurationMs": 3145,
+    "segs": [ {
+      "utf8": "So that's the first lesson,\nand again 12 years in,"
+    } ]
+  }, {
+    "tStartMs": 1779185,
+    "dDurationMs": 3415,
+    "segs": [ {
+      "utf8": "we're still having to relearn\nthis over and over again,"
+    } ]
+  }, {
+    "tStartMs": 1782600,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "the amount of product meetings that I end\nup in, where we have to be like, we have"
+    } ]
+  }, {
+    "tStartMs": 1785860,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "to remove that feature, we have to hide\nthat thing, we have to make that simpler."
+    } ]
+  }, {
+    "tStartMs": 1789720,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "It never goes away."
+    } ]
+  }, {
+    "tStartMs": 1790800,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "Even when you're bigger,\nyou still have to make sure you're really,"
+    } ]
+  }, {
+    "tStartMs": 1793350,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "really focused on keeping things\ndead simple and almost deceptively"
+    } ]
+  }, {
+    "tStartMs": 1798130,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "simple in what you're actually\ngoing to go and do for the customer."
+    } ]
+  }, {
+    "tStartMs": 1801590,
+    "dDurationMs": 4541,
+    "segs": [ {
+      "utf8": "Because it just turns out that in these\ncases, having less functionality gives"
+    } ]
+  }, {
+    "tStartMs": 1806131,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "people way more opportunity than go use\nyour service, and it's counterintuitive."
+    } ]
+  }, {
+    "tStartMs": 1811031,
+    "dDurationMs": 3689,
+    "segs": [ {
+      "utf8": "But the more functionality you have,\nthe more you're going to narrow the set of"
+    } ]
+  }, {
+    "tStartMs": 1814720,
+    "dDurationMs": 3632,
+    "segs": [ {
+      "utf8": "customers that ultimately are going to be\nable to make sense of your product and"
+    } ]
+  }, {
+    "tStartMs": 1818352,
+    "dDurationMs": 1518,
+    "segs": [ {
+      "utf8": "want to use your product."
+    } ]
+  }, {
+    "tStartMs": 1819870,
+    "dDurationMs": 1522,
+    "segs": [ {
+      "utf8": "That's the first thing."
+    } ]
+  }, {
+    "tStartMs": 1821392,
+    "dDurationMs": 5268,
+    "segs": [ {
+      "utf8": "The other major factor is,\nand I think that"
+    } ]
+  }, {
+    "tStartMs": 1826660,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "as you're starting your company you\nreally need to think hard about this one,"
+    } ]
+  }, {
+    "tStartMs": 1829850,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "which is make sure that you're benefiting\nfrom a major technology tailwind."
+    } ]
+  }, {
+    "tStartMs": 1836030,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "There are so many companies that\nget started where there's no"
+    } ]
+  }, {
+    "tStartMs": 1840280,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "particular macro technology trend\nthat they're riding on top of."
+    } ]
+  }, {
+    "tStartMs": 1846060,
+    "dDurationMs": 4776,
+    "segs": [ {
+      "utf8": "And in some cases even worse, there could\nbe technology trends that you're sort"
+    } ]
+  }, {
+    "tStartMs": 1850836,
+    "dDurationMs": 3269,
+    "segs": [ {
+      "utf8": "of resisting, or\nthat are points of friction for you."
+    } ]
+  }, {
+    "tStartMs": 1854105,
+    "dDurationMs": 4408,
+    "segs": [ {
+      "utf8": "And so you really have to think hard\nabout what is going on in the technology"
+    } ]
+  }, {
+    "tStartMs": 1858513,
+    "dDurationMs": 4351,
+    "segs": [ {
+      "utf8": "landscape that I am going to be able\nto ride that wave with my innovation."
+    } ]
+  }, {
+    "tStartMs": 1862864,
+    "dDurationMs": 3721,
+    "segs": [ {
+      "utf8": "Where the growth of whatever\nthat technology trend is,"
+    } ]
+  }, {
+    "tStartMs": 1866585,
+    "dDurationMs": 3025,
+    "segs": [ {
+      "utf8": "is something that I can\nthen grow alongside."
+    } ]
+  }, {
+    "tStartMs": 1869610,
+    "dDurationMs": 3935,
+    "segs": [ {
+      "utf8": "In our case, we benefitted from three or\nfour megatrends."
+    } ]
+  }, {
+    "tStartMs": 1873545,
+    "dDurationMs": 1998,
+    "segs": [ {
+      "utf8": "We benefitted from the growth of mobile."
+    } ]
+  }, {
+    "tStartMs": 1875543,
+    "dDurationMs": 2607,
+    "segs": [ {
+      "utf8": "We benefited from the lower\ncost of computing."
+    } ]
+  }, {
+    "tStartMs": 1878150,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "We benefitted from the fact that\neverybody was coming onto the Internet."
+    } ]
+  }, {
+    "tStartMs": 1881640,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "And all three of those trends\nwere disruptive to our incumbents"
+    } ]
+  }, {
+    "tStartMs": 1885950,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "that were selling traditional\nenterprise software."
+    } ]
+  }, {
+    "tStartMs": 1888230,
+    "dDurationMs": 5037,
+    "segs": [ {
+      "utf8": "And so we were able to take these\nmegatrends that we had nothing to do with,"
+    } ]
+  }, {
+    "tStartMs": 1893267,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "take these mega trends, ride on top of\nthem, and they were just an onslaught"
+    } ]
+  }, {
+    "tStartMs": 1898467,
+    "dDurationMs": 4823,
+    "segs": [ {
+      "utf8": "of basically disaster for\nthe traditional competitors in the space."
+    } ]
+  }, {
+    "tStartMs": 1903290,
+    "dDurationMs": 4098,
+    "segs": [ {
+      "utf8": "What are the technology trends that you\nthink incumbents are not going to be"
+    } ]
+  }, {
+    "tStartMs": 1907388,
+    "dDurationMs": 4906,
+    "segs": [ {
+      "utf8": "able to respond well to, because they're\nsort of economically, strategically, or"
+    } ]
+  }, {
+    "tStartMs": 1912294,
+    "dDurationMs": 1546,
+    "segs": [ {
+      "utf8": "from a talent standpoint,"
+    } ]
+  }, {
+    "tStartMs": 1913840,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "not able to leverage those technology\ntrends in the same way that you can?"
+    } ]
+  }, {
+    "tStartMs": 1918380,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "PlanGrade is a pretty\ncool example of this."
+    } ]
+  }, {
+    "tStartMs": 1920400,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "They basically do software For\nconstruction companies and for"
+    } ]
+  }, {
+    "tStartMs": 1924230,
+    "dDurationMs": 972,
+    "segs": [ {
+      "utf8": "architecture firms."
+    } ]
+  }, {
+    "tStartMs": 1925202,
+    "dDurationMs": 2858,
+    "segs": [ {
+      "utf8": "And builders to be able to\nlet you do blueprints and"
+    } ]
+  }, {
+    "tStartMs": 1928060,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "other kind of construction projects\non the iPad and the iPhone."
+    } ]
+  }, {
+    "tStartMs": 1932370,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "And and it's a pretty dead simple idea."
+    } ]
+  }, {
+    "tStartMs": 1936310,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "But it's going after just the fact that\nthere's billions of dollars spent every"
+    } ]
+  }, {
+    "tStartMs": 1939980,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "single year on either software\nthat is stuck on your computer or"
+    } ]
+  }, {
+    "tStartMs": 1944020,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "paper based processes."
+    } ]
+  }, {
+    "tStartMs": 1945550,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "And they could basically ride\nthe growth of mobile and the growth of"
+    } ]
+  }, {
+    "tStartMs": 1950330,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "mobile in the sort of field worker\nscenarios to be able to grow with that."
+    } ]
+  }, {
+    "tStartMs": 1955190,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "So they nailed the timing perfectly of,\nokay,"
+    } ]
+  }, {
+    "tStartMs": 1958960,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "it was a couple years after the iPad."
+    } ]
+  }, {
+    "tStartMs": 1960770,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "Now's the time where these devices\nare going to start to show up in"
+    } ]
+  }, {
+    "tStartMs": 1963430,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "physical environments."
+    } ]
+  }, {
+    "tStartMs": 1964920,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "What is the software that we need to do\nto be able to let construction teams and"
+    } ]
+  }, {
+    "tStartMs": 1968980,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "building companies be able\nto use that technology?"
+    } ]
+  }, {
+    "tStartMs": 1972210,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "So really make sure that you're\ngoing to benefit significantly"
+    } ]
+  }, {
+    "tStartMs": 1976300,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "from a major tailwind, and don't create\nunnecessary headwinds for yourself."
+    } ]
+  }, {
+    "tStartMs": 1982700,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "Your product, in a perfect world,\nshould really literally sell itself."
+    } ]
+  }, {
+    "tStartMs": 1988070,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "And this is, again, when you're\ngoing out and you're building for"
+    } ]
+  }, {
+    "tStartMs": 1991190,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "the enterprise, instinctively you're not\nthinking about how can I make the product"
+    } ]
+  }, {
+    "tStartMs": 1996510,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "be that sort of point of viral adoption?"
+    } ]
+  }, {
+    "tStartMs": 1998740,
+    "dDurationMs": 2753,
+    "segs": [ {
+      "utf8": "Because we're so\nused to sort of building up sales teams."
+    } ]
+  }, {
+    "tStartMs": 2001493,
+    "dDurationMs": 4071,
+    "segs": [ {
+      "utf8": "And building up all the sort of customer\nrelationships, which are still important,"
+    } ]
+  }, {
+    "tStartMs": 2005564,
+    "dDurationMs": 3899,
+    "segs": [ {
+      "utf8": "because you're still going to have to use\nprobably sales to ultimately close large"
+    } ]
+  }, {
+    "tStartMs": 2009463,
+    "dDurationMs": 1342,
+    "segs": [ {
+      "utf8": "deals with clients."
+    } ]
+  }, {
+    "tStartMs": 2010805,
+    "dDurationMs": 4863,
+    "segs": [ {
+      "utf8": "But make sure that the product itself\nis something that can be adopted,"
+    } ]
+  }, {
+    "tStartMs": 2015668,
+    "dDurationMs": 4145,
+    "segs": [ {
+      "utf8": "spread, and utilized without\nany friction by the end user."
+    } ]
+  }, {
+    "tStartMs": 2019813,
+    "dDurationMs": 5142,
+    "segs": [ {
+      "utf8": "Sales really should be used to close big\ndeals, not to drive product adoption."
+    } ]
+  }, {
+    "tStartMs": 2024955,
+    "dDurationMs": 3807,
+    "segs": [ {
+      "utf8": "And that's a big distinction in\nthe traditional enterprise software world,"
+    } ]
+  }, {
+    "tStartMs": 2028762,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "where sales was,"
+    } ]
+  }, {
+    "tStartMs": 2029626,
+    "dDurationMs": 3774,
+    "segs": [ {
+      "utf8": "sort of the only way that you could push\nout product adoption into companies."
+    } ]
+  }, {
+    "tStartMs": 2033400,
+    "dDurationMs": 4690,
+    "segs": [ {
+      "utf8": "And so in our case,\nwhat we did was we put a huge"
+    } ]
+  }, {
+    "tStartMs": 2038090,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "emphasis on all of our\nsharing functionality in Box."
+    } ]
+  }, {
+    "tStartMs": 2042760,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "So when you had a document that you wanted\nto share, we wanted to make it really,"
+    } ]
+  }, {
+    "tStartMs": 2046050,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "really, really simple to be able\nto share those files around."
+    } ]
+  }, {
+    "tStartMs": 2049290,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "So then the software would spread itself,"
+    } ]
+  }, {
+    "tStartMs": 2051620,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "as opposed to us having to just\nkeep selling it into companies"
+    } ]
+  }, {
+    "tStartMs": 2054740,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "like the traditional enterprise\nsoftware vendors were doing."
+    } ]
+  }, {
+    "tStartMs": 2057720,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "And then you use sales\nto close bigger deals,"
+    } ]
+  }, {
+    "tStartMs": 2060410,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "essentially to help sort of navigate\nin that customer environment."
+    } ]
+  }, {
+    "tStartMs": 2064320,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "And so, Slack today is sort of the perfect\nquintessential example of a viral"
+    } ]
+  }, {
+    "tStartMs": 2068320,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "enterprise software product where the very\nusage of the service is to then spread"
+    } ]
+  }, {
+    "tStartMs": 2073320,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "to other people because by definition,\nyou're communicating with other people."
+    } ]
+  }, {
+    "tStartMs": 2076990,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "And they've really done this\nextremely well, which is make sure"
+    } ]
+  }, {
+    "tStartMs": 2081520,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "that you're building a product that is as\neasy to adopt and as viral as possible."
+    } ]
+  }, {
+    "tStartMs": 2086480,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Every single thing about\nthat product is tuned for"
+    } ]
+  }, {
+    "tStartMs": 2089320,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "the end-user to be able to be\nempowered to spread it on their own."
+    } ]
+  }, {
+    "tStartMs": 2092960,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "So they can build their own sort\nof viral distribution channel."
+    } ]
+  }, {
+    "tStartMs": 2095670,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "Sales then comes in later."
+    } ]
+  }, {
+    "tStartMs": 2097730,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "And then you can sell additional services\nor capabilities to that enterprise."
+    } ]
+  }, {
+    "tStartMs": 2100990,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "And so you really want to have\na bifurcation between product adoption and"
+    } ]
+  }, {
+    "tStartMs": 2105640,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "sales, making sure you're\ndoing the bigger deals, okay."
+    } ]
+  }, {
+    "tStartMs": 2111790,
+    "dDurationMs": 5870,
+    "segs": [ {
+      "utf8": "Next one, spend time, a lot of time,\nwith your sort of futuristic customers,"
+    } ]
+  }, {
+    "tStartMs": 2117660,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "but don't exactly just build\nwhat they're asking for."
+    } ]
+  }, {
+    "tStartMs": 2121220,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "And so what happens when your building for\nthe enterprise, you will always have,"
+    } ]
+  }, {
+    "tStartMs": 2124740,
+    "dDurationMs": 5980,
+    "segs": [ {
+      "utf8": "inevitably, you will always\nhave a bell curve of customers."
+    } ]
+  }, {
+    "tStartMs": 2130720,
+    "dDurationMs": 5476,
+    "segs": [ {
+      "utf8": "Of sort of how innovative, or\nhow leaning into the future they are,"
+    } ]
+  }, {
+    "tStartMs": 2136196,
+    "dDurationMs": 3194,
+    "segs": [ {
+      "utf8": "versus how conservative they are."
+    } ]
+  }, {
+    "tStartMs": 2139390,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "It's the customers that are sort of\nat the first, sort of 5 to 10% of"
+    } ]
+  }, {
+    "tStartMs": 2144090,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "that bell curve of, they're at\nthe bleeding edge of everything."
+    } ]
+  }, {
+    "tStartMs": 2147770,
+    "dDurationMs": 4549,
+    "segs": [ {
+      "utf8": "These are the people that wait in line and\nthey get the AirPods."
+    } ]
+  }, {
+    "tStartMs": 2152319,
+    "dDurationMs": 4171,
+    "segs": [ {
+      "utf8": "And they have an Amazon Alexa\nat their desk in their office."
+    } ]
+  }, {
+    "tStartMs": 2156490,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "These are the customers that you\nwant to spend a lot of time with."
+    } ]
+  }, {
+    "tStartMs": 2160340,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Because they're going to see\nthings even before you will"
+    } ]
+  }, {
+    "tStartMs": 2164140,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "about how your technology could\nbe used in their environment."
+    } ]
+  }, {
+    "tStartMs": 2166610,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "They're going to spot trends of what's\nhappening in their employee base,"
+    } ]
+  }, {
+    "tStartMs": 2171820,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "and how they want to push your technology\nfarther than you even would have imagined"
+    } ]
+  }, {
+    "tStartMs": 2176580,
+    "dDurationMs": 1406,
+    "segs": [ {
+      "utf8": "would have been possible."
+    } ]
+  }, {
+    "tStartMs": 2177986,
+    "dDurationMs": 2494,
+    "segs": [ {
+      "utf8": "The amount of sort of innovation"
+    } ]
+  }, {
+    "tStartMs": 2180480,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "that we've been able to drive because of\nwhat we've heard from those customers,"
+    } ]
+  }, {
+    "tStartMs": 2183870,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "is probably a significant percentage\nof what we've ended up building."
+    } ]
+  }, {
+    "tStartMs": 2187600,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "But the difference is from legacy\nenterprise software companies to today."
+    } ]
+  }, {
+    "tStartMs": 2191980,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "Is back in the day what you would do,"
+    } ]
+  }, {
+    "tStartMs": 2193870,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "is you would just ask them what do you\nwant us to build, and then you'd go build"
+    } ]
+  }, {
+    "tStartMs": 2197470,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "those things because that would\nessentially lead to a sale or an upsell."
+    } ]
+  }, {
+    "tStartMs": 2201760,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "What you need to do is listen, to what\nare the issues that they're seeing?"
+    } ]
+  }, {
+    "tStartMs": 2207130,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "What are the things they\nwish your product could do?"
+    } ]
+  }, {
+    "tStartMs": 2209530,
+    "dDurationMs": 3186,
+    "segs": [ {
+      "utf8": "And then, either work with them,\nor come back with solutions,"
+    } ]
+  }, {
+    "tStartMs": 2212716,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "that maybe aren't exactly\nwhat they asked for."
+    } ]
+  }, {
+    "tStartMs": 2215135,
+    "dDurationMs": 2797,
+    "segs": [ {
+      "utf8": "Maybe aren't the specific\nfeatures that they asked for, but"
+    } ]
+  }, {
+    "tStartMs": 2217932,
+    "dDurationMs": 2795,
+    "segs": [ {
+      "utf8": "are going to eventually get them\ndown the path that, really,"
+    } ]
+  }, {
+    "tStartMs": 2220727,
+    "dDurationMs": 1903,
+    "segs": [ {
+      "utf8": "they're trying to push your product in."
+    } ]
+  }, {
+    "tStartMs": 2222630,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "So we spend a lot of time\nlistening to customers."
+    } ]
+  }, {
+    "tStartMs": 2225140,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "But not building exactly\nwhat they ask for."
+    } ]
+  }, {
+    "tStartMs": 2227520,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "Because when you just build\nwhat a customer asks for,"
+    } ]
+  }, {
+    "tStartMs": 2230460,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "essentially you become this sort of\namalgamation of feature requests"
+    } ]
+  }, {
+    "tStartMs": 2233690,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "from every single one of your customers."
+    } ]
+  }, {
+    "tStartMs": 2235130,
+    "dDurationMs": 3142,
+    "segs": [ {
+      "utf8": "And there's no way that you're going to\nthen be able to keep a consistent"
+    } ]
+  }, {
+    "tStartMs": 2238272,
+    "dDurationMs": 3193,
+    "segs": [ {
+      "utf8": "north star with your product, you're\ngoing to be sort of pulled in lots of"
+    } ]
+  }, {
+    "tStartMs": 2241465,
+    "dDurationMs": 2526,
+    "segs": [ {
+      "utf8": "different directions by lots\nof different customers."
+    } ]
+  }, {
+    "tStartMs": 2243991,
+    "dDurationMs": 3889,
+    "segs": [ {
+      "utf8": "But the software vendors that do it\nreally wrong is by not listening"
+    } ]
+  }, {
+    "tStartMs": 2247880,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "at all ro those early adoptors."
+    } ]
+  }, {
+    "tStartMs": 2249770,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "They start focusing on the most\nconservative companies."
+    } ]
+  }, {
+    "tStartMs": 2252820,
+    "dDurationMs": 3325,
+    "segs": [ {
+      "utf8": "They start focusing on the people\nthat will only adopt if"
+    } ]
+  }, {
+    "tStartMs": 2256145,
+    "dDurationMs": 2935,
+    "segs": [ {
+      "utf8": "they built all of the features\nthat they ask for."
+    } ]
+  }, {
+    "tStartMs": 2259080,
+    "dDurationMs": 2945,
+    "segs": [ {
+      "utf8": "And that's really how you go wrong in\nenterprise software, because then you"
+    } ]
+  }, {
+    "tStartMs": 2262025,
+    "dDurationMs": 3005,
+    "segs": [ {
+      "utf8": "really lose sight of your vision and\nultimately what you're trying to build."
+    } ]
+  }, {
+    "tStartMs": 2265030,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "And so we have a bunch of different\ngroups that we work with to try to"
+    } ]
+  }, {
+    "tStartMs": 2269980,
+    "dDurationMs": 4056,
+    "segs": [ {
+      "utf8": "learn all of the things that\nthe customer would want."
+    } ]
+  }, {
+    "tStartMs": 2274036,
+    "dDurationMs": 2962,
+    "segs": [ {
+      "utf8": "So we have lots of advisory boards and\nwe're getting lists of hundreds and"
+    } ]
+  }, {
+    "tStartMs": 2276998,
+    "dDurationMs": 1412,
+    "segs": [ {
+      "utf8": "hundreds of requests."
+    } ]
+  }, {
+    "tStartMs": 2278410,
+    "dDurationMs": 2424,
+    "segs": [ {
+      "utf8": "But we don't just go and\nbuild whatever those requests are."
+    } ]
+  }, {
+    "tStartMs": 2280834,
+    "dDurationMs": 1844,
+    "segs": [ {
+      "utf8": "We spend a lot of time thinking about,"
+    } ]
+  }, {
+    "tStartMs": 2282678,
+    "dDurationMs": 3462,
+    "segs": [ {
+      "utf8": "how can we connect the dots between\nmultiple requests or multiple ideas"
+    } ]
+  }, {
+    "tStartMs": 2286140,
+    "dDurationMs": 3767,
+    "segs": [ {
+      "utf8": "to build a solution that people didn't\nreally even think about previously?"
+    } ]
+  }, {
+    "tStartMs": 2289907,
+    "dDurationMs": 4675,
+    "segs": [ {
+      "utf8": "Also another area where software companies\ngo wrong is, you're going to get a lot of"
+    } ]
+  }, {
+    "tStartMs": 2294582,
+    "dDurationMs": 4258,
+    "segs": [ {
+      "utf8": "requests from customers that\nare sort of contradictory in nature."
+    } ]
+  }, {
+    "tStartMs": 2298840,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "Somebody in financial\nservices is going to say,"
+    } ]
+  }, {
+    "tStartMs": 2301150,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "I want this functionality for my bank."
+    } ]
+  }, {
+    "tStartMs": 2304620,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "And then somebody in life\nscience is going to say,"
+    } ]
+  }, {
+    "tStartMs": 2306820,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "I want this functionality for\nmy pharmaceutical company."
+    } ]
+  }, {
+    "tStartMs": 2309730,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "And you're not going to be able to kind\nof actually synchronize those requests."
+    } ]
+  }, {
+    "tStartMs": 2314030,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "They're going to fundamentally\nrequire different user experiences,"
+    } ]
+  }, {
+    "tStartMs": 2318200,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "different product functionality."
+    } ]
+  }, {
+    "tStartMs": 2319450,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "And where a lot of software\ncompanies go wrong is,"
+    } ]
+  }, {
+    "tStartMs": 2321580,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "you start to sort of build all\nthese features in isolation."
+    } ]
+  }, {
+    "tStartMs": 2324360,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "And then you sort of zoom\nout five years later and"
+    } ]
+  }, {
+    "tStartMs": 2327600,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "you've just built this massive technology."
+    } ]
+  }, {
+    "tStartMs": 2330050,
+    "dDurationMs": 3342,
+    "segs": [ {
+      "utf8": "That has, okay we've got this\nvertical offering for that industry."
+    } ]
+  }, {
+    "tStartMs": 2333392,
+    "dDurationMs": 2728,
+    "segs": [ {
+      "utf8": "We've got a separate vertical offering for\nthat industry."
+    } ]
+  }, {
+    "tStartMs": 2336120,
+    "dDurationMs": 3548,
+    "segs": [ {
+      "utf8": "You can learn a lot from companies like\nSalesforce which essentially said,"
+    } ]
+  }, {
+    "tStartMs": 2339668,
+    "dDurationMs": 4732,
+    "segs": [ {
+      "utf8": "okay, we're going to build these modular\ncomponents which can be mixed and"
+    } ]
+  }, {
+    "tStartMs": 2344400,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "matched to create user experience for\ndifferent industries, for"
+    } ]
+  }, {
+    "tStartMs": 2348170,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "different lines of business,\nfor different job functions."
+    } ]
+  }, {
+    "tStartMs": 2351500,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "We're not going to bake in all of the\nfunctionality directly into the product,"
+    } ]
+  }, {
+    "tStartMs": 2356170,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "we're going to give customers the tools,\nor"
+    } ]
+  }, {
+    "tStartMs": 2358810,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "even our own team to do that\ncustomization themselves."
+    } ]
+  }, {
+    "tStartMs": 2362130,
+    "dDurationMs": 3792,
+    "segs": [ {
+      "utf8": "So a lot of companies get into a trap\nwhere you just are mindlessly building"
+    } ]
+  }, {
+    "tStartMs": 2365922,
+    "dDurationMs": 987,
+    "segs": [ {
+      "utf8": "lots of features."
+    } ]
+  }, {
+    "tStartMs": 2366909,
+    "dDurationMs": 3265,
+    "segs": [ {
+      "utf8": "You sort of zoom out a few years later,\nand what you have is this mess of serving"
+    } ]
+  }, {
+    "tStartMs": 2370174,
+    "dDurationMs": 3536,
+    "segs": [ {
+      "utf8": "a whole bunch of different industries with\na really, really bad user experience."
+    } ]
+  }, {
+    "tStartMs": 2376230,
+    "dDurationMs": 3392,
+    "segs": [ {
+      "utf8": "The thing that we still\nstay true to today."
+    } ]
+  }, {
+    "tStartMs": 2379622,
+    "dDurationMs": 4147,
+    "segs": [ {
+      "utf8": "And this is where it gets harder and\nharder over time, especially as"
+    } ]
+  }, {
+    "tStartMs": 2383769,
+    "dDurationMs": 4292,
+    "segs": [ {
+      "utf8": "the deals get bigger and bigger,\nis making sure that at any juncture,"
+    } ]
+  }, {
+    "tStartMs": 2388061,
+    "dDurationMs": 3203,
+    "segs": [ {
+      "utf8": "you're not ever trading off\nthe user experience for"
+    } ]
+  }, {
+    "tStartMs": 2391264,
+    "dDurationMs": 5246,
+    "segs": [ {
+      "utf8": "some Enterprise feature or some feature\nthat's going to get you a bigger deal."
+    } ]
+  }, {
+    "tStartMs": 2396510,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "There's going to be hundreds of times\nwhere you're at this moment where"
+    } ]
+  }, {
+    "tStartMs": 2400120,
+    "dDurationMs": 3858,
+    "segs": [ {
+      "utf8": "the customer is asking for\nsomething that is antithetical Or"
+    } ]
+  }, {
+    "tStartMs": 2403978,
+    "dDurationMs": 4548,
+    "segs": [ {
+      "utf8": "going to go against the simplicity\nof that user experience."
+    } ]
+  }, {
+    "tStartMs": 2408526,
+    "dDurationMs": 2971,
+    "segs": [ {
+      "utf8": "Maybe its a security feature,\nmaybe its a compliance feature,"
+    } ]
+  }, {
+    "tStartMs": 2411497,
+    "dDurationMs": 3752,
+    "segs": [ {
+      "utf8": "maybe it's something that they're just\ntrying to put in the way of the end user."
+    } ]
+  }, {
+    "tStartMs": 2415249,
+    "dDurationMs": 2626,
+    "segs": [ {
+      "utf8": "And at every single one\nof those decision points,"
+    } ]
+  }, {
+    "tStartMs": 2417875,
+    "dDurationMs": 3765,
+    "segs": [ {
+      "utf8": "we have made sure that we always favor\nthe end user over the enterprise."
+    } ]
+  }, {
+    "tStartMs": 2421640,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "And in some cases,\nthat means that we will lose deals."
+    } ]
+  }, {
+    "tStartMs": 2425240,
+    "dDurationMs": 3334,
+    "segs": [ {
+      "utf8": "And so, we'll have to say no to\na customer, because by building that"
+    } ]
+  }, {
+    "tStartMs": 2428574,
+    "dDurationMs": 3739,
+    "segs": [ {
+      "utf8": "feature, we don't think we're going to\nbe able to deliver the delight, and"
+    } ]
+  }, {
+    "tStartMs": 2432313,
+    "dDurationMs": 2719,
+    "segs": [ {
+      "utf8": "the user experience that we're looking for\nover time."
+    } ]
+  }, {
+    "tStartMs": 2435032,
+    "dDurationMs": 2037,
+    "segs": [ {
+      "utf8": "And so, that gets really really painful,"
+    } ]
+  }, {
+    "tStartMs": 2437069,
+    "dDurationMs": 3181,
+    "segs": [ {
+      "utf8": "because you lose then deals\nall throughout the years."
+    } ]
+  }, {
+    "tStartMs": 2440250,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "So if I look back over the past ten years,\nwe've lost tens"
+    } ]
+  }, {
+    "tStartMs": 2443410,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "of millions of dollars of business,\nbecause we said no to certain customers."
+    } ]
+  }, {
+    "tStartMs": 2448060,
+    "dDurationMs": 3408,
+    "segs": [ {
+      "utf8": "What we benefited from though,\nwas a product that many,"
+    } ]
+  }, {
+    "tStartMs": 2451468,
+    "dDurationMs": 4048,
+    "segs": [ {
+      "utf8": "many years later could serve a much\nwider population of customers."
+    } ]
+  }, {
+    "tStartMs": 2455516,
+    "dDurationMs": 3552,
+    "segs": [ {
+      "utf8": "That ended up making our existing\ncustomers much more successful with our"
+    } ]
+  }, {
+    "tStartMs": 2459068,
+    "dDurationMs": 522,
+    "segs": [ {
+      "utf8": "product."
+    } ]
+  }, {
+    "tStartMs": 2459590,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "And funny enough, the companies\nthat once didn't say yes to us, and"
+    } ]
+  }, {
+    "tStartMs": 2465910,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "took their business somewhere else, ended\nup being unsuccessful with those products,"
+    } ]
+  }, {
+    "tStartMs": 2470250,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "and had to eventually come back to us."
+    } ]
+  }, {
+    "tStartMs": 2472220,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "And so, if you're right, and the key\npoint here is you have to be right."
+    } ]
+  }, {
+    "tStartMs": 2476090,
+    "dDurationMs": 4165,
+    "segs": [ {
+      "utf8": "If you're right and that user trade off\ntruly was going to be disastrous for"
+    } ]
+  }, {
+    "tStartMs": 2480255,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "that user experience, and"
+    } ]
+  }, {
+    "tStartMs": 2481775,
+    "dDurationMs": 3652,
+    "segs": [ {
+      "utf8": "you remain true to that north star\nof always focusing on the user."
+    } ]
+  }, {
+    "tStartMs": 2485427,
+    "dDurationMs": 1757,
+    "segs": [ {
+      "utf8": "Eventually, over the long run and"
+    } ]
+  }, {
+    "tStartMs": 2487184,
+    "dDurationMs": 3316,
+    "segs": [ {
+      "utf8": "sort of long run can be defined\nwhatever market you're in."
+    } ]
+  }, {
+    "tStartMs": 2490500,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "You will end up winning in\nthat market over the long run."
+    } ]
+  }, {
+    "tStartMs": 2493850,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "But you're going to lose\ndeals along the way and"
+    } ]
+  }, {
+    "tStartMs": 2495750,
+    "dDurationMs": 3211,
+    "segs": [ {
+      "utf8": "that's going to be really stressful for\nyou, for your team, for investors."
+    } ]
+  }, {
+    "tStartMs": 2498961,
+    "dDurationMs": 3522,
+    "segs": [ {
+      "utf8": "But it's really important that you're\ncrystal clear on the principles of how"
+    } ]
+  }, {
+    "tStartMs": 2502483,
+    "dDurationMs": 3369,
+    "segs": [ {
+      "utf8": "you're building your product and\nwhat you're going to say no to."
+    } ]
+  }, {
+    "tStartMs": 2505852,
+    "dDurationMs": 7141,
+    "segs": [ {
+      "utf8": "Finally, Find ways, and this kind of goes\nback to that technology trend thing."
+    } ]
+  }, {
+    "tStartMs": 2512993,
+    "dDurationMs": 4567,
+    "segs": [ {
+      "utf8": "But try and find ways where you can have"
+    } ]
+  }, {
+    "tStartMs": 2517560,
+    "dDurationMs": 6100,
+    "segs": [ {
+      "utf8": "asymmetric advantages\nover the competitors."
+    } ]
+  }, {
+    "tStartMs": 2523660,
+    "dDurationMs": 5162,
+    "segs": [ {
+      "utf8": "And what you'll find is,\nthat your competitors the big incumbents,"
+    } ]
+  }, {
+    "tStartMs": 2528822,
+    "dDurationMs": 5522,
+    "segs": [ {
+      "utf8": "tend to be locked in pretty significantly\nto particular business models."
+    } ]
+  }, {
+    "tStartMs": 2534344,
+    "dDurationMs": 5332,
+    "segs": [ {
+      "utf8": "Because they in some cases have\ntens of thousands of employees that"
+    } ]
+  }, {
+    "tStartMs": 2539676,
+    "dDurationMs": 5438,
+    "segs": [ {
+      "utf8": "are built up to build and to deliver\nproducts in a very specific way."
+    } ]
+  }, {
+    "tStartMs": 2545114,
+    "dDurationMs": 5178,
+    "segs": [ {
+      "utf8": "And so if you can find points of\ndifferentiation and disruption, that"
+    } ]
+  }, {
+    "tStartMs": 2550292,
+    "dDurationMs": 6162,
+    "segs": [ {
+      "utf8": "they can't respond to, because either it\nis too expensive for them to respond to."
+    } ]
+  }, {
+    "tStartMs": 2556454,
+    "dDurationMs": 3912,
+    "segs": [ {
+      "utf8": "Or strategically, it doesn't make as\nmuch sense for them to respond, or"
+    } ]
+  }, {
+    "tStartMs": 2560366,
+    "dDurationMs": 2729,
+    "segs": [ {
+      "utf8": "they don't have maybe\nthe talent to respond to it."
+    } ]
+  }, {
+    "tStartMs": 2563095,
+    "dDurationMs": 4157,
+    "segs": [ {
+      "utf8": "That is how you ultimately remain\ndisruptive to these bigger companies,"
+    } ]
+  }, {
+    "tStartMs": 2567252,
+    "dDurationMs": 3027,
+    "segs": [ {
+      "utf8": "that's the only way to survive,\nas a small start up."
+    } ]
+  }, {
+    "tStartMs": 2570279,
+    "dDurationMs": 4409,
+    "segs": [ {
+      "utf8": "Amazon Web Services, we take it for\ngranted now, how easily you can build"
+    } ]
+  }, {
+    "tStartMs": 2574688,
+    "dDurationMs": 3572,
+    "segs": [ {
+      "utf8": "a company and just by writing\nsome code and deploy it on AWS."
+    } ]
+  }, {
+    "tStartMs": 2578260,
+    "dDurationMs": 3702,
+    "segs": [ {
+      "utf8": "10 years ago, 15 years ago, what you had\nto do is you had to buy all these servers,"
+    } ]
+  }, {
+    "tStartMs": 2581962,
+    "dDurationMs": 2997,
+    "segs": [ {
+      "utf8": "you had to put them in data centers,\nyou had to rack them yourselves."
+    } ]
+  }, {
+    "tStartMs": 2584959,
+    "dDurationMs": 3576,
+    "segs": [ {
+      "utf8": "You had to connect them all together, and\nthat would take weeks or months and cost"
+    } ]
+  }, {
+    "tStartMs": 2588535,
+    "dDurationMs": 3588,
+    "segs": [ {
+      "utf8": "in some cases hundreds of thousands of\ndollars just to get your start-up going."
+    } ]
+  }, {
+    "tStartMs": 2592123,
+    "dDurationMs": 3435,
+    "segs": [ {
+      "utf8": "But, that's the benefit to us\nas building software companies."
+    } ]
+  }, {
+    "tStartMs": 2595558,
+    "dDurationMs": 4682,
+    "segs": [ {
+      "utf8": "Think about now the difference if you're\none of the vendors that built that"
+    } ]
+  }, {
+    "tStartMs": 2600240,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "hardware."
+    } ]
+  }, {
+    "tStartMs": 2601080,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "And you sold those servers, and\nyou sold that data center space."
+    } ]
+  }, {
+    "tStartMs": 2604160,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "Think about how disruptive\nAmazon Web Services was,"
+    } ]
+  }, {
+    "tStartMs": 2606750,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "coming out of nowhere, and\nhaving a completely different model."
+    } ]
+  }, {
+    "tStartMs": 2609930,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "Where now I don't have to buy servers\nanymore because I can just go to Amazon."
+    } ]
+  }, {
+    "tStartMs": 2614740,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "Amazon did something that was so\ndisruptive to the core business model"
+    } ]
+  }, {
+    "tStartMs": 2618350,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "of traditional server makers and\nsoftware providers."
+    } ]
+  }, {
+    "tStartMs": 2621890,
+    "dDurationMs": 4521,
+    "segs": [ {
+      "utf8": "That literally those companies to\nthis day have not even responded."
+    } ]
+  }, {
+    "tStartMs": 2626411,
+    "dDurationMs": 3663,
+    "segs": [ {
+      "utf8": "12 years later they still have not\nresponded by being able to deliver these"
+    } ]
+  }, {
+    "tStartMs": 2630074,
+    "dDurationMs": 1489,
+    "segs": [ {
+      "utf8": "capabilities over the cloud,"
+    } ]
+  }, {
+    "tStartMs": 2631563,
+    "dDurationMs": 3617,
+    "segs": [ {
+      "utf8": "because of how disrupted it is\nfrom a business mobile standpoint."
+    } ]
+  }, {
+    "tStartMs": 2635180,
+    "dDurationMs": 4143,
+    "segs": [ {
+      "utf8": "So, really trying to identify are there\nthings from a product standpoint,"
+    } ]
+  }, {
+    "tStartMs": 2639323,
+    "dDurationMs": 4531,
+    "segs": [ {
+      "utf8": "that can be highly disruptive to how your\nproduct can be delivered to clients versus"
+    } ]
+  }, {
+    "tStartMs": 2643854,
+    "dDurationMs": 2351,
+    "segs": [ {
+      "utf8": "how incumbent solutions were delivered?"
+    } ]
+  }, {
+    "tStartMs": 2646205,
+    "dDurationMs": 5288,
+    "segs": [ {
+      "utf8": "And I kind of wrapped all of\nthis up with a Steve Jobs quote."
+    } ]
+  }, {
+    "tStartMs": 2651493,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "It's a requirement that you have a Steve\nJobs quote in any product presentation, so"
+    } ]
+  }, {
+    "tStartMs": 2656013,
+    "dDurationMs": 2928,
+    "segs": [ {
+      "utf8": "I need to meet that quota,\nbut this is really true, and"
+    } ]
+  }, {
+    "tStartMs": 2658941,
+    "dDurationMs": 2117,
+    "segs": [ {
+      "utf8": "it's especially true in enterprise."
+    } ]
+  }, {
+    "tStartMs": 2661058,
+    "dDurationMs": 4102,
+    "segs": [ {
+      "utf8": "It's really true in consumer, but it's\neven more true in enterprise software."
+    } ]
+  }, {
+    "tStartMs": 2665160,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "Because what happens is\nenterprises are just asking for"
+    } ]
+  }, {
+    "tStartMs": 2671100,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "solutions to all their problems."
+    } ]
+  }, {
+    "tStartMs": 2672940,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "But, in many cases, they don't know what\nthe right solution is, until you come out"
+    } ]
+  }, {
+    "tStartMs": 2677550,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "of nowhere with something they never\nthought would never be possible."
+    } ]
+  }, {
+    "tStartMs": 2679540,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "In our case,\njust in our product, literally,"
+    } ]
+  }, {
+    "tStartMs": 2682609,
+    "dDurationMs": 5009,
+    "segs": [ {
+      "utf8": "if you took 100 IT people from 100\ndifferent companies 12 years ago."
+    } ]
+  }, {
+    "tStartMs": 2687618,
+    "dDurationMs": 4399,
+    "segs": [ {
+      "utf8": "And you said draw out the best way for\nyour company to manage documents,"
+    } ]
+  }, {
+    "tStartMs": 2692017,
+    "dDurationMs": 2726,
+    "segs": [ {
+      "utf8": "manage files, secure their information."
+    } ]
+  }, {
+    "tStartMs": 2694743,
+    "dDurationMs": 4697,
+    "segs": [ {
+      "utf8": "Not in 100 attempts would our\nsolution have been designed."
+    } ]
+  }, {
+    "tStartMs": 2699440,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "Because everybody was so used to\nthe technology has to really be complex,"
+    } ]
+  }, {
+    "tStartMs": 2703620,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "it has to have all these\ninterface buttons."
+    } ]
+  }, {
+    "tStartMs": 2706050,
+    "dDurationMs": 2425,
+    "segs": [ {
+      "utf8": "It has to have all these features for\nit to make sense."
+    } ]
+  }, {
+    "tStartMs": 2708475,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "We came in with a product that nobody\nwould have anticipated because of how dead"
+    } ]
+  }, {
+    "tStartMs": 2713175,
+    "dDurationMs": 1215,
+    "segs": [ {
+      "utf8": "simple it was."
+    } ]
+  }, {
+    "tStartMs": 2714390,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "And so you can't really go\nask your customers just like,"
+    } ]
+  }, {
+    "tStartMs": 2717620,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "hey what do you want us to do?"
+    } ]
+  }, {
+    "tStartMs": 2719260,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "And then, somehow you're going to\nend up with a really great solution."
+    } ]
+  }, {
+    "tStartMs": 2721800,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "You have to really think hard about\nwhat is possible in the future?"
+    } ]
+  }, {
+    "tStartMs": 2725690,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "What are the things that maybe your\ncustomers aren't anticipating?"
+    } ]
+  }, {
+    "tStartMs": 2728380,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "And you have to build that, and then,"
+    } ]
+  }, {
+    "tStartMs": 2730440,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "essentially have that land\ninside of the customer base."
+    } ]
+  }, {
+    "tStartMs": 2734190,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "So really make sure that you're not just\nbuilding what customers are asking for,"
+    } ]
+  }, {
+    "tStartMs": 2737620,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "because no great technology\nhas been built that way."
+    } ]
+  }, {
+    "tStartMs": 2740180,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "Last thing that I'll leave you with."
+    } ]
+  }, {
+    "tStartMs": 2741114,
+    "dDurationMs": 5043,
+    "segs": [ {
+      "utf8": "It's my, I think they're my four\nfavorite books on building B2B stuff,"
+    } ]
+  }, {
+    "tStartMs": 2746157,
+    "dDurationMs": 1693,
+    "segs": [ {
+      "utf8": "but don't hold me to it."
+    } ]
+  }, {
+    "tStartMs": 2747850,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "But here are four good books that\nI would highly recommend reading,"
+    } ]
+  }, {
+    "tStartMs": 2751270,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "if you're going to build\na B2B software company."
+    } ]
+  }, {
+    "tStartMs": 2753400,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "It's all about, it sort of gets you\ninto the mindset, and have the frame of"
+    } ]
+  }, {
+    "tStartMs": 2758400,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "reference of how to think about growth,\ndisruption, building a new market."
+    } ]
+  }, {
+    "tStartMs": 2763340,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "And then ultimately going out and building\na company can scale in this space."
+    } ]
+  }, {
+    "tStartMs": 2766830,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "So if I had read these\nfour books 12 years ago,"
+    } ]
+  }, {
+    "tStartMs": 2769590,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "I think we would've not had to\nlearn these lessons so slowly."
+    } ]
+  }, {
+    "tStartMs": 2772660,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "So I would highly recommend\nchecking these out."
+    } ]
+  }, {
+    "tStartMs": 2776050,
+    "dDurationMs": 4624,
+    "segs": [ {
+      "utf8": "So with that I would just say good luck,\nplease do not compete with me."
+    } ]
+  }, {
+    "tStartMs": 2780674,
+    "dDurationMs": 2476,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I don't need more competition."
+    } ]
+  }, {
+    "tStartMs": 2783150,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "Do not use my advice\nagainst me in any way."
+    } ]
+  }, {
+    "tStartMs": 2786670,
+    "dDurationMs": 3271,
+    "segs": [ {
+      "utf8": "And hope to see you in the market,\nso take care."
+    } ]
+  }, {
+    "tStartMs": 2789941,
+    "dDurationMs": 4916,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]"
+    } ]
+  }, {
+    "tStartMs": 2794857,
+    "dDurationMs": 4525,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]\n\u003e\u003e Okay, and"
+    } ]
+  }, {
+    "tStartMs": 2799382,
+    "dDurationMs": 1168,
+    "segs": [ {
+      "utf8": "I don't know what happens next."
+    } ]
+  }, {
+    "tStartMs": 2800550,
+    "dDurationMs": 1009,
+    "segs": [ {
+      "utf8": "But, what?"
+    } ]
+  }, {
+    "tStartMs": 2801559,
+    "dDurationMs": 1666,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE]\n\u003e\u003e I have time."
+    } ]
+  }, {
+    "tStartMs": 2803225,
+    "dDurationMs": 1965,
+    "segs": [ {
+      "utf8": "I have like five minutes."
+    } ]
+  }, {
+    "tStartMs": 2805190,
+    "dDurationMs": 1302,
+    "segs": [ {
+      "utf8": "But I don't know how it works with people."
+    } ]
+  }, {
+    "tStartMs": 2806492,
+    "dDurationMs": 3038,
+    "segs": [ {
+      "utf8": "Okay, I can answer questions or\nyou can leave."
+    } ]
+  }, {
+    "tStartMs": 2809530,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "Either way, okay, yes."
+    } ]
+  }, {
+    "tStartMs": 2811730,
+    "dDurationMs": 7051,
+    "segs": [ {
+      "utf8": "\u003e\u003e So what are some ways that you would\nactually suggest [INAUDIBLE] lot company."
+    } ]
+  }, {
+    "tStartMs": 2818781,
+    "dDurationMs": 4763,
+    "segs": [ {
+      "utf8": "because similar to you when you\nwere actually back in school that"
+    } ]
+  }, {
+    "tStartMs": 2823544,
+    "dDurationMs": 3152,
+    "segs": [ {
+      "utf8": "may not have had [INAUDIBLE] companies."
+    } ]
+  }, {
+    "tStartMs": 2826696,
+    "dDurationMs": 539,
+    "segs": [ {
+      "utf8": "Big on that."
+    } ]
+  }, {
+    "tStartMs": 2827235,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah it's hard."
+    } ]
+  }, {
+    "tStartMs": 2828099,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "because I haven't had to\ndo what you are asking."
+    } ]
+  }, {
+    "tStartMs": 2830932,
+    "dDurationMs": 3697,
+    "segs": [ {
+      "utf8": "Which is the question was how do you\ndiscover issues that enterprises"
+    } ]
+  }, {
+    "tStartMs": 2834629,
+    "dDurationMs": 3517,
+    "segs": [ {
+      "utf8": "are having without necessarily\nworking inside the enterprise?"
+    } ]
+  }, {
+    "tStartMs": 2838146,
+    "dDurationMs": 4742,
+    "segs": [ {
+      "utf8": "You know I think one is you spend a lot\nof time with people that everyday they"
+    } ]
+  }, {
+    "tStartMs": 2842888,
+    "dDurationMs": 2082,
+    "segs": [ {
+      "utf8": "are going into the office."
+    } ]
+  }, {
+    "tStartMs": 2844970,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "And they are running into\nall of these problems."
+    } ]
+  }, {
+    "tStartMs": 2847120,
+    "dDurationMs": 1813,
+    "segs": [ {
+      "utf8": "And I would just go\ninterview like 100 people."
+    } ]
+  }, {
+    "tStartMs": 2848933,
+    "dDurationMs": 4271,
+    "segs": [ {
+      "utf8": "Just like walk me through your day,\nwhat are all the places where you are less"
+    } ]
+  }, {
+    "tStartMs": 2853204,
+    "dDurationMs": 4636,
+    "segs": [ {
+      "utf8": "effective, less efficient,\nhaving to do repetitive redundant work?"
+    } ]
+  }, {
+    "tStartMs": 2857840,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "And don't ask for technology problems,\njust listen to where they're spending"
+    } ]
+  }, {
+    "tStartMs": 2862480,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "their time and what processes do they\nkeep repeating over and over again."
+    } ]
+  }, {
+    "tStartMs": 2867390,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "And then you kind of start to imagine\nwell, how could software go and"
+    } ]
+  }, {
+    "tStartMs": 2870930,
+    "dDurationMs": 730,
+    "segs": [ {
+      "utf8": "attack that problem?"
+    } ]
+  }, {
+    "tStartMs": 2871660,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "How can software attack\nthe problem of meeting scheduling,"
+    } ]
+  }, {
+    "tStartMs": 2874980,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "not a big market but one space."
+    } ]
+  }, {
+    "tStartMs": 2876840,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "How could software attack\nthe problem of payroll?"
+    } ]
+  }, {
+    "tStartMs": 2880120,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "How could software attack\nthe problem of expense reporting?"
+    } ]
+  }, {
+    "tStartMs": 2883250,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "All these kind of things."
+    } ]
+  }, {
+    "tStartMs": 2884570,
+    "dDurationMs": 4155,
+    "segs": [ {
+      "utf8": "Are the drudgery of working\ninside of a big company."
+    } ]
+  }, {
+    "tStartMs": 2888725,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "But if you haven't worked in one of those\nbig companies, you at least have to get as"
+    } ]
+  }, {
+    "tStartMs": 2892175,
+    "dDurationMs": 3204,
+    "segs": [ {
+      "utf8": "much information as you can from people\nthat do work in those big companies."
+    } ]
+  }, {
+    "tStartMs": 2895379,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "And then you can start to see patterns\nof this seems like a really big problem."
+    } ]
+  }, {
+    "tStartMs": 2899950,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "And in our case, if you had\ninterviewed clients or people that"
+    } ]
+  }, {
+    "tStartMs": 2905070,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "worked in big enterprises 15 years ago and\nyou said, walk me through your day."
+    } ]
+  }, {
+    "tStartMs": 2909720,
+    "dDurationMs": 3249,
+    "segs": [ {
+      "utf8": "I think you would have eventually spotted\nhow much time is wasted when people"
+    } ]
+  }, {
+    "tStartMs": 2912969,
+    "dDurationMs": 3569,
+    "segs": [ {
+      "utf8": "are working with their documents, and\nthey're trying to share their documents."
+    } ]
+  }, {
+    "tStartMs": 2916538,
+    "dDurationMs": 1791,
+    "segs": [ {
+      "utf8": "And they're trying to access their\ndocuments from different devices."
+    } ]
+  }, {
+    "tStartMs": 2918329,
+    "dDurationMs": 2522,
+    "segs": [ {
+      "utf8": "If you really peeled it apart, and\nyou asked all the right questions,"
+    } ]
+  }, {
+    "tStartMs": 2920851,
+    "dDurationMs": 2199,
+    "segs": [ {
+      "utf8": "you would have actually\ndiscovered this problem."
+    } ]
+  }, {
+    "tStartMs": 2923050,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "We discovered it because of what we were\ndoing in our personal lives in college."
+    } ]
+  }, {
+    "tStartMs": 2926790,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "But you would have also discovered it\nby just understanding where people"
+    } ]
+  }, {
+    "tStartMs": 2929640,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "are spending time in the work place."
+    } ]
+  }, {
+    "tStartMs": 2931120,
+    "dDurationMs": 3004,
+    "segs": [ {
+      "utf8": "And then saying hey wait a second that\ndoesn't make sense, because technology"
+    } ]
+  }, {
+    "tStartMs": 2934124,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "today could solve that problem way better\nthan what they are getting as solutions."
+    } ]
+  }, {
+    "tStartMs": 2937474,
+    "dDurationMs": 1106,
+    "segs": [ {
+      "utf8": "And so you can just,"
+    } ]
+  }, {
+    "tStartMs": 2938580,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "as soon as you find that gap that's\nwhere you know you can build a company."
+    } ]
+  }, {
+    "tStartMs": 2945190,
+    "dDurationMs": 4494,
+    "segs": [ {
+      "utf8": "\u003e\u003e I was wondering like you\nmentioned about writing the pathway,"
+    } ]
+  }, {
+    "tStartMs": 2949684,
+    "dDurationMs": 4168,
+    "segs": [ {
+      "utf8": "[INAUDIBLE] what do you think\nis the biggest high point now?"
+    } ]
+  }, {
+    "tStartMs": 2953852,
+    "dDurationMs": 5774,
+    "segs": [ {
+      "utf8": "\u003e\u003e Well it's not BitCoin, so\nsorry to all the BitCoin startups."
+    } ]
+  }, {
+    "tStartMs": 2959626,
+    "dDurationMs": 3894,
+    "segs": [ {
+      "utf8": "BitCoin could be up in the top five or\nsomething, but you know, I don't want to"
+    } ]
+  }, {
+    "tStartMs": 2963520,
+    "dDurationMs": 3369,
+    "segs": [ {
+      "utf8": "offend all the BitCoin people, so\nI'm going to get like hate mail."
+    } ]
+  }, {
+    "tStartMs": 2966889,
+    "dDurationMs": 3826,
+    "segs": [ {
+      "utf8": "Can we edit that part out\nabout my attack on BitCoin?"
+    } ]
+  }, {
+    "tStartMs": 2970715,
+    "dDurationMs": 4081,
+    "segs": [ {
+      "utf8": "So, I'm going to say\na bunch of the trends,"
+    } ]
+  }, {
+    "tStartMs": 2974796,
+    "dDurationMs": 6777,
+    "segs": [ {
+      "utf8": "I don't know how to rank order them but\nobviously AR/VR is a big one."
+    } ]
+  }, {
+    "tStartMs": 2981573,
+    "dDurationMs": 4767,
+    "segs": [ {
+      "utf8": "I think AR/VR is It's in a challenging\nspot because we don't have ambiguous"
+    } ]
+  }, {
+    "tStartMs": 2986340,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "devices yet."
+    } ]
+  }, {
+    "tStartMs": 2987860,
+    "dDurationMs": 3671,
+    "segs": [ {
+      "utf8": "And so the question is,\nis ARVR like mobile was 12 years ago or"
+    } ]
+  }, {
+    "tStartMs": 2991531,
+    "dDurationMs": 2163,
+    "segs": [ {
+      "utf8": "is it still another five years away."
+    } ]
+  }, {
+    "tStartMs": 2993694,
+    "dDurationMs": 4158,
+    "segs": [ {
+      "utf8": "The last thing you want to do is\nbe the mobile start up of 2001,"
+    } ]
+  }, {
+    "tStartMs": 2997852,
+    "dDurationMs": 2003,
+    "segs": [ {
+      "utf8": "because those start ups died."
+    } ]
+  }, {
+    "tStartMs": 2999855,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "So, and it's actually really hard to\npredict these things, so I don't have any"
+    } ]
+  }, {
+    "tStartMs": 3003095,
+    "dDurationMs": 3335,
+    "segs": [ {
+      "utf8": "advice on like how do you predict if\nit's actually going to happen or not."
+    } ]
+  }, {
+    "tStartMs": 3006430,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "But there was a bunch of mobile companies,\nand funny enough Sam"
+    } ]
+  }, {
+    "tStartMs": 3010860,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "would have good stories around this\nback in 2004, building a mobile company."
+    } ]
+  }, {
+    "tStartMs": 3015380,
+    "dDurationMs": 3170,
+    "segs": [ {
+      "utf8": "And how hard it was because\nyou didn't have the iPhone."
+    } ]
+  }, {
+    "tStartMs": 3018550,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "And so before the iPhone,\nit really sucked being in mobile."
+    } ]
+  }, {
+    "tStartMs": 3021640,
+    "dDurationMs": 3277,
+    "segs": [ {
+      "utf8": "And that's kind of the state of things\nright now if you're building ARVR,"
+    } ]
+  }, {
+    "tStartMs": 3024917,
+    "dDurationMs": 2302,
+    "segs": [ {
+      "utf8": "which is like,\nwe know this is probably the future."
+    } ]
+  }, {
+    "tStartMs": 3027219,
+    "dDurationMs": 2675,
+    "segs": [ {
+      "utf8": "We don't know if we're looking\nat the right era of it yet, so"
+    } ]
+  }, {
+    "tStartMs": 3029894,
+    "dDurationMs": 1896,
+    "segs": [ {
+      "utf8": "that would be the one caveat I'd just say."
+    } ]
+  }, {
+    "tStartMs": 3031790,
+    "dDurationMs": 3438,
+    "segs": [ {
+      "utf8": "It's going to be the future,\nwe don't know exactly when."
+    } ]
+  }, {
+    "tStartMs": 3035228,
+    "dDurationMs": 3402,
+    "segs": [ {
+      "utf8": "AI is a massive tech trend."
+    } ]
+  }, {
+    "tStartMs": 3038630,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "It doesn't necessarily benefit\nthough startups versus incumbent."
+    } ]
+  }, {
+    "tStartMs": 3042380,
+    "dDurationMs": 2616,
+    "segs": [ {
+      "utf8": "It's going to be more\npervasive than that so"
+    } ]
+  }, {
+    "tStartMs": 3044996,
+    "dDurationMs": 5007,
+    "segs": [ {
+      "utf8": "I don't know how to necessarily use it as\nan advantage over an incumbent because"
+    } ]
+  }, {
+    "tStartMs": 3050003,
+    "dDurationMs": 4807,
+    "segs": [ {
+      "utf8": "the incumbents are actually almost\nsuperior in this technology right now."
+    } ]
+  }, {
+    "tStartMs": 3054810,
+    "dDurationMs": 4077,
+    "segs": [ {
+      "utf8": "Let's see, you can always expect the cost\nof computing is just going to continue"
+    } ]
+  }, {
+    "tStartMs": 3058887,
+    "dDurationMs": 503,
+    "segs": [ {
+      "utf8": "to drop."
+    } ]
+  }, {
+    "tStartMs": 3059390,
+    "dDurationMs": 1905,
+    "segs": [ {
+      "utf8": "So we thought that was\na trend 12 years ago."
+    } ]
+  }, {
+    "tStartMs": 3061295,
+    "dDurationMs": 3682,
+    "segs": [ {
+      "utf8": "Well, It hasn't gone away and it's\nactually more powerful than ever before."
+    } ]
+  }, {
+    "tStartMs": 3064977,
+    "dDurationMs": 3073,
+    "segs": [ {
+      "utf8": "But I think there's some pretty cool\nthings, like as an example, and"
+    } ]
+  }, {
+    "tStartMs": 3068050,
+    "dDurationMs": 2359,
+    "segs": [ {
+      "utf8": "I might have to change my\nown even definition of this."
+    } ]
+  }, {
+    "tStartMs": 3070409,
+    "dDurationMs": 2751,
+    "segs": [ {
+      "utf8": "Of thinking about\nthe compounding of two trends."
+    } ]
+  }, {
+    "tStartMs": 3073160,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "So for instance,"
+    } ]
+  }, {
+    "tStartMs": 3074030,
+    "dDurationMs": 4182,
+    "segs": [ {
+      "utf8": "AI and computing together are actually\nthe really powerful trend right now."
+    } ]
+  }, {
+    "tStartMs": 3078212,
+    "dDurationMs": 4702,
+    "segs": [ {
+      "utf8": "So Google just launched this new\nservice that does image recognition and"
+    } ]
+  }, {
+    "tStartMs": 3082914,
+    "dDurationMs": 4998,
+    "segs": [ {
+      "utf8": "video recognition, object\nrecognition inside images and video."
+    } ]
+  }, {
+    "tStartMs": 3087912,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "So just via an API, you can send\nGoogle an image or a video and"
+    } ]
+  }, {
+    "tStartMs": 3092232,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "it will tell you what's in that image or\nvideo."
+    } ]
+  }, {
+    "tStartMs": 3094862,
+    "dDurationMs": 5660,
+    "segs": [ {
+      "utf8": "So that would have taken like 100\nengineers five years ago to go build that."
+    } ]
+  }, {
+    "tStartMs": 3100522,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "And now you get it as\na simple API from Google."
+    } ]
+  }, {
+    "tStartMs": 3103402,
+    "dDurationMs": 2026,
+    "segs": [ {
+      "utf8": "So thinking about, wait a second."
+    } ]
+  }, {
+    "tStartMs": 3105428,
+    "dDurationMs": 3495,
+    "segs": [ {
+      "utf8": "What happens when you have a bunch of\nthese new services that are being created"
+    } ]
+  }, {
+    "tStartMs": 3108923,
+    "dDurationMs": 2847,
+    "segs": [ {
+      "utf8": "on our behalf from Google,\nAmazon, Microsoft, etc."
+    } ]
+  }, {
+    "tStartMs": 3111770,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "What's the new set of problems that\nwe could use those solutions and"
+    } ]
+  }, {
+    "tStartMs": 3115610,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "build software for."
+    } ]
+  }, {
+    "tStartMs": 3116420,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "So, maybe you build a company\nthat does security cameras."
+    } ]
+  }, {
+    "tStartMs": 3120790,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "That plugs into Google\ncomputer vision API."
+    } ]
+  }, {
+    "tStartMs": 3123780,
+    "dDurationMs": 4086,
+    "segs": [ {
+      "utf8": "Maybe you build a new way to navigate or\nsearch for images and"
+    } ]
+  }, {
+    "tStartMs": 3127866,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "data because of these API's."
+    } ]
+  }, {
+    "tStartMs": 3130000,
+    "dDurationMs": 3828,
+    "segs": [ {
+      "utf8": "So, there's a lot of the new problems,\nthat you wouldn't have even been able"
+    } ]
+  }, {
+    "tStartMs": 3133828,
+    "dDurationMs": 3538,
+    "segs": [ {
+      "utf8": "to see were a problem before you knew\nthat this technology was possible."
+    } ]
+  }, {
+    "tStartMs": 3137366,
+    "dDurationMs": 3051,
+    "segs": [ {
+      "utf8": "And so now you can start to look at the\nworld in a different way if you have kind"
+    } ]
+  }, {
+    "tStartMs": 3140417,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "of complete understanding of what all\nthose API's are that are out there now."
+    } ]
+  }, {
+    "tStartMs": 3144227,
+    "dDurationMs": 2383,
+    "segs": [ {
+      "utf8": "Maybe the last question, yeah."
+    } ]
+  }, {
+    "tStartMs": 3146610,
+    "dDurationMs": 3102,
+    "segs": [ {
+      "utf8": "\u003e\u003e I was wonder,\nwhat's your opinion, as a startup,"
+    } ]
+  }, {
+    "tStartMs": 3149712,
+    "dDurationMs": 4949,
+    "segs": [ {
+      "utf8": "using other enterprise softwares on your\nplatform, or just building up your own?"
+    } ]
+  }, {
+    "tStartMs": 3154661,
+    "dDurationMs": 899,
+    "segs": [ {
+      "utf8": "\u003e\u003e What's an example?"
+    } ]
+  }, {
+    "tStartMs": 3155560,
+    "dDurationMs": 3268,
+    "segs": [ {
+      "utf8": "\u003e\u003e So, I mean, so\nI guess servers are pretty obvious to use,"
+    } ]
+  }, {
+    "tStartMs": 3158828,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "but for instances money transactions,\nusing something for that."
+    } ]
+  }, {
+    "tStartMs": 3162648,
+    "dDurationMs": 2557,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\nDo you have something specific that maybe"
+    } ]
+  }, {
+    "tStartMs": 3165205,
+    "dDurationMs": 1346,
+    "segs": [ {
+      "utf8": "could be built versus."
+    } ]
+  }, {
+    "tStartMs": 3166551,
+    "dDurationMs": 4883,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, I think that the question\nis when do you decide what to"
+    } ]
+  }, {
+    "tStartMs": 3171434,
+    "dDurationMs": 5174,
+    "segs": [ {
+      "utf8": "build versus what to use other\ncompanies for and I think for us,"
+    } ]
+  }, {
+    "tStartMs": 3176608,
+    "dDurationMs": 6462,
+    "segs": [ {
+      "utf8": "I generally believe that anything\nthat is not your core competency."
+    } ]
+  }, {
+    "tStartMs": 3183070,
+    "dDurationMs": 3978,
+    "segs": [ {
+      "utf8": "You need to make sure that you're using\nthe best in class outside solution for."
+    } ]
+  }, {
+    "tStartMs": 3187048,
+    "dDurationMs": 3762,
+    "segs": [ {
+      "utf8": "And so, the moment that you realized."
+    } ]
+  }, {
+    "tStartMs": 3190810,
+    "dDurationMs": 3758,
+    "segs": [ {
+      "utf8": "I'm not going to be the best company at\npayments, you better be using Stripe or"
+    } ]
+  }, {
+    "tStartMs": 3194568,
+    "dDurationMs": 1715,
+    "segs": [ {
+      "utf8": "something else for that problem."
+    } ]
+  }, {
+    "tStartMs": 3196283,
+    "dDurationMs": 1757,
+    "segs": [ {
+      "utf8": "You shouldn't be building that yourself."
+    } ]
+  }, {
+    "tStartMs": 3198040,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "So, the last thing you want to do\nis spend any time as a company"
+    } ]
+  }, {
+    "tStartMs": 3201330,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "building out things that the market is\ngoing to solve better than you will and"
+    } ]
+  }, {
+    "tStartMs": 3205450,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "make sure that you are extremely\nclear on your core competency."
+    } ]
+  }, {
+    "tStartMs": 3208980,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "And I think this is\nactually where start-ups go"
+    } ]
+  }, {
+    "tStartMs": 3211350,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "sort of the wrong way a lot of times."
+    } ]
+  }, {
+    "tStartMs": 3212800,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "Is not getting crystal clear on\nwhat is the thing that we can do"
+    } ]
+  }, {
+    "tStartMs": 3216940,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "that the market is not going to go and\nbuild and commoditize?"
+    } ]
+  }, {
+    "tStartMs": 3221390,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "And what's interesting,"
+    } ]
+  }, {
+    "tStartMs": 3222760,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "and kind of we've learned this over the\nyears is that's not a static definition."
+    } ]
+  }, {
+    "tStartMs": 3227240,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "The market is always changing, and so"
+    } ]
+  }, {
+    "tStartMs": 3228810,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "your core competency might\nactually be changing you know,"
+    } ]
+  }, {
+    "tStartMs": 3232220,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "every couple of years, because you have to\nadapt with the realities of the market."
+    } ]
+  }, {
+    "tStartMs": 3236080,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "If I got back ten years ago or"
+    } ]
+  }, {
+    "tStartMs": 3237630,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "12 years ago,\nwe had that picture of the four of us."
+    } ]
+  }, {
+    "tStartMs": 3240760,
+    "dDurationMs": 1601,
+    "segs": [ {
+      "utf8": "We would go into data centers and"
+    } ]
+  }, {
+    "tStartMs": 3242361,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "we were building out our\nown storage infrastructure."
+    } ]
+  }, {
+    "tStartMs": 3245101,
+    "dDurationMs": 3589,
+    "segs": [ {
+      "utf8": "And we knew that it sucked that we\nwere building out our own storage"
+    } ]
+  }, {
+    "tStartMs": 3248690,
+    "dDurationMs": 1050,
+    "segs": [ {
+      "utf8": "infrastructure."
+    } ]
+  }, {
+    "tStartMs": 3249740,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "Because we knew somebody else could\nbe doing this better than us, but"
+    } ]
+  }, {
+    "tStartMs": 3252800,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "there was no other solution."
+    } ]
+  }, {
+    "tStartMs": 3254060,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "Fast forward to today, we have no\nproblem using Amazon for all of that,"
+    } ]
+  }, {
+    "tStartMs": 3257250,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "we have no illusion that that is somehow a\npoint of differentiation or value for us."
+    } ]
+  }, {
+    "tStartMs": 3262670,
+    "dDurationMs": 2432,
+    "segs": [ {
+      "utf8": "And so the moment that the rest\nof the market catches up and"
+    } ]
+  }, {
+    "tStartMs": 3265102,
+    "dDurationMs": 2242,
+    "segs": [ {
+      "utf8": "commoditizes something that\nyou used to be good at."
+    } ]
+  }, {
+    "tStartMs": 3267344,
+    "dDurationMs": 3506,
+    "segs": [ {
+      "utf8": "You need to get away from that part\nof the market as fast as possible."
+    } ]
+  }, {
+    "tStartMs": 3270850,
+    "dDurationMs": 1418,
+    "segs": [ {
+      "utf8": "Cool, all right, I gotta."
+    } ]
+  }, {
+    "tStartMs": 3272268,
+    "dDurationMs": 692,
+    "segs": [ {
+      "utf8": "Good luck guys."
+    } ]
+  }, {
+    "tStartMs": 3272960,
+    "dDurationMs": 1221,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]\n\u003e\u003e Take care."
+    } ]
+  } ]
+}

@@ -1,0 +1,4153 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 10750,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "I am Aaron Harris. I'm one of the partners at y combinator [I've]"
+    } ]
+  }, {
+    "tStartMs": 15260,
+    "dDurationMs": 3949,
+    "segs": [ {
+      "utf8": "Been working at Yc for a while, and I've gotten to fund a lot of companies"
+    } ]
+  }, {
+    "tStartMs": 19210,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "And I've gotten to see a lot of companies, Raise money"
+    } ]
+  }, {
+    "tStartMs": 22880,
+    "dDurationMs": 5660,
+    "segs": [ {
+      "utf8": "Everything from seeds to aids to DC's to weirdo in between rounds"
+    } ]
+  }, {
+    "tStartMs": 29000,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "So I'm really looking forward to sharing some of those lessons, but mostly I really want to learn and chat with"
+    } ]
+  }, {
+    "tStartMs": 34940,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "my"
+    } ]
+  }, {
+    "tStartMs": 37160,
+    "dDurationMs": 5930,
+    "segs": [ {
+      "utf8": "My guests over here Jeff lee from Sequoia just you want to introduce yourself sure I'm Jeff"
+    } ]
+  }, {
+    "tStartMs": 43460,
+    "dDurationMs": 2599,
+    "segs": [ {
+      "utf8": "Back in 2004 I was sitting are you guys?"
+    } ]
+  }, {
+    "tStartMs": 47030,
+    "dDurationMs": 2029,
+    "segs": [ {
+      "utf8": "Taking I think I took databases in this room"
+    } ]
+  }, {
+    "tStartMs": 49059,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "But I [said] a computer science and then went to google or I was at p.m.. For Google maps and then"
+    } ]
+  }, {
+    "tStartMs": 55940,
+    "dDurationMs": 5630,
+    "segs": [ {
+      "utf8": "Co-founded a company called polyvore. I'm ceo there and then in the last six months"
+    } ]
+  }, {
+    "tStartMs": 61570,
+    "dDurationMs": 2909,
+    "segs": [ {
+      "utf8": "I am now at Sequoia capital as a partner"
+    } ]
+  }, {
+    "tStartMs": 66140,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "so Sequoia is a"
+    } ]
+  }, {
+    "tStartMs": 68960,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "reasonably [Well-known] venture Capitalist firm"
+    } ]
+  }, {
+    "tStartMs": 72380,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "It's actually one of the first firms in the Valley one of longest-running and probably the most successful"
+    } ]
+  }, {
+    "tStartMs": 79190,
+    "dDurationMs": 6529,
+    "segs": [ {
+      "utf8": "What have you learned in just six months? [I] guess about the people coming in the door what?"
+    } ]
+  }, {
+    "tStartMs": 86450,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "What distinguishes off the bat people who were?"
+    } ]
+  }, {
+    "tStartMs": 89780,
+    "dDurationMs": 1819,
+    "segs": [ {
+      "utf8": "Succeeding or we're going to succeed in fundraising"
+    } ]
+  }, {
+    "tStartMs": 91599,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "What do you want to see? Yeah?"
+    } ]
+  }, {
+    "tStartMs": 92899,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "so part of the"
+    } ]
+  }, {
+    "tStartMs": 94729,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "What we look for it to the [Coi] is we're looking for really daring founders who want to build really legendary companies?"
+    } ]
+  }, {
+    "tStartMs": 99520,
+    "dDurationMs": 5669,
+    "segs": [ {
+      "utf8": "so it's quite we backed folks like Apple Google Yahoo airbnb Dropbox and"
+    } ]
+  }, {
+    "tStartMs": 106819,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "Stripe so part of what we look for is a founder"
+    } ]
+  }, {
+    "tStartMs": 110770,
+    "dDurationMs": 3899,
+    "segs": [ {
+      "utf8": "Who's special in some way or some unique insight and for me in particular because?"
+    } ]
+  }, {
+    "tStartMs": 114979,
+    "dDurationMs": 5900,
+    "segs": [ {
+      "utf8": "You know plea poly war was at eight and a half year journey of crazy highs and crazy lows it gets. It's really hard"
+    } ]
+  }, {
+    "tStartMs": 120880,
+    "dDurationMs": 3239,
+    "segs": [ {
+      "utf8": "It's just right off the bat like the odds are against you it's a rational"
+    } ]
+  }, {
+    "tStartMs": 124280,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "Somewhat irrational to start a company because the odds are so bad so you need to have a lot of grit"
+    } ]
+  }, {
+    "tStartMs": 129140,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "So that's definitely something we look for"
+    } ]
+  }, {
+    "tStartMs": 131720,
+    "dDurationMs": 6050,
+    "segs": [ {
+      "utf8": "And then I think one of the other things is a really clear understanding of the problem. You're trying to solve right?"
+    } ]
+  }, {
+    "tStartMs": 137770,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "I think that's that's something that really distinguishes people"
+    } ]
+  }, {
+    "tStartMs": 139930,
+    "dDurationMs": 5039,
+    "segs": [ {
+      "utf8": "I think a lot of people spend time pitching the solution, but they don't really explain the problem"
+    } ]
+  }, {
+    "tStartMs": 144970,
+    "dDurationMs": 4679,
+    "segs": [ {
+      "utf8": "And it should be so crisp and clear what the problem is that you're solving that the solution almost just flows"
+    } ]
+  }, {
+    "tStartMs": 150350,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "Then the third thing we look for is"
+    } ]
+  }, {
+    "tStartMs": 152330,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "ideally you're working in a really really big market where there's line of sight to look billion dollars [of]"
+    } ]
+  }, {
+    "tStartMs": 156980,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "Market cap so those are some of [the] [things] [that] we look for all right?"
+    } ]
+  }, {
+    "tStartMs": 159610,
+    "dDurationMs": 3929,
+    "segs": [ {
+      "utf8": "So for me that breaks down into like in three different areas right? There's the"
+    } ]
+  }, {
+    "tStartMs": 164150,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "qualities of the founder right in terms of the grit"
+    } ]
+  }, {
+    "tStartMs": 167810,
+    "dDurationMs": 2839,
+    "segs": [ {
+      "utf8": "Then there's something that that bridges quality and the problem"
+    } ]
+  }, {
+    "tStartMs": 170650,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "Which is the problem the way to explain it and then the third thing is just how big that opportunity, so let's take"
+    } ]
+  }, {
+    "tStartMs": 176380,
+    "dDurationMs": 4139,
+    "segs": [ {
+      "utf8": "let's take you through those so when I think about the first one that's huge right this concept of grit and"
+    } ]
+  }, {
+    "tStartMs": 181490,
+    "dDurationMs": 5479,
+    "segs": [ {
+      "utf8": "It's really hard to assess that in someone. I mean you look see someone on the street. You don't know if they're tall"
+    } ]
+  }, {
+    "tStartMs": 187760,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "You know they may tell you a little bit about their lives"
+    } ]
+  }, {
+    "tStartMs": 189940,
+    "dDurationMs": 3569,
+    "segs": [ {
+      "utf8": "Maybe that tells you they're tough yeah, I know how we think about it"
+    } ]
+  }, {
+    "tStartMs": 194360,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "We we look at people"
+    } ]
+  }, {
+    "tStartMs": 195910,
+    "dDurationMs": 5669,
+    "segs": [ {
+      "utf8": "We actually want to see how founders interact right we see how founders talk to each other and how they think about the idea?"
+    } ]
+  }, {
+    "tStartMs": 201860,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "That they're working on and what they've actually done in the past have they demonstrated"
+    } ]
+  }, {
+    "tStartMs": 207830,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "fortitude"
+    } ]
+  }, {
+    "tStartMs": 209989,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "And toughness, how do you how do you judge it that you spend more time with the founders usually before?"
+    } ]
+  }, {
+    "tStartMs": 216350,
+    "dDurationMs": 5299,
+    "segs": [ {
+      "utf8": "Investing are there tests that you make them well if you drop them in [the] middle of a forest with a knife"
+    } ]
+  }, {
+    "tStartMs": 222380,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "both one"
+    } ]
+  }, {
+    "tStartMs": 225350,
+    "dDurationMs": 6229,
+    "segs": [ {
+      "utf8": "You know I think grit can come from a lot of different places right like it could come [from] you having for [example]"
+    } ]
+  }, {
+    "tStartMs": 231580,
+    "dDurationMs": 1659,
+    "segs": [ {
+      "utf8": "we often ask about the"
+    } ]
+  }, {
+    "tStartMs": 233239,
+    "dDurationMs": 5630,
+    "segs": [ {
+      "utf8": "Inspiration for the company right is it something that you're really passionate about that drive you that you have to solve this problem"
+    } ]
+  }, {
+    "tStartMs": 238870,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "Or there's something you just thought would be a good business idea, but like getting through the roller coaster"
+    } ]
+  }, {
+    "tStartMs": 244780,
+    "dDurationMs": 4019,
+    "segs": [ {
+      "utf8": "You mean it needs to be there's got to be something that gets you through each of those really difficult moments"
+    } ]
+  }, {
+    "tStartMs": 248799,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "So sometimes it's because you just care about the problems so much, and there's an inspiring story"
+    } ]
+  }, {
+    "tStartMs": 252850,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "They're like you're solving a problem"
+    } ]
+  }, {
+    "tStartMs": 254530,
+    "dDurationMs": 6690,
+    "segs": [ {
+      "utf8": "You have your family had something that shakes you in your life, so [that] that's one form of grit then there's like"
+    } ]
+  }, {
+    "tStartMs": 261220,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "You said there's people who have [demonstrated]"
+    } ]
+  }, {
+    "tStartMs": 264830,
+    "dDurationMs": 6019,
+    "segs": [ {
+      "utf8": "Continued ability to like just run through walls and break down problems and sometimes [that] shows up in Previous work history [previous]"
+    } ]
+  }, {
+    "tStartMs": 271100,
+    "dDurationMs": 4759,
+    "segs": [ {
+      "utf8": "Things that they've done and then there's also another form of grit. Which is just I mean sometimes it shows up in"
+    } ]
+  }, {
+    "tStartMs": 276470,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "Completely naive optimism, and so sometimes it's almost better to be a little"
+    } ]
+  }, {
+    "tStartMs": 281510,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "Naive anemic about something because you don't know how hard it"
+    } ]
+  }, {
+    "tStartMs": 284600,
+    "dDurationMs": 5579,
+    "segs": [ {
+      "utf8": "Can you just keep going is just very positive outlook and sometimes it comes from like a chip on your shoulder"
+    } ]
+  }, {
+    "tStartMs": 290180,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "We just like we need [to] prove yourself like if something is driving you"
+    } ]
+  }, {
+    "tStartMs": 293310,
+    "dDurationMs": 3949,
+    "segs": [ {
+      "utf8": "Underestimated your whole life and so you just keep going to [come] desire to prove yourself"
+    } ]
+  }, {
+    "tStartMs": 297260,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "so those are some of the different forms that [grit] can take or the"
+    } ]
+  }, {
+    "tStartMs": 301230,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "Founder"
+    } ]
+  }, {
+    "tStartMs": 302310,
+    "dDurationMs": 4339,
+    "segs": [ {
+      "utf8": "How do the founder convince you that they have those things do they tell you the story?"
+    } ]
+  }, {
+    "tStartMs": 307620,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "Okay, so we always try to dig in and try to find out what the inspiration for the company is so that's that often did"
+    } ]
+  }, {
+    "tStartMs": 312590,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "Kelly\nand then you just [with] your interactions with someone you can kind of"
+    } ]
+  }, {
+    "tStartMs": 315600,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "Start to ask them about their background what they did before"
+    } ]
+  }, {
+    "tStartMs": 318090,
+    "dDurationMs": 4789,
+    "segs": [ {
+      "utf8": "You know is this they some people with starting companies from an early age some people?"
+    } ]
+  }, {
+    "tStartMs": 323820,
+    "dDurationMs": 1610,
+    "segs": [ {
+      "utf8": "Have worked on multiple businesses"
+    } ]
+  }, {
+    "tStartMs": 325430,
+    "dDurationMs": 3059,
+    "segs": [ {
+      "utf8": "Those are some small signs, but the end of the day a lot of is also"
+    } ]
+  }, {
+    "tStartMs": 328490,
+    "dDurationMs": 6360,
+    "segs": [ {
+      "utf8": "Just sounds like for the investor that you're working with and whether they see themselves working because you have to remember like great companies take"
+    } ]
+  }, {
+    "tStartMs": 335070,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "You know I think on average it takes about eight years to exit"
+    } ]
+  }, {
+    "tStartMs": 337820,
+    "dDurationMs": 7500,
+    "segs": [ {
+      "utf8": "So when you and your founder when you beckett, okay, the ipo is now something like 11 years yeah, I meant exit"
+    } ]
+  }, {
+    "tStartMs": 345320,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "So even [just] a quick write"
+    } ]
+  }, {
+    "tStartMs": 347100,
+    "dDurationMs": 5779,
+    "segs": [ {
+      "utf8": "But you know it's you're partnering with a person who you're going to be like you're it's a long-term relationship"
+    } ]
+  }, {
+    "tStartMs": 352890,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "You're getting into especially what you start to get to your series a and B"
+    } ]
+  }, {
+    "tStartMs": 356940,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "So you want to find someone who you have good fit [with] like? It's almost like you're"
+    } ]
+  }, {
+    "tStartMs": 361110,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "Just someone can be married to for 10 years except can't get [divorce] because very hard to"
+    } ]
+  }, {
+    "tStartMs": 364950,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "Like you [can] kick your investors off your cap table very easily so something. They're really important to think about as you prioritize"
+    } ]
+  }, {
+    "tStartMs": 371460,
+    "dDurationMs": 5809,
+    "segs": [ {
+      "utf8": "Picking an investor, so you kind of have to spend a little bit of that time I guess dating and getting to know each other"
+    } ]
+  }, {
+    "tStartMs": 377880,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "Like cents, that's a super good point this idea that you can't kick someone off the cap table"
+    } ]
+  }, {
+    "tStartMs": 383580,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "People I think often cavalierly take money"
+    } ]
+  }, {
+    "tStartMs": 386760,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Because they say oh look I just need some money. Oh this person offered me money"
+    } ]
+  }, {
+    "tStartMs": 390560,
+    "dDurationMs": 4109,
+    "segs": [ {
+      "utf8": "We can always get these questions from founder saying oh this random person"
+    } ]
+  }, {
+    "tStartMs": 395130,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "Just offered me 10 50 100 200 thousand dollars like people do crazy things"
+    } ]
+  }, {
+    "tStartMs": 400280,
+    "dDurationMs": 7500,
+    "segs": [ {
+      "utf8": "I'm fat leading and one of the hardest things to do at seed at a at B is decide"
+    } ]
+  }, {
+    "tStartMs": 408510,
+    "dDurationMs": 3619,
+    "segs": [ {
+      "utf8": "Who it is that you're going to take money from now? I'd say"
+    } ]
+  }, {
+    "tStartMs": 413070,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "If you get to decide you're actually in pretty a pretty good situation because the first rule is"
+    } ]
+  }, {
+    "tStartMs": 418300,
+    "dDurationMs": 2509,
+    "segs": [ {
+      "utf8": "Get the money you need to run your business now"
+    } ]
+  }, {
+    "tStartMs": 420810,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "If there are more people offering you money, then you theoretically have room for then you start to get choosing"
+    } ]
+  }, {
+    "tStartMs": 428170,
+    "dDurationMs": 5419,
+    "segs": [ {
+      "utf8": "How do you build a competitive dynamic in a round? How do you get people interested now?"
+    } ]
+  }, {
+    "tStartMs": 433590,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "You're all hopefully"
+    } ]
+  }, {
+    "tStartMs": 434770,
+    "dDurationMs": 4639,
+    "segs": [ {
+      "utf8": "Starting small companies and that are going to be startups that are going to get big so one day you're going to want to go"
+    } ]
+  }, {
+    "tStartMs": 439410,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "out and convince a whole bunch of people you're going to be the next Google, so"
+    } ]
+  }, {
+    "tStartMs": 444460,
+    "dDurationMs": 3979,
+    "segs": [ {
+      "utf8": "How do you build a competitive dynamic in that fundraising?"
+    } ]
+  }, {
+    "tStartMs": 449110,
+    "dDurationMs": 5479,
+    "segs": [ {
+      "utf8": "So I think first of all you you can't go into fundraising as like a casual side thing that you do"
+    } ]
+  }, {
+    "tStartMs": 454780,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "[20%] it's actually better to just be really dedicated to it and just like all right"
+    } ]
+  }, {
+    "tStartMs": 458070,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "I know it sucks because I have to step away from running my business"
+    } ]
+  }, {
+    "tStartMs": 461670,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "But I'm going to go all in and just work on this process"
+    } ]
+  }, {
+    "tStartMs": 464160,
+    "dDurationMs": 3089,
+    "segs": [ {
+      "utf8": "And you kind of think about it as the process and time it so you have conversations"
+    } ]
+  }, {
+    "tStartMs": 467350,
+    "dDurationMs": 3709,
+    "segs": [ {
+      "utf8": "At the right time and I think you want to prioritize like"
+    } ]
+  }, {
+    "tStartMs": 471580,
+    "dDurationMs": 3709,
+    "segs": [ {
+      "utf8": "the people that you [talk] to based on how much you want to work with them time sort of"
+    } ]
+  }, {
+    "tStartMs": 475510,
+    "dDurationMs": 3229,
+    "segs": [ {
+      "utf8": "Maybe the Likelihood that you might be able to and just work your way through"
+    } ]
+  }, {
+    "tStartMs": 478740,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "But you know you can also just kind of tell I think when you have"
+    } ]
+  }, {
+    "tStartMs": 482140,
+    "dDurationMs": 4549,
+    "segs": [ {
+      "utf8": "Conversations with investors like this is someone who I can imagine working with for the next [ten] years"
+    } ]
+  }, {
+    "tStartMs": 486690,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "This is someone who I cannot visit, but you'll start to feel that click"
+    } ]
+  }, {
+    "tStartMs": 490660,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "but you really just it's all about timing it together and almost running almost if you're trying to run a"
+    } ]
+  }, {
+    "tStartMs": 495640,
+    "dDurationMs": 2659,
+    "segs": [ {
+      "utf8": "competitive process right and you have to I think be subtle about"
+    } ]
+  }, {
+    "tStartMs": 498580,
+    "dDurationMs": 5059,
+    "segs": [ {
+      "utf8": "Letting people know when trying to set timelines and milestones like you know, I'm hoping to get this done by this date"
+    } ]
+  }, {
+    "tStartMs": 503670,
+    "dDurationMs": 4769,
+    "segs": [ {
+      "utf8": "[I] think being clear about your expectations helps a lot setting that timeline saying I'm going into"
+    } ]
+  }, {
+    "tStartMs": 508720,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "Second conversations like a few of them this week"
+    } ]
+  }, {
+    "tStartMs": 511260,
+    "dDurationMs": 3419,
+    "segs": [ {
+      "utf8": "And then you know I've got just keeping everyone informed of the timing so that you've got you"
+    } ]
+  }, {
+    "tStartMs": 514930,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "Create as much as possible that competitive situation"
+    } ]
+  }, {
+    "tStartMs": 517320,
+    "dDurationMs": 5609,
+    "segs": [ {
+      "utf8": "I think that that turning this into a process [turning] fundraising into a process is something a lot of people ignore"
+    } ]
+  }, {
+    "tStartMs": 523210,
+    "dDurationMs": 5599,
+    "segs": [ {
+      "utf8": "Because they want to believe the stories of oh you know I just happen to pitch this person"
+    } ]
+  }, {
+    "tStartMs": 528810,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "We hit it off and all of a sudden. They gave me this money, and it was amazing"
+    } ]
+  }, {
+    "tStartMs": 532480,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "But the way to do this is actually build a spreadsheet"
+    } ]
+  }, {
+    "tStartMs": 535260,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "It's say it seems crazy"
+    } ]
+  }, {
+    "tStartMs": 536940,
+    "dDurationMs": 5729,
+    "segs": [ {
+      "utf8": "But put every single person you want to talk to in that spreadsheet and note when you reached out to them"
+    } ]
+  }, {
+    "tStartMs": 543470,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "What their response was when you met with them with the result of that conversation with?"
+    } ]
+  }, {
+    "tStartMs": 547080,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "probability weights those"
+    } ]
+  }, {
+    "tStartMs": 548160,
+    "dDurationMs": 2989,
+    "segs": [ {
+      "utf8": "conversations both by how much they're likely to give you and the"
+    } ]
+  }, {
+    "tStartMs": 551220,
+    "dDurationMs": 4849,
+    "segs": [ {
+      "utf8": "Likelihood that they're going to give you that money and then you can start to decide who you [want] to spend time on"
+    } ]
+  }, {
+    "tStartMs": 556170,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "and now this changes between the seed in the a in terms of the time that you expect, so if you're talking to angels"
+    } ]
+  }, {
+    "tStartMs": 562290,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "one or two meetings"
+    } ]
+  }, {
+    "tStartMs": 564750,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "Coffees right you need to have like some sort of will actually will talk about dec in a second"
+    } ]
+  }, {
+    "tStartMs": 569810,
+    "dDurationMs": 4349,
+    "segs": [ {
+      "utf8": "We don't need that much material for pitching an angel if you're going in pitching series a funds like Sequoia"
+    } ]
+  }, {
+    "tStartMs": 575280,
+    "dDurationMs": 7190,
+    "segs": [ {
+      "utf8": "[you] have to have a lot more together right? And you have to be ready for longer conversations that are more in Depth. I"
+    } ]
+  }, {
+    "tStartMs": 583080,
+    "dDurationMs": 6380,
+    "segs": [ {
+      "utf8": "Really though I think [the] the line between seed and a is kind of blurring as they're shifting over the years, so"
+    } ]
+  }, {
+    "tStartMs": 589950,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "polyvore raised our series a in"
+    } ]
+  }, {
+    "tStartMs": 593160,
+    "dDurationMs": 3409,
+    "segs": [ {
+      "utf8": "2007 and that was a two and a half million dollar out or two point six"
+    } ]
+  }, {
+    "tStartMs": 596570,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "I think now that seems more like a C"
+    } ]
+  }, {
+    "tStartMs": 599060,
+    "dDurationMs": 4259,
+    "segs": [ {
+      "utf8": "So I think it can bleed I wouldn't I would I think when you're doing pre state?"
+    } ]
+  }, {
+    "tStartMs": 603320,
+    "dDurationMs": 5580,
+    "segs": [ {
+      "utf8": "It's definitely more than angels, but there are plenty of micro VCS as well as firms like Sequoia that participate at the seed stage"
+    } ]
+  }, {
+    "tStartMs": 608900,
+    "dDurationMs": 6450,
+    "segs": [ {
+      "utf8": "so just you know you have to be more buttoned up like the more like I think the larger the [fun-sized] but"
+    } ]
+  }, {
+    "tStartMs": 616410,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "It is interesting I've definitely noticed a huge shift in"
+    } ]
+  }, {
+    "tStartMs": 620220,
+    "dDurationMs": 4669,
+    "segs": [ {
+      "utf8": "The size of rounds getting bigger and bigger, and then they're starting to be called as later"
+    } ]
+  }, {
+    "tStartMs": 624900,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "what used to be a b is is a"
+    } ]
+  }, {
+    "tStartMs": 627120,
+    "dDurationMs": 2269,
+    "segs": [ {
+      "utf8": "[write] the price at which. They're done is more equivalent"
+    } ]
+  }, {
+    "tStartMs": 629570,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "I mean seeds are now being done at prices that are significantly higher [than] a is. We're done even three [years] ago now"
+    } ]
+  }, {
+    "tStartMs": 635420,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "That's not always the case right that happens to be the case in the hot house of Silicon Valley"
+    } ]
+  }, {
+    "tStartMs": 640020,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Especially [if] you're [doing] something like yc"
+    } ]
+  }, {
+    "tStartMs": 642390,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "Prices will be higher than they might be otherwise or if you're you know a well-known founder things like that"
+    } ]
+  }, {
+    "tStartMs": 647820,
+    "dDurationMs": 4429,
+    "segs": [ {
+      "utf8": "But I think people who get hung up on the amount of money"
+    } ]
+  }, {
+    "tStartMs": 652250,
+    "dDurationMs": 5160,
+    "segs": [ {
+      "utf8": "You're raising or the price at [which] you raise are doing a disservice to the company so we talked about this the other day"
+    } ]
+  }, {
+    "tStartMs": 657810,
+    "dDurationMs": 4969,
+    "segs": [ {
+      "utf8": "That people come in like oh, I have to raise five million at fifteen for my feet. Why?"
+    } ]
+  }, {
+    "tStartMs": 663330,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "Right you're actually probably hurting the chances of your company by raising too much money too fast"
+    } ]
+  }, {
+    "tStartMs": 668430,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "Because you're setting the hurdles for your company way too high"
+    } ]
+  }, {
+    "tStartMs": 671250,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "You're not in some competition to try to have the biggest valuation right like you need to"
+    } ]
+  }, {
+    "tStartMs": 675600,
+    "dDurationMs": 3379,
+    "segs": [ {
+      "utf8": "Independent of everyone else in the market all your competitors like you need to think about"
+    } ]
+  }, {
+    "tStartMs": 679230,
+    "dDurationMs": 6710,
+    "segs": [ {
+      "utf8": "What is the business plan that you have what are the milestones you need to achieve kind of you know at and then?"
+    } ]
+  }, {
+    "tStartMs": 685940,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "What's maybe 12 to 18 months of runway or what's the money you could use to?"
+    } ]
+  }, {
+    "tStartMs": 689790,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "Accelerate that plan right think about it that way and then you know try to minimize dilution, right?"
+    } ]
+  }, {
+    "tStartMs": 694760,
+    "dDurationMs": 4679,
+    "segs": [ {
+      "utf8": "But the end of the day like if you're going to be worth billions of dollars or hundreds of millions of dollars?"
+    } ]
+  }, {
+    "tStartMs": 700050,
+    "dDurationMs": 7460,
+    "segs": [ {
+      "utf8": "Though sometimes people over optimize on valuation if you think about all the things you could be thinking about like the valuation in the terms"
+    } ]
+  }, {
+    "tStartMs": 707940,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "the person that you're working with the individual partner and then maybe the reputation or the the"
+    } ]
+  }, {
+    "tStartMs": 713700,
+    "dDurationMs": 5119,
+    "segs": [ {
+      "utf8": "Firm that you work with and the brand and within the firm I think the two things to look at [are] of the firm's network"
+    } ]
+  }, {
+    "tStartMs": 718820,
+    "dDurationMs": 1300,
+    "segs": [ {
+      "utf8": "as well as"
+    } ]
+  }, {
+    "tStartMs": 720120,
+    "dDurationMs": 4489,
+    "segs": [ {
+      "utf8": "The community of Founders that you step into right because as much as like"
+    } ]
+  }, {
+    "tStartMs": 726510,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Getting help from your peers"
+    } ]
+  }, {
+    "tStartMs": 728430,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "who are other founders and other ceos and"
+    } ]
+  }, {
+    "tStartMs": 731070,
+    "dDurationMs": 6109,
+    "segs": [ {
+      "utf8": "Rubbing shoulders with like really amazing founders who [help] you out then also elevate your game like that's really really important"
+    } ]
+  }, {
+    "tStartMs": 737180,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "That's really something [to] look for"
+    } ]
+  }, {
+    "tStartMs": 738990,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "Yeah, I think that the the research ahead of time on whoever you're talking to is"
+    } ]
+  }, {
+    "tStartMs": 744750,
+    "dDurationMs": 4309,
+    "segs": [ {
+      "utf8": "Help you yeah, and people don't do it if you walk into meetings colder people"
+    } ]
+  }, {
+    "tStartMs": 750510,
+    "dDurationMs": 6349,
+    "segs": [ {
+      "utf8": "Start talking to investors or prospective investors knowing nothing about what they want what they've invested before"
+    } ]
+  }, {
+    "tStartMs": 758130,
+    "dDurationMs": 5809,
+    "segs": [ {
+      "utf8": "You know what their interests are and it's amazing how important those personal connections are and that knowledge"
+    } ]
+  }, {
+    "tStartMs": 764190,
+    "dDurationMs": 5389,
+    "segs": [ {
+      "utf8": "People really do react well when you know something about them when you don't expect them to just bring everything to you"
+    } ]
+  }, {
+    "tStartMs": 769579,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "Yeah, remember, it's a two-way street, right it's a partnership like you said, right"
+    } ]
+  }, {
+    "tStartMs": 772310,
+    "dDurationMs": 779,
+    "segs": [ {
+      "utf8": "[I] mean"
+    } ]
+  }, {
+    "tStartMs": 773089,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "I think the same goes in the other direction right like if you walk in and your investors like what's your name again and like"
+    } ]
+  }, {
+    "tStartMs": 777260,
+    "dDurationMs": 3449,
+    "segs": [ {
+      "utf8": "What do you do and like have not prepared at all like that's also kind of at that time"
+    } ]
+  }, {
+    "tStartMs": 780709,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "So you know interesting you know it's a two-way street like your interview"
+    } ]
+  }, {
+    "tStartMs": 784459,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "You're evaluating your investors as much as they're evaluating you you want someone who's going to be hard-working who you feel?"
+    } ]
+  }, {
+    "tStartMs": 789930,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "Comfortable with who can be your first phone call right like [startup] like I said"
+    } ]
+  }, {
+    "tStartMs": 794180,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "It's just like Rollercoaster Epik high's epic"
+    } ]
+  }, {
+    "tStartMs": 796370,
+    "dDurationMs": 5909,
+    "segs": [ {
+      "utf8": "glows like in your epic lows like you want someone who's going to be a shock absorber and help you through that not hit the"
+    } ]
+  }, {
+    "tStartMs": 802279,
+    "dDurationMs": 1021,
+    "segs": [ {
+      "utf8": "panic button there yeah"
+    } ]
+  }, {
+    "tStartMs": 803300,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "It's like all run around"
+    } ]
+  }, {
+    "tStartMs": 804570,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "Like chickens with our heads cut off and panic and then make you make it worse for you make it worse for your team you"
+    } ]
+  }, {
+    "tStartMs": 809270,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "Want some who's going to have seen downs before knows what to do we help you out of them and then also?"
+    } ]
+  }, {
+    "tStartMs": 815110,
+    "dDurationMs": 2359,
+    "segs": [ {
+      "utf8": "When you're at your epIc high you don't want someone who's just like"
+    } ]
+  }, {
+    "tStartMs": 817600,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "Rara cheerleader because there's always something around the corner that could you know tank you so you want someone who's sort of a"
+    } ]
+  }, {
+    "tStartMs": 824050,
+    "dDurationMs": 5599,
+    "segs": [ {
+      "utf8": "Sparring partner right who like says like have you thought [about] this someone who pushes you and challenges you to go even even greater"
+    } ]
+  }, {
+    "tStartMs": 829650,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "So that's [something] that's certainly part of our philosophy is for members and Koya yeah"
+    } ]
+  }, {
+    "tStartMs": 833940,
+    "dDurationMs": 4889,
+    "segs": [ {
+      "utf8": "You know one of the one of the hardest things to do for investors actually is"
+    } ]
+  }, {
+    "tStartMs": 839950,
+    "dDurationMs": 5869,
+    "segs": [ {
+      "utf8": "To give good feedback when things are going well that isn't about oh my God you're going to kill it"
+    } ]
+  }, {
+    "tStartMs": 845820,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's going to do that because I'll tell you as a founder"
+    } ]
+  }, {
+    "tStartMs": 848440,
+    "dDurationMs": 5359,
+    "segs": [ {
+      "utf8": "[you] want to hear the best story of yourself right? You believe the best story of yourself, right?"
+    } ]
+  }, {
+    "tStartMs": 853800,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "You believe the best story of your future"
+    } ]
+  }, {
+    "tStartMs": 855270,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "And it feels so good when an investor as fancy investor comes in says ah you're totally right you are going to conquer the world"
+    } ]
+  }, {
+    "tStartMs": 861210,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "And that advice is super easy to listen [to] because it's just a confirmation bias thing, right?"
+    } ]
+  }, {
+    "tStartMs": 866620,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "on the other hand don't want an investor who comes in and just beats you up over everything you do and"
+    } ]
+  }, {
+    "tStartMs": 873130,
+    "dDurationMs": 6409,
+    "segs": [ {
+      "utf8": "Finding that medium in the relationship and finding a relationship where [both] sides can have that conversation is huge when iso"
+    } ]
+  }, {
+    "tStartMs": 879550,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Sequoia was one of my investors and"
+    } ]
+  }, {
+    "tStartMs": 882220,
+    "dDurationMs": 6020,
+    "segs": [ {
+      "utf8": "Brian [shire], and [I] used to do this and he was super supportive about the good things and on the things that needed fixing he"
+    } ]
+  }, {
+    "tStartMs": 888910,
+    "dDurationMs": 4489,
+    "segs": [ {
+      "utf8": "Didn't yell at me, but he pointed them out logically. [oh], that's actually a good point"
+    } ]
+  }, {
+    "tStartMs": 893400,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "That's why he was a valuable investor, and I think a lot of investors"
+    } ]
+  }, {
+    "tStartMs": 898000,
+    "dDurationMs": 5209,
+    "segs": [ {
+      "utf8": "[refuse] to do that because they just want to be best friends, and I think investors want to be your best friend"
+    } ]
+  }, {
+    "tStartMs": 904030,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Not that's not a knowledgeable model. Yeah"
+    } ]
+  }, {
+    "tStartMs": 906630,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "I mean it can be kind of tempting like you"
+    } ]
+  }, {
+    "tStartMs": 908340,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "But I think that ultimately isn't good in the long run for you or for your company"
+    } ]
+  }, {
+    "tStartMs": 912820,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "[I]"
+    } ]
+  }, {
+    "tStartMs": 914170,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Think be the other model"
+    } ]
+  }, {
+    "tStartMs": 916170,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "That's not great is the person who's totally uninvolved you know you like you you want your investors to work hard for you, [too]?"
+    } ]
+  }, {
+    "tStartMs": 921420,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "Right so that's another sort of bad model. What's it worth another?"
+    } ]
+  }, {
+    "tStartMs": 924990,
+    "dDurationMs": 2849,
+    "segs": [ {
+      "utf8": "Oh the one who's too involved who wants to like"
+    } ]
+  }, {
+    "tStartMs": 928240,
+    "dDurationMs": 4789,
+    "segs": [ {
+      "utf8": "Tell you exactly where your ui and your buttons need to go and like you know sometimes things like"
+    } ]
+  }, {
+    "tStartMs": 933250,
+    "dDurationMs": 6320,
+    "segs": [ {
+      "utf8": "Well my sister or my [daughter] uses your product and blah blah blah blah blah and sometimes that feedback can be sent in a constructive"
+    } ]
+  }, {
+    "tStartMs": 939570,
+    "dDurationMs": 3599,
+    "segs": [ {
+      "utf8": "Way, but if it's you know, I got this one data point for you"
+    } ]
+  }, {
+    "tStartMs": 943350,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "I don't know anything about your product, and I think you should do this and being very prescriptive about that's not good [you] perfect"
+    } ]
+  }, {
+    "tStartMs": 948550,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "Yeah, yes our investors need to know what their relationship does in company. Yeah"
+    } ]
+  }, {
+    "tStartMs": 954040,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "here's here's a"
+    } ]
+  }, {
+    "tStartMs": 955570,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "May be counterintuitive [tip] try not to take office space in your investors offices"
+    } ]
+  }, {
+    "tStartMs": 961300,
+    "dDurationMs": 5690,
+    "segs": [ {
+      "utf8": "For a long time this is this thing that's like really tempting because hey there's some free office space [and] hey"
+    } ]
+  }, {
+    "tStartMs": 966990,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "There's this perk that you get with it, or come work in our accelerator an incubator"
+    } ]
+  }, {
+    "tStartMs": 970020,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "You don't want your investor over your shoulder all the time"
+    } ]
+  }, {
+    "tStartMs": 972760,
+    "dDurationMs": 6110,
+    "segs": [ {
+      "utf8": "It really inhibits culture and crazy things right because if you know that your investor is going to come look at your spreadsheet"
+    } ]
+  }, {
+    "tStartMs": 978870,
+    "dDurationMs": 5219,
+    "segs": [ {
+      "utf8": "Or look at your product you're not going to try the super weird crazy idea that you had because it needs a little"
+    } ]
+  }, {
+    "tStartMs": 984370,
+    "dDurationMs": 5089,
+    "segs": [ {
+      "utf8": "Room to to grow into bloom. [oh] good thing. I guess I think you can I"
+    } ]
+  }, {
+    "tStartMs": 990220,
+    "dDurationMs": 4729,
+    "segs": [ {
+      "utf8": "Think yeah if it's going to be an investor comes over and like stands over your computer and like says like 110"
+    } ]
+  }, {
+    "tStartMs": 994950,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "That's reggie. Definitely definitely not but I think there are models where?"
+    } ]
+  }, {
+    "tStartMs": 998980,
+    "dDurationMs": 6919,
+    "segs": [ {
+      "utf8": "You can get office space and not have that relation because many times investors are like running around to also just talking about a company"
+    } ]
+  }, {
+    "tStartMs": 1005900,
+    "dDurationMs": 5460,
+    "segs": [ {
+      "utf8": "Said they might not be there and the other thing is if you're you've got another company in the same space with you that can"
+    } ]
+  }, {
+    "tStartMs": 1011360,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "Be really awesome right because then you've got a peer group"
+    } ]
+  }, {
+    "tStartMs": 1013320,
+    "dDurationMs": 4549,
+    "segs": [ {
+      "utf8": "[maybe] I do they're not super competitive, but you get that founder to founder support in that camaraderie"
+    } ]
+  }, {
+    "tStartMs": 1017870,
+    "dDurationMs": 5070,
+    "segs": [ {
+      "utf8": "And I think that's a big that's a big a good reason to sometimes take your own yeah, I think yeah"
+    } ]
+  }, {
+    "tStartMs": 1022940,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "They're they're two sides of that one"
+    } ]
+  }, {
+    "tStartMs": 1025950,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "one of the things you said really jumped out at me because it's something that we"
+    } ]
+  }, {
+    "tStartMs": 1030240,
+    "dDurationMs": 7100,
+    "segs": [ {
+      "utf8": "[work] on a lot with our founders is this idea of being able to clearly communicate the problem and what your solution is"
+    } ]
+  }, {
+    "tStartMs": 1037800,
+    "dDurationMs": 3739,
+    "segs": [ {
+      "utf8": "Why is that valuable? So you have to remember that?"
+    } ]
+  }, {
+    "tStartMs": 1042210,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "You know your problem cold right like whatever space you're in the problem"
+    } ]
+  }, {
+    "tStartMs": 1046460,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "You're solving you spend like hours and hours thinking about it"
+    } ]
+  }, {
+    "tStartMs": 1049340,
+    "dDurationMs": 4859,
+    "segs": [ {
+      "utf8": "and you're [talking] [to] someone who may not know anything about your space in fact I experienced this a lot at"
+    } ]
+  }, {
+    "tStartMs": 1054720,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "polyvore because the Pali word is the fashion and shopping app targeted at women and"
+    } ]
+  }, {
+    "tStartMs": 1059670,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "94% of investors are male"
+    } ]
+  }, {
+    "tStartMs": 1061370,
+    "dDurationMs": 6210,
+    "segs": [ {
+      "utf8": "So it couldn't rely [on] you know when I pitched an app saying imagine an app where you could buy dresses all day"
+    } ]
+  }, {
+    "tStartMs": 1067580,
+    "dDurationMs": 4349,
+    "segs": [ {
+      "utf8": "You know you know 94% of our value. Why would I want that it sounds terrible? I hate shopping"
+    } ]
+  }, {
+    "tStartMs": 1072210,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "[so] it just didn't [work] so you had to come [up]"
+    } ]
+  }, {
+    "tStartMs": 1074600,
+    "dDurationMs": 4219,
+    "segs": [ {
+      "utf8": "We had to come up with a way to communicate that really clearly so sometimes it's an analogy sometimes"
+    } ]
+  }, {
+    "tStartMs": 1078820,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "It's you you know you've draw it a persona. This is your user"
+    } ]
+  }, {
+    "tStartMs": 1081670,
+    "dDurationMs": 4769,
+    "segs": [ {
+      "utf8": "This is their problem use a real [customer] for example for me. What we did is for [Polyvore]"
+    } ]
+  }, {
+    "tStartMs": 1086440,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "we we were trying to explain an analogy so what we did is we took a stack of"
+    } ]
+  }, {
+    "tStartMs": 1090590,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "Fashion Magazines like the vogue September issue, which is like this thick"
+    } ]
+  }, {
+    "tStartMs": 1094910,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "All the september issues. We took them we threw them on the table"
+    } ]
+  }, {
+    "tStartMs": 1098680,
+    "dDurationMs": 6929,
+    "segs": [ {
+      "utf8": "And we said this stack of magazines is like [300] million dollars of revenue in one issue right now"
+    } ]
+  }, {
+    "tStartMs": 1105890,
+    "dDurationMs": 3049,
+    "segs": [ {
+      "utf8": "Imagine that on the internet and people are like oh, I get that"
+    } ]
+  }, {
+    "tStartMs": 1109610,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "so [the] sort of an analogy"
+    } ]
+  }, {
+    "tStartMs": 1111130,
+    "dDurationMs": 2699,
+    "segs": [ {
+      "utf8": "And then we showed graphs you know and so you have to think about your audience"
+    } ]
+  }, {
+    "tStartMs": 1114020,
+    "dDurationMs": 5719,
+    "segs": [ {
+      "utf8": "Right if it's a space that they don't understand you really have to take more time to explain the problem"
+    } ]
+  }, {
+    "tStartMs": 1119740,
+    "dDurationMs": 4829,
+    "segs": [ {
+      "utf8": "You're solving to use the customer you're you're solving for and then from there. You can explain your solution"
+    } ]
+  }, {
+    "tStartMs": 1124570,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "I think a lot of people just jump directly to the solution. I'm like wait. What are you solving for?"
+    } ]
+  }, {
+    "tStartMs": 1128020,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "I don't I don't understand how fish farming works"
+    } ]
+  }, {
+    "tStartMs": 1131630,
+    "dDurationMs": 6500,
+    "segs": [ {
+      "utf8": "Why would I know it would sell meaning you just use that to just know your audience [yeah] that um that communication thing?"
+    } ]
+  }, {
+    "tStartMs": 1138130,
+    "dDurationMs": 6239,
+    "segs": [ {
+      "utf8": "I'm guessing you've all been working on this with your tas and group leaders in terms of encapsulating what you do in a"
+    } ]
+  }, {
+    "tStartMs": 1144620,
+    "dDurationMs": 5810,
+    "segs": [ {
+      "utf8": "Sentence if possible and it seems a little esoteric because oh you know I'm building this big complex thing"
+    } ]
+  }, {
+    "tStartMs": 1150430,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "why should I have to boil it down and"
+    } ]
+  }, {
+    "tStartMs": 1152420,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "What it is is it's really just this"
+    } ]
+  }, {
+    "tStartMs": 1154370,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "Exercising condensing and clarifying thought and what we found in what we've seen again"
+    } ]
+  }, {
+    "tStartMs": 1158380,
+    "dDurationMs": 6719,
+    "segs": [ {
+      "utf8": "And again is the best founders can communicate clearly and can adjust their explanation for whoever they're talking to such that it is meaningful"
+    } ]
+  }, {
+    "tStartMs": 1165200,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "and this changes right this is different for the engineer that you're pitching and the"
+    } ]
+  }, {
+    "tStartMs": 1170270,
+    "dDurationMs": 2569,
+    "segs": [ {
+      "utf8": "investor you're pitching and the customer that you're pitching and"
+    } ]
+  }, {
+    "tStartMs": 1172910,
+    "dDurationMs": 4819,
+    "segs": [ {
+      "utf8": "Telling your parents what you do, so they get off your case about the fact that you're not going to work at Google"
+    } ]
+  }, {
+    "tStartMs": 1177730,
+    "dDurationMs": 3719,
+    "segs": [ {
+      "utf8": "But working on a crazy startup lif you have to be able to [contextualise] for people"
+    } ]
+  }, {
+    "tStartMs": 1181730,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "but that clarity of thought in the end is is a"
+    } ]
+  }, {
+    "tStartMs": 1185060,
+    "dDurationMs": 4939,
+    "segs": [ {
+      "utf8": "Real defining factor when you're going in and pitching, and I also say it's one of the things"
+    } ]
+  }, {
+    "tStartMs": 1191090,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "That tells you that you're ready to go, raise money, right?"
+    } ]
+  }, {
+    "tStartMs": 1194890,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "And I think this is really tricky, when do I know?"
+    } ]
+  }, {
+    "tStartMs": 1197420,
+    "dDurationMs": 4849,
+    "segs": [ {
+      "utf8": "That my idea that I've been working on this project that I've been playing with on the side is"
+    } ]
+  }, {
+    "tStartMs": 1202730,
+    "dDurationMs": 2239,
+    "segs": [ {
+      "utf8": "Good enough to go raise [money]"
+    } ]
+  }, {
+    "tStartMs": 1204970,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "And I think one of the things that you can actually describe it and why it's valuable"
+    } ]
+  }, {
+    "tStartMs": 1209890,
+    "dDurationMs": 5339,
+    "segs": [ {
+      "utf8": "Sinked Li, and it doesn't take lots of Jargon and a Whiteboard to explain all the different dynamics"
+    } ]
+  }, {
+    "tStartMs": 1215570,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "Yeah, I think it also says something about a skill that's actually really important when what in being a founder"
+    } ]
+  }, {
+    "tStartMs": 1221320,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "Which is can you take a big hairy complex problem?"
+    } ]
+  }, {
+    "tStartMs": 1224440,
+    "dDurationMs": 4679,
+    "segs": [ {
+      "utf8": "And then break it down into simpler problems like just how you'd like to take a program"
+    } ]
+  }, {
+    "tStartMs": 1229120,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "You're writing a program"
+    } ]
+  }, {
+    "tStartMs": 1229720,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "and you decompose it to different functions like if you can take something big and"
+    } ]
+  }, {
+    "tStartMs": 1233300,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "break it down into subproblems and solve those then you know that's kind of what you have to do with your company right like it's"
+    } ]
+  }, {
+    "tStartMs": 1239210,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "whatever problem"
+    } ]
+  }, {
+    "tStartMs": 1240190,
+    "dDurationMs": 3329,
+    "segs": [ {
+      "utf8": "You're trying to solve is probably quite large very complicate all these moving pieces"
+    } ]
+  }, {
+    "tStartMs": 1243710,
+    "dDurationMs": 6350,
+    "segs": [ {
+      "utf8": "Can you figure out how to break them into smaller things and then solve them individually and that skill is just being able to do"
+    } ]
+  }, {
+    "tStartMs": 1250060,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It with your with your pitch deck and being able to explain"
+    } ]
+  }, {
+    "tStartMs": 1252170,
+    "dDurationMs": 5329,
+    "segs": [ {
+      "utf8": "This thing you're working on or been working on through a few years and condense that down like that is actually [very] important"
+    } ]
+  }, {
+    "tStartMs": 1257500,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "it's like a"
+    } ]
+  }, {
+    "tStartMs": 1259010,
+    "dDurationMs": 3199,
+    "segs": [ {
+      "utf8": "Hell of an important skill for building startup"
+    } ]
+  }, {
+    "tStartMs": 1262210,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "I think for the last hop it will [we'll] dig into and honestly fundraising could take up"
+    } ]
+  }, {
+    "tStartMs": 1267590,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "days of conversation [in] terms of case studies and role-playing how you do it and"
+    } ]
+  }, {
+    "tStartMs": 1273620,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "unfortunately we can't do that now, but I think the the"
+    } ]
+  }, {
+    "tStartMs": 1277550,
+    "dDurationMs": 6109,
+    "segs": [ {
+      "utf8": "The next point for all of you is you build your companies is really figuring out when you're ready to talk to investors"
+    } ]
+  }, {
+    "tStartMs": 1283660,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "And [I've] mentioned [it] briefly for a second"
+    } ]
+  }, {
+    "tStartMs": 1286190,
+    "dDurationMs": 3529,
+    "segs": [ {
+      "utf8": "But this is a really curious thing to figure [out]"
+    } ]
+  }, {
+    "tStartMs": 1290420,
+    "dDurationMs": 6919,
+    "segs": [ {
+      "utf8": "[so] how do you know that you're ready to raise around to financing? How do you know that you're ready to take someone's money"
+    } ]
+  }, {
+    "tStartMs": 1297980,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "So I think you might be better to talk about that one at the friends-and-family stage"
+    } ]
+  }, {
+    "tStartMs": 1303020,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "And that that very early stage you know, [and] [I] think you don't want to like when [you're] I?"
+    } ]
+  }, {
+    "tStartMs": 1309080,
+    "dDurationMs": 7550,
+    "segs": [ {
+      "utf8": "Think a startup is like. I said it's hard right. It's not something you just kind of it's not as glamorous as one might think"
+    } ]
+  }, {
+    "tStartMs": 1317140,
+    "dDurationMs": 2369,
+    "segs": [ {
+      "utf8": "There's a lot of like a grunt work that goes into it"
+    } ]
+  }, {
+    "tStartMs": 1319510,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "so I [think] having a"
+    } ]
+  }, {
+    "tStartMs": 1320510,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "Commitment to an idea that you can imagine doing"
+    } ]
+  }, {
+    "tStartMs": 1323510,
+    "dDurationMs": 5839,
+    "segs": [ {
+      "utf8": "For quite a long time like we said it takes many many years first started to become successful. I think to me"
+    } ]
+  }, {
+    "tStartMs": 1329350,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "That's one of its the tipping points into being able to stay here for your friends and family hey, Mom"
+    } ]
+  }, {
+    "tStartMs": 1333740,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "Can I have ten thousand dollars and to be able to you know?"
+    } ]
+  }, {
+    "tStartMs": 1337400,
+    "dDurationMs": 3439,
+    "segs": [ {
+      "utf8": "Know that you might not and I can't all likelihood you won't give that back to her right?"
+    } ]
+  }, {
+    "tStartMs": 1340840,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "So there's got to be enough personal commitment that power describes a very first, Milestone"
+    } ]
+  }, {
+    "tStartMs": 1345510,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "[I] don't maybe you have more thoughts on that one. I think that's exactly right"
+    } ]
+  }, {
+    "tStartMs": 1349110,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "It's kind of a fuzzy decision point"
+    } ]
+  }, {
+    "tStartMs": 1350620,
+    "dDurationMs": 4969,
+    "segs": [ {
+      "utf8": "But it's just this thing in your head where at some point the balance of evidence says I"
+    } ]
+  }, {
+    "tStartMs": 1355990,
+    "dDurationMs": 4609,
+    "segs": [ {
+      "utf8": "Want to work on this for real full time and I'm okay"
+    } ]
+  }, {
+    "tStartMs": 1361360,
+    "dDurationMs": 7099,
+    "segs": [ {
+      "utf8": "Losing moms or Grandma's or my brothers 10 or 10 grand or 50 grand like that's probably"
+    } ]
+  }, {
+    "tStartMs": 1368710,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "[98] [percent] [chance], that's just going to go poof"
+    } ]
+  }, {
+    "tStartMs": 1372280,
+    "dDurationMs": 3739,
+    "segs": [ {
+      "utf8": "and if you're [ok] with that from like a [thought-through]"
+    } ]
+  }, {
+    "tStartMs": 1376450,
+    "dDurationMs": 4189,
+    "segs": [ {
+      "utf8": "Perspective and not just I mean some people are cavalier with their friends and families money"
+    } ]
+  }, {
+    "tStartMs": 1380890,
+    "dDurationMs": 6950,
+    "segs": [ {
+      "utf8": "But if you're [ok] with that because you really [want] to commit to something. I think that's the time to go do it"
+    } ]
+  }, {
+    "tStartMs": 1387840,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "Yeah, and then as your company grows there become these other things there are certain milestones and metrics"
+    } ]
+  }, {
+    "tStartMs": 1393850,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "You know if you're building a fast business"
+    } ]
+  }, {
+    "tStartMs": 1395850,
+    "dDurationMs": 4049,
+    "segs": [ {
+      "utf8": "And you get to a million dollars in arr and you're growing at something like 20%"
+    } ]
+  }, {
+    "tStartMs": 1400240,
+    "dDurationMs": 4099,
+    "segs": [ {
+      "utf8": "To 30% a month you might be ready for a series a like all this stuff"
+    } ]
+  }, {
+    "tStartMs": 1405100,
+    "dDurationMs": 5989,
+    "segs": [ {
+      "utf8": "Those are some times right in terms of the next round of financing, but even those are all like fuzzy lines"
+    } ]
+  }, {
+    "tStartMs": 1411220,
+    "dDurationMs": 3589,
+    "segs": [ {
+      "utf8": "You can never look at someone else's experience fundraising and saying"
+    } ]
+  }, {
+    "tStartMs": 1414810,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "Oh that perfectly ports over to me, so I think it actually plays out forward at every point in time"
+    } ]
+  }, {
+    "tStartMs": 1419860,
+    "dDurationMs": 3919,
+    "segs": [ {
+      "utf8": "There is a balance of evidence that makes you decide that you are ready"
+    } ]
+  }, {
+    "tStartMs": 1424090,
+    "dDurationMs": 4849,
+    "segs": [ {
+      "utf8": "Or that make someone else decide that you're ready and they come and hand you a check. [I] think that's what"
+    } ]
+  }, {
+    "tStartMs": 1429550,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "Sequoia one of the things the [quota] does really well is"
+    } ]
+  }, {
+    "tStartMs": 1432040,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "They'll lean in on a deal before the founder even realizes that they're necessarily ready to be like"
+    } ]
+  }, {
+    "tStartMs": 1437920,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "We think you're amazing and ready we want to fund you isn't that what happened?"
+    } ]
+  }, {
+    "tStartMs": 1442150,
+    "dDurationMs": 2869,
+    "segs": [ {
+      "utf8": "It was part yet. What happened to us when at our seed round"
+    } ]
+  }, {
+    "tStartMs": 1445210,
+    "dDurationMs": 4069,
+    "segs": [ {
+      "utf8": "[it's] something that's happened to friends of mine who have been funded later by Sequoia"
+    } ]
+  }, {
+    "tStartMs": 1450550,
+    "dDurationMs": 5719,
+    "segs": [ {
+      "utf8": "So anyway if you are our you know get to the point where you're ready to raise money"
+    } ]
+  }, {
+    "tStartMs": 1456880,
+    "dDurationMs": 4369,
+    "segs": [ {
+      "utf8": "Or have other questions about it. Just email jess. I think it's jay. [leah]"
+    } ]
+  }, {
+    "tStartMs": 1461770,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Jess it's the question category I can talk"
+    } ]
+  }, {
+    "tStartMs": 1464650,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "and"
+    } ]
+  }, {
+    "tStartMs": 1465970,
+    "dDurationMs": 5959,
+    "segs": [ {
+      "utf8": "I think we've got time for [a] few questions in the room and you could obviously always email me or email yc"
+    } ]
+  }, {
+    "tStartMs": 1471930,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "I'm Erin Arl in it y combinator Com"
+    } ]
+  }, {
+    "tStartMs": 1475650,
+    "dDurationMs": 5179,
+    "segs": [ {
+      "utf8": "Yeah, this takes up a lot of time and a lot of thought and unfortunately actually fundraising takes up a lot more time and thought"
+    } ]
+  }, {
+    "tStartMs": 1480830,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "That it should because it seems like something that should be systematic, but it's actually Chaos which really confuses people at speech"
+    } ]
+  }, {
+    "tStartMs": 1486710,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "Especially people who are logically brained?"
+    } ]
+  }, {
+    "tStartMs": 1489480,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "Yeah"
+    } ]
+  }, {
+    "tStartMs": 1490920,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "since the fundraising strategy"
+    } ]
+  }, {
+    "tStartMs": 1492590,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "you should be like 50 companies [like] photo [50] in the same time which should be [due] [to] [no] over a month or two or"
+    } ]
+  }, {
+    "tStartMs": 1499470,
+    "dDurationMs": 4609,
+    "segs": [ {
+      "utf8": "What's the right approach in terms of [Murata] running the press with death?"
+    } ]
+  }, {
+    "tStartMs": 1505860,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "yes, so the question was what's the right way to run a process in terms of reaching out to"
+    } ]
+  }, {
+    "tStartMs": 1512040,
+    "dDurationMs": 4159,
+    "segs": [ {
+      "utf8": "Firms or individuals if you have a list of 50, do you do it sequentially or in parallel?"
+    } ]
+  }, {
+    "tStartMs": 1516930,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "basically I"
+    } ]
+  }, {
+    "tStartMs": 1518700,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "would say do it in parallel like"
+    } ]
+  }, {
+    "tStartMs": 1521310,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Everyone to the starting gate at the same time"
+    } ]
+  }, {
+    "tStartMs": 1523320,
+    "dDurationMs": 5690,
+    "segs": [ {
+      "utf8": "Because one of the things you you want to create [a] competitive dynamic and best way to create a competitive dynamic is to"
+    } ]
+  }, {
+    "tStartMs": 1529290,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "Have a lot of people trying to do the same thing at once right?"
+    } ]
+  }, {
+    "tStartMs": 1531710,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "So you want to narrow gate a lot of people trying to push through it?"
+    } ]
+  }, {
+    "tStartMs": 1535860,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "the only"
+    } ]
+  }, {
+    "tStartMs": 1537000,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "Situation when that one which that isn't true if you have like a super friendly investor who you know really well"
+    } ]
+  }, {
+    "tStartMs": 1541160,
+    "dDurationMs": 2159,
+    "segs": [ {
+      "utf8": "and you think you can get them to jump the gun and"
+    } ]
+  }, {
+    "tStartMs": 1543810,
+    "dDurationMs": 2989,
+    "segs": [ {
+      "utf8": "You can like sort of threaten them and [say] like ah you know"
+    } ]
+  }, {
+    "tStartMs": 1546800,
+    "dDurationMs": 4199,
+    "segs": [ {
+      "utf8": "I'm about to go out and talk to a lot of people, but I'd rather not spend the effort building a deck"
+    } ]
+  }, {
+    "tStartMs": 1551610,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "And if you can trigger them to jump in"
+    } ]
+  }, {
+    "tStartMs": 1554520,
+    "dDurationMs": 7010,
+    "segs": [ {
+      "utf8": "It works sometimes if you're good enough applying it, but that's really hard. That's like next level you stop"
+    } ]
+  }, {
+    "tStartMs": 1562920,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "Yeah in the back"
+    } ]
+  }, {
+    "tStartMs": 1564180,
+    "dDurationMs": 7729,
+    "segs": [ {
+      "utf8": "The question so you mentioned [that] angel investors are a shorter timeframe as in the series answers the investors or a longer timeframe"
+    } ]
+  }, {
+    "tStartMs": 1572070,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "On the topic of process you know if you were going after Tuesday, or your angel like how many more meetings"
+    } ]
+  }, {
+    "tStartMs": 1578150,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "Or what kind of [timeframe] do you think it takes from when you decide to start that process to when?"
+    } ]
+  }, {
+    "tStartMs": 1581880,
+    "dDurationMs": 4219,
+    "segs": [ {
+      "utf8": "You might expect to have a result yes, let me repeat a question when you take it up"
+    } ]
+  }, {
+    "tStartMs": 1586100,
+    "dDurationMs": 7619,
+    "segs": [ {
+      "utf8": "So the question is what is the timeline and what is the process for different stages [of] investing from the Investor's Perspective I?"
+    } ]
+  }, {
+    "tStartMs": 1594360,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "Would say I wouldn't think about it just as angel versus firm"
+    } ]
+  }, {
+    "tStartMs": 1598130,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "I would think maybe a little bit about how much you're trying to raise like if you're trying to raise a two and a"
+    } ]
+  }, {
+    "tStartMs": 1603000,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "$50,000 or"
+    } ]
+  }, {
+    "tStartMs": 1604560,
+    "dDurationMs": 3229,
+    "segs": [ {
+      "utf8": "$750,000 round and you're mostly talking to individuals and angels then"
+    } ]
+  }, {
+    "tStartMs": 1608330,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "That it can often be just a conversation"
+    } ]
+  }, {
+    "tStartMs": 1610559,
+    "dDurationMs": 6260,
+    "segs": [ {
+      "utf8": "[a] slide deck helps [who] doesn't always have to happen when you're getting to seed? So maybe like anywhere from?"
+    } ]
+  }, {
+    "tStartMs": 1617880,
+    "dDurationMs": 4519,
+    "segs": [ {
+      "utf8": "one to two and a half then you can expect both from"
+    } ]
+  }, {
+    "tStartMs": 1623070,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "Like the Micro VCS as well as like the fantail road investors probably"
+    } ]
+  }, {
+    "tStartMs": 1628380,
+    "dDurationMs": 5179,
+    "segs": [ {
+      "utf8": "One or two meetings right and that can happen within week like for us it could definitely be within a week"
+    } ]
+  }, {
+    "tStartMs": 1633570,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "Or [just] just two meetings. I don't know about you guys. [well]. I mean your process will be different now"
+    } ]
+  }, {
+    "tStartMs": 1640110,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "and then when you get to an a then you might probably will happen with a firm is you might have"
+    } ]
+  }, {
+    "tStartMs": 1645330,
+    "dDurationMs": 7069,
+    "segs": [ {
+      "utf8": "One meeting with the first person a second meeting with multiple partners and then the full partner meeting right not every firm requires"
+    } ]
+  }, {
+    "tStartMs": 1652679,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "Unanimous not every one week not every firm requires that everyone sees it"
+    } ]
+  }, {
+    "tStartMs": 1655710,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "But that also tells you a little bit about how [that] firm is run"
+    } ]
+  }, {
+    "tStartMs": 1658669,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "Is it more of a team sport or an individual Sport kind of firm?"
+    } ]
+  }, {
+    "tStartMs": 1662100,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "[so] that's what I would say would be the cadence"
+    } ]
+  }, {
+    "tStartMs": 1665120,
+    "dDurationMs": 4289,
+    "segs": [ {
+      "utf8": "And then it's really just about scheduling like can you get those three meetings done in a week in two weeks?"
+    } ]
+  }, {
+    "tStartMs": 1669480,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Great firms will be able to move fast though"
+    } ]
+  }, {
+    "tStartMs": 1671669,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "Yeah"
+    } ]
+  }, {
+    "tStartMs": 1672169,
+    "dDurationMs": 6030,
+    "segs": [ {
+      "utf8": "You will be amazed at [how] far timelines can compress in a hot deal and how long?"
+    } ]
+  }, {
+    "tStartMs": 1678659,
+    "dDurationMs": 6290,
+    "segs": [ {
+      "utf8": "they can stretch out in a cold one and one of the really [interesting] things [is] if you think about the incentive dynamic for"
+    } ]
+  }, {
+    "tStartMs": 1685710,
+    "dDurationMs": 3619,
+    "segs": [ {
+      "utf8": "An investor it is in their best interest to wait as long as possible"
+    } ]
+  }, {
+    "tStartMs": 1690510,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "before making a decision"
+    } ]
+  }, {
+    "tStartMs": 1692340,
+    "dDurationMs": 6020,
+    "segs": [ {
+      "utf8": "[if] they can because they just gather more and more evidence so but as a founder that's bad for you, so"
+    } ]
+  }, {
+    "tStartMs": 1699779,
+    "dDurationMs": 6140,
+    "segs": [ {
+      "utf8": "You have to juggle those things one more one more any questions"
+    } ]
+  }, {
+    "tStartMs": 1709340,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "Awesome you all know how to fundraise that's great. Thank you so much"
+    } ]
+  }, {
+    "tStartMs": 1738500,
+    "dDurationMs": 6380,
+    "segs": [ {
+      "utf8": "All right, [I] think [I'm] the last person between now and lunch and now and maybe just summer right somewhere exams"
+    } ]
+  }, {
+    "tStartMs": 1744880,
+    "dDurationMs": 2429,
+    "segs": [ {
+      "utf8": "So I'll try to be quick. My name is [Ali] Roy Ghani"
+    } ]
+  }, {
+    "tStartMs": 1748760,
+    "dDurationMs": 3979,
+    "segs": [ {
+      "utf8": "[subject] of my talk is had to succeed long term and I've been amazed"
+    } ]
+  }, {
+    "tStartMs": 1752740,
+    "dDurationMs": 4469,
+    "segs": [ {
+      "utf8": "I was watching some of the videos that you guys saw and reading up on some of the notes you guys have heard from some"
+    } ]
+  }, {
+    "tStartMs": 1757210,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "amazing people"
+    } ]
+  }, {
+    "tStartMs": 1758720,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "[Emmitt] Shear and Michael Seibel and Aaron Levie"
+    } ]
+  }, {
+    "tStartMs": 1760970,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "ETC talking about how to build a great product and"
+    } ]
+  }, {
+    "tStartMs": 1763490,
+    "dDurationMs": 3829,
+    "segs": [ {
+      "utf8": "Out of the Angelyn Stewart butterfield about how to come up with ideas and measure success"
+    } ]
+  }, {
+    "tStartMs": 1767750,
+    "dDurationMs": 6739,
+    "segs": [ {
+      "utf8": "[Peter] Reinhart about product market [fit] the note Khosla about hiring and building teams. It's an incredible list of people and now"
+    } ]
+  }, {
+    "tStartMs": 1775100,
+    "dDurationMs": 2809,
+    "segs": [ {
+      "utf8": "From just and Aaron about the tactics of fundraising"
+    } ]
+  }, {
+    "tStartMs": 1778429,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "I'm here to talk about a topic. That's perhaps more slippery"
+    } ]
+  }, {
+    "tStartMs": 1783320,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "And abstract than any of the topics you guys have heard about so far"
+    } ]
+  }, {
+    "tStartMs": 1788149,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "[and] that topic is leadership"
+    } ]
+  }, {
+    "tStartMs": 1791179,
+    "dDurationMs": 7430,
+    "segs": [ {
+      "utf8": "[and] in particular I wanted to answer the following question what do you have to do to be a great leader and"
+    } ]
+  }, {
+    "tStartMs": 1799970,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Hopefully it goes without saying that"
+    } ]
+  }, {
+    "tStartMs": 1802519,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "That learning to be a great leader is pretty fundamental"
+    } ]
+  }, {
+    "tStartMs": 1805850,
+    "dDurationMs": 6439,
+    "segs": [ {
+      "utf8": "To long-term success and the reason is pretty simple if you're going to succeed in building a really successful startup"
+    } ]
+  }, {
+    "tStartMs": 1812809,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "There's no really no way around"
+    } ]
+  }, {
+    "tStartMs": 1814519,
+    "dDurationMs": 1921,
+    "segs": [ {
+      "utf8": "having to hire a lot of people and"
+    } ]
+  }, {
+    "tStartMs": 1816440,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "Motivating and aligning them and getting to achieve something much bigger than you could ever achieve on your own"
+    } ]
+  }, {
+    "tStartMs": 1820940,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "So there's really kind of no way around learning how to be a great leader if you want to succeed and for me"
+    } ]
+  }, {
+    "tStartMs": 1828049,
+    "dDurationMs": 1441,
+    "segs": [ {
+      "utf8": "the question"
+    } ]
+  }, {
+    "tStartMs": 1829490,
+    "dDurationMs": 4399,
+    "segs": [ {
+      "utf8": "Really starts the [most] important initial question to ask is the following"
+    } ]
+  }, {
+    "tStartMs": 1834440,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "when you study leaders"
+    } ]
+  }, {
+    "tStartMs": 1836360,
+    "dDurationMs": 3559,
+    "segs": [ {
+      "utf8": "Are great leaders largely similar to one another or are?"
+    } ]
+  }, {
+    "tStartMs": 1840799,
+    "dDurationMs": 1861,
+    "segs": [ {
+      "utf8": "[they] really different"
+    } ]
+  }, {
+    "tStartMs": 1842660,
+    "dDurationMs": 2119,
+    "segs": [ {
+      "utf8": "And I remember when I was sitting at Stanford"
+    } ]
+  }, {
+    "tStartMs": 1844780,
+    "dDurationMs": 4109,
+    "segs": [ {
+      "utf8": "I was an undergrad and a business school student here, and I remember sitting in business school"
+    } ]
+  }, {
+    "tStartMs": 1848890,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "And if you'd asked me that question I would [have] said"
+    } ]
+  }, {
+    "tStartMs": 1851720,
+    "dDurationMs": 6800,
+    "segs": [ {
+      "utf8": "pretty clearly that I think there's kind of a single personality trait like leaders are all pretty much the same and"
+    } ]
+  }, {
+    "tStartMs": 1859190,
+    "dDurationMs": 7969,
+    "segs": [ {
+      "utf8": "either you had those genes or that sort of leadership mojo or if you didn't then you better kind of work on changing your"
+    } ]
+  }, {
+    "tStartMs": 1867470,
+    "dDurationMs": 5840,
+    "segs": [ {
+      "utf8": "personality traits around so you could exhibit some of those leadership personality traits, so you could be a be a leader and"
+    } ]
+  }, {
+    "tStartMs": 1874370,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "This question for me [was] largely an academic one"
+    } ]
+  }, {
+    "tStartMs": 1877820,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "until after [business] school I started working at Pixar the animation Studio and"
+    } ]
+  }, {
+    "tStartMs": 1883280,
+    "dDurationMs": 6949,
+    "segs": [ {
+      "utf8": "Had the extreme good fortune of working with four people four leaders that I consider extraordinary"
+    } ]
+  }, {
+    "tStartMs": 1890690,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "And these four people were Steve jobs who is our ceo?"
+    } ]
+  }, {
+    "tStartMs": 1895670,
+    "dDurationMs": 5539,
+    "segs": [ {
+      "utf8": "Ed Catmull who was Pixar's founder and was the president of pixar when I joined?"
+    } ]
+  }, {
+    "tStartMs": 1902090,
+    "dDurationMs": 5869,
+    "segs": [ {
+      "utf8": "John lasseter who was Pixar's chief creative officer and Bob iger who was the ceo of Disney?"
+    } ]
+  }, {
+    "tStartMs": 1908330,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "Who acquired Pixar in 2006?"
+    } ]
+  }, {
+    "tStartMs": 1911930,
+    "dDurationMs": 6559,
+    "segs": [ {
+      "utf8": "The surprising thing for me about working with these leaders was that they couldn't have [been] more different in"
+    } ]
+  }, {
+    "tStartMs": 1919070,
+    "dDurationMs": 7820,
+    "segs": [ {
+      "utf8": "terms of their personality their temperament their style and really just the way they went about doing their jobs and"
+    } ]
+  }, {
+    "tStartMs": 1927830,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "[I] want to tell you a little bit about each [one] of them with the aid of a picture"
+    } ]
+  }, {
+    "tStartMs": 1932570,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "That's John lasseter"
+    } ]
+  }, {
+    "tStartMs": 1934670,
+    "dDurationMs": 5209,
+    "segs": [ {
+      "utf8": "John was an x is an extroverted artist he is"
+    } ]
+  }, {
+    "tStartMs": 1941420,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "He studied cartoons. He went to animation school. He's boisterous and fun-loving"
+    } ]
+  }, {
+    "tStartMs": 1947390,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "He loves toys, and he has a massive toy collection. You can see part of that behind him"
+    } ]
+  }, {
+    "tStartMs": 1952730,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "[he's] emotional. He's energetic"
+    } ]
+  }, {
+    "tStartMs": 1955430,
+    "dDurationMs": 2449,
+    "segs": [ {
+      "utf8": "You could always read how he felt on his face"
+    } ]
+  }, {
+    "tStartMs": 1958490,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "He loves wine and good food he had dozens of hobbies outside of work"
+    } ]
+  }, {
+    "tStartMs": 1963650,
+    "dDurationMs": 3619,
+    "segs": [ {
+      "utf8": "He didn't manage his time particularly well and was always over committed"
+    } ]
+  }, {
+    "tStartMs": 1967910,
+    "dDurationMs": 6739,
+    "segs": [ {
+      "utf8": "And he always showed people a lot of love the people around him he gave everyone hugs and he wore hawaiian shirts every day"
+    } ]
+  }, {
+    "tStartMs": 1976159,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Ed Catmull on the other hand"
+    } ]
+  }, {
+    "tStartMs": 1978979,
+    "dDurationMs": 5960,
+    "segs": [ {
+      "utf8": "was an introverted scientist he had a phd he studied computer graphics at"
+    } ]
+  }, {
+    "tStartMs": 1985609,
+    "dDurationMs": 5690,
+    "segs": [ {
+      "utf8": "University of Utah and graduated in 1974 with the dream to one day make an animated film on a computer"
+    } ]
+  }, {
+    "tStartMs": 1992149,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "He was quiet thoughtful"
+    } ]
+  }, {
+    "tStartMs": 1995570,
+    "dDurationMs": 1589,
+    "segs": [ {
+      "utf8": "exceptionally calm"
+    } ]
+  }, {
+    "tStartMs": 1997159,
+    "dDurationMs": 3619,
+    "segs": [ {
+      "utf8": "Never reactive. He was hard to read and decipher"
+    } ]
+  }, {
+    "tStartMs": 2001539,
+    "dDurationMs": 4819,
+    "segs": [ {
+      "utf8": "He was really health-conscious. He kind of lived his life the right way. [he] didn't drink. He didn't smoke"
+    } ]
+  }, {
+    "tStartMs": 2007359,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "just ate well, and"
+    } ]
+  }, {
+    "tStartMs": 2009549,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "His primary Hobby outside of work believe it or not was to go on"
+    } ]
+  }, {
+    "tStartMs": 2013869,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "week-long silent meditation retreats"
+    } ]
+  }, {
+    "tStartMs": 2019059,
+    "dDurationMs": 5809,
+    "segs": [ {
+      "utf8": "You guys all know about steve. He was a college dropout. He never really worked for anyone in his life"
+    } ]
+  }, {
+    "tStartMs": 2025690,
+    "dDurationMs": 6289,
+    "segs": [ {
+      "utf8": "He was a magnetic presence in meetings walking around. He was intense he was impatient"
+    } ]
+  }, {
+    "tStartMs": 2032320,
+    "dDurationMs": 6679,
+    "segs": [ {
+      "utf8": "[he] was extraordinarily quick on his [feet]. He was not really prone to bonding with people or showing love or affection"
+    } ]
+  }, {
+    "tStartMs": 2039969,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "You certainly never I never saw him give anyone a hug at work"
+    } ]
+  }, {
+    "tStartMs": 2043839,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "He could say really pointed things he was aggressive"
+    } ]
+  }, {
+    "tStartMs": 2046529,
+    "dDurationMs": 6539,
+    "segs": [ {
+      "utf8": "He was always in a hurry [and] he was in a hurry to get to the answer he had this energy about him"
+    } ]
+  }, {
+    "tStartMs": 2053529,
+    "dDurationMs": 6500,
+    "segs": [ {
+      "utf8": "And a clarity of thought and communication that was really remarkable, and then finally [Bob] [iger] Bob was the ceo of Disney"
+    } ]
+  }, {
+    "tStartMs": 2060760,
+    "dDurationMs": 4219,
+    "segs": [ {
+      "utf8": "He had unlike Steve spent more than 30 years at the same company"
+    } ]
+  }, {
+    "tStartMs": 2065619,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "Before he [eventually] became the ceo he was diplomatic is Genteel"
+    } ]
+  }, {
+    "tStartMs": 2070629,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "He was patient wise calm he had gravitas"
+    } ]
+  }, {
+    "tStartMs": 2075279,
+    "dDurationMs": 7220,
+    "segs": [ {
+      "utf8": "He exude it a trustworthiness and honor that you wanted to be around and follow and he had really really high emotional intelligence"
+    } ]
+  }, {
+    "tStartMs": 2084129,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Here's a picture of the for them on"
+    } ]
+  }, {
+    "tStartMs": 2086500,
+    "dDurationMs": 4549,
+    "segs": [ {
+      "utf8": "The day we announced Disney's acquisition of pixar when I look at this picture"
+    } ]
+  }, {
+    "tStartMs": 2091049,
+    "dDurationMs": 7290,
+    "segs": [ {
+      "utf8": "[I] think [to] myself these four guys work extremely well together [and] if they'd been each other in high school or in college"
+    } ]
+  }, {
+    "tStartMs": 2098890,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "There's no way they would have ever been friends"
+    } ]
+  }, {
+    "tStartMs": 2102220,
+    "dDurationMs": 7419,
+    "segs": [ {
+      "utf8": "You had an artist and a scientist a hippie and an athlete and age would not have run in the same circles"
+    } ]
+  }, {
+    "tStartMs": 2111150,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "So working with these guys"
+    } ]
+  }, {
+    "tStartMs": 2114570,
+    "dDurationMs": 5089,
+    "segs": [ {
+      "utf8": "Taught me [a] lot and it kind of led me to my personal first insight about leadership"
+    } ]
+  }, {
+    "tStartMs": 2120150,
+    "dDurationMs": 4459,
+    "segs": [ {
+      "utf8": "Which is that? There's no single personality type for great leaders?"
+    } ]
+  }, {
+    "tStartMs": 2124920,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "There's really no single Model"
+    } ]
+  }, {
+    "tStartMs": 2126980,
+    "dDurationMs": 7139,
+    "segs": [ {
+      "utf8": "And this is actually really great news if you think about it because it means that people of varying personality types"
+    } ]
+  }, {
+    "tStartMs": 2134940,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "can all strive to be great leaders you're not you don't there's not a"
+    } ]
+  }, {
+    "tStartMs": 2138990,
+    "dDurationMs": 5869,
+    "segs": [ {
+      "utf8": "Gene set or a certain personality type that you know allows you to be a great leader or disqualifies you from being a leader"
+    } ]
+  }, {
+    "tStartMs": 2145440,
+    "dDurationMs": 7580,
+    "segs": [ {
+      "utf8": "But the other implication of this insight is that in your quest to become a leader of your startup or even or even a bigger"
+    } ]
+  }, {
+    "tStartMs": 2153119,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "aspiration for leadership"
+    } ]
+  }, {
+    "tStartMs": 2155550,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "You have to be yourself"
+    } ]
+  }, {
+    "tStartMs": 2158190,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "You have to [be] authentic"
+    } ]
+  }, {
+    "tStartMs": 2160200,
+    "dDurationMs": 1909,
+    "segs": [ {
+      "utf8": "You can't try to be someone else"
+    } ]
+  }, {
+    "tStartMs": 2162109,
+    "dDurationMs": 7890,
+    "segs": [ {
+      "utf8": "or copy someone else's personality or style and hope to be [a] great leader you can't try to be like Steve jobs and"
+    } ]
+  }, {
+    "tStartMs": 2170790,
+    "dDurationMs": 6109,
+    "segs": [ {
+      "utf8": "The reason for that is that as humans were actually really highly evolved at detecting"
+    } ]
+  }, {
+    "tStartMs": 2177240,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "inauthenticity and other people and"
+    } ]
+  }, {
+    "tStartMs": 2179790,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "We don't follow"
+    } ]
+  }, {
+    "tStartMs": 2181890,
+    "dDurationMs": 2239,
+    "segs": [ {
+      "utf8": "People we find to be inauthentic"
+    } ]
+  }, {
+    "tStartMs": 2185339,
+    "dDurationMs": 5900,
+    "segs": [ {
+      "utf8": "so this kind of leads to my second insight that I wanted to share which is despite the"
+    } ]
+  }, {
+    "tStartMs": 2192180,
+    "dDurationMs": 5300,
+    "segs": [ {
+      "utf8": "Variability and personalities despite the fact that really all personality types can be great leaders"
+    } ]
+  }, {
+    "tStartMs": 2198060,
+    "dDurationMs": 3439,
+    "segs": [ {
+      "utf8": "All great leaders have to do three things exceptionally well"
+    } ]
+  }, {
+    "tStartMs": 2202890,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "the first is that great leaders think and communicate clearly as"
+    } ]
+  }, {
+    "tStartMs": 2209099,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "a leader you have to"
+    } ]
+  }, {
+    "tStartMs": 2211230,
+    "dDurationMs": 5479,
+    "segs": [ {
+      "utf8": "paint a compelling vision for the future that other people can understand and follow and"
+    } ]
+  }, {
+    "tStartMs": 2217079,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "This is the case if you're a three person startup, and you're trying to motivate your co-founders or early employees"
+    } ]
+  }, {
+    "tStartMs": 2222410,
+    "dDurationMs": 5640,
+    "segs": [ {
+      "utf8": "and it's even more the case when you're a hundred person company a thousand person company and so on and"
+    } ]
+  }, {
+    "tStartMs": 2229710,
+    "dDurationMs": 3949,
+    "segs": [ {
+      "utf8": "the key thing [about] communication as a leader is that"
+    } ]
+  }, {
+    "tStartMs": 2234390,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "simplicity of communication is vital I"
+    } ]
+  }, {
+    "tStartMs": 2237660,
+    "dDurationMs": 1230,
+    "segs": [ {
+      "utf8": "remember"
+    } ]
+  }, {
+    "tStartMs": 2238890,
+    "dDurationMs": 6580,
+    "segs": [ {
+      "utf8": "Marveling at Steve jobs ability at pixar to take the most complicated problem. We were discussing and"
+    } ]
+  }, {
+    "tStartMs": 2246080,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "be able to simplify it to"
+    } ]
+  }, {
+    "tStartMs": 2248690,
+    "dDurationMs": 8000,
+    "segs": [ {
+      "utf8": "Its core essence break something complicated apart into what really mattered and what she should approach something first second third"
+    } ]
+  }, {
+    "tStartMs": 2257090,
+    "dDurationMs": 6469,
+    "segs": [ {
+      "utf8": "it was like we were all sitting in darkness, and there was one guy who had a lantern and that was Steve and"
+    } ]
+  }, {
+    "tStartMs": 2264110,
+    "dDurationMs": 7280,
+    "segs": [ {
+      "utf8": "Because of that because he had clarity and could explain something in a way that you could understand and sounded right you would follow him"
+    } ]
+  }, {
+    "tStartMs": 2272360,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "The other example. I love on simplicity is an example from Jeff Bezos of Amazon"
+    } ]
+  }, {
+    "tStartMs": 2277520,
+    "dDurationMs": 7699,
+    "segs": [ {
+      "utf8": "[he] once said that in Amazon's retail business which now encompasses almost every category if not every category of products on Earth"
+    } ]
+  }, {
+    "tStartMs": 2285530,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "He said only three things mattered"
+    } ]
+  }, {
+    "tStartMs": 2289040,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "first low prices"
+    } ]
+  }, {
+    "tStartMs": 2292130,
+    "dDurationMs": 4159,
+    "segs": [ {
+      "utf8": "second broad selection and third fast"
+    } ]
+  }, {
+    "tStartMs": 2296990,
+    "dDurationMs": 7850,
+    "segs": [ {
+      "utf8": "delivery these three things were the only things that consumers cared about and they would always care about those three things so anything that an"
+    } ]
+  }, {
+    "tStartMs": 2304850,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "Amazon Employee would do"
+    } ]
+  }, {
+    "tStartMs": 2306710,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "to improve"
+    } ]
+  }, {
+    "tStartMs": 2308750,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "Amazon's performance in those three areas was aligned with Amazon strategy"
+    } ]
+  }, {
+    "tStartMs": 2312580,
+    "dDurationMs": 5610,
+    "segs": [ {
+      "utf8": "And that simplicity has been there at a Bedrock of Amazon's retail strategy from the beginning"
+    } ]
+  }, {
+    "tStartMs": 2318590,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "That's great communication now obviously bezos and jobs set a pretty high bar"
+    } ]
+  }, {
+    "tStartMs": 2323410,
+    "dDurationMs": 2309,
+    "segs": [ {
+      "utf8": "And I'm not here to try to teach you to be any of those guys"
+    } ]
+  }, {
+    "tStartMs": 2326660,
+    "dDurationMs": 3439,
+    "segs": [ {
+      "utf8": "but I can tell you that if you want to improve as a communicator the"
+    } ]
+  }, {
+    "tStartMs": 2330680,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "[first] thing you [should] do is to step back and give yourself more time to think"
+    } ]
+  }, {
+    "tStartMs": 2336950,
+    "dDurationMs": 4609,
+    "segs": [ {
+      "utf8": "Even Steve jobs used to tell us that when [he] was at his best running both apple and pixar"
+    } ]
+  }, {
+    "tStartMs": 2341960,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "half of his time half of his schedule was"
+    } ]
+  }, {
+    "tStartMs": 2346130,
+    "dDurationMs": 5689,
+    "segs": [ {
+      "utf8": "Unscheduled meaning it wasn't filled with meetings with other people he created time in his calendar"
+    } ]
+  }, {
+    "tStartMs": 2352160,
+    "dDurationMs": 4099,
+    "segs": [ {
+      "utf8": "To be able to think and that's going to be really hard when you guys start your startups"
+    } ]
+  }, {
+    "tStartMs": 2356570,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "You're it's going to be frenetic your time is going to be you're going to be pulled in a million directions"
+    } ]
+  }, {
+    "tStartMs": 2360950,
+    "dDurationMs": 6469,
+    "segs": [ {
+      "utf8": "And it's going to be very very difficult to actually devote time to just thinking I don't mean answering email"
+    } ]
+  }, {
+    "tStartMs": 2367420,
+    "dDurationMs": 5729,
+    "segs": [ {
+      "utf8": "I mean time to think and plan ahead and plan your communication. What are you going to say?"
+    } ]
+  }, {
+    "tStartMs": 2373370,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "How are you going to explain what you think in a clear way, and so my best advice on this is"
+    } ]
+  }, {
+    "tStartMs": 2378690,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "Force your to yourself to take as little as an hour a day or an hour every other day at the beginning and"
+    } ]
+  }, {
+    "tStartMs": 2384450,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "Try to grow that amount of time on your calendar that you're devoted just to thinking go for a walk sit at [your] desk"
+    } ]
+  }, {
+    "tStartMs": 2391110,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Whatever you do that helps you get clarity"
+    } ]
+  }, {
+    "tStartMs": 2393870,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "Take that time"
+    } ]
+  }, {
+    "tStartMs": 2395850,
+    "dDurationMs": 6919,
+    "segs": [ {
+      "utf8": "You can get better at communication [some] people have natural gifts, but anyone with practice and we're giving themselves"
+    } ]
+  }, {
+    "tStartMs": 2404040,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "time"
+    } ]
+  }, {
+    "tStartMs": 2405600,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "To think can get better"
+    } ]
+  }, {
+    "tStartMs": 2408090,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "[and] the core insight here is that clarity of thought?"
+    } ]
+  }, {
+    "tStartMs": 2413250,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "always precedes clarity of language"
+    } ]
+  }, {
+    "tStartMs": 2417690,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "Second thing all great leaders do is they show [great] judgment about people?"
+    } ]
+  }, {
+    "tStartMs": 2422280,
+    "dDurationMs": 2929,
+    "segs": [ {
+      "utf8": "So you heard vinod Khosla a few weeks ago say that?"
+    } ]
+  }, {
+    "tStartMs": 2425280,
+    "dDurationMs": 6709,
+    "segs": [ {
+      "utf8": "The first [ten] people you hire into your startup or absolutely critical and he's right and when you grow your startup"
+    } ]
+  }, {
+    "tStartMs": 2432390,
+    "dDurationMs": 7339,
+    "segs": [ {
+      "utf8": "You have to have great judgment not only about the people you hire into sort of individual Contributor roles, but even more so the people"
+    } ]
+  }, {
+    "tStartMs": 2440340,
+    "dDurationMs": 7669,
+    "segs": [ {
+      "utf8": "to whom [you] decide to give authority and power the people you decide to promote and to make managers and to make into leaders and"
+    } ]
+  }, {
+    "tStartMs": 2448260,
+    "dDurationMs": 6199,
+    "segs": [ {
+      "utf8": "If you show bad judgment there if you pick the wrong people if you bring the wrong people under your company"
+    } ]
+  }, {
+    "tStartMs": 2454770,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "you can never grow into a great leader and"
+    } ]
+  }, {
+    "tStartMs": 2458460,
+    "dDurationMs": 5300,
+    "segs": [ {
+      "utf8": "Like communication, you can [actually] improve and develop your intuition about people"
+    } ]
+  }, {
+    "tStartMs": 2464490,
+    "dDurationMs": 2209,
+    "segs": [ {
+      "utf8": "practice and experience again help here and"
+    } ]
+  }, {
+    "tStartMs": 2467130,
+    "dDurationMs": 6679,
+    "segs": [ {
+      "utf8": "So as you guys start your companies many of you will likely be hiring people for the first time and so here's my advice"
+    } ]
+  }, {
+    "tStartMs": 2474840,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "Don't rush it"
+    } ]
+  }, {
+    "tStartMs": 2476550,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "Take the time to get to know the people you're hiring"
+    } ]
+  }, {
+    "tStartMs": 2479760,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "Ideally start with co-founders and early employees who you already know?"
+    } ]
+  }, {
+    "tStartMs": 2484170,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "It's important to be aligned from a values perspective"
+    } ]
+  }, {
+    "tStartMs": 2488130,
+    "dDurationMs": 3379,
+    "segs": [ {
+      "utf8": "It's not just can this person code or can this person get the job"
+    } ]
+  }, {
+    "tStartMs": 2491670,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "Accomplished you want to try to hire people for the long term spend time to get to know them?"
+    } ]
+  }, {
+    "tStartMs": 2496460,
+    "dDurationMs": 6690,
+    "segs": [ {
+      "utf8": "You know it's not unusual when people at larger startups are hiring their first members of leadership"
+    } ]
+  }, {
+    "tStartMs": 2503760,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "That they spend ten twenty thirty [hours] with the person before they decide to hire them"
+    } ]
+  }, {
+    "tStartMs": 2508920,
+    "dDurationMs": 6929,
+    "segs": [ {
+      "utf8": "So spending time to get to know someone is very very important and trying to bond with them on values like what do they really?"
+    } ]
+  }, {
+    "tStartMs": 2515850,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "Care about are you guys aligned?"
+    } ]
+  }, {
+    "tStartMs": 2517230,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Do you think you can get along well in the long term?"
+    } ]
+  }, {
+    "tStartMs": 2519580,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "Evaluate that as well as their competence and the second thing is very important in developing your intuition is"
+    } ]
+  }, {
+    "tStartMs": 2525790,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "Try to meet people who are absolutely great at what they do"
+    } ]
+  }, {
+    "tStartMs": 2529720,
+    "dDurationMs": 3559,
+    "segs": [ {
+      "utf8": "even if you can't hire them in order to develop your own"
+    } ]
+  }, {
+    "tStartMs": 2534070,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "understanding of what great is"
+    } ]
+  }, {
+    "tStartMs": 2537160,
+    "dDurationMs": 3949,
+    "segs": [ {
+      "utf8": "Again, I could give you lots of examples of founders who spend a [lot] of time doing this?"
+    } ]
+  }, {
+    "tStartMs": 2541960,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "but the more people you meet"
+    } ]
+  }, {
+    "tStartMs": 2544510,
+    "dDurationMs": 6949,
+    "segs": [ {
+      "utf8": "The more great people you meet you fine-tune your ability to detect those characteristics and other people"
+    } ]
+  }, {
+    "tStartMs": 2552610,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "Finally a lot of hires don't work out no matter how well you do it you're going [to] have to change people out"
+    } ]
+  }, {
+    "tStartMs": 2557880,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "You're going to have to ask people to leave"
+    } ]
+  }, {
+    "tStartMs": 2559870,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "Make sure you do that quickly"
+    } ]
+  }, {
+    "tStartMs": 2561850,
+    "dDurationMs": 6979,
+    "segs": [ {
+      "utf8": "make sure you're courageous about it and make sure that you reflect on the lessons learned every time someone doesn't work out and"
+    } ]
+  }, {
+    "tStartMs": 2569530,
+    "dDurationMs": 7820,
+    "segs": [ {
+      "utf8": "Also, every time someone works out make sure you're reflective about your own process and how you've decided to to bring people into the company"
+    } ]
+  }, {
+    "tStartMs": 2577350,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "And who you decide to promote into more bigger leadership roles?"
+    } ]
+  }, {
+    "tStartMs": 2582400,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "Last insight Great leaders have exceptional personal integrity and commitment"
+    } ]
+  }, {
+    "tStartMs": 2589240,
+    "dDurationMs": 7699,
+    "segs": [ {
+      "utf8": "Integrity means standing for something that's important bigger than yourself it means having a mission to accomplish"
+    } ]
+  }, {
+    "tStartMs": 2597640,
+    "dDurationMs": 2899,
+    "segs": [ {
+      "utf8": "That is much greater than your own"
+    } ]
+  }, {
+    "tStartMs": 2601180,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "personal wealth or fame"
+    } ]
+  }, {
+    "tStartMs": 2606490,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It means avoiding behavior"
+    } ]
+  }, {
+    "tStartMs": 2609070,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "that would erode trust in all of us things like"
+    } ]
+  }, {
+    "tStartMs": 2612400,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "favoritism or conflicts of interests or using inappropriate language or having inappropriate work relationships"
+    } ]
+  }, {
+    "tStartMs": 2619390,
+    "dDurationMs": 4909,
+    "segs": [ {
+      "utf8": "The key test for me is if you consider if all of your communications"
+    } ]
+  }, {
+    "tStartMs": 2624910,
+    "dDurationMs": 6020,
+    "segs": [ {
+      "utf8": "All of your emails all of your verbal communications that you have with those around you if they were all transparent to everyone"
+    } ]
+  }, {
+    "tStartMs": 2631450,
+    "dDurationMs": 2989,
+    "segs": [ {
+      "utf8": "would you be embarrassed by anything you've done or said and"
+    } ]
+  }, {
+    "tStartMs": 2635260,
+    "dDurationMs": 2089,
+    "segs": [ {
+      "utf8": "Really you [should] try to hold yourself to that bar"
+    } ]
+  }, {
+    "tStartMs": 2639040,
+    "dDurationMs": 7099,
+    "segs": [ {
+      "utf8": "Commitment means making your work making your startup to a life mission in a way that inspires other people"
+    } ]
+  }, {
+    "tStartMs": 2646779,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "It means giving it your all that's inspiring when people see"
+    } ]
+  }, {
+    "tStartMs": 2652000,
+    "dDurationMs": 6229,
+    "segs": [ {
+      "utf8": "Others when people see leaders motivated by a big purpose and giving it their all to accomplish that [purpose]"
+    } ]
+  }, {
+    "tStartMs": 2658510,
+    "dDurationMs": 6439,
+    "segs": [ {
+      "utf8": "It's motivating in and of itself and when you think of the opposite when you see someone who is motivated by selfish ends"
+    } ]
+  }, {
+    "tStartMs": 2665440,
+    "dDurationMs": 3979,
+    "segs": [ {
+      "utf8": "Who is cutting Corners who is slacking off who is showing?"
+    } ]
+  }, {
+    "tStartMs": 2670029,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "ethical Weakness"
+    } ]
+  }, {
+    "tStartMs": 2671529,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "Those are not people you want to follow so if you want to be a great leader"
+    } ]
+  }, {
+    "tStartMs": 2674670,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's really important to hold yourself to [the] spark"
+    } ]
+  }, {
+    "tStartMs": 2678520,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "So I wanted to"
+    } ]
+  }, {
+    "tStartMs": 2680799,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "Leave you guys with the last inside. I have and a piece of parting advice"
+    } ]
+  }, {
+    "tStartMs": 2685660,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "Ultimately if you want to measure a great leader by one thing I think [the] most important"
+    } ]
+  }, {
+    "tStartMs": 2691660,
+    "dDurationMs": 2239,
+    "segs": [ {
+      "utf8": "success metric for a leader is trust and"
+    } ]
+  }, {
+    "tStartMs": 2694480,
+    "dDurationMs": 4459,
+    "segs": [ {
+      "utf8": "Trust as a squishy concept and in the way, I'm using it. I mean it almost in a"
+    } ]
+  }, {
+    "tStartMs": 2699670,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "360-degree Sense"
+    } ]
+  }, {
+    "tStartMs": 2701950,
+    "dDurationMs": 6829,
+    "segs": [ {
+      "utf8": "the job of every leader is to build trust is to build trust and employees and investors and customers and users and"
+    } ]
+  }, {
+    "tStartMs": 2709539,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "Building trust is both an art and a science"
+    } ]
+  }, {
+    "tStartMs": 2712630,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "the science part of it's fairly"
+    } ]
+  }, {
+    "tStartMs": 2715029,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "Fairly easy it means when there is an empirical question to answer when you have to think through"
+    } ]
+  }, {
+    "tStartMs": 2721109,
+    "dDurationMs": 4169,
+    "segs": [ {
+      "utf8": "What is the technology we should build or the product direction? We should go in or the or?"
+    } ]
+  }, {
+    "tStartMs": 2725950,
+    "dDurationMs": 6589,
+    "segs": [ {
+      "utf8": "what sort of partnership we should strike in the marketplace like you've got to be right about those those things a lot right if you"
+    } ]
+  }, {
+    "tStartMs": 2732789,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "it's a question of competence and"
+    } ]
+  }, {
+    "tStartMs": 2735970,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "It's also a question of confidence when it comes to the your people judgement"
+    } ]
+  }, {
+    "tStartMs": 2739470,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "are you good at Detroit people choices you make both hiring and promotion the"
+    } ]
+  }, {
+    "tStartMs": 2745539,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "[art] of Trust is more difficult"
+    } ]
+  }, {
+    "tStartMs": 2747609,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "It's about showing Empathy"
+    } ]
+  }, {
+    "tStartMs": 2749859,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "Having good timing choosing the right words"
+    } ]
+  }, {
+    "tStartMs": 2752859,
+    "dDurationMs": 3199,
+    "segs": [ {
+      "utf8": "dealing with the right different people in the right ways and"
+    } ]
+  }, {
+    "tStartMs": 2756309,
+    "dDurationMs": 7940,
+    "segs": [ {
+      "utf8": "it's about the integrity [and] commitment that I mentioned striving for something bigger in yourself than yourself rather than being selfish or self-centered and"
+    } ]
+  }, {
+    "tStartMs": 2766119,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "when you see a leader who has"
+    } ]
+  }, {
+    "tStartMs": 2768609,
+    "dDurationMs": 3739,
+    "segs": [ {
+      "utf8": "Incredible trust think about in your personal life the people you follow in your life"
+    } ]
+  }, {
+    "tStartMs": 2772349,
+    "dDurationMs": 5940,
+    "segs": [ {
+      "utf8": "Whether it's your friends or family members ETC think about who you have deepest level of trust [or] in your life?"
+    } ]
+  }, {
+    "tStartMs": 2779560,
+    "dDurationMs": 2239,
+    "segs": [ {
+      "utf8": "outside of maybe outside of your parents"
+    } ]
+  }, {
+    "tStartMs": 2782770,
+    "dDurationMs": 7069,
+    "segs": [ {
+      "utf8": "And it's likely that those same people are people you would listen to and follow because trust is such a strong bond"
+    } ]
+  }, {
+    "tStartMs": 2790510,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "So here's my parting parting advice"
+    } ]
+  }, {
+    "tStartMs": 2794410,
+    "dDurationMs": 5719,
+    "segs": [ {
+      "utf8": "At every step is you guys move forward build your startups [startup] may succeed it may fail. You'll try it again Etc"
+    } ]
+  }, {
+    "tStartMs": 2800560,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "You're going to have hard times and and hopefully good times always try to optimize for trust"
+    } ]
+  }, {
+    "tStartMs": 2806770,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "You're going to have a lot of hard decisions to make you're going to you're going to if you scale a start-up"
+    } ]
+  }, {
+    "tStartMs": 2811560,
+    "dDurationMs": 4979,
+    "segs": [ {
+      "utf8": "You're going to have to fire people you're going to have to admit mistakes to your employees and [to] your customers"
+    } ]
+  }, {
+    "tStartMs": 2816970,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "You're going to have to say no to people because you disagree with their ideas"
+    } ]
+  }, {
+    "tStartMs": 2821470,
+    "dDurationMs": 7369,
+    "segs": [ {
+      "utf8": "try to view every challenge you guys face as leaders as an opportunity to increase the trust that people have in you and"
+    } ]
+  }, {
+    "tStartMs": 2830020,
+    "dDurationMs": 3319,
+    "segs": [ {
+      "utf8": "Always as you're evaluating one course of action versus another"
+    } ]
+  }, {
+    "tStartMs": 2834040,
+    "dDurationMs": 5419,
+    "segs": [ {
+      "utf8": "my best advice is to ask yourself which path will generate more trust in you as a leader and"
+    } ]
+  }, {
+    "tStartMs": 2840280,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "always try to choose that path"
+    } ]
+  }, {
+    "tStartMs": 2843849,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "Thank you [very] much. I'm happy to take questions"
+    } ]
+  }, {
+    "tStartMs": 2856569,
+    "dDurationMs": 1981,
+    "segs": [ {
+      "utf8": "Or not yeah"
+    } ]
+  }, {
+    "tStartMs": 2858550,
+    "dDurationMs": 5779,
+    "segs": [ {
+      "utf8": "[you] [never] mentioned where you learn how [to] communicate so clearly or just a natural column you know"
+    } ]
+  }, {
+    "tStartMs": 2864670,
+    "dDurationMs": 5060,
+    "segs": [ {
+      "utf8": "steve as you [guys] know started off very early as an entrepreneur and"
+    } ]
+  }, {
+    "tStartMs": 2870400,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "you know there's a great interview of him if you guys haven't watched it with"
+    } ]
+  }, {
+    "tStartMs": 2874210,
+    "dDurationMs": 2419,
+    "segs": [ {
+      "utf8": "Steve jobs and Bill Gates together and"
+    } ]
+  }, {
+    "tStartMs": 2877329,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "One of the things that steve talks about he said one of the things that bill and I have in common is we were always"
+    } ]
+  }, {
+    "tStartMs": 2882420,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "very early [on] the youngest people in the room and"
+    } ]
+  }, {
+    "tStartMs": 2887170,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "how hard that was and"
+    } ]
+  }, {
+    "tStartMs": 2890470,
+    "dDurationMs": 5629,
+    "segs": [ {
+      "utf8": "Sort of what a trial by fire. That was to try to as the youngest person in the room convince other people that you're right"
+    } ]
+  }, {
+    "tStartMs": 2896829,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "[so] I think in his case he had years and years of practice before you know I ever met him"
+    } ]
+  }, {
+    "tStartMs": 2901829,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "I'm not I don't know if he had any particular techniques. I'm sure a lot of these gifts came, naturally"
+    } ]
+  }, {
+    "tStartMs": 2907810,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "but"
+    } ]
+  }, {
+    "tStartMs": 2909310,
+    "dDurationMs": 7949,
+    "segs": [ {
+      "utf8": "Proctor definitely helps and and being around people who [are] great at it and observing them and holding yourself to a high bar"
+    } ]
+  }, {
+    "tStartMs": 2918110,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "[really] helps"
+    } ]
+  }, {
+    "tStartMs": 2920750,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "there"
+    } ]
+  }, {
+    "tStartMs": 2922070,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "How do you repair broken trust me people not certainly something you did on ethically?"
+    } ]
+  }, {
+    "tStartMs": 2926870,
+    "dDurationMs": 2899,
+    "segs": [ {
+      "utf8": "But people make mistakes an acumen [car] truck"
+    } ]
+  }, {
+    "tStartMs": 2929770,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "How [do] you repair that I think the most important thing you have to do is to acknowledge your mistake and to and to"
+    } ]
+  }, {
+    "tStartMs": 2936410,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Talk about it. You know"
+    } ]
+  }, {
+    "tStartMs": 2938540,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "brushing onto the carpet or hoping that people won't notice or people will forget is a"
+    } ]
+  }, {
+    "tStartMs": 2944510,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Natural human Instinct, but it's"
+    } ]
+  }, {
+    "tStartMs": 2946730,
+    "dDurationMs": 4579,
+    "segs": [ {
+      "utf8": "Not the right thing to do and so I think the first [step] starts with being able to admit it"
+    } ]
+  }, {
+    "tStartMs": 2951340,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "You're absolutely right everyone makes mistakes [and] most people are forgiving of mistake"
+    } ]
+  }, {
+    "tStartMs": 2955850,
+    "dDurationMs": 3919,
+    "segs": [ {
+      "utf8": "But they they want I think people want to see that you have"
+    } ]
+  }, {
+    "tStartMs": 2960500,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "You're like them"
+    } ]
+  }, {
+    "tStartMs": 2961390,
+    "dDurationMs": 6449,
+    "segs": [ {
+      "utf8": "You have some humanity and that you can accept when you've made a mistake that you're open to feedback all these things are really actually"
+    } ]
+  }, {
+    "tStartMs": 2968150,
+    "dDurationMs": 5689,
+    "segs": [ {
+      "utf8": "Important so don't feel like if you've made a mistake or goof something up help talking about it and admitting it"
+    } ]
+  }, {
+    "tStartMs": 2974360,
+    "dDurationMs": 2659,
+    "segs": [ {
+      "utf8": "Makes you weaker, or that shows lack of leadership?"
+    } ]
+  }, {
+    "tStartMs": 2977020,
+    "dDurationMs": 7739,
+    "segs": [ {
+      "utf8": "it's actually usually the opposite it usually builds trust to see people be honest about mistakes that they've made and to see people have the"
+    } ]
+  }, {
+    "tStartMs": 2984860,
+    "dDurationMs": 2149,
+    "segs": [ {
+      "utf8": "Self-Awareness to realize that they've made a mistake"
+    } ]
+  }, {
+    "tStartMs": 2992020,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "We take one more"
+    } ]
+  }, {
+    "tStartMs": 2993790,
+    "dDurationMs": 7189,
+    "segs": [ {
+      "utf8": "Yes, you can't this one driver behind those four people's motivation. Oh, yeah for sure"
+    } ]
+  }, {
+    "tStartMs": 3002970,
+    "dDurationMs": 7039,
+    "segs": [ {
+      "utf8": "Well, it's hard for me to speculate. Well. I'll just talk about John and Ed because I know them the best"
+    } ]
+  }, {
+    "tStartMs": 3012780,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "John was motivated. I think first and foremost by"
+    } ]
+  }, {
+    "tStartMs": 3018420,
+    "dDurationMs": 7189,
+    "segs": [ {
+      "utf8": "Making great films that brought families together and you know would last forever you know he used to say that"
+    } ]
+  }, {
+    "tStartMs": 3025920,
+    "dDurationMs": 6770,
+    "segs": [ {
+      "utf8": "What other film other than snow white can anyone name that was made in 1937. [I] hope I got though. You're right"
+    } ]
+  }, {
+    "tStartMs": 3033300,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "But is it the [thirties]?"
+    } ]
+  }, {
+    "tStartMs": 3035040,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "[and] he said if we do [our] jobs, well, you know these films will live forever"
+    } ]
+  }, {
+    "tStartMs": 3040650,
+    "dDurationMs": 4879,
+    "segs": [ {
+      "utf8": "And he was also motivated frankly by just like having fun doing what he did"
+    } ]
+  }, {
+    "tStartMs": 3045530,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "I mean he that that guy really you know squeezed all the joy he could out of life"
+    } ]
+  }, {
+    "tStartMs": 3050100,
+    "dDurationMs": 6229,
+    "segs": [ {
+      "utf8": "And I think those were probably his from my observation some of his biggest motive motivators in Ed's case"
+    } ]
+  }, {
+    "tStartMs": 3057060,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I think edie"
+    } ]
+  }, {
+    "tStartMs": 3060210,
+    "dDurationMs": 5659,
+    "segs": [ {
+      "utf8": "That is a great learner and a sinker. I think what motivated him was trying to create an organization"
+    } ]
+  }, {
+    "tStartMs": 3066900,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "That could repeatedly"
+    } ]
+  }, {
+    "tStartMs": 3069750,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Be successful repeatedly produced great films"
+    } ]
+  }, {
+    "tStartMs": 3072690,
+    "dDurationMs": 7309,
+    "segs": [ {
+      "utf8": "And he kind of became an organizational thinker he of course also wanted to make great films, and you know he's also a technologist"
+    } ]
+  }, {
+    "tStartMs": 3080000,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "So he cared a lot [about] the you know the software we were we were building"
+    } ]
+  }, {
+    "tStartMs": 3084030,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "But I think fundamentally he wanted to try to figure out"
+    } ]
+  }, {
+    "tStartMs": 3088170,
+    "dDurationMs": 2809,
+    "segs": [ {
+      "utf8": "how to make pixar this sort of"
+    } ]
+  }, {
+    "tStartMs": 3091830,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "almost"
+    } ]
+  }, {
+    "tStartMs": 3093900,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "almost impossible"
+    } ]
+  }, {
+    "tStartMs": 3096090,
+    "dDurationMs": 6169,
+    "segs": [ {
+      "utf8": "continue it's almost impossible streak of creative success build an [organization's] able to repeatedly be successful and"
+    } ]
+  }, {
+    "tStartMs": 3102660,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "understand why and how that was"
+    } ]
+  }, {
+    "tStartMs": 3105090,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "So at least this but yeah the motivations did differ"
+    } ]
+  }, {
+    "tStartMs": 3107660,
+    "dDurationMs": 7169,
+    "segs": [ {
+      "utf8": "I think there was some some definitely some shared value some shared aspirations, but each of them had a different a different specific motivator"
+    } ]
+  }, {
+    "tStartMs": 3115920,
+    "dDurationMs": 7959,
+    "segs": [ {
+      "utf8": "yeah, all you mentioned that you look at the feature the early rise to the most likely will end go so we're"
+    } ]
+  }, {
+    "tStartMs": 3123880,
+    "dDurationMs": 3479,
+    "segs": [ {
+      "utf8": "Kind of like on the earliest stage. I think so, it's almost like high school"
+    } ]
+  }, {
+    "tStartMs": 3127360,
+    "dDurationMs": 2489,
+    "segs": [ {
+      "utf8": "Yeah, and in the future [join] them together of your own"
+    } ]
+  }, {
+    "tStartMs": 3129850,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "They won't get [together] [you] gotta like balance getting people of diverse backgrounds like that [together]"
+    } ]
+  }, {
+    "tStartMs": 3135680,
+    "dDurationMs": 3589,
+    "segs": [ {
+      "utf8": "Well, I would say you shouldn't do that when you're when you're early start up"
+    } ]
+  }, {
+    "tStartMs": 3139270,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "I mean, you should hire people who can first of all that you're connected with and you can work with well"
+    } ]
+  }, {
+    "tStartMs": 3143830,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "And you think and get the job done?"
+    } ]
+  }, {
+    "tStartMs": 3145990,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "The point about [their] diversity had to do with for all of you in the room"
+    } ]
+  }, {
+    "tStartMs": 3149320,
+    "dDurationMs": 5969,
+    "segs": [ {
+      "utf8": "I'm sure there are many personality types here all of you in the room your personality type whether you're introverted or extroverted"
+    } ]
+  }, {
+    "tStartMs": 3155570,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "Whether you have a more, silly personality a more serious personality, whether whatever you've studied"
+    } ]
+  }, {
+    "tStartMs": 3160940,
+    "dDurationMs": 2989,
+    "segs": [ {
+      "utf8": "Whatever your background is I don't think personality type"
+    } ]
+  }, {
+    "tStartMs": 3164180,
+    "dDurationMs": 6379,
+    "segs": [ {
+      "utf8": "Disqualifies you from being a being a great leader or becoming a great leader that was really the point not that every company should"
+    } ]
+  }, {
+    "tStartMs": 3170780,
+    "dDurationMs": 5540,
+    "segs": [ {
+      "utf8": "Strive to hire for people as diverse as them as their first employees that probably you're right probably a mistake. Yeah"
+    } ]
+  }, {
+    "tStartMs": 3178250,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Okay, okay. Thank you"
+    } ]
+  } ]
+}

@@ -1,0 +1,6763 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 0,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "[Week 2, Continued]"
+    } ]
+  }, {
+    "tStartMs": 2270,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "[David J. Malan, Harvard University]"
+    } ]
+  }, {
+    "tStartMs": 4220,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "[This is CS50. - CS50.TV]"
+    } ]
+  }, {
+    "tStartMs": 6880,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "All right. This is CS50, and this is the end of week 2."
+    } ]
+  }, {
+    "tStartMs": 10990,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "If you expect to be hungry around this time tomorrow,"
+    } ]
+  }, {
+    "tStartMs": 14410,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "know that we're going to convene as a small group tomorrow, Thursday, 1:15 pm."
+    } ]
+  }, {
+    "tStartMs": 18620,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "There's this URL here if you'd like to RSVP."
+    } ]
+  }, {
+    "tStartMs": 21360,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "Space is limited, so please forgive if the form has filled up by the time you fill this out."
+    } ]
+  }, {
+    "tStartMs": 26740,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "Another URL, though, that might be of interest is this."
+    } ]
+  }, {
+    "tStartMs": 29300,
+    "dDurationMs": 3069,
+    "segs": [ {
+      "utf8": "In just about a month's time, the course is going to be made available"
+    } ]
+  }, {
+    "tStartMs": 32369,
+    "dDurationMs": 4521,
+    "segs": [ {
+      "utf8": "all the more broadly via edX, via which folks on the Internet will be able to follow along,"
+    } ]
+  }, {
+    "tStartMs": 36890,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "engage in the course quite actively, in fact."
+    } ]
+  }, {
+    "tStartMs": 39380,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "They'll be using the CS50 Appliance and CS50 Discuss"
+    } ]
+  }, {
+    "tStartMs": 42270,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "and most of the various software tools that we already have been using this semester."
+    } ]
+  }, {
+    "tStartMs": 45490,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "And one of the initiatives we'd like to take on as an experiment this year"
+    } ]
+  }, {
+    "tStartMs": 48710,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "is to see just how much content we can translate"
+    } ]
+  }, {
+    "tStartMs": 51930,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "into other spoken and written languages."
+    } ]
+  }, {
+    "tStartMs": 53960,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "So if you might have an interest in participating in this project"
+    } ]
+  }, {
+    "tStartMs": 57500,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "whereby we will provide English transcripts and subtitles for the course's lectures"
+    } ]
+  }, {
+    "tStartMs": 62270,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "and shorts and seminars and sections and the like,"
+    } ]
+  }, {
+    "tStartMs": 65450,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "if you speak fluently or write fluently some other language,"
+    } ]
+  }, {
+    "tStartMs": 68200,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "we would love to engage you in this project whereby you take on one or more of the videos,"
+    } ]
+  }, {
+    "tStartMs": 72290,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "translating them into a language you know quite well."
+    } ]
+  }, {
+    "tStartMs": 75200,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "To give you a sense of the interface, there's this web-based user interface"
+    } ]
+  }, {
+    "tStartMs": 78700,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "that we'll be using that will create essentially a UI like this."
+    } ]
+  }, {
+    "tStartMs": 82090,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "This was me teaching some Halloween ago,"
+    } ]
+  }, {
+    "tStartMs": 84290,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "and on the right-hand side there in black next to these time stamps,"
+    } ]
+  }, {
+    "tStartMs": 87390,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "you'll see the various things that came out of my mouth that day,"
+    } ]
+  }, {
+    "tStartMs": 91210,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "and then below it you'll be able to translate into some other language"
+    } ]
+  }, {
+    "tStartMs": 94850,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "exactly what the mapping is between, in this case, English and, say, Spanish."
+    } ]
+  }, {
+    "tStartMs": 98690,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "So it's actually a very user-friendly tool."
+    } ]
+  }, {
+    "tStartMs": 100440,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "You can rewind and fast-forward very readily with keyboard shortcuts."
+    } ]
+  }, {
+    "tStartMs": 103370,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "So if you would like to take part in this experiment and have your words seen and read"
+    } ]
+  }, {
+    "tStartMs": 107490,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "by potentially thousands of folks out there, please do feel free to participate."
+    } ]
+  }, {
+    "tStartMs": 111850,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "One word about the kitten from Monday."
+    } ]
+  }, {
+    "tStartMs": 114350,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "Lest we have sent an overly scary message, do realize that, as office hours suggest"
+    } ]
+  }, {
+    "tStartMs": 120350,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "and as sections suggest, the design of the course is very much"
+    } ]
+  }, {
+    "tStartMs": 123300,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "to have students collaborating and talking to work through problem sets"
+    } ]
+  }, {
+    "tStartMs": 127360,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "and problems together, and really the line just comes down to,"
+    } ]
+  }, {
+    "tStartMs": 131260,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "again, the work you ultimately submit should be your own."
+    } ]
+  }, {
+    "tStartMs": 136010,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "And so quite honestly, in office hours it's totally normal,"
+    } ]
+  }, {
+    "tStartMs": 138860,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "it's totally to be expected even, to be chatting with some friend next to you."
+    } ]
+  }, {
+    "tStartMs": 142240,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "If he or she is struggling with some topic and you're like,"
+    } ]
+  }, {
+    "tStartMs": 144370,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "\"Oh, well, let me give you a glimpse of some line of code that I wrote,\" that's fine,"
+    } ]
+  }, {
+    "tStartMs": 147940,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "that happens, and that's very much conducive, I think, with the process of learning."
+    } ]
+  }, {
+    "tStartMs": 151250,
+    "dDurationMs": 5500,
+    "segs": [ {
+      "utf8": "Where the line gets crossed is when the head is sort of tilted over here for far too many seconds"
+    } ]
+  }, {
+    "tStartMs": 156750,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "or minutes for that really to have just been an unblocking opportunity for your friend,"
+    } ]
+  }, {
+    "tStartMs": 161160,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "and certainly when things get exchanged via email and Dropbox and the like,"
+    } ]
+  }, {
+    "tStartMs": 164160,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "there too is the line."
+    } ]
+  }, {
+    "tStartMs": 165640,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "So by all means feel comfortable and feel encouraged to chat with friends"
+    } ]
+  }, {
+    "tStartMs": 168620,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "and classmates about psets and more and just realize that what you ultimately submit"
+    } ]
+  }, {
+    "tStartMs": 172810,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "should really be the product of your creation and not someone else."
+    } ]
+  }, {
+    "tStartMs": 177340,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "And so one of the domain-specific problems for pset2,"
+    } ]
+  }, {
+    "tStartMs": 180490,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "which will come out late tomorrow night, is to dive into the world of cryptography,"
+    } ]
+  }, {
+    "tStartMs": 184740,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "which is the art of encrypting or scrambling information,"
+    } ]
+  }, {
+    "tStartMs": 188970,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "and this ultimately relates to the world of security."
+    } ]
+  }, {
+    "tStartMs": 192600,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "Now, security for most of us comes in the form of fairly mundane mechanisms."
+    } ]
+  }, {
+    "tStartMs": 196560,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "All of us have usernames and passwords,"
+    } ]
+  }, {
+    "tStartMs": 199050,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "and all of us have very bad usernames and passwords, most likely."
+    } ]
+  }, {
+    "tStartMs": 203450,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "If your password is the same on multiple websites, that's probably not the best idea,"
+    } ]
+  }, {
+    "tStartMs": 208240,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "as we'll discuss toward semester's end."
+    } ]
+  }, {
+    "tStartMs": 210070,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "If your password is written on a sticky note--no joke--on your monitor,"
+    } ]
+  }, {
+    "tStartMs": 214720,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "that too is not necessarily the best design but quite a common phenomenon."
+    } ]
+  }, {
+    "tStartMs": 218350,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "And if you're not using cryptography to encrypt your passwords,"
+    } ]
+  }, {
+    "tStartMs": 222470,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "they are particularly vulnerable."
+    } ]
+  }, {
+    "tStartMs": 224210,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "So if you think you're being super clever by having a hidden Word document"
+    } ]
+  }, {
+    "tStartMs": 227270,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "somewhere on your hard drive that has all of your passwords"
+    } ]
+  }, {
+    "tStartMs": 229910,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "but it's in a folder that no one's going to look in, that too is not a very secure mechanism."
+    } ]
+  }, {
+    "tStartMs": 233670,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "And so what pset2 will introduce is this art of cryptography"
+    } ]
+  }, {
+    "tStartMs": 236990,
+    "dDurationMs": 5020,
+    "segs": [ {
+      "utf8": "and scrambling information so that things like passwords are all the more secure."
+    } ]
+  }, {
+    "tStartMs": 242010,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "The context here is that with insecure data"
+    } ]
+  }, {
+    "tStartMs": 245790,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "comes an opportunity to encrypt it and to scramble it."
+    } ]
+  }, {
+    "tStartMs": 247930,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "And so this, for instance, is an example of an encrypted message."
+    } ]
+  }, {
+    "tStartMs": 251470,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "This actually says something in English, but it's clearly not wholly obvious."
+    } ]
+  }, {
+    "tStartMs": 254700,
+    "dDurationMs": 3579,
+    "segs": [ {
+      "utf8": "And we'll come full circle today to tease apart what this secret message here is."
+    } ]
+  }, {
+    "tStartMs": 258279,
+    "dDurationMs": 5211,
+    "segs": [ {
+      "utf8": "But in the real world of computers, things don't even look like they might be English phrases."
+    } ]
+  }, {
+    "tStartMs": 263490,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "For instance, this is what you might find on a standard Linux or Mac or UNIX computer"
+    } ]
+  }, {
+    "tStartMs": 268430,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "in a file that was once upon a time called the password file."
+    } ]
+  }, {
+    "tStartMs": 272070,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "Nowadays it's been moved to other places."
+    } ]
+  }, {
+    "tStartMs": 274200,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "But if you look in the right place on a system, you'll see not only your username"
+    } ]
+  }, {
+    "tStartMs": 279210,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "or that of other people on the system, but you'll see an encrypted version of their password."
+    } ]
+  }, {
+    "tStartMs": 283400,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "Indeed, the word crypt there suggests that the following stuff is encrypted,"
+    } ]
+  }, {
+    "tStartMs": 287980,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "and this series of seemingly random letters and characters and numbers and so forth"
+    } ]
+  }, {
+    "tStartMs": 292680,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "can be decrypted only by generally knowing some secret--"
+    } ]
+  }, {
+    "tStartMs": 296480,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "a secret word, a secret number--"
+    } ]
+  }, {
+    "tStartMs": 298840,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "and so indeed, the art of cryptography ultimately boils down to trust of some sort"
+    } ]
+  }, {
+    "tStartMs": 303160,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "and knowing something that someone else does not."
+    } ]
+  }, {
+    "tStartMs": 305650,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "So we'll explore this in a bit more detail today and in the pset to come."
+    } ]
+  }, {
+    "tStartMs": 310090,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "And now a word on pass/fail."
+    } ]
+  }, {
+    "tStartMs": 312200,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "Especially as some of you have dived into pset1, the Appliance,"
+    } ]
+  }, {
+    "tStartMs": 315360,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "and a very new world for yourself, realize that frustrations and confusion"
+    } ]
+  }, {
+    "tStartMs": 319080,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "and just technical difficulties are quite to be expected,"
+    } ]
+  }, {
+    "tStartMs": 321700,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "especially with the first pset, where there's just so much new,"
+    } ]
+  }, {
+    "tStartMs": 324180,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "just getting familiar with ls and cd and all these arcane commands"
+    } ]
+  }, {
+    "tStartMs": 327730,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "and a new environment, and that's separate from the actual material and programming itself."
+    } ]
+  }, {
+    "tStartMs": 333050,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "So realize too that there are certainly office hours that exist as a support structure."
+    } ]
+  }, {
+    "tStartMs": 336940,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "Sections begin this coming Sunday."
+    } ]
+  }, {
+    "tStartMs": 338880,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "But most importantly, if you're feeling just that this is not the world for you,"
+    } ]
+  }, {
+    "tStartMs": 342960,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "realize that it really does just take time."
+    } ]
+  }, {
+    "tStartMs": 344710,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "And were it not for this opportunity years ago for me of taking a class pass/fail,"
+    } ]
+  }, {
+    "tStartMs": 348600,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "honestly, I never would have even set foot in the classroom."
+    } ]
+  }, {
+    "tStartMs": 350990,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "And you can change this up until, say, the fifth Monday of the course,"
+    } ]
+  }, {
+    "tStartMs": 353690,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "so if you're on the edge now, realize that rather than head into some other waters altogether,"
+    } ]
+  }, {
+    "tStartMs": 358280,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "do certainly consider just changing to pass/fail."
+    } ]
+  }, {
+    "tStartMs": 361260,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "Again, there's not really this culture here at Harvard of taking things pass/fail"
+    } ]
+  }, {
+    "tStartMs": 364570,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "since everyone really wants to achieve or overachieve,"
+    } ]
+  }, {
+    "tStartMs": 368670,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "but frankly, this is a wonderful way of trying something out"
+    } ]
+  }, {
+    "tStartMs": 371130,
+    "dDurationMs": 5590,
+    "segs": [ {
+      "utf8": "that might not be familiar to you, and you'll end up doing, in most cases, quite fine,"
+    } ]
+  }, {
+    "tStartMs": 376720,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "perhaps much to your surprise."
+    } ]
+  }, {
+    "tStartMs": 378210,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "And in more concrete terms, what I think pass/fail generally does,"
+    } ]
+  }, {
+    "tStartMs": 380980,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "especially as you might have experienced with pset0,"
+    } ]
+  }, {
+    "tStartMs": 382940,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "if you put in 10 hours, 15 hours, 25 hours into some pset"
+    } ]
+  }, {
+    "tStartMs": 386560,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "and you're just banging your head against the wall and it's getting super late at night"
+    } ]
+  }, {
+    "tStartMs": 389920,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "but you've taken the pset 90% of the way and you just can't figure out one thing,"
+    } ]
+  }, {
+    "tStartMs": 393950,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "pass/fail really takes the edge off of a class like this,"
+    } ]
+  }, {
+    "tStartMs": 396520,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "where you can sort of happily say, \"Okay, I know it's not perfect,"
+    } ]
+  }, {
+    "tStartMs": 399100,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "but I worked my ass off on this, I'm pretty happy with where it ended up,\""
+    } ]
+  }, {
+    "tStartMs": 402350,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "and that will meet the expectations for pass/fail."
+    } ]
+  }, {
+    "tStartMs": 404850,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "So do keep that in mind. All right."
+    } ]
+  }, {
+    "tStartMs": 407540,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "So those of you who have struggled to use the Harvard University Wi-Fi,"
+    } ]
+  }, {
+    "tStartMs": 410520,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "know that there's a CS50 SSID, a Wi-Fi connection, floating around"
+    } ]
+  }, {
+    "tStartMs": 414780,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "that you might have better luck for."
+    } ]
+  }, {
+    "tStartMs": 416490,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "It's a little ironic that the password for this, if you would like to try connecting to this"
+    } ]
+  }, {
+    "tStartMs": 420130,
+    "dDurationMs": 8220,
+    "segs": [ {
+      "utf8": "for better speeds--and let us know if it's no better--is 12345, all the way up to 8"
+    } ]
+  }, {
+    "tStartMs": 428350,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "because 8 is more secure than 5."
+    } ]
+  }, {
+    "tStartMs": 430910,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "So if you need the Wi-Fi password, connect to CS50 wirelessly here, 12345678,"
+    } ]
+  }, {
+    "tStartMs": 436910,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "and post on CS50 Discuss if you still have intermittent connectivity issues,"
+    } ]
+  }, {
+    "tStartMs": 440380,
+    "dDurationMs": 5040,
+    "segs": [ {
+      "utf8": "and we'll let the powers that be know for this space. All right."
+    } ]
+  }, {
+    "tStartMs": 445420,
+    "dDurationMs": 6810,
+    "segs": [ {
+      "utf8": "So a quick teaser, especially for those of you who are fan boys or girls of all things Apple."
+    } ]
+  }, {
+    "tStartMs": 452230,
+    "dDurationMs": 5230,
+    "segs": [ {
+      "utf8": "What I dug up from a few years back was this file here, iUnlock.c,"
+    } ]
+  }, {
+    "tStartMs": 457460,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "just to kind of make more concrete and more complex"
+    } ]
+  }, {
+    "tStartMs": 459930,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "some of the more basic C programs we've been writing."
+    } ]
+  }, {
+    "tStartMs": 462560,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "So I opened up this file, iUnlock.c. It's available on the Lectures page for today."
+    } ]
+  }, {
+    "tStartMs": 466910,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "On the left-hand side you see a long list of functions."
+    } ]
+  }, {
+    "tStartMs": 469810,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "So the fellow who wrote this wrote up a lot of functions, more than just main."
+    } ]
+  }, {
+    "tStartMs": 473230,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "He used a whole bunch of libraries here, and if we start scrolling through,"
+    } ]
+  }, {
+    "tStartMs": 477340,
+    "dDurationMs": 7550,
+    "segs": [ {
+      "utf8": "what this actually is is the very first, I believe, crack for the original iPhone."
+    } ]
+  }, {
+    "tStartMs": 484890,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "When you wanted to jailbreak the original iPhone, which means untether it from AT\u0026T"
+    } ]
+  }, {
+    "tStartMs": 489830,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "and actually install special software on it and do things that Apple didn't want people to do,"
+    } ]
+  }, {
+    "tStartMs": 493710,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "someone took the time to figure out exactly how they could exploit software flaws,"
+    } ]
+  }, {
+    "tStartMs": 498480,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "mistakes, bugs, in Apple software, and thus was born iUnlock.c--"
+    } ]
+  }, {
+    "tStartMs": 502690,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "that if you compiled it on your computer and installed it onto an iPhone"
+    } ]
+  }, {
+    "tStartMs": 506760,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "that was connected to your computer via, say, a USB cable,"
+    } ]
+  }, {
+    "tStartMs": 509430,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "this would give you administrative or root privileges on your iPhone"
+    } ]
+  }, {
+    "tStartMs": 512450,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "and let you do pretty much whatever you want."
+    } ]
+  }, {
+    "tStartMs": 514620,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "And so there's been this fascinating cat and mouse game"
+    } ]
+  }, {
+    "tStartMs": 516400,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "between Apple and the rest of the world in particular as they, like many companies,"
+    } ]
+  }, {
+    "tStartMs": 519340,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "try to lock their stuff down so that you can only do with it what they intend."
+    } ]
+  }, {
+    "tStartMs": 523350,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "But thanks to people like this and the understanding of low-level details--"
+    } ]
+  }, {
+    "tStartMs": 527360,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "and in this case C programming--and a lot of the familiar constructs"
+    } ]
+  }, {
+    "tStartMs": 530830,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "that we've started playing with, you are able to really leverage the hardware"
+    } ]
+  }, {
+    "tStartMs": 535280,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "in a manner you see fit and not necessarily some corporate entity."
+    } ]
+  }, {
+    "tStartMs": 539250,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "So for instance, I have no idea what all this is doing,"
+    } ]
+  }, {
+    "tStartMs": 541600,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "but GetVersion sounds pretty straightforward,"
+    } ]
+  }, {
+    "tStartMs": 543580,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "and it looks like this is a function that this person wrote."
+    } ]
+  }, {
+    "tStartMs": 545710,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "It takes some kind of integer as an argument, doesn't return anything,"
+    } ]
+  }, {
+    "tStartMs": 549250,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "but appears to loop with a for loop here and an if condition, if condition break,"
+    } ]
+  }, {
+    "tStartMs": 553710,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "and somehow relates to version numbers if we scroll down,"
+    } ]
+  }, {
+    "tStartMs": 556770,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "even though a lot of these keywords are going to be new."
+    } ]
+  }, {
+    "tStartMs": 559650,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "And there's a whole lot of functions in here we've never seen and might not ever see"
+    } ]
+  }, {
+    "tStartMs": 562590,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "over the course of the semester."
+    } ]
+  }, {
+    "tStartMs": 564350,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "At the end of the day, it follows the same rules and logic that we've been playing with thus far."
+    } ]
+  }, {
+    "tStartMs": 569160,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "So this is far too old to crack your iPhone 3s or 4s or soon 5s these days,"
+    } ]
+  }, {
+    "tStartMs": 574340,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "but know that it's all very much derived from this world that we've dived into."
+    } ]
+  }, {
+    "tStartMs": 578830,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "Let's take a look at a little more simple example:"
+    } ]
+  }, {
+    "tStartMs": 582280,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "this one, just to get warmed up with some syntax and also some other data type"
+    } ]
+  }, {
+    "tStartMs": 586260,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "that we've talked about but haven't really seen in C."
+    } ]
+  }, {
+    "tStartMs": 588910,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "This is a file called positive1.c, and per the comments at the top,"
+    } ]
+  }, {
+    "tStartMs": 593670,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "this just demands that a user provide a positive number."
+    } ]
+  }, {
+    "tStartMs": 596070,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "So it's an example of a do-while loop, which is nice for user interactive programs"
+    } ]
+  }, {
+    "tStartMs": 599910,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "where you need to tell the user to do something,"
+    } ]
+  }, {
+    "tStartMs": 602070,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "and if they don't cooperate you yell at them or reject their input."
+    } ]
+  }, {
+    "tStartMs": 605530,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "Case in point: I am going to do lines 19 through 24"
+    } ]
+  }, {
+    "tStartMs": 610480,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "so long as the user has not given me a positive number."
+    } ]
+  }, {
+    "tStartMs": 614620,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "This detail here on line 18, why did I declare n above this whole looping construct"
+    } ]
+  }, {
+    "tStartMs": 621340,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "as opposed to right next to line 22 where I actually care to get n? Yeah."
+    } ]
+  }, {
+    "tStartMs": 626870,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "[student] Scope. \u003e\u003eYeah, so this issue of scope."
+    } ]
+  }, {
+    "tStartMs": 629330,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "And in layman's terms, what does scope refer to?"
+    } ]
+  }, {
+    "tStartMs": 634880,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "Yeah. \u003e\u003e[inaudible student response] \u003e\u003eCan you speak a little louder?"
+    } ]
+  }, {
+    "tStartMs": 641560,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "[student] Where you can access that variable. \u003e\u003ePerfect."
+    } ]
+  }, {
+    "tStartMs": 645440,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "Where you can access a particular variable."
+    } ]
+  }, {
+    "tStartMs": 647610,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "And generally, the rule of thumb thus far has been that the scope of some variable"
+    } ]
+  }, {
+    "tStartMs": 650990,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "is defined by the most recent curly braces that you've seen."
+    } ]
+  }, {
+    "tStartMs": 656140,
+    "dDurationMs": 6930,
+    "segs": [ {
+      "utf8": "And so in this case, if I made the mistake of declaring n on line 22, that line would work."
+    } ]
+  }, {
+    "tStartMs": 663070,
+    "dDurationMs": 7770,
+    "segs": [ {
+      "utf8": "I would get an int, and I would put it into that variable n in line 22,"
+    } ]
+  }, {
+    "tStartMs": 670840,
+    "dDurationMs": 6220,
+    "segs": [ {
+      "utf8": "but which line of code would now have no idea what I'm talking about? \u003e\u003e[student] 25."
+    } ]
+  }, {
+    "tStartMs": 677060,
+    "dDurationMs": 6780,
+    "segs": [ {
+      "utf8": "[Malan] 25, and it turns out 24 as well because in this case it falls outside of the curly braces."
+    } ]
+  }, {
+    "tStartMs": 683840,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "So just a little bit of a nuisance but very easily solved by simply declaring the variable"
+    } ]
+  }, {
+    "tStartMs": 688550,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "outside of the function itself."
+    } ]
+  }, {
+    "tStartMs": 690700,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "We'll see later today you can go one step further"
+    } ]
+  }, {
+    "tStartMs": 692760,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "and you could even get a little lazy."
+    } ]
+  }, {
+    "tStartMs": 694940,
+    "dDurationMs": 4720,
+    "segs": [ {
+      "utf8": "And this is not to be recommended in general, but you could even get lazy"
+    } ]
+  }, {
+    "tStartMs": 699660,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "and put a variable globally, so to speak, not inside of a function, not inside of a loop,"
+    } ]
+  }, {
+    "tStartMs": 704150,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "but in the file itself, outside of all of the functions you've written, as I did here on line 15."
+    } ]
+  }, {
+    "tStartMs": 709800,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "This is generally frowned upon, but realize this is a solution sometimes to other problems,"
+    } ]
+  }, {
+    "tStartMs": 715220,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "as we'll eventually see."
+    } ]
+  }, {
+    "tStartMs": 716910,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "So for now we'll leave it like this, but let's see if we can rewrite this"
+    } ]
+  }, {
+    "tStartMs": 719500,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "just to start expressing ourselves a little differently."
+    } ]
+  }, {
+    "tStartMs": 722360,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "This program, just to be clear, is positive1."
+    } ]
+  }, {
+    "tStartMs": 725550,
+    "dDurationMs": 6430,
+    "segs": [ {
+      "utf8": "Let me go ahead here and in my terminal window make positive1, Enter."
+    } ]
+  }, {
+    "tStartMs": 731980,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "Compiles okay. I'm going to run positive1, hit Enter."
+    } ]
+  }, {
+    "tStartMs": 735080,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "I demand that you give me a positive integer. I'll say -1. That didn't work."
+    } ]
+  }, {
+    "tStartMs": 739250,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "0, 99. That seems to work."
+    } ]
+  }, {
+    "tStartMs": 742340,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "Maybe not the most rigorous test, but at least it's a nice sanity check"
+    } ]
+  }, {
+    "tStartMs": 745310,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "that we're on the right track."
+    } ]
+  }, {
+    "tStartMs": 747100,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "So now let me go ahead and open version 2 of this,"
+    } ]
+  }, {
+    "tStartMs": 749570,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "and what is different already?"
+    } ]
+  }, {
+    "tStartMs": 752800,
+    "dDurationMs": 6230,
+    "segs": [ {
+      "utf8": "It implements the same thing, but what's jumping out as clearly different this time?"
+    } ]
+  }, {
+    "tStartMs": 760790,
+    "dDurationMs": 6300,
+    "segs": [ {
+      "utf8": "This bool in green. It is highlighted in green, this keyword known as bool, which is a data type."
+    } ]
+  }, {
+    "tStartMs": 767090,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "It doesn't come built in to all versions of C."
+    } ]
+  }, {
+    "tStartMs": 770510,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "You need to include a specific library."
+    } ]
+  }, {
+    "tStartMs": 772650,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "In our case, I included the CS50 library so that we have access to bool."
+    } ]
+  }, {
+    "tStartMs": 776460,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "But in line 18, we seem to have a Boolean value here called thankful."
+    } ]
+  }, {
+    "tStartMs": 779860,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "I could have called this anything, but I called it thankful"
+    } ]
+  }, {
+    "tStartMs": 782190,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "just to kind of convey some semantic meaning."
+    } ]
+  }, {
+    "tStartMs": 784750,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "So initially on line 18, I'm apparently not thankful"
+    } ]
+  }, {
+    "tStartMs": 787700,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "because the Boolean value thankful is initialized to false in line 18."
+    } ]
+  }, {
+    "tStartMs": 792230,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "And then it seems what I've done here in lines 21 through 23"
+    } ]
+  }, {
+    "tStartMs": 796500,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "is I've just kind of rewritten my logic."
+    } ]
+  }, {
+    "tStartMs": 799200,
+    "dDurationMs": 6900,
+    "segs": [ {
+      "utf8": "So no functionally different, but in line 22 now I check if the int the user has provided"
+    } ]
+  }, {
+    "tStartMs": 806100,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "is greater than 0, then I simply change the value of thankful to true."
+    } ]
+  }, {
+    "tStartMs": 811360,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "And why do I do that? Because in line 25, apparently I'm going to check a condition."
+    } ]
+  }, {
+    "tStartMs": 815590,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "Do this loop while thankful is false."
+    } ]
+  }, {
+    "tStartMs": 819760,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "So I proposed this as an alternative to version 1"
+    } ]
+  }, {
+    "tStartMs": 822960,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "because it's at least a little more intuitive perhaps, it's a little more grounded in English."
+    } ]
+  }, {
+    "tStartMs": 827050,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "So do the following while you're not thankful or while thankful is false."
+    } ]
+  }, {
+    "tStartMs": 831980,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "And this time too I apparently don't care to remember what the user typed in"
+    } ]
+  }, {
+    "tStartMs": 836220,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "because notice there's no variable n, so actually, a little white lie there."
+    } ]
+  }, {
+    "tStartMs": 840050,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "Functionally, the program is a bit different once we get to the bottom of it"
+    } ]
+  }, {
+    "tStartMs": 843290,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "because I'm not remembering what n is."
+    } ]
+  }, {
+    "tStartMs": 844960,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "But I wanted to demonstrate here too that even though we've seen GetInt"
+    } ]
+  }, {
+    "tStartMs": 849120,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "and GetString being used on the right-hand side of an equals sign thus far"
+    } ]
+  }, {
+    "tStartMs": 853780,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "so that we remember the value, technically, that's not strictly necessary."
+    } ]
+  }, {
+    "tStartMs": 857310,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "If for whatever reason you just don't care to save the value,"
+    } ]
+  }, {
+    "tStartMs": 860290,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "you just want to check the value, notice that we can simply write this as GetInt,"
+    } ]
+  }, {
+    "tStartMs": 865540,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "open paren, close paren."
+    } ]
+  }, {
+    "tStartMs": 867320,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "That function is going to return a value, as we've been saying."
+    } ]
+  }, {
+    "tStartMs": 870570,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "It's going to give you back an int."
+    } ]
+  }, {
+    "tStartMs": 872220,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "And so if you mentally think of this happening,"
+    } ]
+  }, {
+    "tStartMs": 874460,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "when I type in 99, GetInt returns the number 99,"
+    } ]
+  }, {
+    "tStartMs": 878190,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "and so conceptually, it's as though my code were actually this."
+    } ]
+  }, {
+    "tStartMs": 881840,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "So if 99 is indeed greater than 0, then thankful becomes true,"
+    } ]
+  }, {
+    "tStartMs": 885950,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "then line 25 realizes ooh, we're done because I'm now thankful,"
+    } ]
+  }, {
+    "tStartMs": 890810,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "and in line 26, we simply say, \"Thanks for the positive integer!\""
+    } ]
+  }, {
+    "tStartMs": 893970,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "whatever it happened to be."
+    } ]
+  }, {
+    "tStartMs": 895960,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "Now let's do slight syntactic sugar here, so to speak."
+    } ]
+  }, {
+    "tStartMs": 899140,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "Let's see if we can clean up this line 25 with this third and final variant in positive3."
+    } ]
+  }, {
+    "tStartMs": 904670,
+    "dDurationMs": 8930,
+    "segs": [ {
+      "utf8": "Notice the only difference now is what line of code? \u003e\u003e[student] 25. \u003e\u003e[Malan] Yeah, 25."
+    } ]
+  }, {
+    "tStartMs": 913600,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "And we've not really seen this trick just yet, but we did see the exclamation point on Monday,"
+    } ]
+  }, {
+    "tStartMs": 917680,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "which denotes what? \u003e\u003e[student] Not. \u003e\u003eNot or negation."
+    } ]
+  }, {
+    "tStartMs": 921070,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "So take a Boolean value and flip its value."
+    } ]
+  }, {
+    "tStartMs": 923510,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "True becomes false, false becomes true."
+    } ]
+  }, {
+    "tStartMs": 925810,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "So this, I would propose, is even a little more intuitive a way of writing the code"
+    } ]
+  }, {
+    "tStartMs": 930420,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "because I still initialize thankful to false, I still do the following,"
+    } ]
+  }, {
+    "tStartMs": 933430,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "I set thankful to true when the time comes,"
+    } ]
+  }, {
+    "tStartMs": 936010,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "but now you can really just translate this code verbally left to right,"
+    } ]
+  }, {
+    "tStartMs": 940880,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "while (!thankful); because bang or exclamation point denotes the notion of not,"
+    } ]
+  }, {
+    "tStartMs": 945630,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "so while not thankful."
+    } ]
+  }, {
+    "tStartMs": 947580,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "So again, we haven't introduced any new concepts per se."
+    } ]
+  }, {
+    "tStartMs": 949900,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "We talked about Booleans back when we played with Scratch,"
+    } ]
+  }, {
+    "tStartMs": 953730,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "but realize now we can just start writing our code in many different ways."
+    } ]
+  }, {
+    "tStartMs": 956720,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "So especially in pset1 if you're sort of struggling to figure out the way to write some program,"
+    } ]
+  }, {
+    "tStartMs": 961060,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "odds are you're in luck because there can be any number of solutions"
+    } ]
+  }, {
+    "tStartMs": 964340,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "that you can happen upon."
+    } ]
+  }, {
+    "tStartMs": 966110,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "For instance, this is just 3 for even the simplest of programs. All right."
+    } ]
+  }, {
+    "tStartMs": 970500,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "And now recall on Monday we left on this note with return values."
+    } ]
+  }, {
+    "tStartMs": 974200,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "So for the very first time we wrote a program that doesn't just have main;"
+    } ]
+  }, {
+    "tStartMs": 978450,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "it also has its own custom function that I wrote here."
+    } ]
+  }, {
+    "tStartMs": 982550,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "So in line 31 through 34 I've implemented a cube function."
+    } ]
+  }, {
+    "tStartMs": 986810,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "It's not complex. It's just a * a * a in this case."
+    } ]
+  }, {
+    "tStartMs": 990240,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "But what's important about it is that I'm taking input in the form of a"
+    } ]
+  }, {
+    "tStartMs": 994750,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "and I'm returning output in the form of a * a * a."
+    } ]
+  }, {
+    "tStartMs": 999180,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "So now I have the ability, much like I used to with prinf alone,"
+    } ]
+  }, {
+    "tStartMs": 1003560,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "to call this function by calling the cube function."
+    } ]
+  }, {
+    "tStartMs": 1007240,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "And the cube function takes some input, and the cube function returns some output."
+    } ]
+  }, {
+    "tStartMs": 1011970,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "By contrast, printf just did something."
+    } ]
+  }, {
+    "tStartMs": 1016960,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "It didn't return anything that we cared about, even though as an aside it does return a value;"
+    } ]
+  }, {
+    "tStartMs": 1020840,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "you just generally ignore it."
+    } ]
+  }, {
+    "tStartMs": 1023110,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "Printf just did something. It had a side effect of printing to the screen."
+    } ]
+  }, {
+    "tStartMs": 1026510,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "By contrast here, we have the cube function, which actually returns something."
+    } ]
+  }, {
+    "tStartMs": 1031770,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "So for those familiar with this, it's a fairly straightforward idea."
+    } ]
+  }, {
+    "tStartMs": 1035520,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "But for those less familiar with this idea of passing in inputs and getting back outputs,"
+    } ]
+  }, {
+    "tStartMs": 1039640,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "let's try just something super simple."
+    } ]
+  }, {
+    "tStartMs": 1041950,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "Is anyone comfortable coming up on stage briefly?"
+    } ]
+  }, {
+    "tStartMs": 1045490,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "You have to be comfortable with a camera on you as well. Yeah? Okay."
+    } ]
+  }, {
+    "tStartMs": 1048040,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "What's your name? \u003e\u003e[student] Ken. \u003e\u003eKen. All right. Ken, come on up."
+    } ]
+  }, {
+    "tStartMs": 1051240,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "Ken is going to be a function of sorts here."
+    } ]
+  }, {
+    "tStartMs": 1055050,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "Let's go ahead and do this. Let's get a little fancy."
+    } ]
+  }, {
+    "tStartMs": 1058720,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "Nice to meet you. Welcome to center stage. All right."
+    } ]
+  }, {
+    "tStartMs": 1062260,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Let's hit this button here. All right."
+    } ]
+  }, {
+    "tStartMs": 1066640,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "So here you have a modern chalkboard,"
+    } ]
+  }, {
+    "tStartMs": 1069820,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "and what I am is the main function, for instance,"
+    } ]
+  }, {
+    "tStartMs": 1073470,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "and I don't have an iPad in my hand."
+    } ]
+  }, {
+    "tStartMs": 1076460,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "I don't really remember how to-- Well, I can't say that."
+    } ]
+  }, {
+    "tStartMs": 1079710,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "I don't really have good handwriting,"
+    } ]
+  }, {
+    "tStartMs": 1082480,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "and so therefore I want you to print something on the screen for me."
+    } ]
+  }, {
+    "tStartMs": 1085520,
+    "dDurationMs": 6520,
+    "segs": [ {
+      "utf8": "I am being the main program, and I'm going to have you say this"
+    } ]
+  }, {
+    "tStartMs": 1092040,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "by writing it in my chicken scratch and then passing you an input."
+    } ]
+  }, {
+    "tStartMs": 1096720,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "So silly though this exercise is, the notion of functions and calling a function"
+    } ]
+  }, {
+    "tStartMs": 1100400,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "and returning a function really boils down to this."
+    } ]
+  }, {
+    "tStartMs": 1102400,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "I am main, I have just written printf, quote-unquote something on the screen,"
+    } ]
+  }, {
+    "tStartMs": 1106260,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "I am running this program, and as soon as printf gets called,"
+    } ]
+  }, {
+    "tStartMs": 1109110,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "it takes one argument or one parameter sometimes between double quotes."
+    } ]
+  }, {
+    "tStartMs": 1112880,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "Here is that argument. I'm passing it to Ken."
+    } ]
+  }, {
+    "tStartMs": 1115880,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "He is a black box written some number of years ago"
+    } ]
+  }, {
+    "tStartMs": 1119020,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "that apparently only knows how to print things on the screen."
+    } ]
+  }, {
+    "tStartMs": 1121510,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "So execute."
+    } ]
+  }, {
+    "tStartMs": 1129280,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "That's not bad. Very good."
+    } ]
+  }, {
+    "tStartMs": 1131280,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "So now Ken is done executing. Does he need to hand me anything back?"
+    } ]
+  }, {
+    "tStartMs": 1135510,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "Not that we've seen thus far."
+    } ]
+  }, {
+    "tStartMs": 1137470,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "Again, printf does actually return a number, but we're going to ignore that for now"
+    } ]
+  }, {
+    "tStartMs": 1140460,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "because we've never used it. So that's it for Ken."
+    } ]
+  }, {
+    "tStartMs": 1143470,
+    "dDurationMs": 5110,
+    "segs": [ {
+      "utf8": "And so now main takes over control of the program again"
+    } ]
+  }, {
+    "tStartMs": 1148580,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "because that line of code, printf, is done executing."
+    } ]
+  }, {
+    "tStartMs": 1151060,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "And we go about our way, executing whatever other lines are there."
+    } ]
+  }, {
+    "tStartMs": 1154050,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "So now let's try a slightly different example."
+    } ]
+  }, {
+    "tStartMs": 1157320,
+    "dDurationMs": 7620,
+    "segs": [ {
+      "utf8": "This time here let's first clear the screen, and this time we'll do the cubing function,"
+    } ]
+  }, {
+    "tStartMs": 1164940,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "but this time, I expect an output value."
+    } ]
+  }, {
+    "tStartMs": 1167080,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "So let's go ahead and do this."
+    } ]
+  }, {
+    "tStartMs": 1169180,
+    "dDurationMs": 6610,
+    "segs": [ {
+      "utf8": "Now I have a line of code that says x gets cube of x."
+    } ]
+  }, {
+    "tStartMs": 1181370,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "The line of code, recall, looks like this: x = cube(x);"
+    } ]
+  }, {
+    "tStartMs": 1186370,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "So how is this going to work? Let's go ahead and give you a white screen again."
+    } ]
+  }, {
+    "tStartMs": 1190930,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "I am going to write down now the value of x,"
+    } ]
+  }, {
+    "tStartMs": 1194070,
+    "dDurationMs": 7330,
+    "segs": [ {
+      "utf8": "which at this moment in time happens to be, let's say, 2 to keep it simple."
+    } ]
+  }, {
+    "tStartMs": 1201400,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "I have written down on a piece of paper the value of 2, which is my value x."
+    } ]
+  }, {
+    "tStartMs": 1206150,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "I hand it to Ken. \u003e\u003eAnd I just write the answer? \u003e\u003eYeah, let's just write the answer."
+    } ]
+  }, {
+    "tStartMs": 1212760,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "Okay. And now he has to return me something. Perfect. Nice segue."
+    } ]
+  }, {
+    "tStartMs": 1218940,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "So now he hands me back the value of 8 in this case, and what do I do with it?"
+    } ]
+  }, {
+    "tStartMs": 1223120,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "Actually--let's see, get this right. What am I going to do with it?"
+    } ]
+  }, {
+    "tStartMs": 1228250,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "Now I'm going to take this value and actually store it in those same bits in memory."
+    } ]
+  }, {
+    "tStartMs": 1233440,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "But notice I'm kind of struggling here."
+    } ]
+  }, {
+    "tStartMs": 1235170,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "I'm a little confused because where do I actually write the value of x,"
+    } ]
+  }, {
+    "tStartMs": 1238210,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "because what I've just done is physically hand Ken a piece of paper that had the value 2,"
+    } ]
+  }, {
+    "tStartMs": 1243150,
+    "dDurationMs": 3440,
+    "segs": [ {
+      "utf8": "which was x, and indeed, that's precisely what happened."
+    } ]
+  }, {
+    "tStartMs": 1246590,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "So it turns out that when you call the function and you pass in an argument"
+    } ]
+  }, {
+    "tStartMs": 1250210,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "like hello, world or you pass in an argument like 2,"
+    } ]
+  }, {
+    "tStartMs": 1253290,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "generally, you're passing in a copy of that argument."
+    } ]
+  }, {
+    "tStartMs": 1257110,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "And so just as I wrote down the number 2 here and handed it to Ken,"
+    } ]
+  }, {
+    "tStartMs": 1260730,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "that must mean that I still have a copy of the value 2 somewhere"
+    } ]
+  }, {
+    "tStartMs": 1264720,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "because indeed, now that I've gotten back the value 8, I need to go back in RAM"
+    } ]
+  }, {
+    "tStartMs": 1268890,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "and actually write down 8 where I once had the number 2."
+    } ]
+  }, {
+    "tStartMs": 1272130,
+    "dDurationMs": 4820,
+    "segs": [ {
+      "utf8": "So visually, remember this notion of passing in, literally, a copy of the value."
+    } ]
+  }, {
+    "tStartMs": 1276950,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "Ken does his thing, hands me back something--in this case a value like 8--"
+    } ]
+  }, {
+    "tStartMs": 1280780,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "and then I have to do something with that value if I want to keep it around."
+    } ]
+  }, {
+    "tStartMs": 1284980,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "So all of this will come back to be all too familiar before long."
+    } ]
+  }, {
+    "tStartMs": 1289650,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "Thank you so much for this demo here, Ken. [applause]"
+    } ]
+  }, {
+    "tStartMs": 1294920,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "Very well done."
+    } ]
+  }, {
+    "tStartMs": 1296920,
+    "dDurationMs": 5770,
+    "segs": [ {
+      "utf8": "Let's see how that ultimately relates to some of the function calling that we've been doing here."
+    } ]
+  }, {
+    "tStartMs": 1302690,
+    "dDurationMs": 5220,
+    "segs": [ {
+      "utf8": "Let me go ahead and bring us back to the cubing example here."
+    } ]
+  }, {
+    "tStartMs": 1307910,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "Notice that if we want to actually start taking this further,"
+    } ]
+  }, {
+    "tStartMs": 1313300,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "we're going to have to be mindful of the fact that the number x that's being passed in here"
+    } ]
+  }, {
+    "tStartMs": 1317570,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "is different from what's actually being passed in to the function."
+    } ]
+  }, {
+    "tStartMs": 1321530,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "So again, this pass by copy is going to become quite germane in just a moment."
+    } ]
+  }, {
+    "tStartMs": 1325880,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "Let's take a look at something that doesn't quite work right yet."
+    } ]
+  }, {
+    "tStartMs": 1329580,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "I'm going to go ahead and open a third buggy example, which is flawed by nature,"
+    } ]
+  }, {
+    "tStartMs": 1333250,
+    "dDurationMs": 5300,
+    "segs": [ {
+      "utf8": "and it's called buggy3 and it implements a swapping function."
+    } ]
+  }, {
+    "tStartMs": 1338550,
+    "dDurationMs": 6560,
+    "segs": [ {
+      "utf8": "Here we have a main function that has x and y arbitrarily initialized to 1 and 2, respectively."
+    } ]
+  }, {
+    "tStartMs": 1345110,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "We could use GetInt, but we just need a simple exercise,"
+    } ]
+  }, {
+    "tStartMs": 1347700,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "so it's hard-coded as 1 and 2."
+    } ]
+  }, {
+    "tStartMs": 1350170,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "In lines 21 and 22, we apparently print out x and y, 1 per line."
+    } ]
+  }, {
+    "tStartMs": 1355340,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Then on line 23, I claim I am swapping these values, dot, dot, dot."
+    } ]
+  }, {
+    "tStartMs": 1359720,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "I apparently call a function in line 24 called swap that takes 2 arguments."
+    } ]
+  }, {
+    "tStartMs": 1364170,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "It's totally legit for functions to take 2 arguments. We've seen printf do it already."
+    } ]
+  }, {
+    "tStartMs": 1368300,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "So swap apparently takes x and y, and as its name suggests,"
+    } ]
+  }, {
+    "tStartMs": 1371830,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "I would hope that it's going to swap these 2 values."
+    } ]
+  }, {
+    "tStartMs": 1374670,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "So then I claim on line 25 \"Swapped!\" and I reprint x and y"
+    } ]
+  }, {
+    "tStartMs": 1380090,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "under the assumption that they've indeed been swapped."
+    } ]
+  }, {
+    "tStartMs": 1383070,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "But if I actually run this program--let me open up a terminal window,"
+    } ]
+  }, {
+    "tStartMs": 1386080,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "let me make buggy3--as the name suggests, this is not going to end well"
+    } ]
+  }, {
+    "tStartMs": 1389860,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "because when I hit Enter, notice that x is 1, y is 2,"
+    } ]
+  }, {
+    "tStartMs": 1395770,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "and yet at the end of the program, they are still, in fact, the same."
+    } ]
+  }, {
+    "tStartMs": 1399420,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "So based on the demonstration just now with Ken, what's actually going on?"
+    } ]
+  }, {
+    "tStartMs": 1402960,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "Let's dive into this swap function. It's super short. It's only a few lines of code long."
+    } ]
+  }, {
+    "tStartMs": 1408710,
+    "dDurationMs": 5810,
+    "segs": [ {
+      "utf8": "But what's the fundamental problem based on the simple story told up here with Ken?"
+    } ]
+  }, {
+    "tStartMs": 1414520,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "Why is swap broken?"
+    } ]
+  }, {
+    "tStartMs": 1416670,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "[student] You're storing to a copy, not the variable."
+    } ]
+  }, {
+    "tStartMs": 1419660,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "Exactly. We're storing to a copy, not the variable itself."
+    } ]
+  }, {
+    "tStartMs": 1423980,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "In other words, swap apparently takes 2 arguments, an int,"
+    } ]
+  }, {
+    "tStartMs": 1427170,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "and it's arbitrarily called a and b,"
+    } ]
+  }, {
+    "tStartMs": 1429370,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "and up here I've passed in x and y, which are respectively 1 and 2,"
+    } ]
+  }, {
+    "tStartMs": 1434420,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "but I'm not literally passing in x, I'm not literally passing in y,"
+    } ]
+  }, {
+    "tStartMs": 1438770,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "I'm passing a copy of x and a copy of y."
+    } ]
+  }, {
+    "tStartMs": 1441450,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "It's almost as though you copied and pasted into swap"
+    } ]
+  }, {
+    "tStartMs": 1444510,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "the values that you want it to actually manipulate."
+    } ]
+  }, {
+    "tStartMs": 1447810,
+    "dDurationMs": 6670,
+    "segs": [ {
+      "utf8": "So if that's the case, when I the program start executing line 35 then 36,"
+    } ]
+  }, {
+    "tStartMs": 1454480,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "when I get to line 37, at this point in the story, what is the value of a?"
+    } ]
+  }, {
+    "tStartMs": 1461040,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "At this point in the story, line 37, what is the value of a at this point? \u003e\u003e[student] 1."
+    } ]
+  }, {
+    "tStartMs": 1465050,
+    "dDurationMs": 4230,
+    "segs": [ {
+      "utf8": "[Malan] It should just be 1, right, because x was passed in as the first argument,"
+    } ]
+  }, {
+    "tStartMs": 1469280,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "and this function just arbitrarily is calling its first argument a."
+    } ]
+  }, {
+    "tStartMs": 1473080,
+    "dDurationMs": 5120,
+    "segs": [ {
+      "utf8": "Similarly is y the second argument, and it's just arbitrarily calling the second argument b."
+    } ]
+  }, {
+    "tStartMs": 1478200,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "This dichotomy is actually fairly simply explained. Think about it."
+    } ]
+  }, {
+    "tStartMs": 1480990,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "None of us have met the person who wrote printf,"
+    } ]
+  }, {
+    "tStartMs": 1483320,
+    "dDurationMs": 7450,
+    "segs": [ {
+      "utf8": "so surely, he or she has no idea what our variables 30 years later are going to be called."
+    } ]
+  }, {
+    "tStartMs": 1490770,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "So there has to be a distinction between what you call variables in functions you're writing"
+    } ]
+  }, {
+    "tStartMs": 1496650,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "and what you call variables in functions you're calling or using."
+    } ]
+  }, {
+    "tStartMs": 1502080,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "So in other words, I have written my variables as x and y,"
+    } ]
+  }, {
+    "tStartMs": 1505340,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "but if someone else had written the swap function, he or she certainly wouldn't know"
+    } ]
+  }, {
+    "tStartMs": 1508890,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "what my variables are going to be called,"
+    } ]
+  }, {
+    "tStartMs": 1510690,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "so realize that this is why you have this duality of names."
+    } ]
+  }, {
+    "tStartMs": 1513830,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "Technically, I could do this by coincidence,"
+    } ]
+  }, {
+    "tStartMs": 1516750,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "but they would still be passed in as copies."
+    } ]
+  }, {
+    "tStartMs": 1520080,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "It would just be a pure coincidence aesthetically if that person who wrote swap"
+    } ]
+  }, {
+    "tStartMs": 1523650,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "had used the same names."
+    } ]
+  }, {
+    "tStartMs": 1526150,
+    "dDurationMs": 6220,
+    "segs": [ {
+      "utf8": "So at this point in the story, line 37, a is 1, b is 2, and now I proceed to swap them."
+    } ]
+  }, {
+    "tStartMs": 1532370,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "First of all, let me actually do this much more simply."
+    } ]
+  }, {
+    "tStartMs": 1534900,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "I don't know what those 3 lines of code were doing."
+    } ]
+  }, {
+    "tStartMs": 1536690,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "Let me just do this: b = a; a = b; done."
+    } ]
+  }, {
+    "tStartMs": 1541210,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "Why is this broken, logically?"
+    } ]
+  }, {
+    "tStartMs": 1546490,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "It's kind of the intuitive thing, right?"
+    } ]
+  }, {
+    "tStartMs": 1548900,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "So a becomes b and b becomes a,"
+    } ]
+  }, {
+    "tStartMs": 1552560,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "but the problem is that as soon as line 37 executes, what's the value of a and b?"
+    } ]
+  }, {
+    "tStartMs": 1557730,
+    "dDurationMs": 5680,
+    "segs": [ {
+      "utf8": "The same, 1, because you have clobbered, so to speak, you've changed b to equal a."
+    } ]
+  }, {
+    "tStartMs": 1563410,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "So once line 37 has executed, that's great, you now have 2 copies of the number 1"
+    } ]
+  }, {
+    "tStartMs": 1568890,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "inside of this function, so then when you say in line 38 a = b,"
+    } ]
+  }, {
+    "tStartMs": 1573350,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "you're kind of screwed because you're just assigning 1 to 1."
+    } ]
+  }, {
+    "tStartMs": 1577640,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "You've kind of lost the value you cared about."
+    } ]
+  }, {
+    "tStartMs": 1580580,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "So in the original version of this, notice what I did."
+    } ]
+  }, {
+    "tStartMs": 1583220,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "I instead had a third line of code that looked like this."
+    } ]
+  }, {
+    "tStartMs": 1586850,
+    "dDurationMs": 1730,
+    "segs": [ {
+      "utf8": "I declare a temporary variable."
+    } ]
+  }, {
+    "tStartMs": 1588580,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "Tmp is a very common name for a temporary variable, and it's an int"
+    } ]
+  }, {
+    "tStartMs": 1592170,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "because it has to match what I want to make a copy of."
+    } ]
+  }, {
+    "tStartMs": 1594580,
+    "dDurationMs": 5190,
+    "segs": [ {
+      "utf8": "I store copy of a inside of tmp, so once line 37 has executed,"
+    } ]
+  }, {
+    "tStartMs": 1599770,
+    "dDurationMs": 6090,
+    "segs": [ {
+      "utf8": "the value of a is--quick sanity check--1, the value of b is 2,"
+    } ]
+  }, {
+    "tStartMs": 1605860,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "and the value of tmp is also 1."
+    } ]
+  }, {
+    "tStartMs": 1608970,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "So now I execute line 38."
+    } ]
+  }, {
+    "tStartMs": 1612060,
+    "dDurationMs": 8480,
+    "segs": [ {
+      "utf8": "Once line 38 executes, a takes on the value of b. And b was 2, so a is now 2."
+    } ]
+  }, {
+    "tStartMs": 1620540,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "So at this point in the story, a is 2, b is 2, and tmp is 1,"
+    } ]
+  }, {
+    "tStartMs": 1625210,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "so now logically, we can just plop tmp's value into b and we're done."
+    } ]
+  }, {
+    "tStartMs": 1631060,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "So we've solved that problem."
+    } ]
+  }, {
+    "tStartMs": 1632800,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "Unfortunately, when I run this program in this form, it doesn't actually swap any values."
+    } ]
+  }, {
+    "tStartMs": 1637720,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "But to be clear, why?"
+    } ]
+  }, {
+    "tStartMs": 1643660,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "I fixed the logical problem from just a moment ago,"
+    } ]
+  }, {
+    "tStartMs": 1646450,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "but again, if I run this program, x and y remain unchanged"
+    } ]
+  }, {
+    "tStartMs": 1651020,
+    "dDurationMs": 2290,
+    "segs": [ {
+      "utf8": "by the end of the program's execution."
+    } ]
+  }, {
+    "tStartMs": 1653310,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "[inaudible student comment] \u003e\u003eWe haven't returned anything, so that's true."
+    } ]
+  }, {
+    "tStartMs": 1657220,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "But it turns out there's a bit of a problem here because thus far,"
+    } ]
+  }, {
+    "tStartMs": 1659670,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "the only thing we've been able to return is one thing, and this is a restriction of C."
+    } ]
+  }, {
+    "tStartMs": 1664170,
+    "dDurationMs": 4900,
+    "segs": [ {
+      "utf8": "You can only return really one value, in which case I'm kind of stuck here"
+    } ]
+  }, {
+    "tStartMs": 1669070,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "because I could return the new value of x or I could return the new value of y,"
+    } ]
+  }, {
+    "tStartMs": 1673310,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "but I want both back."
+    } ]
+  }, {
+    "tStartMs": 1675190,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "So returning is not the simple solution here."
+    } ]
+  }, {
+    "tStartMs": 1678650,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "But the problem fundamentally is why? What have we actually swapped?"
+    } ]
+  }, {
+    "tStartMs": 1681710,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "[student] a and b. \u003e\u003ea and b."
+    } ]
+  }, {
+    "tStartMs": 1684190,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "But a and b are copies of x and y, which means we just did all of this work,"
+    } ]
+  }, {
+    "tStartMs": 1688230,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "we just spent 3 minutes talking about the swap function and all 3 of these variables,"
+    } ]
+  }, {
+    "tStartMs": 1691650,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "and that's great, perfectly correct in isolation,"
+    } ]
+  }, {
+    "tStartMs": 1695420,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "but a and b's scope only is in these lines here."
+    } ]
+  }, {
+    "tStartMs": 1700740,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "So just like a for loop, if you declare an integer i inside the for loop,"
+    } ]
+  }, {
+    "tStartMs": 1704790,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "similarly, if you're declaring a and b inside of a function that you've written,"
+    } ]
+  }, {
+    "tStartMs": 1708760,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "they're only valid inside of that function, which means as soon as swap is done executing"
+    } ]
+  }, {
+    "tStartMs": 1713320,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "and we go from line 24 to line 25, x and y haven't been changed at all."
+    } ]
+  }, {
+    "tStartMs": 1718470,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "You just wasted a whole lot of time swapping copies of variables."
+    } ]
+  }, {
+    "tStartMs": 1722790,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "So it turns out that the solution to this is actually non-obvious."
+    } ]
+  }, {
+    "tStartMs": 1727010,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "It's not quite sufficient to return values because we can only return 1 value,"
+    } ]
+  }, {
+    "tStartMs": 1730670,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "and I really do want to swap both x and y at the same time,"
+    } ]
+  }, {
+    "tStartMs": 1733470,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "so we're going to have to come back to this."
+    } ]
+  }, {
+    "tStartMs": 1735210,
+    "dDurationMs": 5810,
+    "segs": [ {
+      "utf8": "But for now, realize that the issue fundamentally derived from the fact that a and b are copies"
+    } ]
+  }, {
+    "tStartMs": 1741020,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "and they are in their own scope."
+    } ]
+  }, {
+    "tStartMs": 1743630,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "Let's try to solve this in some way."
+    } ]
+  }, {
+    "tStartMs": 1745050,
+    "dDurationMs": 6200,
+    "segs": [ {
+      "utf8": "Let me actually scroll back here and open up, let's say, a fourth variant of this, buggy4."
+    } ]
+  }, {
+    "tStartMs": 1751250,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "What about this?"
+    } ]
+  }, {
+    "tStartMs": 1753370,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "This is a similar but simpler problem to look at before we take a stab at solving it."
+    } ]
+  }, {
+    "tStartMs": 1757810,
+    "dDurationMs": 6380,
+    "segs": [ {
+      "utf8": "This program is called increment, and it apparently initializes an x integer to 1 in line 18."
+    } ]
+  }, {
+    "tStartMs": 1764190,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "I then claim x is 1, I then claim \"Incrementing...\""
+    } ]
+  }, {
+    "tStartMs": 1768150,
+    "dDurationMs": 5580,
+    "segs": [ {
+      "utf8": "I then call increment, but then in lines 22 and 23, I claim it's been incremented,"
+    } ]
+  }, {
+    "tStartMs": 1773730,
+    "dDurationMs": 6490,
+    "segs": [ {
+      "utf8": "I claim x is now whatever it is--2, presumably--but this program is buggy."
+    } ]
+  }, {
+    "tStartMs": 1780220,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "What's the problem?"
+    } ]
+  }, {
+    "tStartMs": 1783440,
+    "dDurationMs": 6720,
+    "segs": [ {
+      "utf8": "Yeah. \u003e\u003e[inaudible student response] \u003e\u003eExactly."
+    } ]
+  }, {
+    "tStartMs": 1790160,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "So x has been declared, obviously, on line 18."
+    } ]
+  }, {
+    "tStartMs": 1792490,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "That is inside main's curly braces."
+    } ]
+  }, {
+    "tStartMs": 1794700,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "So the simple answer here is that while x exists here,"
+    } ]
+  }, {
+    "tStartMs": 1798440,
+    "dDurationMs": 5490,
+    "segs": [ {
+      "utf8": "it does not exist in line 32, so this program actually won't even compile."
+    } ]
+  }, {
+    "tStartMs": 1803930,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "The compiler when I try compiling this code is going to yell at me"
+    } ]
+  }, {
+    "tStartMs": 1807940,
+    "dDurationMs": 6160,
+    "segs": [ {
+      "utf8": "about some undeclared identifier or something to that effect. In fact, let's try."
+    } ]
+  }, {
+    "tStartMs": 1814100,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "This is make buggy4. There it is."
+    } ]
+  }, {
+    "tStartMs": 1818470,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "Use of undeclared identifier 'x' in line 32."
+    } ]
+  }, {
+    "tStartMs": 1822110,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "And actually, let's be more explicit here today so that this is useful"
+    } ]
+  }, {
+    "tStartMs": 1825580,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "in office hours and at home."
+    } ]
+  }, {
+    "tStartMs": 1827580,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "Notice that it's a little cryptically written."
+    } ]
+  }, {
+    "tStartMs": 1829300,
+    "dDurationMs": 7970,
+    "segs": [ {
+      "utf8": "But the fact that Clang has yelled at us, saying buggy4.c:32:5, is actually useful."
+    } ]
+  }, {
+    "tStartMs": 1837270,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "It means that the error is on line 32 at character position 5."
+    } ]
+  }, {
+    "tStartMs": 1842050,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "So 1, 2, 3, 4, 5. That's, in fact, where the problem is."
+    } ]
+  }, {
+    "tStartMs": 1846700,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "And also, too, keep in mind at office hours and at home, I'm lucky here."
+    } ]
+  }, {
+    "tStartMs": 1849790,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "I have one mistake. It's going to be relatively easy to fix."
+    } ]
+  }, {
+    "tStartMs": 1852990,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "But if you get a whole screen full of overwhelming error messages,"
+    } ]
+  }, {
+    "tStartMs": 1855990,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "again realize that the bottommost one might just be symptomatic of the topmost one."
+    } ]
+  }, {
+    "tStartMs": 1860330,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "So always chase down your bugs from top down"
+    } ]
+  }, {
+    "tStartMs": 1863450,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "because there might just be a daisy chain effect"
+    } ]
+  }, {
+    "tStartMs": 1865820,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "that is suggesting you have way more problems than you actually do."
+    } ]
+  }, {
+    "tStartMs": 1869240,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "So how could we fix this if my goal is to increment x? \u003e\u003e[student] Make x global."
+    } ]
+  }, {
+    "tStartMs": 1875150,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "Okay, so we can make x global."
+    } ]
+  }, {
+    "tStartMs": 1877060,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "Let's take the shortcut that I warned about earlier, but heck, we just need a quick fix,"
+    } ]
+  }, {
+    "tStartMs": 1880480,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "so let's just say int x up here. That makes x global."
+    } ]
+  }, {
+    "tStartMs": 1885730,
+    "dDurationMs": 6070,
+    "segs": [ {
+      "utf8": "So now main has access to it and increment has access to it,"
+    } ]
+  }, {
+    "tStartMs": 1891800,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "and so let me go ahead and compile this now."
+    } ]
+  }, {
+    "tStartMs": 1894110,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "Make buggy4, Enter. Seems to compile now."
+    } ]
+  }, {
+    "tStartMs": 1897630,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "Let's run buggy4. And it seems to actually work."
+    } ]
+  }, {
+    "tStartMs": 1901230,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "This is one of these things that's do as I say, not as I do,"
+    } ]
+  }, {
+    "tStartMs": 1905150,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "as I've just done here, because in general,"
+    } ]
+  }, {
+    "tStartMs": 1907010,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "our programs are going to get much more interesting and much longer than this,"
+    } ]
+  }, {
+    "tStartMs": 1910440,
+    "dDurationMs": 5950,
+    "segs": [ {
+      "utf8": "and if your solution to life's problems is just put all the variables at the top of your file,"
+    } ]
+  }, {
+    "tStartMs": 1916390,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "very quickly do programs get horrifically difficult to manage."
+    } ]
+  }, {
+    "tStartMs": 1919690,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "It gets harder to think up new variable names,"
+    } ]
+  }, {
+    "tStartMs": 1922190,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "it gets harder to understand what variable is doing what,"
+    } ]
+  }, {
+    "tStartMs": 1925240,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "and so in general, this is not a good solution."
+    } ]
+  }, {
+    "tStartMs": 1928460,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "So let's do this better."
+    } ]
+  }, {
+    "tStartMs": 1930030,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "We don't want to use a global variable here."
+    } ]
+  }, {
+    "tStartMs": 1932160,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "I do want to increment x, so I could obviously--"
+    } ]
+  }, {
+    "tStartMs": 1936240,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "at the end of the day, this is kind of a silly story because we just do this--"
+    } ]
+  }, {
+    "tStartMs": 1938670,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "but if I didn't know about that operator or I wasn't allowed to change it in main itself,"
+    } ]
+  }, {
+    "tStartMs": 1944450,
+    "dDurationMs": 6280,
+    "segs": [ {
+      "utf8": "how else could I implement Ken over here this time not to cube but to increment?"
+    } ]
+  }, {
+    "tStartMs": 1951380,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "How do I change this thing here? Yeah."
+    } ]
+  }, {
+    "tStartMs": 1953190,
+    "dDurationMs": 5290,
+    "segs": [ {
+      "utf8": "[student] Pass in x and then return [inaudible] \u003e\u003eOkay, good."
+    } ]
+  }, {
+    "tStartMs": 1958480,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "So why don't I pass in x and then rather than return it,"
+    } ]
+  }, {
+    "tStartMs": 1961900,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "why don't I just do return x + 1."
+    } ]
+  }, {
+    "tStartMs": 1964870,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "A couple more things have to change here. I'm on the right track."
+    } ]
+  }, {
+    "tStartMs": 1967710,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "What else do I need to tweak? Someone else. Yeah."
+    } ]
+  }, {
+    "tStartMs": 1969770,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "[inaudible student response]"
+    } ]
+  }, {
+    "tStartMs": 1971740,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "I need to change the return type of increment because it's not void."
+    } ]
+  }, {
+    "tStartMs": 1974730,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "Void means nothing is being returned, but clearly now it is,"
+    } ]
+  }, {
+    "tStartMs": 1977780,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "so this needs to change to-- \u003e\u003e[student] int."
+    } ]
+  }, {
+    "tStartMs": 1979830,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "int to be consistent with whatever I'm actually returning."
+    } ]
+  }, {
+    "tStartMs": 1982740,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Now something else is still buggy here. Yeah."
+    } ]
+  }, {
+    "tStartMs": 1985180,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "[inaudible student response] \u003e\u003e[Malan] So I need to increment x?"
+    } ]
+  }, {
+    "tStartMs": 1988400,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "[inaudible student response] \u003e\u003e[Malan] Ah, so I need to pass x."
+    } ]
+  }, {
+    "tStartMs": 1992080,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "So I need to do this here. \u003e\u003e[inaudible student comment]"
+    } ]
+  }, {
+    "tStartMs": 1996660,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "[Malan] So the prototype, I have to change this up here."
+    } ]
+  }, {
+    "tStartMs": 2000050,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "So this has to become an int, this has to become--"
+    } ]
+  }, {
+    "tStartMs": 2002930,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "hmm, I actually have a bug down here. Let's fix this one first."
+    } ]
+  }, {
+    "tStartMs": 2005620,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "What should this actually be? It's got to be an int something."
+    } ]
+  }, {
+    "tStartMs": 2009590,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "It could be x, but frankly, if you start calling all of your variables x,"
+    } ]
+  }, {
+    "tStartMs": 2012700,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "it's going to get less and less clear which is which."
+    } ]
+  }, {
+    "tStartMs": 2015390,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "So let's just arbitrarily choose a different naming convention for my helper functions,"
+    } ]
+  }, {
+    "tStartMs": 2019560,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "the functions I'm writing. We'll call it a, or we could call it--"
+    } ]
+  }, {
+    "tStartMs": 2021940,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "Let's call it number to be even more explicit."
+    } ]
+  }, {
+    "tStartMs": 2025010,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "So then I have to return whatever the number is plus 1,"
+    } ]
+  }, {
+    "tStartMs": 2027560,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "and now I have to change 1 other thing up here and one other thing up here."
+    } ]
+  }, {
+    "tStartMs": 2030740,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "What do I have to change on line 21 first? \u003e\u003e[inaudible student response]"
+    } ]
+  }, {
+    "tStartMs": 2034350,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "[Malan] I have to assign it to x. I can't just call increment(x)."
+    } ]
+  }, {
+    "tStartMs": 2037610,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "I need to remember the answer by changing the value of x on the left-hand side."
+    } ]
+  }, {
+    "tStartMs": 2041960,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "And even though x is now on the left and right, that's totally fine"
+    } ]
+  }, {
+    "tStartMs": 2044680,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "because the right-hand side gets executed first then gets plopped into the left-hand thing--"
+    } ]
+  }, {
+    "tStartMs": 2048860,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "x in this case."
+    } ]
+  }, {
+    "tStartMs": 2050600,
+    "dDurationMs": 1559,
+    "segs": [ {
+      "utf8": "And then lastly, this is an easy fix now."
+    } ]
+  }, {
+    "tStartMs": 2052159,
+    "dDurationMs": 5071,
+    "segs": [ {
+      "utf8": "This should just match what's down below, int number."
+    } ]
+  }, {
+    "tStartMs": 2057230,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "So a whole bunch of changes for a really stupid function"
+    } ]
+  }, {
+    "tStartMs": 2060570,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "but representative of things that we'll increasingly want to do."
+    } ]
+  }, {
+    "tStartMs": 2064420,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "So make buggy4. I've screwed up somewhere."
+    } ]
+  }, {
+    "tStartMs": 2067090,
+    "dDurationMs": 3049,
+    "segs": [ {
+      "utf8": "Oh, my God. Five mistakes in a 6-line program."
+    } ]
+  }, {
+    "tStartMs": 2070139,
+    "dDurationMs": 5551,
+    "segs": [ {
+      "utf8": "So what's wrong on line 18, character 5?"
+    } ]
+  }, {
+    "tStartMs": 2075690,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "So I have to declare this, int."
+    } ]
+  }, {
+    "tStartMs": 2079610,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "Let's see. There are a whole bunch of other errors."
+    } ]
+  }, {
+    "tStartMs": 2081920,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "Oh, my God--19, 18, 21--but again, let's just clear the screen, Control L here,"
+    } ]
+  }, {
+    "tStartMs": 2087010,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "and rerun Clang."
+    } ]
+  }, {
+    "tStartMs": 2089380,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "So 5 problems is actually just that 1."
+    } ]
+  }, {
+    "tStartMs": 2091340,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "So now let's run buggy4, Enter. Whew, x has been incremented correctly."
+    } ]
+  }, {
+    "tStartMs": 2097520,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "All right. Any questions on how to increment numbers? Yeah."
+    } ]
+  }, {
+    "tStartMs": 2102720,
+    "dDurationMs": 7150,
+    "segs": [ {
+      "utf8": "[inaudible student question] \u003e\u003eGood question."
+    } ]
+  }, {
+    "tStartMs": 2109870,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "How is it that I can just change x to number and the program will know immediately?"
+    } ]
+  }, {
+    "tStartMs": 2114220,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "Again, think of it as this abstraction."
+    } ]
+  }, {
+    "tStartMs": 2116200,
+    "dDurationMs": 5400,
+    "segs": [ {
+      "utf8": "So if I am main and Ken is increment, frankly, I don't care what Ken calls his iPad."
+    } ]
+  }, {
+    "tStartMs": 2121600,
+    "dDurationMs": 4970,
+    "segs": [ {
+      "utf8": "I don't care what he calls anything that has to do with his implementation of this functionality."
+    } ]
+  }, {
+    "tStartMs": 2126570,
+    "dDurationMs": 6770,
+    "segs": [ {
+      "utf8": "This is an implementation detail that I, main, don't have to care about."
+    } ]
+  }, {
+    "tStartMs": 2133340,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "And so simply changing it consistently inside of the function--number here and number here--"
+    } ]
+  }, {
+    "tStartMs": 2138250,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "is all it takes so long as I recompile."
+    } ]
+  }, {
+    "tStartMs": 2140960,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "It's sort of like if you think about many of us, those of you with driver's licenses"
+    } ]
+  }, {
+    "tStartMs": 2144180,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "who have driven or if you've even driven in a car,"
+    } ]
+  }, {
+    "tStartMs": 2146770,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "most of us have no idea how a car works underneath the hood."
+    } ]
+  }, {
+    "tStartMs": 2150950,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "And literally, if you open up the hood, most of us--myself included--"
+    } ]
+  }, {
+    "tStartMs": 2154970,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "aren't going to really know what we're looking at,"
+    } ]
+  }, {
+    "tStartMs": 2156940,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "kind of like you might feel with stuff like this right now."
+    } ]
+  }, {
+    "tStartMs": 2159220,
+    "dDurationMs": 2260,
+    "segs": [ {
+      "utf8": "But we don't really have to care how the car works,"
+    } ]
+  }, {
+    "tStartMs": 2161480,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "we don't have to care what all of the rods and pistons and cables inside of the car"
+    } ]
+  }, {
+    "tStartMs": 2165970,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "are actually doing."
+    } ]
+  }, {
+    "tStartMs": 2168160,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "So something like what you call the piston doesn't matter here in this case. Same idea."
+    } ]
+  }, {
+    "tStartMs": 2172770,
+    "dDurationMs": 12530,
+    "segs": [ {
+      "utf8": "Yeah. \u003e\u003e[inaudible student question]"
+    } ]
+  }, {
+    "tStartMs": 2185300,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "If there are more uses of the variable x a moment ago,"
+    } ]
+  }, {
+    "tStartMs": 2189180,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "you, the programmer, would have to change them everywhere."
+    } ]
+  }, {
+    "tStartMs": 2192150,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "Or you could literally do File, Menu, and then Find, Replace--something like that--"
+    } ]
+  }, {
+    "tStartMs": 2196600,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "but you are going to have to make those changes yourself."
+    } ]
+  }, {
+    "tStartMs": 2199170,
+    "dDurationMs": 8280,
+    "segs": [ {
+      "utf8": "You have to be consistent. \u003e\u003e[student] If there are multiple variables [inaudible]"
+    } ]
+  }, {
+    "tStartMs": 2207450,
+    "dDurationMs": 5650,
+    "segs": [ {
+      "utf8": "A particular order like here, if this was int another number? \u003e\u003e[student] Correct."
+    } ]
+  }, {
+    "tStartMs": 2213100,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "[Malan] Yeah. Order matters when you are calling the function."
+    } ]
+  }, {
+    "tStartMs": 2216590,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "So if I were calling increment here with something comma something,"
+    } ]
+  }, {
+    "tStartMs": 2220050,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "there's a direct mapping."
+    } ]
+  }, {
+    "tStartMs": 2221680,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "The first variable, whatever it's called, is made a copy of the first argument over here."
+    } ]
+  }, {
+    "tStartMs": 2225690,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "Sorry. This should not be a parenthesis."
+    } ]
+  }, {
+    "tStartMs": 2227760,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "The second argument lines up with the second one. So order, yes, matters. All right."
+    } ]
+  }, {
+    "tStartMs": 2231490,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "Sorry. I took the long way to get there. Other questions? All right."
+    } ]
+  }, {
+    "tStartMs": 2237020,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "So let's see if we can't paint a picture of what's actually going on here"
+    } ]
+  }, {
+    "tStartMs": 2240610,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "underneath the hood, so to speak."
+    } ]
+  }, {
+    "tStartMs": 2243090,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "This is a rectangle that might represent your computer's memory."
+    } ]
+  }, {
+    "tStartMs": 2246640,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "Even if you have no idea how memory works or how RAM works,"
+    } ]
+  }, {
+    "tStartMs": 2250970,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "at least assume that you have bunches of it these days."
+    } ]
+  }, {
+    "tStartMs": 2253940,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "You've got megabytes of it, you've got gigabytes of it,"
+    } ]
+  }, {
+    "tStartMs": 2256280,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "and we know from week 0 that a byte is just what? \u003e\u003e[student] 8 bits."
+    } ]
+  }, {
+    "tStartMs": 2260870,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "8 bits, right? So 8 zeroes and 1."
+    } ]
+  }, {
+    "tStartMs": 2262950,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "So if your computer has a gig of RAM, 2 gigs of RAM these days,"
+    } ]
+  }, {
+    "tStartMs": 2265880,
+    "dDurationMs": 9150,
+    "segs": [ {
+      "utf8": "you have a billion or 2 billion bytes of memory or roughly 8 billion or 16 billion bits"
+    } ]
+  }, {
+    "tStartMs": 2275030,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "inside of your computer."
+    } ]
+  }, {
+    "tStartMs": 2276890,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "Unlike the little Wooly Willy example, it's not magnetic particles typically anymore."
+    } ]
+  }, {
+    "tStartMs": 2280590,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "Increasingly--in laptops at least--it's solid state drives, SSDs,"
+    } ]
+  }, {
+    "tStartMs": 2284450,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "that just have no moving parts. It's all electronic. It's all electricity-based."
+    } ]
+  }, {
+    "tStartMs": 2288580,
+    "dDurationMs": 5480,
+    "segs": [ {
+      "utf8": "So think of this rectangle as just representing the 1 or 2 gigabytes of memory that you have."
+    } ]
+  }, {
+    "tStartMs": 2294060,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "So it's a chunk of memory."
+    } ]
+  }, {
+    "tStartMs": 2296020,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "The world of computer science has sort of partitioned off"
+    } ]
+  }, {
+    "tStartMs": 2299830,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "chunks of memory to do different things."
+    } ]
+  }, {
+    "tStartMs": 2302950,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "For instance, if this is your computer's RAM, as suggested by the rectangle there,"
+    } ]
+  }, {
+    "tStartMs": 2307190,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "it turns out that by convention, at the top of your RAM, so to speak,"
+    } ]
+  }, {
+    "tStartMs": 2311130,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "is generally what's called a text segment."
+    } ]
+  }, {
+    "tStartMs": 2313660,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "Those are the 0s and 1s that you have compiled."
+    } ]
+  }, {
+    "tStartMs": 2316740,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "So when we've looked underneath the hood at what a.out is,"
+    } ]
+  }, {
+    "tStartMs": 2319020,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "all these 0s and 1s, when you run a program,"
+    } ]
+  }, {
+    "tStartMs": 2321980,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "those 0s and 1s are loaded from your hard drive into something called RAM,"
+    } ]
+  }, {
+    "tStartMs": 2326290,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "and in the RAM they're put at the top."
+    } ]
+  }, {
+    "tStartMs": 2329320,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "Meanwhile, you have other things: initialize data, uninitialize data."
+    } ]
+  }, {
+    "tStartMs": 2332770,
+    "dDurationMs": 4740,
+    "segs": [ {
+      "utf8": "Those 2 swaths of memory refer to global variables, which you don't often use"
+    } ]
+  }, {
+    "tStartMs": 2337510,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "but sometimes if you do, they end up up there as well."
+    } ]
+  }, {
+    "tStartMs": 2340760,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "Then there's some other stuff: environment variables, which we won't spend much time on,"
+    } ]
+  }, {
+    "tStartMs": 2344260,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "but then 2 important things that will come back throughout the semester,"
+    } ]
+  }, {
+    "tStartMs": 2346860,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "stack and heap."
+    } ]
+  }, {
+    "tStartMs": 2348550,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "So most of your computer's memory is reserved when running a program"
+    } ]
+  }, {
+    "tStartMs": 2352210,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "for something called the stack and something called the heap."
+    } ]
+  }, {
+    "tStartMs": 2355370,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "We're not going to talk about the heap today, but we will talk about the stack."
+    } ]
+  }, {
+    "tStartMs": 2358840,
+    "dDurationMs": 5760,
+    "segs": [ {
+      "utf8": "The stack is meant to conjure up the visual of the dining hall meal trays in Mather House"
+    } ]
+  }, {
+    "tStartMs": 2364600,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "or wherever you happen to be where the dining hall staff clean them every day,"
+    } ]
+  }, {
+    "tStartMs": 2368110,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "they stack them up from floor on up,"
+    } ]
+  }, {
+    "tStartMs": 2370180,
+    "dDurationMs": 4370,
+    "segs": [ {
+      "utf8": "and similarly, in memory, there is this idea of putting something on a stack,"
+    } ]
+  }, {
+    "tStartMs": 2374550,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "putting something on a stack, putting something on a stack."
+    } ]
+  }, {
+    "tStartMs": 2376860,
+    "dDurationMs": 1380,
+    "segs": [ {
+      "utf8": "And what do we mean by this?"
+    } ]
+  }, {
+    "tStartMs": 2378240,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "Let's zoom in on just the lower half of this picture, your computer's RAM,"
+    } ]
+  }, {
+    "tStartMs": 2381860,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "to propose the following."
+    } ]
+  }, {
+    "tStartMs": 2384330,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "It turns out that when you run a program like a.out or hello--"
+    } ]
+  }, {
+    "tStartMs": 2388170,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "whatever the program is that you've written--"
+    } ]
+  }, {
+    "tStartMs": 2390100,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "again, those 0s and 1s are loaded from your hard drive, which is long-term storage,"
+    } ]
+  }, {
+    "tStartMs": 2394020,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "stays there even when you pull the plug, loaded into RAM."
+    } ]
+  }, {
+    "tStartMs": 2397230,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "RAM is faster than hard drives--it's smaller than hard drives--"
+    } ]
+  }, {
+    "tStartMs": 2400610,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "but it's where programs live while you're running them."
+    } ]
+  }, {
+    "tStartMs": 2403300,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "So you double click a program on a Mac or PC, it's loaded from hard drive into RAM."
+    } ]
+  }, {
+    "tStartMs": 2408230,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "As soon as it's loaded into RAM, the 0s and 1s go at the way top,"
+    } ]
+  }, {
+    "tStartMs": 2411520,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "the so-called text segment, but then as soon as your program actually starts running,"
+    } ]
+  }, {
+    "tStartMs": 2416610,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "the main function is called, and main, as we've seen, often has local variables,"
+    } ]
+  }, {
+    "tStartMs": 2421360,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "and it has ints and strings and chars and the like."
+    } ]
+  }, {
+    "tStartMs": 2424870,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "So if your program that you have written or the program that you have double clicked"
+    } ]
+  }, {
+    "tStartMs": 2429180,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "used some variables inside of main,"
+    } ]
+  }, {
+    "tStartMs": 2432970,
+    "dDurationMs": 4270,
+    "segs": [ {
+      "utf8": "they end up at the bottom of your stack of memory, so to speak."
+    } ]
+  }, {
+    "tStartMs": 2437240,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "More concretely, what does this actually mean?"
+    } ]
+  }, {
+    "tStartMs": 2439410,
+    "dDurationMs": 9040,
+    "segs": [ {
+      "utf8": "This just means that if we were going to number the bytes of RAM in your computer,"
+    } ]
+  }, {
+    "tStartMs": 2448450,
+    "dDurationMs": 7300,
+    "segs": [ {
+      "utf8": "notice that this might be byte number 0, this might be byte number 1, 2, 3, 4, 5, 6,"
+    } ]
+  }, {
+    "tStartMs": 2455750,
+    "dDurationMs": 5730,
+    "segs": [ {
+      "utf8": "all the way up to 2 billion would be all the way up there at the top."
+    } ]
+  }, {
+    "tStartMs": 2461480,
+    "dDurationMs": 4400,
+    "segs": [ {
+      "utf8": "So in other words, when we talk about RAM or memory in terms of bytes,"
+    } ]
+  }, {
+    "tStartMs": 2465880,
+    "dDurationMs": 5620,
+    "segs": [ {
+      "utf8": "it just means that someone has decided what to number each of those chunks of memory."
+    } ]
+  }, {
+    "tStartMs": 2471500,
+    "dDurationMs": 5150,
+    "segs": [ {
+      "utf8": "So when you need 32 bits for an int or you need 8 bits for a char,"
+    } ]
+  }, {
+    "tStartMs": 2476650,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "where do they end up in memory?"
+    } ]
+  }, {
+    "tStartMs": 2478840,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "Conceptually, they just end up at the bottom of this thing called the stack."
+    } ]
+  }, {
+    "tStartMs": 2482350,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "But what's interesting now is when main calls a function--"
+    } ]
+  }, {
+    "tStartMs": 2485870,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "suppose a function called foo, just an arbitrary name--"
+    } ]
+  }, {
+    "tStartMs": 2488750,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "what happens is main is at the bottom of this stack of memory;"
+    } ]
+  }, {
+    "tStartMs": 2492330,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "foo now is put on top of main in memory."
+    } ]
+  }, {
+    "tStartMs": 2495680,
+    "dDurationMs": 5310,
+    "segs": [ {
+      "utf8": "So any local variables that foo has end up sort of conceptually above those in main."
+    } ]
+  }, {
+    "tStartMs": 2500990,
+    "dDurationMs": 6080,
+    "segs": [ {
+      "utf8": "If foo calls another function called bar, those variables end up here."
+    } ]
+  }, {
+    "tStartMs": 2507070,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "If bar calls something else, here, here, here."
+    } ]
+  }, {
+    "tStartMs": 2510120,
+    "dDurationMs": 3710,
+    "segs": [ {
+      "utf8": "So what's interesting about running a program is that as you call functions"
+    } ]
+  }, {
+    "tStartMs": 2513830,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "and as those functions call functions and as those functions call functions,"
+    } ]
+  }, {
+    "tStartMs": 2517750,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "you build up this stack of functions in memory."
+    } ]
+  }, {
+    "tStartMs": 2521470,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "And only once a function returns do you start getting that memory back."
+    } ]
+  }, {
+    "tStartMs": 2526890,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "So one of the easiest ways to run out of memory in a computer program"
+    } ]
+  }, {
+    "tStartMs": 2530860,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "is to write functions that never return."
+    } ]
+  }, {
+    "tStartMs": 2534360,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "So for instance, let's demonstrate as much with an intentionally buggy program."
+    } ]
+  }, {
+    "tStartMs": 2538900,
+    "dDurationMs": 3330,
+    "segs": [ {
+      "utf8": "Let me go ahead and do #include \u003cstdio.h\u003e,"
+    } ]
+  }, {
+    "tStartMs": 2542230,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "int main(void),"
+    } ]
+  }, {
+    "tStartMs": 2545000,
+    "dDurationMs": 7940,
+    "segs": [ {
+      "utf8": "and I'm going to do while (2 \u003e 1), which probably won't ever change on us,"
+    } ]
+  }, {
+    "tStartMs": 2552940,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "and let me go ahead now and do printf."
+    } ]
+  }, {
+    "tStartMs": 2557560,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "Actually, that's going to be less visually interesting. Let's do this."
+    } ]
+  }, {
+    "tStartMs": 2560700,
+    "dDurationMs": 9540,
+    "segs": [ {
+      "utf8": "For int i = 0; i \u003e 0--let's make this mistake--i++."
+    } ]
+  }, {
+    "tStartMs": 2570240,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "And let's not printf here. Let's practice what I was preaching."
+    } ]
+  }, {
+    "tStartMs": 2572720,
+    "dDurationMs": 7470,
+    "segs": [ {
+      "utf8": "Let's have a method here, void chorus, and we'll say int i,"
+    } ]
+  }, {
+    "tStartMs": 2580190,
+    "dDurationMs": 6640,
+    "segs": [ {
+      "utf8": "and then I'm going to say printf--no, let's make this more interesting."
+    } ]
+  }, {
+    "tStartMs": 2586830,
+    "dDurationMs": 8960,
+    "segs": [ {
+      "utf8": "Let's actually not print anything at all. Let's just do this: chorus(i)."
+    } ]
+  }, {
+    "tStartMs": 2595790,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "All right. So this is buggy because why?"
+    } ]
+  }, {
+    "tStartMs": 2600390,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "I'm making this up as I go because the program doesn't actually do anything of interest."
+    } ]
+  }, {
+    "tStartMs": 2603380,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "But that's not the goal."
+    } ]
+  }, {
+    "tStartMs": 2605320,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "The goal is to write a program whose main function does what, apparently?"
+    } ]
+  }, {
+    "tStartMs": 2610720,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "Call itself. And actually, we don't need the loop."
+    } ]
+  }, {
+    "tStartMs": 2612860,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "Let's even simplify this just so as not to lose sight of really the fundamental bug."
+    } ]
+  }, {
+    "tStartMs": 2617200,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Main calls chorus to sing some chorus,"
+    } ]
+  }, {
+    "tStartMs": 2619640,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "then I did something stupid and I had chorus call chorus"
+    } ]
+  }, {
+    "tStartMs": 2621440,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "because I assumed someone else was going to implement it maybe,"
+    } ]
+  }, {
+    "tStartMs": 2623760,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "and now this isn't going to compile yet. I need to do what?"
+    } ]
+  }, {
+    "tStartMs": 2627210,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "I need the prototype, remember."
+    } ]
+  }, {
+    "tStartMs": 2629970,
+    "dDurationMs": 6140,
+    "segs": [ {
+      "utf8": "So I need to have up here void chorus(int i);"
+    } ]
+  }, {
+    "tStartMs": 2636110,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "So now if I go down here--actually, let's use the bigger window."
+    } ]
+  }, {
+    "tStartMs": 2639210,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "Let's go ahead and make chorus."
+    } ]
+  }, {
+    "tStartMs": 2641980,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "Let's go ahead and make chorus."
+    } ]
+  }, {
+    "tStartMs": 2646490,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "Use of undeclared identifier i."
+    } ]
+  }, {
+    "tStartMs": 2648370,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "Oh, that was stupid. We don't need the argument. Let's just do this."
+    } ]
+  }, {
+    "tStartMs": 2652500,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "I wish we had started this way. It would have been a much easier program to write."
+    } ]
+  }, {
+    "tStartMs": 2656370,
+    "dDurationMs": 9220,
+    "segs": [ {
+      "utf8": "There. Now let's go over to my terminal window, rerun Clang, and here we go."
+    } ]
+  }, {
+    "tStartMs": 2665590,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "That was really fast."
+    } ]
+  }, {
+    "tStartMs": 2668460,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "What actually just happened, though?"
+    } ]
+  }, {
+    "tStartMs": 2671150,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "Well, now I'll add the print line so we can see."
+    } ]
+  }, {
+    "tStartMs": 2673730,
+    "dDurationMs": 9760,
+    "segs": [ {
+      "utf8": "Let me say printf(\"I'm in here\")--no variables. We'll leave it like that."
+    } ]
+  }, {
+    "tStartMs": 2683490,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "Let me rerun make. Let me rerun chorus."
+    } ]
+  }, {
+    "tStartMs": 2687480,
+    "dDurationMs": 9900,
+    "segs": [ {
+      "utf8": "And...come on. Keep going."
+    } ]
+  }, {
+    "tStartMs": 2697380,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "As an aside, why has it not crashed yet?"
+    } ]
+  }, {
+    "tStartMs": 2699930,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "The segmentation fault happened super fast before."
+    } ]
+  }, {
+    "tStartMs": 2702080,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "[inaudible student response] \u003e\u003eExactly. So it takes time to print, right?"
+    } ]
+  }, {
+    "tStartMs": 2706570,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "It just takes more work on the computer's part."
+    } ]
+  }, {
+    "tStartMs": 2708610,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "And there it is: Segmentation fault."
+    } ]
+  }, {
+    "tStartMs": 2710620,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "So notice just how fast programs run."
+    } ]
+  }, {
+    "tStartMs": 2712340,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "If you're not printing anything, super fast."
+    } ]
+  }, {
+    "tStartMs": 2714130,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "But we still got this segmentation fault because what was happening?"
+    } ]
+  }, {
+    "tStartMs": 2718770,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "If you think about how your computer's memory is laid out,"
+    } ]
+  }, {
+    "tStartMs": 2721210,
+    "dDurationMs": 7530,
+    "segs": [ {
+      "utf8": "this happens to be main, but here let's just call this chorus, and let's call this chorus."
+    } ]
+  }, {
+    "tStartMs": 2728740,
+    "dDurationMs": 5810,
+    "segs": [ {
+      "utf8": "And now if I do my aesthetics right, this is just going to say chorus, chorus, chorus,"
+    } ]
+  }, {
+    "tStartMs": 2734550,
+    "dDurationMs": 6000,
+    "segs": [ {
+      "utf8": "chorus, chorus, chorus, chorus, ad nauseum, and eventually, what's going to happen?"
+    } ]
+  }, {
+    "tStartMs": 2740550,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "If the big picture, literally, is this, what just happens conceptually?"
+    } ]
+  }, {
+    "tStartMs": 2746520,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "The stack overruns the heap."
+    } ]
+  }, {
+    "tStartMs": 2748630,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "Or, worse, you just overrun everything, including the text segment,"
+    } ]
+  }, {
+    "tStartMs": 2751940,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "which is the 0s and 1s that represent your program."
+    } ]
+  }, {
+    "tStartMs": 2754590,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "In short, this is just super, super bad."
+    } ]
+  }, {
+    "tStartMs": 2757080,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "Your program has spiraled out of control."
+    } ]
+  }, {
+    "tStartMs": 2758830,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "You're using way more memory than you intended"
+    } ]
+  }, {
+    "tStartMs": 2761220,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "all because of a stupid mistake in this case,"
+    } ]
+  }, {
+    "tStartMs": 2763960,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "or in this case a very deliberately done function calling itself."
+    } ]
+  }, {
+    "tStartMs": 2768040,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "Now, this is not all bad."
+    } ]
+  }, {
+    "tStartMs": 2769500,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "Functions calling themselves actually has great power when you use it correctly."
+    } ]
+  }, {
+    "tStartMs": 2773800,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "I have not used it correctly here."
+    } ]
+  }, {
+    "tStartMs": 2775800,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "So this is not all bad, but the fact that I never actually stop calling myself"
+    } ]
+  }, {
+    "tStartMs": 2779780,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "is a fundamental weakness here of this program."
+    } ]
+  }, {
+    "tStartMs": 2783520,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "So where are we going with all of this? What's really happening?"
+    } ]
+  }, {
+    "tStartMs": 2786400,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "When I call the increment function like we were doing in those examples,"
+    } ]
+  }, {
+    "tStartMs": 2790340,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "I have a value like 1 that I pass in."
+    } ]
+  }, {
+    "tStartMs": 2793420,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "I pass in a copy of the number 1, so the following happens."
+    } ]
+  }, {
+    "tStartMs": 2797570,
+    "dDurationMs": 6670,
+    "segs": [ {
+      "utf8": "Let's go into the increment example, this guy right over here."
+    } ]
+  }, {
+    "tStartMs": 2804240,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "Here's what's actually happening."
+    } ]
+  }, {
+    "tStartMs": 2806870,
+    "dDurationMs": 6530,
+    "segs": [ {
+      "utf8": "When I call increment and I pass in x, pictorially, what's going on here is this."
+    } ]
+  }, {
+    "tStartMs": 2813400,
+    "dDurationMs": 6120,
+    "segs": [ {
+      "utf8": "If I have the value of 1 stored here and I actually call increment,"
+    } ]
+  }, {
+    "tStartMs": 2819520,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "which is now called chorus--the iPad is throwing me off here."
+    } ]
+  }, {
+    "tStartMs": 2824330,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "Let's call this increment, and we don't know what this next function is going to be."
+    } ]
+  }, {
+    "tStartMs": 2829760,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "So what's actually happening is here somewhere in main I have a chunk of memory"
+    } ]
+  }, {
+    "tStartMs": 2834840,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "that is storing the number 1."
+    } ]
+  }, {
+    "tStartMs": 2837000,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "When I call increment, I'm using another chunk of memory,"
+    } ]
+  }, {
+    "tStartMs": 2839380,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "but now I have the copy of 1."
+    } ]
+  }, {
+    "tStartMs": 2841230,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "When I increment that value, this becomes 2,"
+    } ]
+  }, {
+    "tStartMs": 2846660,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "but then what happens as soon as increment returns?"
+    } ]
+  }, {
+    "tStartMs": 2850560,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "This memory just gets handed back to the operating system,"
+    } ]
+  }, {
+    "tStartMs": 2853630,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "which means all you've done is nothing useful."
+    } ]
+  }, {
+    "tStartMs": 2857450,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "The 1 that was originally contained in main is still actually there."
+    } ]
+  }, {
+    "tStartMs": 2863120,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "So where are we going with this?"
+    } ]
+  }, {
+    "tStartMs": 2864890,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "It turns out that in memory you have this back-to-back sequence of bytes"
+    } ]
+  }, {
+    "tStartMs": 2869770,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "that you can put stuff in, and it turns out that we've already seen something"
+    } ]
+  }, {
+    "tStartMs": 2873050,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "that involves putting things back to back to back to back."
+    } ]
+  }, {
+    "tStartMs": 2875390,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "What is a string based on week 1 and now week 2?"
+    } ]
+  }, {
+    "tStartMs": 2880020,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "It's just a collection of characters."
+    } ]
+  }, {
+    "tStartMs": 2881980,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "So it turns out just as you can put numbers in memory,"
+    } ]
+  }, {
+    "tStartMs": 2884310,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "similarly can you put characters in memory."
+    } ]
+  }, {
+    "tStartMs": 2886990,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "And once we start putting characters in memory back to back to back to back,"
+    } ]
+  }, {
+    "tStartMs": 2890530,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "it turns out that using the simplest of things like a for loop or a while loop,"
+    } ]
+  }, {
+    "tStartMs": 2893620,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "we can iterate from left to right over the characters in a string"
+    } ]
+  }, {
+    "tStartMs": 2897170,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "and start massaging them into different characters altogether--"
+    } ]
+  }, {
+    "tStartMs": 2900600,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "a could become b, b could become c--"
+    } ]
+  }, {
+    "tStartMs": 2903370,
+    "dDurationMs": 4410,
+    "segs": [ {
+      "utf8": "so that ultimately, we can take an English sentence that actually makes sense"
+    } ]
+  }, {
+    "tStartMs": 2907780,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "and convert each of those letters one at a time"
+    } ]
+  }, {
+    "tStartMs": 2910310,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "by walking through our computer's memory left to right to actually encrypt."
+    } ]
+  }, {
+    "tStartMs": 2914400,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "So let's take our five-minute break here,"
+    } ]
+  }, {
+    "tStartMs": 2915810,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "and when we come back, we'll start this process of scrambling information."
+    } ]
+  }, {
+    "tStartMs": 2922020,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "All right."
+    } ]
+  }, {
+    "tStartMs": 2923520,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "Before we dive into some crypto and these things called arrays,"
+    } ]
+  }, {
+    "tStartMs": 2928070,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "let me pause for any questions because I feel like I really kind of muddled"
+    } ]
+  }, {
+    "tStartMs": 2931470,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "some of those topics. So let's fix now if we can."
+    } ]
+  }, {
+    "tStartMs": 2934080,
+    "dDurationMs": 4620,
+    "segs": [ {
+      "utf8": "We just talked about return values, we talked about arguments,"
+    } ]
+  }, {
+    "tStartMs": 2938700,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "and we talked about this notion, which we'll come back to in the weeks to come,"
+    } ]
+  }, {
+    "tStartMs": 2943250,
+    "dDurationMs": 5470,
+    "segs": [ {
+      "utf8": "of viewing memory as a whole bunch of these stacked trays, so to speak,"
+    } ]
+  }, {
+    "tStartMs": 2948720,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "from bottom on up, such that each tray that gets put on the stack"
+    } ]
+  }, {
+    "tStartMs": 2952660,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "represents a function that's currently being called."
+    } ]
+  }, {
+    "tStartMs": 2957900,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "Any questions?"
+    } ]
+  }, {
+    "tStartMs": 2960260,
+    "dDurationMs": 2380,
+    "segs": [ {
+      "utf8": "Let me ask a question here."
+    } ]
+  }, {
+    "tStartMs": 2962640,
+    "dDurationMs": 5250,
+    "segs": [ {
+      "utf8": "Let me simplify this back to what it was before some of our earlier Q\u0026A."
+    } ]
+  }, {
+    "tStartMs": 2967890,
+    "dDurationMs": 7680,
+    "segs": [ {
+      "utf8": "The fact that increment has open parenthesis, int number, closed parenthesis--"
+    } ]
+  }, {
+    "tStartMs": 2975570,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "what does int number represent?"
+    } ]
+  }, {
+    "tStartMs": 2979110,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "[student] An argument. \u003e\u003eAn argument. Okay. But what's an argument?"
+    } ]
+  }, {
+    "tStartMs": 2982790,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "[inaudible student response] \u003e\u003eWhat's that? \u003e\u003e[student] Something that you pass in."
+    } ]
+  }, {
+    "tStartMs": 2986370,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "Okay, so something that you pass in. And more generally, it's just the input."
+    } ]
+  }, {
+    "tStartMs": 2989940,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "If you were writing a function and that function's purpose in life"
+    } ]
+  }, {
+    "tStartMs": 2992450,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "is to do something a little different every time you use it,"
+    } ]
+  }, {
+    "tStartMs": 2995770,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "then the only way for that to happen really would seem to be to provide it with input"
+    } ]
+  }, {
+    "tStartMs": 3000110,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "so that it can do something different with that input each time."
+    } ]
+  }, {
+    "tStartMs": 3003510,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "So you need to specify two things when a function takes input."
+    } ]
+  }, {
+    "tStartMs": 3006650,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "You need to specify the name that you want to give to that input"
+    } ]
+  }, {
+    "tStartMs": 3009590,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "purely for your own convenience so that you can refer to it"
+    } ]
+  }, {
+    "tStartMs": 3012700,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "in the function that you yourself are writing, as I did here in line 32."
+    } ]
+  }, {
+    "tStartMs": 3016540,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "But you also need to specify its type because C is a programming language"
+    } ]
+  }, {
+    "tStartMs": 3020800,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "that just requires that if you want a variable, you have to tell the computer what data type it is,"
+    } ]
+  }, {
+    "tStartMs": 3025940,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "in large part so that it knows how many bits to allocate for that variable"
+    } ]
+  }, {
+    "tStartMs": 3030200,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "because it could be 6--sorry, it won't be 6."
+    } ]
+  }, {
+    "tStartMs": 3033020,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "It can be 16, it can be 8, it can be 32, even 64,"
+    } ]
+  }, {
+    "tStartMs": 3037080,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "but the computer needs to know."
+    } ]
+  }, {
+    "tStartMs": 3039130,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "Now, the int on the left-hand side represents what, by contrast?"
+    } ]
+  }, {
+    "tStartMs": 3046350,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "[inaudible student response] \u003e\u003eWhat's that? \u003e\u003e[student] Type of function."
+    } ]
+  }, {
+    "tStartMs": 3048850,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "The type of a function and, more specifically, the type of its output. Right."
+    } ]
+  }, {
+    "tStartMs": 3053610,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "So whereas the thing in parentheses represents its input, if any,"
+    } ]
+  }, {
+    "tStartMs": 3057380,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "the thing to the left represents its output."
+    } ]
+  }, {
+    "tStartMs": 3059660,
+    "dDurationMs": 3870,
+    "segs": [ {
+      "utf8": "And in this case, increment apparently returns an int,"
+    } ]
+  }, {
+    "tStartMs": 3063530,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "and so int is the return type of this function."
+    } ]
+  }, {
+    "tStartMs": 3067690,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "What does it mean to return?"
+    } ]
+  }, {
+    "tStartMs": 3069340,
+    "dDurationMs": 5750,
+    "segs": [ {
+      "utf8": "Literally, you use the keyword return and then if what you are returning"
+    } ]
+  }, {
+    "tStartMs": 3075090,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "to the right of the keyword is an integer,"
+    } ]
+  }, {
+    "tStartMs": 3078600,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "then that is indeed consistent with what we have promised."
+    } ]
+  }, {
+    "tStartMs": 3081660,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "You could not do something like this--hello, world--because that is a string."
+    } ]
+  }, {
+    "tStartMs": 3086410,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "Obviously, it is not an integer."
+    } ]
+  }, {
+    "tStartMs": 3088860,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "So in short, the burden is really on us, the programmer, to be specific"
+    } ]
+  }, {
+    "tStartMs": 3093140,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "as to what we're returning and to then actually go about returning it."
+    } ]
+  }, {
+    "tStartMs": 3097770,
+    "dDurationMs": 5670,
+    "segs": [ {
+      "utf8": "The context here now is that your computer's memory is a gigabyte, 2 gigabytes--"
+    } ]
+  }, {
+    "tStartMs": 3103440,
+    "dDurationMs": 2480,
+    "segs": [ {
+      "utf8": "whatever--maybe it's more, maybe it's less,"
+    } ]
+  }, {
+    "tStartMs": 3105920,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "but the computer views it as having different sections."
+    } ]
+  }, {
+    "tStartMs": 3109050,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "Something goes down there, something else goes up there,"
+    } ]
+  }, {
+    "tStartMs": 3111200,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "different stuff goes in the middle, and today we just begin telling the story,"
+    } ]
+  }, {
+    "tStartMs": 3114290,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "but we'll come back to this over time."
+    } ]
+  }, {
+    "tStartMs": 3116340,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "For now, the only piece of memory we really care about is the text segment"
+    } ]
+  }, {
+    "tStartMs": 3119980,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "because that just represents the 0s and 1s that Clang has outputted."
+    } ]
+  }, {
+    "tStartMs": 3123360,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "So when you run a command at the keyboard like a.out"
+    } ]
+  }, {
+    "tStartMs": 3126050,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "or you double click an icon on Mac OS or Windows,"
+    } ]
+  }, {
+    "tStartMs": 3129110,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "your program is loaded from your hard drive into RAM"
+    } ]
+  }, {
+    "tStartMs": 3131880,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "and it's plopped at the top of your computer's RAM, so to speak."
+    } ]
+  }, {
+    "tStartMs": 3136330,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "Meanwhile, as your program starts running and main gets called"
+    } ]
+  }, {
+    "tStartMs": 3140450,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "in the program you wrote or the program Microsoft or Apple wrote,"
+    } ]
+  }, {
+    "tStartMs": 3143640,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "any of its local variables end up down there at the bottom of your computer's memory."
+    } ]
+  }, {
+    "tStartMs": 3147860,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "But if main calls another function that itself has variables or arguments, they end up above it."
+    } ]
+  }, {
+    "tStartMs": 3153230,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "And if that function calls something, they end up above it, above it, above it."
+    } ]
+  }, {
+    "tStartMs": 3156680,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "And only once a function is done executing does the stack of trays, so to speak,"
+    } ]
+  }, {
+    "tStartMs": 3161460,
+    "dDurationMs": 1780,
+    "segs": [ {
+      "utf8": "start to get lower and lower."
+    } ]
+  }, {
+    "tStartMs": 3163240,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "And this is what then, in a nutshell, explains why when you call cube"
+    } ]
+  }, {
+    "tStartMs": 3168250,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "or you call increment, you're passing in a copy of the value."
+    } ]
+  }, {
+    "tStartMs": 3171550,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "And what that means pictorially is that you're literally writing the number 1"
+    } ]
+  }, {
+    "tStartMs": 3175520,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "in another part of memory, changing that 1 to 2 in the case of increment"
+    } ]
+  }, {
+    "tStartMs": 3180460,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "or to an 8 in the case of cube and then throwing that memory away"
+    } ]
+  }, {
+    "tStartMs": 3184820,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "as soon as the increment or the cube function returns. Question."
+    } ]
+  }, {
+    "tStartMs": 3189140,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "[student] Where are global variables stored?"
+    } ]
+  }, {
+    "tStartMs": 3192900,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "Global variables are stored in what's currently called the initialized data or uninitialized data,"
+    } ]
+  }, {
+    "tStartMs": 3198100,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "the difference being if you have a global variable and you assign it immediately a value"
+    } ]
+  }, {
+    "tStartMs": 3201920,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "with the equals sign, it ends up at the top there,"
+    } ]
+  }, {
+    "tStartMs": 3204640,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "and if you just say int x; with no value, it ends up slightly lower in RAM"
+    } ]
+  }, {
+    "tStartMs": 3209200,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "simply by convention."
+    } ]
+  }, {
+    "tStartMs": 3211710,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "Other questions? All right."
+    } ]
+  }, {
+    "tStartMs": 3214940,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "So this picture will come back as we get more powerful"
+    } ]
+  }, {
+    "tStartMs": 3217340,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "with what we can do with the computer,"
+    } ]
+  }, {
+    "tStartMs": 3219170,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "but for now, let's have a brief intro to cryptography,"
+    } ]
+  }, {
+    "tStartMs": 3222720,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "a specific type of cryptography that doesn't solve all of the world's problems"
+    } ]
+  }, {
+    "tStartMs": 3226080,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "but does solve some of them."
+    } ]
+  }, {
+    "tStartMs": 3227720,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "In this case here, we have something called secret-key cryptography."
+    } ]
+  }, {
+    "tStartMs": 3231700,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "Secret-key cryptography, as the name suggests, derives its security from a secret."
+    } ]
+  }, {
+    "tStartMs": 3236410,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "For instance, if you were back in grade school and you were passing a little secret love letter"
+    } ]
+  }, {
+    "tStartMs": 3240690,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "to the boy or girl you were crushing on, if you wanted to pass that note through the audience,"
+    } ]
+  }, {
+    "tStartMs": 3244850,
+    "dDurationMs": 3530,
+    "segs": [ {
+      "utf8": "you probably wouldn't write such a note in English or whatever your native language is."
+    } ]
+  }, {
+    "tStartMs": 3248380,
+    "dDurationMs": 4960,
+    "segs": [ {
+      "utf8": "Rather, you might encrypt it or you might just send them a text message these days."
+    } ]
+  }, {
+    "tStartMs": 3253340,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "But you might actually pass them a note throughout the classroom."
+    } ]
+  }, {
+    "tStartMs": 3255460,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "And to do this securely in such a way that your friends and the teacher"
+    } ]
+  }, {
+    "tStartMs": 3258700,
+    "dDurationMs": 3950,
+    "segs": [ {
+      "utf8": "don't know what you're writing, you might come up with a fairly simple algorithm,"
+    } ]
+  }, {
+    "tStartMs": 3262650,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "young though you might be, to just scramble the words."
+    } ]
+  }, {
+    "tStartMs": 3265920,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "So instead of writing a you might write b,"
+    } ]
+  }, {
+    "tStartMs": 3268130,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "instead of b you might write c,"
+    } ]
+  }, {
+    "tStartMs": 3270220,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "instead of c you might write d, and so forth."
+    } ]
+  }, {
+    "tStartMs": 3272140,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "Or you could come up with a more sophisticated translation"
+    } ]
+  }, {
+    "tStartMs": 3274360,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "of letters to different letters."
+    } ]
+  }, {
+    "tStartMs": 3276720,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "But the catch is the boy or girl to whom you're sending this note"
+    } ]
+  }, {
+    "tStartMs": 3279740,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "needs to know something, which is what, obviously? \u003e\u003e[student] What you're sending."
+    } ]
+  }, {
+    "tStartMs": 3285020,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "What your secret is, like what is that mapping between a's and b's and c's and d's."
+    } ]
+  }, {
+    "tStartMs": 3289720,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "Is it just adding 1 to each of the letters to go from a to b, b to c?"
+    } ]
+  }, {
+    "tStartMs": 3294650,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "Is it more complex than that?"
+    } ]
+  }, {
+    "tStartMs": 3296670,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "So you and your crush need to have this secret information,"
+    } ]
+  }, {
+    "tStartMs": 3301540,
+    "dDurationMs": 1650,
+    "segs": [ {
+      "utf8": "but there's kind of a catch-22 here."
+    } ]
+  }, {
+    "tStartMs": 3303190,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "If this is the very first time you're sending this love letter through the class,"
+    } ]
+  }, {
+    "tStartMs": 3306830,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "how is that boy or girl going to know what the secret even is?"
+    } ]
+  }, {
+    "tStartMs": 3310720,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "So secret-key crypto does not solve all of the world's problems,"
+    } ]
+  }, {
+    "tStartMs": 3313930,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "and there's actually a relationship here that we'll come back to towards semester's end."
+    } ]
+  }, {
+    "tStartMs": 3316320,
+    "dDurationMs": 8790,
+    "segs": [ {
+      "utf8": "Similarly do most of us not know someone that works, for instance, at Amazon.com,"
+    } ]
+  }, {
+    "tStartMs": 3325110,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "and yet many of us have probably bought stuff at Amazon.com,"
+    } ]
+  }, {
+    "tStartMs": 3328190,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "and we've been taught to assume that these e-commerce transactions are secure."
+    } ]
+  }, {
+    "tStartMs": 3331990,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "The URL probably says https, there's maybe a silly little padlock icon somewhere,"
+    } ]
+  }, {
+    "tStartMs": 3336470,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "there's some kind of cryptography securing your credit card information"
+    } ]
+  }, {
+    "tStartMs": 3339930,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "between you and Amazon.com."
+    } ]
+  }, {
+    "tStartMs": 3342160,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "And yet if cryptography involves knowing some secret"
+    } ]
+  }, {
+    "tStartMs": 3345430,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "and yet I don't know anyone at Amazon and I've certainly not arranged any kind of secret"
+    } ]
+  }, {
+    "tStartMs": 3348620,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "with someone at Amazon, how is my computer or my browser doing this?"
+    } ]
+  }, {
+    "tStartMs": 3352710,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "It turns out there's other types of cryptography altogether that solve that problem."
+    } ]
+  }, {
+    "tStartMs": 3355720,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "But for today, we'll focus on the simple one"
+    } ]
+  }, {
+    "tStartMs": 3357670,
+    "dDurationMs": 2620,
+    "segs": [ {
+      "utf8": "where you can arrange in advance to know some secret"
+    } ]
+  }, {
+    "tStartMs": 3360290,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "like +1 or some mapping between a's and b's."
+    } ]
+  }, {
+    "tStartMs": 3363760,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "And the process of cryptography generally involves this."
+    } ]
+  }, {
+    "tStartMs": 3365840,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "You have some plain text, depicted here at left,"
+    } ]
+  }, {
+    "tStartMs": 3368620,
+    "dDurationMs": 4310,
+    "segs": [ {
+      "utf8": "you run it through some kind of algorithm or procedure for encrypting it--"
+    } ]
+  }, {
+    "tStartMs": 3372930,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "maybe that's just a becomes b, b becomes c--"
+    } ]
+  }, {
+    "tStartMs": 3375100,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "and then you end up with ciphertext."
+    } ]
+  }, {
+    "tStartMs": 3377490,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "Meanwhile, once your crush receives this secret note,"
+    } ]
+  }, {
+    "tStartMs": 3380380,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "he or she has to then decrypt it by generally reversing that algorithm"
+    } ]
+  }, {
+    "tStartMs": 3384200,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "so as to get back the plain text."
+    } ]
+  }, {
+    "tStartMs": 3387190,
+    "dDurationMs": 1770,
+    "segs": [ {
+      "utf8": "There are physical incarnations of this."
+    } ]
+  }, {
+    "tStartMs": 3388960,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "For instance, this is a little secret decoder ring,"
+    } ]
+  }, {
+    "tStartMs": 3391680,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "and this is a ring in the sense that there's two dials here."
+    } ]
+  }, {
+    "tStartMs": 3395110,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "On the outside periphery of this thing, there's letters A through Z,"
+    } ]
+  }, {
+    "tStartMs": 3398490,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "although they're in random order,"
+    } ]
+  }, {
+    "tStartMs": 3400340,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "and on the inside, there's actually some numbers"
+    } ]
+  }, {
+    "tStartMs": 3402880,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "such that with this ring you can kind of turn the outside but not the inside"
+    } ]
+  }, {
+    "tStartMs": 3406620,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "in order to line up numbers with letters."
+    } ]
+  }, {
+    "tStartMs": 3409140,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "From a movie called A Christmas Story, you'll see that little Ralphie"
+    } ]
+  }, {
+    "tStartMs": 3413020,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "was so eager to figure out what Little Orphan Annie's secret message was to him"
+    } ]
+  }, {
+    "tStartMs": 3418000,
+    "dDurationMs": 4570,
+    "segs": [ {
+      "utf8": "that had been communicated, I think, in the form of numeric messages on a cereal box"
+    } ]
+  }, {
+    "tStartMs": 3422570,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "and you had to accumulate all the little cards that came in the cereal box,"
+    } ]
+  }, {
+    "tStartMs": 3427220,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "you had to mail them in, you had to get back the secret decoder ring"
+    } ]
+  }, {
+    "tStartMs": 3429770,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "so that you can finally figure out what the mapping is between letters and numbers"
+    } ]
+  }, {
+    "tStartMs": 3433910,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "or letters and letters."
+    } ]
+  }, {
+    "tStartMs": 3435550,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "How in a computer can we go about implementing or representing things like this?"
+    } ]
+  }, {
+    "tStartMs": 3439520,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "We need a way of expressing ourselves a little more flexibly"
+    } ]
+  }, {
+    "tStartMs": 3442560,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "than our variables thus far have allowed."
+    } ]
+  }, {
+    "tStartMs": 3445080,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "We've had ints, we've had chars, we've had floats and doubles and a few others,"
+    } ]
+  }, {
+    "tStartMs": 3449000,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "but those are individual pieces of memory that don't really allow us to express things"
+    } ]
+  }, {
+    "tStartMs": 3454200,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "like words and sentences and phrases."
+    } ]
+  }, {
+    "tStartMs": 3456440,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "Indeed, we've called such things strings,"
+    } ]
+  }, {
+    "tStartMs": 3458630,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "but we promise that this is really just a simplification in the CS50 library"
+    } ]
+  }, {
+    "tStartMs": 3462660,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "that we're intending to peel back."
+    } ]
+  }, {
+    "tStartMs": 3465540,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "And so let's start to do that here."
+    } ]
+  }, {
+    "tStartMs": 3467500,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "Let me go ahead and open up a file--"
+    } ]
+  }, {
+    "tStartMs": 3469840,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "all of these files are available, as usual, online--called array.c"
+    } ]
+  }, {
+    "tStartMs": 3474100,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "to solve a problem unrelated to strings but that paints a picture here"
+    } ]
+  }, {
+    "tStartMs": 3478960,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "of how we might use something called an array."
+    } ]
+  }, {
+    "tStartMs": 3481520,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "An array is a data type."
+    } ]
+  }, {
+    "tStartMs": 3484050,
+    "dDurationMs": 6680,
+    "segs": [ {
+      "utf8": "It's a type of variable of sorts that has multiple smaller data types inside of it"
+    } ]
+  }, {
+    "tStartMs": 3490730,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "back to back to back to back."
+    } ]
+  }, {
+    "tStartMs": 3492680,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "So for instance, if we wanted to write a little program that gives you your quiz average"
+    } ]
+  }, {
+    "tStartMs": 3496980,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "for a course like 50 that has 2 quizzes,"
+    } ]
+  }, {
+    "tStartMs": 3499780,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "you could very easily write this program based even on some of last week's material"
+    } ]
+  }, {
+    "tStartMs": 3503450,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "by using GetInt and a couple of variables: int quiz1, int quiz2."
+    } ]
+  }, {
+    "tStartMs": 3508830,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "And it's pretty straightforward."
+    } ]
+  }, {
+    "tStartMs": 3510550,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "It's maybe 10, 20 lines of code max to implement a program"
+    } ]
+  }, {
+    "tStartMs": 3513500,
+    "dDurationMs": 5440,
+    "segs": [ {
+      "utf8": "that asks the user for 2 quiz scores and then computes their average"
+    } ]
+  }, {
+    "tStartMs": 3518940,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "by adding them together, dividing by 2, and then printing the results."
+    } ]
+  }, {
+    "tStartMs": 3522020,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "We could probably do that pretty readily now after some number of minutes."
+    } ]
+  }, {
+    "tStartMs": 3526400,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "But the problem is that suppose that 50 had 3 quizzes or 4."
+    } ]
+  }, {
+    "tStartMs": 3529450,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "Suppose that you wanted to use the same program for a class that had weekly quizzes."
+    } ]
+  }, {
+    "tStartMs": 3532830,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "Think about a class that has weekly quizzes."
+    } ]
+  }, {
+    "tStartMs": 3535100,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "If there's 16 or so weeks in a semester, now you have 16 variables:"
+    } ]
+  }, {
+    "tStartMs": 3538840,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "int quiz1, int quiz2, int quiz3, int quiz4."
+    } ]
+  }, {
+    "tStartMs": 3543030,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "As soon as you start seeing this redundancy, this copying and pasting of code,"
+    } ]
+  }, {
+    "tStartMs": 3546870,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "it should start to make you wish there were a better way."
+    } ]
+  }, {
+    "tStartMs": 3549810,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "And thankfully, because of arrays there is. So let's do this."
+    } ]
+  }, {
+    "tStartMs": 3553610,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "First, let me introduce a very simple thing that we've not used thus far,"
+    } ]
+  }, {
+    "tStartMs": 3556700,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "but you'll see it occasionally in code."
+    } ]
+  }, {
+    "tStartMs": 3558820,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "This is what's generally called a constant."
+    } ]
+  }, {
+    "tStartMs": 3561270,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "So it's a constant in the sense that this value never changes."
+    } ]
+  }, {
+    "tStartMs": 3564410,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "The human convention when creating a constant"
+    } ]
+  }, {
+    "tStartMs": 3566450,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "is to use all capital letters just so that it really stands out in your code,"
+    } ]
+  }, {
+    "tStartMs": 3570420,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "and the special keyword that you use in C is #define."
+    } ]
+  }, {
+    "tStartMs": 3574270,
+    "dDurationMs": 5700,
+    "segs": [ {
+      "utf8": "So we say #define, then a space, then the word that you want to use for the constant's name"
+    } ]
+  }, {
+    "tStartMs": 3579970,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "and then the value of the constant."
+    } ]
+  }, {
+    "tStartMs": 3581730,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "Notice this is different from assigning something to a variable."
+    } ]
+  }, {
+    "tStartMs": 3584710,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "There's no equals sign, there's no semicolon."
+    } ]
+  }, {
+    "tStartMs": 3586430,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "This is what's generally known as a preprocessor directive,"
+    } ]
+  }, {
+    "tStartMs": 3589140,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "but more on that another time."
+    } ]
+  }, {
+    "tStartMs": 3590840,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "For now, this creates an unchanging value called QUIZZES"
+    } ]
+  }, {
+    "tStartMs": 3596350,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "whose actual numeric value is 2."
+    } ]
+  }, {
+    "tStartMs": 3598290,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "So anywhere you see QUIZZES, QUIZZES, QUIZZES throughout this file,"
+    } ]
+  }, {
+    "tStartMs": 3602180,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "that's just the number 2."
+    } ]
+  }, {
+    "tStartMs": 3604230,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "If I look at main now, let's see how this works."
+    } ]
+  }, {
+    "tStartMs": 3606550,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "First it looks a little cryptic, but it's all stuff from week 1."
+    } ]
+  }, {
+    "tStartMs": 3609770,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "Ask the user for grades. How do we do this?"
+    } ]
+  }, {
+    "tStartMs": 3612210,
+    "dDurationMs": 5140,
+    "segs": [ {
+      "utf8": "In line 22--this is really the juicy part--I declare a float"
+    } ]
+  }, {
+    "tStartMs": 3617350,
+    "dDurationMs": 5890,
+    "segs": [ {
+      "utf8": "but not just a single float. I'm declaring, rather, an array of floating-point values."
+    } ]
+  }, {
+    "tStartMs": 3623240,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "That variable is going to be called grades, as implied here,"
+    } ]
+  }, {
+    "tStartMs": 3627700,
+    "dDurationMs": 3720,
+    "segs": [ {
+      "utf8": "but the only piece of new syntax then are these square brackets."
+    } ]
+  }, {
+    "tStartMs": 3631420,
+    "dDurationMs": 5860,
+    "segs": [ {
+      "utf8": "The fact that I've said float grades and then open bracket and then a number--"
+    } ]
+  }, {
+    "tStartMs": 3637280,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "notice if this is a constant this is just like we did this--"
+    } ]
+  }, {
+    "tStartMs": 3640980,
+    "dDurationMs": 5860,
+    "segs": [ {
+      "utf8": "this means, \"Hey computer, give me 2 floats and let's collectively call them grades.\""
+    } ]
+  }, {
+    "tStartMs": 3646840,
+    "dDurationMs": 4940,
+    "segs": [ {
+      "utf8": "This is in contrast to a much more tedious process like this: float grade1;"
+    } ]
+  }, {
+    "tStartMs": 3651780,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "float grade2; and so forth."
+    } ]
+  }, {
+    "tStartMs": 3654580,
+    "dDurationMs": 3730,
+    "segs": [ {
+      "utf8": "So an array allows us to implement this idea but much less messily,"
+    } ]
+  }, {
+    "tStartMs": 3658310,
+    "dDurationMs": 6250,
+    "segs": [ {
+      "utf8": "in such a way that we can write 1 line of code instead of, say, 16 for a 16-week semester."
+    } ]
+  }, {
+    "tStartMs": 3664560,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "I didn't want to hard-code 2 because if you think about this now logically,"
+    } ]
+  }, {
+    "tStartMs": 3669060,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "suppose next year CS50 changes to 3 quizzes instead"
+    } ]
+  }, {
+    "tStartMs": 3672560,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "and I had the number 2 here, I had the number 2 here,"
+    } ]
+  }, {
+    "tStartMs": 3675010,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "I had the number 2 here, the number 2 here."
+    } ]
+  }, {
+    "tStartMs": 3677210,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "It becomes very tedious and very easy to screw up"
+    } ]
+  }, {
+    "tStartMs": 3679890,
+    "dDurationMs": 6660,
+    "segs": [ {
+      "utf8": "and to accidentally change 1 value to 3 and miss some other value of 2."
+    } ]
+  }, {
+    "tStartMs": 3686550,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "So I'm going to instead abstract this away and use this constant that,"
+    } ]
+  }, {
+    "tStartMs": 3690660,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "as its name suggests, never changes."
+    } ]
+  }, {
+    "tStartMs": 3692520,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "And now no matter whether we have different quizzes this year or next,"
+    } ]
+  }, {
+    "tStartMs": 3695870,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "I just have to change it in one place up here at top."
+    } ]
+  }, {
+    "tStartMs": 3699380,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "So that's all a constant is."
+    } ]
+  }, {
+    "tStartMs": 3701230,
+    "dDurationMs": 5870,
+    "segs": [ {
+      "utf8": "Meanwhile, the new conceptual feature is that of an array."
+    } ]
+  }, {
+    "tStartMs": 3707100,
+    "dDurationMs": 7930,
+    "segs": [ {
+      "utf8": "So the square brackets give me this many floats and lets me collectively call them grades here."
+    } ]
+  }, {
+    "tStartMs": 3715030,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "So now let's see what I'm going to do."
+    } ]
+  }, {
+    "tStartMs": 3716720,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "Here in line 24 is the beginning of a for loop."
+    } ]
+  }, {
+    "tStartMs": 3719220,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "This is really nothing fancy. It's just using QUIZZES instead of a hard-coded number."
+    } ]
+  }, {
+    "tStartMs": 3723380,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "But there's nothing intellectually different there from last week."
+    } ]
+  }, {
+    "tStartMs": 3726740,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "This is just printf, so printf(\"Quiz # %d of %d:\")"
+    } ]
+  }, {
+    "tStartMs": 3731650,
+    "dDurationMs": 5020,
+    "segs": [ {
+      "utf8": "because I just want to print out give me quiz number 1 of 2 and then 2 of 2."
+    } ]
+  }, {
+    "tStartMs": 3736670,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "So this is a purely aesthetic thing."
+    } ]
+  }, {
+    "tStartMs": 3738480,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "But the interesting part now is in line 27."
+    } ]
+  }, {
+    "tStartMs": 3741000,
+    "dDurationMs": 6840,
+    "segs": [ {
+      "utf8": "In order to fill in one of the two placeholders with a floating-point value,"
+    } ]
+  }, {
+    "tStartMs": 3747840,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "you again use square brackets."
+    } ]
+  }, {
+    "tStartMs": 3749640,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "In this case, I'm using i because this for loop has started with i equaling what value, apparently?"
+    } ]
+  }, {
+    "tStartMs": 3755170,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "[student] 0. \u003e\u003e[Malan] 0."
+    } ]
+  }, {
+    "tStartMs": 3756670,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "So on the first iteration of this loop, it is as though I wrote this in code,"
+    } ]
+  }, {
+    "tStartMs": 3760990,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "but on the second iteration of this loop, it is as though I wrote this in my code."
+    } ]
+  }, {
+    "tStartMs": 3766310,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "But the fact that I'm using a variable is perfect because, as the name suggests,"
+    } ]
+  }, {
+    "tStartMs": 3769970,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "it's varying its value on every iteration,"
+    } ]
+  }, {
+    "tStartMs": 3772600,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "so I'm filling this array one spot at a time."
+    } ]
+  }, {
+    "tStartMs": 3775900,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "What does this array look like?"
+    } ]
+  }, {
+    "tStartMs": 3777380,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "The reason I drew the super simple rectangle on the screen here before was for this reason."
+    } ]
+  }, {
+    "tStartMs": 3781570,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "An array is just a chunk of memory followed by another chunk of memory"
+    } ]
+  }, {
+    "tStartMs": 3785590,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "followed by another chunk of memory and so forth."
+    } ]
+  }, {
+    "tStartMs": 3788570,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "So if my array is of size 2 in this case here, all I would be doing"
+    } ]
+  }, {
+    "tStartMs": 3793120,
+    "dDurationMs": 7080,
+    "segs": [ {
+      "utf8": "by typing in my quiz scores like here--I got 100 on this one and then I got a 99 on this one--"
+    } ]
+  }, {
+    "tStartMs": 3800200,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "then this memory might not even be used because I've only asked the computer"
+    } ]
+  }, {
+    "tStartMs": 3804970,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "for an array of size 2."
+    } ]
+  }, {
+    "tStartMs": 3806840,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "Those squares are still there, right?"
+    } ]
+  }, {
+    "tStartMs": 3808600,
+    "dDurationMs": 4070,
+    "segs": [ {
+      "utf8": "You still have 2 gigabytes of RAM even if you're only asking for 2 floats."
+    } ]
+  }, {
+    "tStartMs": 3812670,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "So the idea behind arrays is that the computer just takes a chunk of memory"
+    } ]
+  }, {
+    "tStartMs": 3816840,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "and then apportions smaller pieces back to back to back to back."
+    } ]
+  }, {
+    "tStartMs": 3821340,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "And so that's all an array is."
+    } ]
+  }, {
+    "tStartMs": 3823310,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "It's a contiguous chunk of memory inside of which you can put things."
+    } ]
+  }, {
+    "tStartMs": 3827350,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "This happens to then do just some boring arithmetic."
+    } ]
+  }, {
+    "tStartMs": 3830700,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "If I scroll down here, this is where I then iterate over the array."
+    } ]
+  }, {
+    "tStartMs": 3834640,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "I come up with the summation of all of the values in the array,"
+    } ]
+  }, {
+    "tStartMs": 3838020,
+    "dDurationMs": 4450,
+    "segs": [ {
+      "utf8": "and then I use the round function here to actually do the sum divided by QUIZZES."
+    } ]
+  }, {
+    "tStartMs": 3842470,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "But let me wave my hand at that as sort of enough arithmetic for now."
+    } ]
+  }, {
+    "tStartMs": 3846320,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "But all that's doing for me ultimately is computing an average."
+    } ]
+  }, {
+    "tStartMs": 3848370,
+    "dDurationMs": 5210,
+    "segs": [ {
+      "utf8": "So first quiz plus second quiz divided by 2 and then printing it out as an int."
+    } ]
+  }, {
+    "tStartMs": 3853580,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "But let's now transition to a different example called string1,"
+    } ]
+  }, {
+    "tStartMs": 3857280,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "which paints a similar picture but using strings."
+    } ]
+  }, {
+    "tStartMs": 3860700,
+    "dDurationMs": 3240,
+    "segs": [ {
+      "utf8": "Let me go ahead and simplify this for just a moment."
+    } ]
+  }, {
+    "tStartMs": 3863940,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "Forgive the indentation for now."
+    } ]
+  }, {
+    "tStartMs": 3867090,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "Notice in line 19 of this example, I get a string from the user."
+    } ]
+  }, {
+    "tStartMs": 3870870,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "But notice what I'm next doing in lines 22 onward."
+    } ]
+  }, {
+    "tStartMs": 3874640,
+    "dDurationMs": 6610,
+    "segs": [ {
+      "utf8": "I'm actually iterating from i up to--and this is a new trick--strlen, string length."
+    } ]
+  }, {
+    "tStartMs": 3881250,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "This is a function that comes with C that if you pass it a string,"
+    } ]
+  }, {
+    "tStartMs": 3884880,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "it tells you how many characters are in that string. That's all."
+    } ]
+  }, {
+    "tStartMs": 3887730,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "And the fact that it's strlen instead of string length is just because it's more succinct."
+    } ]
+  }, {
+    "tStartMs": 3891550,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "Thirty years ago, people liked to write things as succinctly as possible,"
+    } ]
+  }, {
+    "tStartMs": 3895100,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "so we've kept that convention here."
+    } ]
+  }, {
+    "tStartMs": 3897630,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "i++ just means increment i in each iteration."
+    } ]
+  }, {
+    "tStartMs": 3900660,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "And now notice this, which is really interesting."
+    } ]
+  }, {
+    "tStartMs": 3902990,
+    "dDurationMs": 6190,
+    "segs": [ {
+      "utf8": "In line 24, I say, \"Computer, give me a character, 8 bits, and call it c.\""
+    } ]
+  }, {
+    "tStartMs": 3909180,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "But what is this on the right-hand side saying?"
+    } ]
+  }, {
+    "tStartMs": 3913490,
+    "dDurationMs": 3040,
+    "segs": [ {
+      "utf8": "In English, what does that represent?"
+    } ]
+  }, {
+    "tStartMs": 3916530,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "[student] The first character in the array."
+    } ]
+  }, {
+    "tStartMs": 3918730,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "Exactly. Give me the first character in the array."
+    } ]
+  }, {
+    "tStartMs": 3920790,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "Or, more generally, give me the ith character in the array."
+    } ]
+  }, {
+    "tStartMs": 3924090,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "And realize it's important now that as computer scientists,"
+    } ]
+  }, {
+    "tStartMs": 3926100,
+    "dDurationMs": 1790,
+    "segs": [ {
+      "utf8": "we're actually counting from 0."
+    } ]
+  }, {
+    "tStartMs": 3927890,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "You don't have the discretion now to start doing this."
+    } ]
+  }, {
+    "tStartMs": 3929720,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "Now you have to behave in accordance with the computer's expectations and count from 0"
+    } ]
+  }, {
+    "tStartMs": 3934160,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "because [0] is going to be the first character in a string,"
+    } ]
+  }, {
+    "tStartMs": 3938180,
+    "dDurationMs": 3970,
+    "segs": [ {
+      "utf8": "[1] is going to be the second, [2] is going to be the third, and so forth."
+    } ]
+  }, {
+    "tStartMs": 3942150,
+    "dDurationMs": 7570,
+    "segs": [ {
+      "utf8": "So this program, if I compile it, this is again string1, so make string1,"
+    } ]
+  }, {
+    "tStartMs": 3949720,
+    "dDurationMs": 4950,
+    "segs": [ {
+      "utf8": "and now I've run string1 in my terminal window."
+    } ]
+  }, {
+    "tStartMs": 3954670,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "It's waiting for input, so I'm going to type in David, Enter,"
+    } ]
+  }, {
+    "tStartMs": 3958330,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "and now it prints D-a-v-i-d all on different lines because notice what I'm doing."
+    } ]
+  }, {
+    "tStartMs": 3962540,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "I'm printing one character at a time."
+    } ]
+  }, {
+    "tStartMs": 3965820,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "We won't go into detail today on this, but I deleted a moment ago this check here."
+    } ]
+  }, {
+    "tStartMs": 3970100,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "It turns out that if the user is misbehaving, adversarial, or just confused,"
+    } ]
+  }, {
+    "tStartMs": 3975480,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "you can actually fail to give a string of some length."
+    } ]
+  }, {
+    "tStartMs": 3980210,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "If you hit the wrong key on the keyboard, you might give no string at all,"
+    } ]
+  }, {
+    "tStartMs": 3982860,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "or if you're malicious, you might try to paste in a gigabyte's worth of an essay"
+    } ]
+  }, {
+    "tStartMs": 3986950,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "to fill this string, and if the computer runs out of memory,"
+    } ]
+  }, {
+    "tStartMs": 3989290,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "it turns out that we're going to get back this special value called NULL."
+    } ]
+  }, {
+    "tStartMs": 3992710,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "So for now, just know that there's this special value called NULL"
+    } ]
+  }, {
+    "tStartMs": 3995580,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "that will allow us to check when we're out of memory, among other things."
+    } ]
+  }, {
+    "tStartMs": 3999580,
+    "dDurationMs": 6050,
+    "segs": [ {
+      "utf8": "But if I open up now string2, notice one difference here."
+    } ]
+  }, {
+    "tStartMs": 4005630,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "Notice one difference here with string2."
+    } ]
+  }, {
+    "tStartMs": 4008210,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "With string2, this for loop is a little different."
+    } ]
+  }, {
+    "tStartMs": 4011340,
+    "dDurationMs": 3670,
+    "segs": [ {
+      "utf8": "Let me delete the NULLs so that we can talk about those another time."
+    } ]
+  }, {
+    "tStartMs": 4015010,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "What's different about the for loop this time?"
+    } ]
+  }, {
+    "tStartMs": 4019620,
+    "dDurationMs": 2050,
+    "segs": [ {
+      "utf8": "I can go back to the previous example."
+    } ]
+  }, {
+    "tStartMs": 4021670,
+    "dDurationMs": 6910,
+    "segs": [ {
+      "utf8": "So that's version 2, this is version 1. 1, 2."
+    } ]
+  }, {
+    "tStartMs": 4028580,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "1, 2."
+    } ]
+  }, {
+    "tStartMs": 4033520,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "The strlen call is where?"
+    } ]
+  }, {
+    "tStartMs": 4036660,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "It's in the first part of the for loop."
+    } ]
+  }, {
+    "tStartMs": 4038860,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "Any thoughts as to why I'm doing this? Yeah."
+    } ]
+  }, {
+    "tStartMs": 4041830,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "[student] So you don't call the function every single time."
+    } ]
+  }, {
+    "tStartMs": 4044560,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "[Malan] So we don't call the function every single time. Exactly."
+    } ]
+  }, {
+    "tStartMs": 4046440,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "Recall from for loops that they're super simple"
+    } ]
+  }, {
+    "tStartMs": 4048300,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "once you sort of understand that this is the initialization, the condition, and the update."
+    } ]
+  }, {
+    "tStartMs": 4051770,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "The problem is that the condition happens on every iteration of the loop."
+    } ]
+  }, {
+    "tStartMs": 4054750,
+    "dDurationMs": 5260,
+    "segs": [ {
+      "utf8": "And so in this example here, what is bad about the fact that this is my condition?"
+    } ]
+  }, {
+    "tStartMs": 4060010,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "[student] You're calling strlen."
+    } ]
+  }, {
+    "tStartMs": 4061830,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "[Malan] You're calling strlen again and again and again."
+    } ]
+  }, {
+    "tStartMs": 4064340,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "But once I've typed in D-a-v-i-d, the length of that string is 5,"
+    } ]
+  }, {
+    "tStartMs": 4067410,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "and it's not going to change on every iteration of the loop"
+    } ]
+  }, {
+    "tStartMs": 4069650,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "because the string is still D-a-v-i-d."
+    } ]
+  }, {
+    "tStartMs": 4071670,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "So this is a hint at what's going to become an increasingly important idea"
+    } ]
+  }, {
+    "tStartMs": 4075320,
+    "dDurationMs": 5090,
+    "segs": [ {
+      "utf8": "known as a design decision where just don't make the computer do unnecessary work."
+    } ]
+  }, {
+    "tStartMs": 4080410,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "Just as a sneak preview of pset2, pset2 in the standard edition"
+    } ]
+  }, {
+    "tStartMs": 4083920,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "is going to challenge you to actually implement some number of ciphers,"
+    } ]
+  }, {
+    "tStartMs": 4087030,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "some number of encryption algorithms, so that you can both encrypt"
+    } ]
+  }, {
+    "tStartMs": 4090410,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "and decrypt secret messages much like the one Ralphie there decoded."
+    } ]
+  }, {
+    "tStartMs": 4093840,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "In the hacker edition of pset2, we're going to go a little further."
+    } ]
+  }, {
+    "tStartMs": 4096810,
+    "dDurationMs": 2839,
+    "segs": [ {
+      "utf8": "We're going to hand you a file from an actual computer system"
+    } ]
+  }, {
+    "tStartMs": 4099649,
+    "dDurationMs": 3830,
+    "segs": [ {
+      "utf8": "that contains a whole bunch of usernames and actual encrypted passwords,"
+    } ]
+  }, {
+    "tStartMs": 4103479,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "and the challenge for the hacker edition is going to be to crack those passwords"
+    } ]
+  }, {
+    "tStartMs": 4106939,
+    "dDurationMs": 6261,
+    "segs": [ {
+      "utf8": "and figure out what cryptography or what secret was used to actually generate those passwords."
+    } ]
+  }, {
+    "tStartMs": 4113200,
+    "dDurationMs": 2909,
+    "segs": [ {
+      "utf8": "And we're going to do this by using a new feature here of C"
+    } ]
+  }, {
+    "tStartMs": 4116109,
+    "dDurationMs": 4521,
+    "segs": [ {
+      "utf8": "that I'll give you just a demo of known as command-line arguments."
+    } ]
+  }, {
+    "tStartMs": 4120630,
+    "dDurationMs": 3599,
+    "segs": [ {
+      "utf8": "It turns out, as some of you may have seen in section or in textbooks,"
+    } ]
+  }, {
+    "tStartMs": 4124229,
+    "dDurationMs": 4031,
+    "segs": [ {
+      "utf8": "main does not always have to be void in parentheses."
+    } ]
+  }, {
+    "tStartMs": 4128260,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "It turns out that main can also be written like this, with two arguments,"
+    } ]
+  }, {
+    "tStartMs": 4132430,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "argc and argv, where argc is the number of words"
+    } ]
+  }, {
+    "tStartMs": 4136870,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "that you type after the program's name on your command line"
+    } ]
+  }, {
+    "tStartMs": 4140020,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "and argv is the actual words."
+    } ]
+  }, {
+    "tStartMs": 4143420,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "And as the square brackets there suggest, argv is apparently an array."
+    } ]
+  }, {
+    "tStartMs": 4147540,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "It's going to be a string after a string after a string in memory."
+    } ]
+  }, {
+    "tStartMs": 4152210,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "So what we're going to be able to do starting with pset 2 is something like this."
+    } ]
+  }, {
+    "tStartMs": 4156010,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "If I make argv1, which is an example we'll come back to on Monday, and run it,"
+    } ]
+  }, {
+    "tStartMs": 4161350,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "notice that it doesn't seem to do anything yet."
+    } ]
+  }, {
+    "tStartMs": 4163370,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "It just prints out its own name."
+    } ]
+  }, {
+    "tStartMs": 4165490,
+    "dDurationMs": 5989,
+    "segs": [ {
+      "utf8": "But if I say goodbye class, notice that this program apparently iterates"
+    } ]
+  }, {
+    "tStartMs": 4171479,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "over each of the words that were typed at the prompt."
+    } ]
+  }, {
+    "tStartMs": 4175479,
+    "dDurationMs": 6151,
+    "segs": [ {
+      "utf8": "And the means by which we will gain access to words that the user has typed at the prompt"
+    } ]
+  }, {
+    "tStartMs": 4181630,
+    "dDurationMs": 7530,
+    "segs": [ {
+      "utf8": "is by changing main starting this weekend from int main(void) to int main(argc, argv)"
+    } ]
+  }, {
+    "tStartMs": 4189160,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "and thus will be born command-line arguments."
+    } ]
+  }, {
+    "tStartMs": 4192050,
+    "dDurationMs": 5050,
+    "segs": [ {
+      "utf8": "And once you get really sophisticated at this, you'll be able to write really trippy programs"
+    } ]
+  }, {
+    "tStartMs": 4197100,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "such as this one here, which goes above and beyond"
+    } ]
+  }, {
+    "tStartMs": 4199610,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "some of the functionality we've done thus far but all quite powerful."
+    } ]
+  }, {
+    "tStartMs": 4203940,
+    "dDurationMs": 5010,
+    "segs": [ {
+      "utf8": "So we'll leave this with this on the screen, and we will see you on Monday."
+    } ]
+  }, {
+    "tStartMs": 4217570,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "[CS50.TV]"
+    } ]
+  } ]
+}

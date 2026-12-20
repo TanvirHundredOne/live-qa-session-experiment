@@ -1,0 +1,5953 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 10968,
+    "dDurationMs": 1822,
+    "segs": [ {
+      "utf8": "Good afternoon everybody."
+    } ]
+  }, {
+    "tStartMs": 12790,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "Today, we're going to to do a session\non B2B product with a panel."
+    } ]
+  }, {
+    "tStartMs": 15990,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "Jason Lemkin is going to moderate."
+    } ]
+  }, {
+    "tStartMs": 18230,
+    "dDurationMs": 1140,
+    "segs": [ {
+      "utf8": "Thank you very much."
+    } ]
+  }, {
+    "tStartMs": 19370,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "We have Solomon from Docker,\nTracy from Plangrid, and Harry from Lob."
+    } ]
+  }, {
+    "tStartMs": 24540,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "Thank you all very much for coming."
+    } ]
+  }, {
+    "tStartMs": 26490,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "\u003e\u003e So, this is a great session, everyone\nseen all the prior sessions online, right?"
+    } ]
+  }, {
+    "tStartMs": 31320,
+    "dDurationMs": 846,
+    "segs": [ {
+      "utf8": "Raise your hand if you haven't."
+    } ]
+  }, {
+    "tStartMs": 32166,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "All right, good, 100%."
+    } ]
+  }, {
+    "tStartMs": 33801,
+    "dDurationMs": 1459,
+    "segs": [ {
+      "utf8": "They're great."
+    } ]
+  }, {
+    "tStartMs": 35260,
+    "dDurationMs": 5116,
+    "segs": [ {
+      "utf8": "So I watched Stewart Butterfield and\nothers."
+    } ]
+  }, {
+    "tStartMs": 40376,
+    "dDurationMs": 4409,
+    "segs": [ {
+      "utf8": "And what I thought would be particularly\nfun since we have three amazing founders"
+    } ]
+  }, {
+    "tStartMs": 44785,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "here of B2B companies, is to particularly\nhone in on the intersection of building"
+    } ]
+  }, {
+    "tStartMs": 49555,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "great products and revenue because we\nall want to be product visionaries."
+    } ]
+  }, {
+    "tStartMs": 53345,
+    "dDurationMs": 2965,
+    "segs": [ {
+      "utf8": "I certainly did myself."
+    } ]
+  }, {
+    "tStartMs": 56310,
+    "dDurationMs": 2790,
+    "segs": [ {
+      "utf8": "But if you can't sell it and\nit's a B2B product, ultimately,"
+    } ]
+  }, {
+    "tStartMs": 59100,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "what's the point of all of it."
+    } ]
+  }, {
+    "tStartMs": 60790,
+    "dDurationMs": 4540,
+    "segs": [ {
+      "utf8": "So I want to dig into a couple of stories\nboth in the early days and a little bit"
+    } ]
+  }, {
+    "tStartMs": 65330,
+    "dDurationMs": 5170,
+    "segs": [ {
+      "utf8": "later to help folks like you who probably\njust have inklings on how to potentially"
+    } ]
+  }, {
+    "tStartMs": 70500,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "monetize your dreams because the stories\nare always different than we think."
+    } ]
+  }, {
+    "tStartMs": 74820,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "So let me give 10 seconds\non each of the panelists,"
+    } ]
+  }, {
+    "tStartMs": 78040,
+    "dDurationMs": 2920,
+    "segs": [ {
+      "utf8": "then let me have them dig in a little\nbit more on their companies."
+    } ]
+  }, {
+    "tStartMs": 80960,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "But Solomon from Docker, I don't know\nwho here knows about Docker, but"
+    } ]
+  }, {
+    "tStartMs": 85710,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "I'm guessing most of the 300,000\nfolks online that'll read it."
+    } ]
+  }, {
+    "tStartMs": 89360,
+    "dDurationMs": 4880,
+    "segs": [ {
+      "utf8": "But Docker, he'll give you some\nmore context, founded in 2010,"
+    } ]
+  }, {
+    "tStartMs": 94240,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "but not as Docker,\nwhat was it called back then?"
+    } ]
+  }, {
+    "tStartMs": 97380,
+    "dDurationMs": 700,
+    "segs": [ {
+      "utf8": "\u003e\u003e dotCloud."
+    } ]
+  }, {
+    "tStartMs": 98080,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "\u003e\u003e dotCloud, which we'll get to a story,"
+    } ]
+  }, {
+    "tStartMs": 99920,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "raised almost 200 million,\nand Docker is sort of"
+    } ]
+  }, {
+    "tStartMs": 104050,
+    "dDurationMs": 3980,
+    "segs": [ {
+      "utf8": "a foundational piece of infrastructure\nthat everyone builds up around today."
+    } ]
+  }, {
+    "tStartMs": 108030,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "So we'll get into that, but it is\nseven years into this journey, right?"
+    } ]
+  }, {
+    "tStartMs": 111580,
+    "dDurationMs": 2798,
+    "segs": [ {
+      "utf8": "Into a likely 70 year journey or\n14 year journey."
+    } ]
+  }, {
+    "tStartMs": 114378,
+    "dDurationMs": 5852,
+    "segs": [ {
+      "utf8": "Tracy probably gets probably in\nthe middle of this rock star group."
+    } ]
+  }, {
+    "tStartMs": 120230,
+    "dDurationMs": 1760,
+    "segs": [ {
+      "utf8": "Plangrid was found a little bit later."
+    } ]
+  }, {
+    "tStartMs": 121990,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "2011?\n\u003e\u003e 2011."
+    } ]
+  }, {
+    "tStartMs": 122490,
+    "dDurationMs": 640,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it."
+    } ]
+  }, {
+    "tStartMs": 123130,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "Raised 60 million?"
+    } ]
+  }, {
+    "tStartMs": 123980,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "\u003e\u003e Something like that."
+    } ]
+  }, {
+    "tStartMs": 125820,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "\u003e\u003e Right.\nSo money isn't everything, but"
+    } ]
+  }, {
+    "tStartMs": 127300,
+    "dDurationMs": 826,
+    "segs": [ {
+      "utf8": "it does help."
+    } ]
+  }, {
+    "tStartMs": 128126,
+    "dDurationMs": 5874,
+    "segs": [ {
+      "utf8": "And Plangrid you'll learn is super cool,\nautomates construction management and"
+    } ]
+  }, {
+    "tStartMs": 134000,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "kind of has shaken up\na shockingly large industry,"
+    } ]
+  }, {
+    "tStartMs": 137800,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "shockingly large parts of software and"
+    } ]
+  }, {
+    "tStartMs": 139910,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "you'll learn a little bit more about\nthose stories and I want to learn more."
+    } ]
+  }, {
+    "tStartMs": 143320,
+    "dDurationMs": 4920,
+    "segs": [ {
+      "utf8": "And then Harry runs Lob which turns mail"
+    } ]
+  }, {
+    "tStartMs": 148240,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "into an API which I think\nis pretty interesting."
+    } ]
+  }, {
+    "tStartMs": 152060,
+    "dDurationMs": 4525,
+    "segs": [ {
+      "utf8": "Raised $10 million and so\nhe's got another $190 million to catch up."
+    } ]
+  }, {
+    "tStartMs": 156585,
+    "dDurationMs": 2965,
+    "segs": [ {
+      "utf8": "$50 million, but\noff to a very strong start."
+    } ]
+  }, {
+    "tStartMs": 159550,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "Founded in 2013?"
+    } ]
+  }, {
+    "tStartMs": 160702,
+    "dDurationMs": 1772,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 162474,
+    "dDurationMs": 733,
+    "segs": [ {
+      "utf8": "\u003e\u003e What's that?"
+    } ]
+  }, {
+    "tStartMs": 163207,
+    "dDurationMs": 2893,
+    "segs": [ {
+      "utf8": "[INAUDIBLE] Yeah, all right, and\nin you're four years in, right?"
+    } ]
+  }, {
+    "tStartMs": 166100,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "So it's just when it's getting both\ngood and hard, right, at the same time."
+    } ]
+  }, {
+    "tStartMs": 169570,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "I would imagine, right?"
+    } ]
+  }, {
+    "tStartMs": 170830,
+    "dDurationMs": 4500,
+    "segs": [ {
+      "utf8": "So I want to begin but those are the\nintros, but give me a little bit more"
+    } ]
+  }, {
+    "tStartMs": 175330,
+    "dDurationMs": 4910,
+    "segs": [ {
+      "utf8": "Intro on the company like number of\nemployees, and what's the latest challenge"
+    } ]
+  }, {
+    "tStartMs": 180240,
+    "dDurationMs": 4300,
+    "segs": [ {
+      "utf8": "you have today, or\nany other quick tidbits on the company."
+    } ]
+  }, {
+    "tStartMs": 184540,
+    "dDurationMs": 510,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure."
+    } ]
+  }, {
+    "tStartMs": 185050,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "So currently it's 350 employees at Docker."
+    } ]
+  }, {
+    "tStartMs": 187850,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "We actually started in 2008."
+    } ]
+  }, {
+    "tStartMs": 190930,
+    "dDurationMs": 830,
+    "segs": [ {
+      "utf8": "\u003e\u003e 2008?\n\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 191760,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "We're bootstrapped in France and\nthen it wasn't working, so"
+    } ]
+  }, {
+    "tStartMs": 194840,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "we moved here got into YC and\nthat really, really, really helped."
+    } ]
+  }, {
+    "tStartMs": 198780,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "So anyway."
+    } ]
+  }, {
+    "tStartMs": 199750,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it.\n\u003e\u003e Nine years."
+    } ]
+  }, {
+    "tStartMs": 200660,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "\u003e\u003e Nine years.\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 201740,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "\u003e\u003e You just sort of refound the company or"
+    } ]
+  }, {
+    "tStartMs": 204450,
+    "dDurationMs": 2932,
+    "segs": [ {
+      "utf8": "do you count those earlier so you-\n\u003e\u003e It depends who you ask but yeah."
+    } ]
+  }, {
+    "tStartMs": 207382,
+    "dDurationMs": 2258,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e It counts, the same company,"
+    } ]
+  }, {
+    "tStartMs": 209640,
+    "dDurationMs": 2190,
+    "segs": [ {
+      "utf8": "same problem we're trying to solve."
+    } ]
+  }, {
+    "tStartMs": 211830,
+    "dDurationMs": 3180,
+    "segs": [ {
+      "utf8": "So 350 employees, lot's of growth,\nlot's of excitement."
+    } ]
+  }, {
+    "tStartMs": 215010,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "The biggest challenge for us, the biggest\nchallenge last year was proving that we"
+    } ]
+  }, {
+    "tStartMs": 218920,
+    "dDurationMs": 5880,
+    "segs": [ {
+      "utf8": "could build a business, a viable hi-growth\nbusiness on top of this excitement for"
+    } ]
+  }, {
+    "tStartMs": 224800,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "stuff that is in large part free,\nin open source."
+    } ]
+  }, {
+    "tStartMs": 229530,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "That was last year,\nwe proved that model and"
+    } ]
+  }, {
+    "tStartMs": 232410,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "this year we have\nthe challenge is to scale it."
+    } ]
+  }, {
+    "tStartMs": 234840,
+    "dDurationMs": 2983,
+    "segs": [ {
+      "utf8": "And to scale it faster than our\ncompetitors who now figured out that"
+    } ]
+  }, {
+    "tStartMs": 237823,
+    "dDurationMs": 965,
+    "segs": [ {
+      "utf8": "the model is proven."
+    } ]
+  }, {
+    "tStartMs": 238788,
+    "dDurationMs": 3871,
+    "segs": [ {
+      "utf8": "So it's a big competitive battle and\na really lucrative space, so"
+    } ]
+  }, {
+    "tStartMs": 242659,
+    "dDurationMs": 2011,
+    "segs": [ {
+      "utf8": "that's the challenge this year."
+    } ]
+  }, {
+    "tStartMs": 248600,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "\u003e\u003e Good.\n\u003e\u003e [INAUDIBLE]"
+    } ]
+  }, {
+    "tStartMs": 249100,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "\u003e\u003e Hi, everyone, my name is Tracy Young."
+    } ]
+  }, {
+    "tStartMs": 250680,
+    "dDurationMs": 1320,
+    "segs": [ {
+      "utf8": "I'm one of the cofounders and"
+    } ]
+  }, {
+    "tStartMs": 252000,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "CEO of Plangrid."
+    } ]
+  }, {
+    "tStartMs": 253100,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "Plangrid builds, as you said, beautiful,\nsimple, effective software for"
+    } ]
+  }, {
+    "tStartMs": 256910,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "the construction industry."
+    } ]
+  }, {
+    "tStartMs": 258920,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "We emerged from\nY Combinators Winners 2012 batch."
+    } ]
+  }, {
+    "tStartMs": 262970,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "And since then, we've grown from\nfive co-founders to 310 people,"
+    } ]
+  }, {
+    "tStartMs": 267140,
+    "dDurationMs": 4695,
+    "segs": [ {
+      "utf8": "which is not something to brag about,\nit means our payroll is very high."
+    } ]
+  }, {
+    "tStartMs": 271835,
+    "dDurationMs": 3295,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e But we've helped build over 500,000"
+    } ]
+  }, {
+    "tStartMs": 275130,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "construction projects from the smallest\nkitchen remodels to the largest projects"
+    } ]
+  }, {
+    "tStartMs": 279560,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "in the world and\nwe are available on all the platforms."
+    } ]
+  }, {
+    "tStartMs": 283900,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "Apple actually named us one of\nthe top 10 enterprise apps of 2016,"
+    } ]
+  }, {
+    "tStartMs": 287240,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "which is pretty awesome."
+    } ]
+  }, {
+    "tStartMs": 290700,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Now we're also the largest digital\nblueprint repository in the world,"
+    } ]
+  }, {
+    "tStartMs": 293300,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "we have over 50 million sheets of\nblueprints in our cloud and growing."
+    } ]
+  }, {
+    "tStartMs": 299240,
+    "dDurationMs": 810,
+    "segs": [ {
+      "utf8": "\u003e\u003e Thanks."
+    } ]
+  }, {
+    "tStartMs": 300050,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "So I'm sitting here."
+    } ]
+  }, {
+    "tStartMs": 301050,
+    "dDurationMs": 3278,
+    "segs": [ {
+      "utf8": "We've got 40 employees,\nhoping I wish I had 150."
+    } ]
+  }, {
+    "tStartMs": 304328,
+    "dDurationMs": 2165,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e But a little bit about Lob,"
+    } ]
+  }, {
+    "tStartMs": 306493,
+    "dDurationMs": 1307,
+    "segs": [ {
+      "utf8": "I'm one of the founders."
+    } ]
+  }, {
+    "tStartMs": 307800,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "My name's Harry Zhang."
+    } ]
+  }, {
+    "tStartMs": 309690,
+    "dDurationMs": 4583,
+    "segs": [ {
+      "utf8": "Started company in 2013, and what we\ndo is build tools and make it easy for"
+    } ]
+  }, {
+    "tStartMs": 314273,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "developers to control the offline world."
+    } ]
+  }, {
+    "tStartMs": 316823,
+    "dDurationMs": 3477,
+    "segs": [ {
+      "utf8": "So we actually deal with a physical\ncomponent, an industry that many of you"
+    } ]
+  }, {
+    "tStartMs": 320300,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "think may be dying, but in fact,\nit is very much the opposite."
+    } ]
+  }, {
+    "tStartMs": 323270,
+    "dDurationMs": 4640,
+    "segs": [ {
+      "utf8": "Doing letters, postcards and\nother types of mails and really building"
+    } ]
+  }, {
+    "tStartMs": 327910,
+    "dDurationMs": 4090,
+    "segs": [ {
+      "utf8": "a layer of technology on top of that to\nmake it easy for companies to do that."
+    } ]
+  }, {
+    "tStartMs": 332000,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "So hopefully, many of you have\nreceived a piece of mail from Lob,"
+    } ]
+  }, {
+    "tStartMs": 336020,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "especially in this area and\nthe Bay Area and we service companies."
+    } ]
+  }, {
+    "tStartMs": 339490,
+    "dDurationMs": 4537,
+    "segs": [ {
+      "utf8": "We're trying to make this switch into\nselling to mid-market, and other startups,"
+    } ]
+  }, {
+    "tStartMs": 344027,
+    "dDurationMs": 2153,
+    "segs": [ {
+      "utf8": "and to selling it to the Fortune 500."
+    } ]
+  }, {
+    "tStartMs": 346180,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "So a lot of our challenges today is\nreally how do we move into Enterprise and"
+    } ]
+  }, {
+    "tStartMs": 349930,
+    "dDurationMs": 3010,
+    "segs": [ {
+      "utf8": "take what used to be\na lone single tool and"
+    } ]
+  }, {
+    "tStartMs": 352940,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "translate it into a larger full\nsolution for larger companies."
+    } ]
+  }, {
+    "tStartMs": 356450,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "\u003e\u003e Good, so hang onto the microphone\nbecause there's just one other question I"
+    } ]
+  }, {
+    "tStartMs": 359360,
+    "dDurationMs": 1810,
+    "segs": [ {
+      "utf8": "want to ask the whole panel."
+    } ]
+  }, {
+    "tStartMs": 361170,
+    "dDurationMs": 5080,
+    "segs": [ {
+      "utf8": "But I really like to talk about the\nconcept of a minimum sale-able product,"
+    } ]
+  }, {
+    "tStartMs": 366250,
+    "dDurationMs": 4170,
+    "segs": [ {
+      "utf8": "not a viable product, like what it\nactually takes to make real money."
+    } ]
+  }, {
+    "tStartMs": 370420,
+    "dDurationMs": 2647,
+    "segs": [ {
+      "utf8": "So Harry, tell me what happened with Lob,"
+    } ]
+  }, {
+    "tStartMs": 373067,
+    "dDurationMs": 4498,
+    "segs": [ {
+      "utf8": "do not count other companies from\nyour batch, or customers [INAUDIBLE]."
+    } ]
+  }, {
+    "tStartMs": 377565,
+    "dDurationMs": 2913,
+    "segs": [ {
+      "utf8": "How did you get those first\n[INAUDIBLE] customers and"
+    } ]
+  }, {
+    "tStartMs": 380478,
+    "dDurationMs": 2352,
+    "segs": [ {
+      "utf8": "what made the product sale-able?"
+    } ]
+  }, {
+    "tStartMs": 382830,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure, yeah, I think one of the common\nthings that's easy to get in the habit of"
+    } ]
+  }, {
+    "tStartMs": 387040,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "thinking that customers are going to come\nto you because you have a great product,"
+    } ]
+  }, {
+    "tStartMs": 390290,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "have a great solution."
+    } ]
+  }, {
+    "tStartMs": 391560,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "That works maybe in the beginning for\nsmaller companies, but"
+    } ]
+  }, {
+    "tStartMs": 395140,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "as you go after your first real customer,"
+    } ]
+  }, {
+    "tStartMs": 397440,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "our first real customer was\nOscar Insurance over in New York."
+    } ]
+  }, {
+    "tStartMs": 400820,
+    "dDurationMs": 3810,
+    "segs": [ {
+      "utf8": "So the way we got to\nthem was cold email and"
+    } ]
+  }, {
+    "tStartMs": 404630,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "we sent thousands and thousands of emails."
+    } ]
+  }, {
+    "tStartMs": 407040,
+    "dDurationMs": 6100,
+    "segs": [ {
+      "utf8": "I personally wrote every single one and\ngot a response from the CEO."
+    } ]
+  }, {
+    "tStartMs": 413140,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "And I think one of the key\nthings is to really"
+    } ]
+  }, {
+    "tStartMs": 416120,
+    "dDurationMs": 2732,
+    "segs": [ {
+      "utf8": "have an understanding of why\nare companies going to talk to you?"
+    } ]
+  }, {
+    "tStartMs": 418852,
+    "dDurationMs": 3798,
+    "segs": [ {
+      "utf8": "What is the problem you might be solving\nfor them as supposed to like here"
+    } ]
+  }, {
+    "tStartMs": 422650,
+    "dDurationMs": 2800,
+    "segs": [ {
+      "utf8": "is what my product does and\nthese are the features that I have, right?"
+    } ]
+  }, {
+    "tStartMs": 425450,
+    "dDurationMs": 3272,
+    "segs": [ {
+      "utf8": "You want to be very pinpoint\nabout what the message is."
+    } ]
+  }, {
+    "tStartMs": 428722,
+    "dDurationMs": 3456,
+    "segs": [ {
+      "utf8": "People are actually surprisingly open\nto respond your email as long as it's"
+    } ]
+  }, {
+    "tStartMs": 432178,
+    "dDurationMs": 1152,
+    "segs": [ {
+      "utf8": "relevant."
+    } ]
+  }, {
+    "tStartMs": 433330,
+    "dDurationMs": 3178,
+    "segs": [ {
+      "utf8": "So for us, we happened to hit\non the problem for Oscar,"
+    } ]
+  }, {
+    "tStartMs": 436508,
+    "dDurationMs": 4427,
+    "segs": [ {
+      "utf8": "which is they had a mail vendor and\nthey knew there was this regulation called"
+    } ]
+  }, {
+    "tStartMs": 440935,
+    "dDurationMs": 5465,
+    "segs": [ {
+      "utf8": "HIPPA which is essentially how you govern\nand control private health information."
+    } ]
+  }, {
+    "tStartMs": 446400,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "And what we realized was that\nthis was our opportunity and"
+    } ]
+  }, {
+    "tStartMs": 449360,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "they're looking at new vendors."
+    } ]
+  }, {
+    "tStartMs": 450610,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "They did not trust their existing\nvendor had HIPAA and was secure."
+    } ]
+  }, {
+    "tStartMs": 454300,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "And we could point to a small\ncustomer we had already done it for"
+    } ]
+  }, {
+    "tStartMs": 457590,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "in the past and\nthat's how we got into the conversation."
+    } ]
+  }, {
+    "tStartMs": 460870,
+    "dDurationMs": 4840,
+    "segs": [ {
+      "utf8": "Took us about two or three months to get\nthe deal done, but really what you need is"
+    } ]
+  }, {
+    "tStartMs": 465710,
+    "dDurationMs": 3700,
+    "segs": [ {
+      "utf8": "to identify a core problem that larger\ncompanies haven't quite figured out and"
+    } ]
+  }, {
+    "tStartMs": 469410,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "even if your solution isn't\nthe best that's out there,"
+    } ]
+  }, {
+    "tStartMs": 472960,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "it needs to be to a point where\nthe customers are willing to buy."
+    } ]
+  }, {
+    "tStartMs": 475180,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "So we started off with one use case."
+    } ]
+  }, {
+    "tStartMs": 477220,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "Very, very simple explanation of benefits."
+    } ]
+  }, {
+    "tStartMs": 479740,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Today we send probably 50\ndifferent types of mail, checks,"
+    } ]
+  }, {
+    "tStartMs": 484120,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "postcards, practically everything, but\nBut the key is to pick one small use case"
+    } ]
+  }, {
+    "tStartMs": 489050,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "that they have a real problem around and\nthat you're going to go solve."
+    } ]
+  }, {
+    "tStartMs": 492400,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "So that's what we did with Vosker and\nhe notes, and it's funny that he stayed,"
+    } ]
+  }, {
+    "tStartMs": 495740,
+    "dDurationMs": 2210,
+    "segs": [ {
+      "utf8": "he's still one of our larger customers,\nand"
+    } ]
+  }, {
+    "tStartMs": 497950,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "it all just came from like a three\nsentence email to their CEO."
+    } ]
+  }, {
+    "tStartMs": 501100,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "\u003e\u003e Do you remember what\nthe headline of the email was?"
+    } ]
+  }, {
+    "tStartMs": 503600,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "\u003e\u003e It was like,\nwe can help you with your mail."
+    } ]
+  }, {
+    "tStartMs": 506650,
+    "dDurationMs": 1629,
+    "segs": [ {
+      "utf8": "\u003e\u003e We can help you with your mail,\nthat worked?"
+    } ]
+  }, {
+    "tStartMs": 508279,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "\u003e\u003e It did work."
+    } ]
+  }, {
+    "tStartMs": 508799,
+    "dDurationMs": 2761,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e We've now learned a lot,"
+    } ]
+  }, {
+    "tStartMs": 511560,
+    "dDurationMs": 1982,
+    "segs": [ {
+      "utf8": "that's probably what I do today."
+    } ]
+  }, {
+    "tStartMs": 513542,
+    "dDurationMs": 4774,
+    "segs": [ {
+      "utf8": "But at the time we knew that healthcare\nsent a lot of mail, and we also did"
+    } ]
+  }, {
+    "tStartMs": 518316,
+    "dDurationMs": 5042,
+    "segs": [ {
+      "utf8": "that you've got mail, which got a pretty\ngood chuckle from folks in a day."
+    } ]
+  }, {
+    "tStartMs": 523358,
+    "dDurationMs": 3832,
+    "segs": [ {
+      "utf8": "But really did, the core of the content\nwas in the first two lines which was like,"
+    } ]
+  }, {
+    "tStartMs": 527190,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "we know companies have problems\nto secure audible mail,"
+    } ]
+  }, {
+    "tStartMs": 530710,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "we built a technology\nsolution around doing this."
+    } ]
+  }, {
+    "tStartMs": 533170,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "Do you have 50 minutes to talk about it."
+    } ]
+  }, {
+    "tStartMs": 535090,
+    "dDurationMs": 2170,
+    "segs": [ {
+      "utf8": "That's pretty much what\nthe core content was,"
+    } ]
+  }, {
+    "tStartMs": 537260,
+    "dDurationMs": 1580,
+    "segs": [ {
+      "utf8": "but the key is to get\nstraight to the point."
+    } ]
+  }, {
+    "tStartMs": 538840,
+    "dDurationMs": 970,
+    "segs": [ {
+      "utf8": "What are you going to solve?"
+    } ]
+  }, {
+    "tStartMs": 539810,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "What's the problem and asking for\na little bit more time."
+    } ]
+  }, {
+    "tStartMs": 543020,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "I never talk to CEO but he pounded me down\nthe chain but that got right eventually."
+    } ]
+  }, {
+    "tStartMs": 547270,
+    "dDurationMs": 4730,
+    "segs": [ {
+      "utf8": "\u003e\u003e So Tracy, I'm not an expert but\nyou're probably competing with"
+    } ]
+  }, {
+    "tStartMs": 552000,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "bigger traditional older incumbents\nin some ways than Lob was, right?"
+    } ]
+  }, {
+    "tStartMs": 555300,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "Do I have that wrong?"
+    } ]
+  }, {
+    "tStartMs": 556360,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "What got you salable,\nwhat got you really off the ground?"
+    } ]
+  }, {
+    "tStartMs": 559590,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "Beautiful software is great, but\nwe all want to build that, right?"
+    } ]
+  }, {
+    "tStartMs": 562080,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "What made it salable?"
+    } ]
+  }, {
+    "tStartMs": 564580,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure, our first ten users,\nI'm trained as a construction engineer, so"
+    } ]
+  }, {
+    "tStartMs": 568420,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "the first ten users were definitely\npeople we had worked with in the field."
+    } ]
+  }, {
+    "tStartMs": 572260,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "And it's easy to get our friends\nto try out our software."
+    } ]
+  }, {
+    "tStartMs": 574830,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "It's incredibly difficult to get\nour friends to start paying for it."
+    } ]
+  }, {
+    "tStartMs": 577540,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "So-\n\u003e\u003e That is a difference."
+    } ]
+  }, {
+    "tStartMs": 578430,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "\u003e\u003e Building something that they wanted and\nthat they needed that"
+    } ]
+  }, {
+    "tStartMs": 581800,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "added undeniable value to their day to day\nwas the moment they started paying us."
+    } ]
+  }, {
+    "tStartMs": 586140,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "\u003e\u003e Was the feedback from your\nnon paying friends useful?"
+    } ]
+  }, {
+    "tStartMs": 588960,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "Was it unhelpful?"
+    } ]
+  }, {
+    "tStartMs": 590240,
+    "dDurationMs": 760,
+    "segs": [ {
+      "utf8": "Was it dishelpful?"
+    } ]
+  }, {
+    "tStartMs": 592290,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "\u003e\u003e So our first beta group which included"
+    } ]
+  }, {
+    "tStartMs": 594810,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "mostly people I'd worked with in\nthe field was about 30 people."
+    } ]
+  }, {
+    "tStartMs": 597180,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "29 of them started paying us\nas soon as the beta was over."
+    } ]
+  }, {
+    "tStartMs": 600450,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "\u003e\u003e They did pay you."
+    } ]
+  }, {
+    "tStartMs": 601350,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "\u003e\u003e Hm-mm.\n\u003e\u003e Got it."
+    } ]
+  }, {
+    "tStartMs": 602220,
+    "dDurationMs": 2499,
+    "segs": [ {
+      "utf8": "So were they bigger critics\nthan outside customers?"
+    } ]
+  }, {
+    "tStartMs": 606340,
+    "dDurationMs": 2684,
+    "segs": [ {
+      "utf8": "Sometimes it's hard to figure on how\nto take advantage of friends as your"
+    } ]
+  }, {
+    "tStartMs": 609024,
+    "dDurationMs": 624,
+    "segs": [ {
+      "utf8": "own customers."
+    } ]
+  }, {
+    "tStartMs": 609648,
+    "dDurationMs": 1180,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah,\nyeah you're really testing my memory."
+    } ]
+  }, {
+    "tStartMs": 610828,
+    "dDurationMs": 4652,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e So no, it was at that point in 2011,"
+    } ]
+  }, {
+    "tStartMs": 615480,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "2012 is about I want this to do more for\nus."
+    } ]
+  }, {
+    "tStartMs": 619870,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "Can you build the XYZ?"
+    } ]
+  }, {
+    "tStartMs": 621620,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it, and obviously the product\nwas FuturePoint at the time, right?"
+    } ]
+  }, {
+    "tStartMs": 626060,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "What was the one piece\nthat was 10X better?"
+    } ]
+  }, {
+    "tStartMs": 630280,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "\u003e\u003e So blueprints are at the core."
+    } ]
+  }, {
+    "tStartMs": 631850,
+    "dDurationMs": 2535,
+    "segs": [ {
+      "utf8": "PlanGrid replaces physical blueprints."
+    } ]
+  }, {
+    "tStartMs": 634385,
+    "dDurationMs": 2015,
+    "segs": [ {
+      "utf8": "Fold-out maps, we don't have them anymore."
+    } ]
+  }, {
+    "tStartMs": 636400,
+    "dDurationMs": 830,
+    "segs": [ {
+      "utf8": "Actually with this group,"
+    } ]
+  }, {
+    "tStartMs": 637230,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "you guys have probably never\npurchased a fold-out map before."
+    } ]
+  }, {
+    "tStartMs": 639364,
+    "dDurationMs": 2226,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e But we use Waze, we use Apple Maps,"
+    } ]
+  }, {
+    "tStartMs": 641590,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "we use Google Maps, and\nwith blueprints, it's the same analogy."
+    } ]
+  }, {
+    "tStartMs": 644270,
+    "dDurationMs": 4830,
+    "segs": [ {
+      "utf8": "These massive, incredibly dense\npieces of paper with information, and"
+    } ]
+  }, {
+    "tStartMs": 649100,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "they just don't render\nquickly on PDF viewers."
+    } ]
+  }, {
+    "tStartMs": 652590,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "So it was just-\n\u003e\u003e So what was the one line,"
+    } ]
+  }, {
+    "tStartMs": 656050,
+    "dDurationMs": 2240,
+    "segs": [ {
+      "utf8": "what was the pitch to make your\nbeautiful product salable?"
+    } ]
+  }, {
+    "tStartMs": 658290,
+    "dDurationMs": 715,
+    "segs": [ {
+      "utf8": "Was it [CROSSTALK]\n\u003e\u003e I'm really glad."
+    } ]
+  }, {
+    "tStartMs": 659005,
+    "dDurationMs": 2415,
+    "segs": [ {
+      "utf8": "I was hoping you would ask\nme what the tag line was."
+    } ]
+  }, {
+    "tStartMs": 661420,
+    "dDurationMs": 610,
+    "segs": [ {
+      "utf8": "\u003e\u003e What was the tag line?"
+    } ]
+  }, {
+    "tStartMs": 662030,
+    "dDurationMs": 3110,
+    "segs": [ {
+      "utf8": "\u003e\u003e Our tag line, and\nthis is from my co-founder, Kenny."
+    } ]
+  }, {
+    "tStartMs": 665140,
+    "dDurationMs": 3770,
+    "segs": [ {
+      "utf8": "Our tag line was Plangrid\neliminates the ****."
+    } ]
+  }, {
+    "tStartMs": 668910,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "Except that marketing has now changed it."
+    } ]
+  }, {
+    "tStartMs": 671580,
+    "dDurationMs": 3179,
+    "segs": [ {
+      "utf8": "So we're the productivity software for\ncontraction."
+    } ]
+  }, {
+    "tStartMs": 674759,
+    "dDurationMs": 881,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it, okay."
+    } ]
+  }, {
+    "tStartMs": 675640,
+    "dDurationMs": 6060,
+    "segs": [ {
+      "utf8": "We'll dig more on that, so boy,\nwhere do we want to answer this questions."
+    } ]
+  }, {
+    "tStartMs": 681700,
+    "dDurationMs": 3022,
+    "segs": [ {
+      "utf8": "So we start hosting applications,\nright for others?"
+    } ]
+  }, {
+    "tStartMs": 684722,
+    "dDurationMs": 1488,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e What's their early history?"
+    } ]
+  }, {
+    "tStartMs": 686210,
+    "dDurationMs": 3215,
+    "segs": [ {
+      "utf8": "Tell us what didn't work, or at least\ndidn't scale and that what did work."
+    } ]
+  }, {
+    "tStartMs": 689425,
+    "dDurationMs": 1605,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure.\n\u003e\u003e So you can sell the product."
+    } ]
+  }, {
+    "tStartMs": 691030,
+    "dDurationMs": 1960,
+    "segs": [ {
+      "utf8": "\u003e\u003e So the background here is, so"
+    } ]
+  }, {
+    "tStartMs": 692990,
+    "dDurationMs": 4010,
+    "segs": [ {
+      "utf8": "nine years in, we started out as\na company called dotCloud, and now"
+    } ]
+  }, {
+    "tStartMs": 697000,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "we're a different company called Docker,\nbut there is a common thread, right?"
+    } ]
+  }, {
+    "tStartMs": 700020,
+    "dDurationMs": 3165,
+    "segs": [ {
+      "utf8": "It's the same company, it's the same\nteam with the same mission but"
+    } ]
+  }, {
+    "tStartMs": 703185,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "we changed how we do it."
+    } ]
+  }, {
+    "tStartMs": 704265,
+    "dDurationMs": 6660,
+    "segs": [ {
+      "utf8": "And the first phase of dotCloud, well, let\nme start with what the common thread is,"
+    } ]
+  }, {
+    "tStartMs": 710925,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "the common thread is we help\ndevelopers be more productive."
+    } ]
+  }, {
+    "tStartMs": 713225,
+    "dDurationMs": 2785,
+    "segs": [ {
+      "utf8": "We give them tools to create applications."
+    } ]
+  }, {
+    "tStartMs": 716010,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "And then we help the businesses\nbehind those developers"
+    } ]
+  }, {
+    "tStartMs": 721280,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "solve their business problems\nwith the creation of software."
+    } ]
+  }, {
+    "tStartMs": 723930,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "And we're serving on these\ntrends of more people"
+    } ]
+  }, {
+    "tStartMs": 727140,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "creating software to do more things."
+    } ]
+  }, {
+    "tStartMs": 729860,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "So at the first phase,\nwe did that by hosting the applications."
+    } ]
+  }, {
+    "tStartMs": 733980,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "So we said, just write the code, upload it\nat to us, we'll take care of everything,"
+    } ]
+  }, {
+    "tStartMs": 737390,
+    "dDurationMs": 2014,
+    "segs": [ {
+      "utf8": "we'll run it for you,\nwe'll manage it for you, all of it."
+    } ]
+  }, {
+    "tStartMs": 739404,
+    "dDurationMs": 7916,
+    "segs": [ {
+      "utf8": "And, and then now, as Docker, we don't\ndo the hosting, we provide the tools."
+    } ]
+  }, {
+    "tStartMs": 747320,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "You use the tools yourself, and\nthen you host the application and"
+    } ]
+  }, {
+    "tStartMs": 751900,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "eventually as a business,\nyou need help with various aspect of"
+    } ]
+  }, {
+    "tStartMs": 757270,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "distributing your software at large scale."
+    } ]
+  }, {
+    "tStartMs": 760900,
+    "dDurationMs": 6620,
+    "segs": [ {
+      "utf8": "So in the first phase, we're very small,\nwe didn't have any sort of hype behind us."
+    } ]
+  }, {
+    "tStartMs": 767520,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "We were just trying to convince\ndevelopers to use our stuff."
+    } ]
+  }, {
+    "tStartMs": 770840,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "Honestly we used our own community, where"
+    } ]
+  }, {
+    "tStartMs": 777150,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "programmers, we write software, and\nwe know a lot of other programmers and"
+    } ]
+  }, {
+    "tStartMs": 781080,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "we just annoyed the hell out of\nall of them to use our stuff."
+    } ]
+  }, {
+    "tStartMs": 784170,
+    "dDurationMs": 6750,
+    "segs": [ {
+      "utf8": "We gave it to them for free, and then kind\nof through the individual programmers,"
+    } ]
+  }, {
+    "tStartMs": 790920,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "eventually made our way to\nthe business behind the programmer."
+    } ]
+  }, {
+    "tStartMs": 794220,
+    "dDurationMs": 5740,
+    "segs": [ {
+      "utf8": "So the difference I think is that,\nfor us it's a two step process"
+    } ]
+  }, {
+    "tStartMs": 799960,
+    "dDurationMs": 6270,
+    "segs": [ {
+      "utf8": "that our users and our biggest advocates\nare not the people paying for the product."
+    } ]
+  }, {
+    "tStartMs": 806230,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "So, that means we have to\ngive a lot of stuff away for"
+    } ]
+  }, {
+    "tStartMs": 810330,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "free before we even get the first\nconversation with the actual buyer."
+    } ]
+  }, {
+    "tStartMs": 815030,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 816800,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "\u003e\u003e So those first early years,"
+    } ]
+  }, {
+    "tStartMs": 820110,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "it's not even the same product\nyou have today remotely, right?"
+    } ]
+  }, {
+    "tStartMs": 823040,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "How did you survive?"
+    } ]
+  }, {
+    "tStartMs": 823760,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Did you raise 50 million\nin your seed round?"
+    } ]
+  }, {
+    "tStartMs": 828140,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "\u003e\u003e No.\n\u003e\u003e How did you pull this off, right?"
+    } ]
+  }, {
+    "tStartMs": 830450,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "Surviving's the hard part, right?"
+    } ]
+  }, {
+    "tStartMs": 832580,
+    "dDurationMs": 1590,
+    "segs": [ {
+      "utf8": "\u003e\u003e Well, so\nwhen you;'re a very small team,"
+    } ]
+  }, {
+    "tStartMs": 834170,
+    "dDurationMs": 5830,
+    "segs": [ {
+      "utf8": "you have kind of a limited window of time\nwhere you could survive and earn a lot."
+    } ]
+  }, {
+    "tStartMs": 840000,
+    "dDurationMs": 570,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 840570,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "It's hard usually for that to last\nmore than 24 months, isn't it?"
+    } ]
+  }, {
+    "tStartMs": 843150,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's right."
+    } ]
+  }, {
+    "tStartMs": 843650,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "But, yeah, so\nwe joined Y Combinator in 2010 and"
+    } ]
+  }, {
+    "tStartMs": 850090,
+    "dDurationMs": 6550,
+    "segs": [ {
+      "utf8": "raised our first small round of funding\nat the end of 2010, so within six months."
+    } ]
+  }, {
+    "tStartMs": 856640,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "And we just went at it gradually."
+    } ]
+  }, {
+    "tStartMs": 860180,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "I mean,\nit's nothing particularly unique there."
+    } ]
+  }, {
+    "tStartMs": 863520,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "\u003e\u003e But you got into YC about\n24 months after founding."
+    } ]
+  }, {
+    "tStartMs": 867010,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so\nthe frist part was really tough,"
+    } ]
+  }, {
+    "tStartMs": 868370,
+    "dDurationMs": 3125,
+    "segs": [ {
+      "utf8": "it was bootstraps,\nwe did consulting, we did whatever."
+    } ]
+  }, {
+    "tStartMs": 871495,
+    "dDurationMs": 1175,
+    "segs": [ {
+      "utf8": "\u003e\u003e Consulting was the hack.\n\u003e\u003e It was the hack,"
+    } ]
+  }, {
+    "tStartMs": 872670,
+    "dDurationMs": 2950,
+    "segs": [ {
+      "utf8": "whatever we had to do to pay the bills,\nit was really tough."
+    } ]
+  }, {
+    "tStartMs": 875620,
+    "dDurationMs": 5406,
+    "segs": [ {
+      "utf8": "My advice would be consulting and\nproduct building,"
+    } ]
+  }, {
+    "tStartMs": 881026,
+    "dDurationMs": 4264,
+    "segs": [ {
+      "utf8": "they're very useful but\nyou gotta get out of it"
+    } ]
+  }, {
+    "tStartMs": 885290,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "really quickly because the consulting\ntakes all of your time."
+    } ]
+  }, {
+    "tStartMs": 888230,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "You will never get off\nthe ground as a product company."
+    } ]
+  }, {
+    "tStartMs": 891580,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "There's too much distraction\nin consulting, so"
+    } ]
+  }, {
+    "tStartMs": 893200,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "eventually we just took a leap of faith."
+    } ]
+  }, {
+    "tStartMs": 895240,
+    "dDurationMs": 1220,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 896460,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "\u003e\u003e And\nlanded on our feet in Y Combinator, so."
+    } ]
+  }, {
+    "tStartMs": 898890,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it, and then one last question and\nthen I want to move on to the next topic."
+    } ]
+  }, {
+    "tStartMs": 902280,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "But so what is now Docker\nhas gone through two and"
+    } ]
+  }, {
+    "tStartMs": 905540,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "a half evolutions of business model,\nright?"
+    } ]
+  }, {
+    "tStartMs": 907230,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "And you've made Open Source work for\nyou, right?"
+    } ]
+  }, {
+    "tStartMs": 910220,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "What's the secret there?"
+    } ]
+  }, {
+    "tStartMs": 911510,
+    "dDurationMs": 1110,
+    "segs": [ {
+      "utf8": "What's the learning?"
+    } ]
+  }, {
+    "tStartMs": 912620,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "because we think it's hard\nto monetize Open Source."
+    } ]
+  }, {
+    "tStartMs": 915040,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so\nhonestly I don't know how useful"
+    } ]
+  }, {
+    "tStartMs": 917680,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "my insights are here because really\nthe trick is to get really lucky."
+    } ]
+  }, {
+    "tStartMs": 920760,
+    "dDurationMs": 4889,
+    "segs": [ {
+      "utf8": "[LAUGH] And\nthe situation we're in now that"
+    } ]
+  }, {
+    "tStartMs": 927420,
+    "dDurationMs": 4252,
+    "segs": [ {
+      "utf8": "the Open Source technology that we\ndeveloped, Docker, is extremely popular."
+    } ]
+  }, {
+    "tStartMs": 931672,
+    "dDurationMs": 648,
+    "segs": [ {
+      "utf8": "\u003e\u003e It is."
+    } ]
+  }, {
+    "tStartMs": 932320,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "\u003e\u003e We were in the right\nplace at the right time,"
+    } ]
+  }, {
+    "tStartMs": 934310,
+    "dDurationMs": 5330,
+    "segs": [ {
+      "utf8": "there's this whole trend on containers\nwhich we kind of help start."
+    } ]
+  }, {
+    "tStartMs": 939640,
+    "dDurationMs": 4470,
+    "segs": [ {
+      "utf8": "And now, just the demand for\nit is honestly hard to describe."
+    } ]
+  }, {
+    "tStartMs": 944110,
+    "dDurationMs": 2750,
+    "segs": [ {
+      "utf8": "So, you"
+    } ]
+  }, {
+    "tStartMs": 946860,
+    "dDurationMs": 2910,
+    "segs": [ {
+      "utf8": "start having a completely different set of\nproblems once you are in that situation."
+    } ]
+  }, {
+    "tStartMs": 949770,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "So, honestly the problems we had\nbefore that moment in 2013 when"
+    } ]
+  }, {
+    "tStartMs": 953340,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "we launched the Open Source Docker and\nafter, our world's apart."
+    } ]
+  }, {
+    "tStartMs": 957590,
+    "dDurationMs": 750,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e Now,"
+    } ]
+  }, {
+    "tStartMs": 958340,
+    "dDurationMs": 4546,
+    "segs": [ {
+      "utf8": "honestly it's more, How do we\ndeliver on the incredible demands"
+    } ]
+  }, {
+    "tStartMs": 962886,
+    "dDurationMs": 3423,
+    "segs": [ {
+      "utf8": "fast enough before\nthe competitors do it instead?"
+    } ]
+  }, {
+    "tStartMs": 966309,
+    "dDurationMs": 5348,
+    "segs": [ {
+      "utf8": "So there is no outbound in our case,\nthe question is too much inbound."
+    } ]
+  }, {
+    "tStartMs": 971657,
+    "dDurationMs": 2224,
+    "segs": [ {
+      "utf8": "Which seems like nice a thing,\nbut it's actually-"
+    } ]
+  }, {
+    "tStartMs": 973881,
+    "dDurationMs": 1135,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's noise."
+    } ]
+  }, {
+    "tStartMs": 975016,
+    "dDurationMs": 4653,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's noise and\nalso you drop a lot of it on the floor and"
+    } ]
+  }, {
+    "tStartMs": 979669,
+    "dDurationMs": 2606,
+    "segs": [ {
+      "utf8": "your competitors pick it up."
+    } ]
+  }, {
+    "tStartMs": 982275,
+    "dDurationMs": 5476,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so, Tracy,\nI want to come back to your fun story."
+    } ]
+  }, {
+    "tStartMs": 987751,
+    "dDurationMs": 5121,
+    "segs": [ {
+      "utf8": "You hit up 30 of your friends from\nconstruction and 29 became customers."
+    } ]
+  }, {
+    "tStartMs": 992872,
+    "dDurationMs": 3778,
+    "segs": [ {
+      "utf8": "As you scale,\nwhat do you do with customer feedback?"
+    } ]
+  }, {
+    "tStartMs": 996650,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "How important is this?"
+    } ]
+  }, {
+    "tStartMs": 997680,
+    "dDurationMs": 930,
+    "segs": [ {
+      "utf8": "How much do you listen to?"
+    } ]
+  }, {
+    "tStartMs": 998610,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "How much of it is noise?"
+    } ]
+  }, {
+    "tStartMs": 1000270,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "How much do you let it guide your roadmap?"
+    } ]
+  }, {
+    "tStartMs": 1002500,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "What have you learned?"
+    } ]
+  }, {
+    "tStartMs": 1004990,
+    "dDurationMs": 2275,
+    "segs": [ {
+      "utf8": "\u003e\u003e I don't know how you build\nproduct without listening to your"
+    } ]
+  }, {
+    "tStartMs": 1007265,
+    "dDurationMs": 895,
+    "segs": [ {
+      "utf8": "customers' feedback."
+    } ]
+  }, {
+    "tStartMs": 1008160,
+    "dDurationMs": 3620,
+    "segs": [ {
+      "utf8": "We certainly take it incredibly seriously,\nwe've logged and"
+    } ]
+  }, {
+    "tStartMs": 1011780,
+    "dDurationMs": 5277,
+    "segs": [ {
+      "utf8": "categorized every single piece of feedback\nthat our clients have given us since 2011."
+    } ]
+  }, {
+    "tStartMs": 1017057,
+    "dDurationMs": 1973,
+    "segs": [ {
+      "utf8": "It's incredibly easy\nwe've made that process."
+    } ]
+  }, {
+    "tStartMs": 1019030,
+    "dDurationMs": 3192,
+    "segs": [ {
+      "utf8": "You just come on plangrid.com and\nyou're like, I want to give you feedback."
+    } ]
+  }, {
+    "tStartMs": 1022222,
+    "dDurationMs": 3468,
+    "segs": [ {
+      "utf8": "And then our support team will take it and\nthey'll ship it over to the product team."
+    } ]
+  }, {
+    "tStartMs": 1025690,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "We'll look at it every quarter and\nit does help us prioritize."
+    } ]
+  }, {
+    "tStartMs": 1030170,
+    "dDurationMs": 3846,
+    "segs": [ {
+      "utf8": "The big task here is making sure that\nwe're prioritizing the right stuff."
+    } ]
+  }, {
+    "tStartMs": 1034016,
+    "dDurationMs": 4275,
+    "segs": [ {
+      "utf8": "Because sometimes our users will ask us,\ncan PlanGrid make up my breakfast and"
+    } ]
+  }, {
+    "tStartMs": 1038291,
+    "dDurationMs": 534,
+    "segs": [ {
+      "utf8": "dinner."
+    } ]
+  }, {
+    "tStartMs": 1038825,
+    "dDurationMs": 3584,
+    "segs": [ {
+      "utf8": "And so,\nwhen there's large general contractors and"
+    } ]
+  }, {
+    "tStartMs": 1042409,
+    "dDurationMs": 5108,
+    "segs": [ {
+      "utf8": "smaller subcontractors and building\nowners asking us for the same button."
+    } ]
+  }, {
+    "tStartMs": 1047517,
+    "dDurationMs": 4285,
+    "segs": [ {
+      "utf8": "And telling us that if you just have this\nthing, it's going to save me so much time,"
+    } ]
+  }, {
+    "tStartMs": 1051802,
+    "dDurationMs": 3068,
+    "segs": [ {
+      "utf8": "and there's enough domain\nexperience on the team."
+    } ]
+  }, {
+    "tStartMs": 1054870,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "When so many customers are asking for\nthe same thing,"
+    } ]
+  }, {
+    "tStartMs": 1057050,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "it's probably the right thing to build,\nalthough tracking is obviously important."
+    } ]
+  }, {
+    "tStartMs": 1061640,
+    "dDurationMs": 4650,
+    "segs": [ {
+      "utf8": "But we typically look at it as,\nhow hard is this to build?"
+    } ]
+  }, {
+    "tStartMs": 1066290,
+    "dDurationMs": 3945,
+    "segs": [ {
+      "utf8": "How much resources do we have\nto put into this versus,"
+    } ]
+  }, {
+    "tStartMs": 1070235,
+    "dDurationMs": 3865,
+    "segs": [ {
+      "utf8": "how much value and\nimpact is it going to give our users?"
+    } ]
+  }, {
+    "tStartMs": 1074100,
+    "dDurationMs": 3890,
+    "segs": [ {
+      "utf8": "And if it's low level of effort and high\nimpact, we're going to prioritize that."
+    } ]
+  }, {
+    "tStartMs": 1077990,
+    "dDurationMs": 730,
+    "segs": [ {
+      "utf8": "\u003e\u003e Absolutely."
+    } ]
+  }, {
+    "tStartMs": 1078720,
+    "dDurationMs": 3800,
+    "segs": [ {
+      "utf8": "\u003e\u003e And that's really helped\nus guide our product roadmap."
+    } ]
+  }, {
+    "tStartMs": 1082520,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "\u003e\u003e And have you had any of\nyour bigger customers drag"
+    } ]
+  }, {
+    "tStartMs": 1085420,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "your roadmap in a different way\nthan your smaller customers?"
+    } ]
+  }, {
+    "tStartMs": 1090460,
+    "dDurationMs": 7415,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, the larger customers, they want to\nbe treated like princes and princesses."
+    } ]
+  }, {
+    "tStartMs": 1097875,
+    "dDurationMs": 5345,
+    "segs": [ {
+      "utf8": "That they're running our entire business,\nbut they're incredible supportive of us."
+    } ]
+  }, {
+    "tStartMs": 1103220,
+    "dDurationMs": 3820,
+    "segs": [ {
+      "utf8": "It's nice that not any\nsingle one customer has"
+    } ]
+  }, {
+    "tStartMs": 1107040,
+    "dDurationMs": 1724,
+    "segs": [ {
+      "utf8": "that big of a percentage of our revenue."
+    } ]
+  }, {
+    "tStartMs": 1108764,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "And so they just want to make sure\nthat we're listening to them, and"
+    } ]
+  }, {
+    "tStartMs": 1112554,
+    "dDurationMs": 3659,
+    "segs": [ {
+      "utf8": "that we're showing them what\nthe future of PlanGrid looks like,"
+    } ]
+  }, {
+    "tStartMs": 1116213,
+    "dDurationMs": 2417,
+    "segs": [ {
+      "utf8": "and that we're constantly improving it."
+    } ]
+  }, {
+    "tStartMs": 1118630,
+    "dDurationMs": 2454,
+    "segs": [ {
+      "utf8": "Because they're not only\nbuying PlanGrid today, but"
+    } ]
+  }, {
+    "tStartMs": 1121084,
+    "dDurationMs": 2406,
+    "segs": [ {
+      "utf8": "they're buying PlanGrid\nsix months from now."
+    } ]
+  }, {
+    "tStartMs": 1123490,
+    "dDurationMs": 870,
+    "segs": [ {
+      "utf8": "It's a committment, right?"
+    } ]
+  }, {
+    "tStartMs": 1124360,
+    "dDurationMs": 540,
+    "segs": [ {
+      "utf8": "It's a relationship."
+    } ]
+  }, {
+    "tStartMs": 1124900,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's a long term commitment, right?"
+    } ]
+  }, {
+    "tStartMs": 1126460,
+    "dDurationMs": 3608,
+    "segs": [ {
+      "utf8": "And so, how many customers\ntotal do you have at PlanGrid?"
+    } ]
+  }, {
+    "tStartMs": 1130068,
+    "dDurationMs": 728,
+    "segs": [ {
+      "utf8": "\u003e\u003e Tens of thousands."
+    } ]
+  }, {
+    "tStartMs": 1130796,
+    "dDurationMs": 632,
+    "segs": [ {
+      "utf8": "\u003e\u003e Tens of thousands?"
+    } ]
+  }, {
+    "tStartMs": 1131428,
+    "dDurationMs": 1348,
+    "segs": [ {
+      "utf8": "\u003e\u003e Mm-hm.\n\u003e\u003e But the revenue distribution,"
+    } ]
+  }, {
+    "tStartMs": 1132776,
+    "dDurationMs": 3016,
+    "segs": [ {
+      "utf8": "it's probably several orders of magnitude\nat your biggest customers, right?"
+    } ]
+  }, {
+    "tStartMs": 1135792,
+    "dDurationMs": 1985,
+    "segs": [ {
+      "utf8": "\u003e\u003e Mm-hm, mm-hm.\n\u003e\u003e When even if it's a couple percent of"
+    } ]
+  }, {
+    "tStartMs": 1137777,
+    "dDurationMs": 1492,
+    "segs": [ {
+      "utf8": "revenue or maybe in the early days,"
+    } ]
+  }, {
+    "tStartMs": 1139269,
+    "dDurationMs": 2886,
+    "segs": [ {
+      "utf8": "when they ask you to build something\nthat's kind of on your roadmap,"
+    } ]
+  }, {
+    "tStartMs": 1142155,
+    "dDurationMs": 3245,
+    "segs": [ {
+      "utf8": "that's way out there,\nbecause this is an issue we all face."
+    } ]
+  }, {
+    "tStartMs": 1145400,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "Did you build it?"
+    } ]
+  }, {
+    "tStartMs": 1147350,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "The B2C guys always say no, right?"
+    } ]
+  }, {
+    "tStartMs": 1149700,
+    "dDurationMs": 4080,
+    "segs": [ {
+      "utf8": "But when your big customer wants you to\nbuild a 2019 feature, do you build it?"
+    } ]
+  }, {
+    "tStartMs": 1153780,
+    "dDurationMs": 3025,
+    "segs": [ {
+      "utf8": "\u003e\u003e Again, if there's like,\na ton of the big customers asking us for"
+    } ]
+  }, {
+    "tStartMs": 1156805,
+    "dDurationMs": 2385,
+    "segs": [ {
+      "utf8": "the same thing,\nit's easy to prioritize that."
+    } ]
+  }, {
+    "tStartMs": 1159190,
+    "dDurationMs": 3432,
+    "segs": [ {
+      "utf8": "But, we have never built a feature out for"
+    } ]
+  }, {
+    "tStartMs": 1162622,
+    "dDurationMs": 2048,
+    "segs": [ {
+      "utf8": "just one customer,\nthat doesn't make sense."
+    } ]
+  }, {
+    "tStartMs": 1164670,
+    "dDurationMs": 940,
+    "segs": [ {
+      "utf8": "We're building software for"
+    } ]
+  }, {
+    "tStartMs": 1165610,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "the construction industry,\nnot XYZ Construction."
+    } ]
+  }, {
+    "tStartMs": 1169010,
+    "dDurationMs": 620,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it, yeah."
+    } ]
+  }, {
+    "tStartMs": 1169630,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "Harry, Lob, is there a difference\nbetween different sized customers?"
+    } ]
+  }, {
+    "tStartMs": 1173120,
+    "dDurationMs": 4060,
+    "segs": [ {
+      "utf8": "\u003e\u003e Definitely a big difference\nbetween our large and small customers."
+    } ]
+  }, {
+    "tStartMs": 1177180,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "We spend a lot of time focusing\non the larger customers."
+    } ]
+  }, {
+    "tStartMs": 1180320,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "I think one thing you mentioned earlier,\nright?"
+    } ]
+  }, {
+    "tStartMs": 1184010,
+    "dDurationMs": 2370,
+    "segs": [ {
+      "utf8": "Do our larger customers\nimpact our roadmap?"
+    } ]
+  }, {
+    "tStartMs": 1186380,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "They certainly do, right?"
+    } ]
+  }, {
+    "tStartMs": 1188210,
+    "dDurationMs": 3565,
+    "segs": [ {
+      "utf8": "That said, I think it's also about\nbeing transparent in the conversation,"
+    } ]
+  }, {
+    "tStartMs": 1191775,
+    "dDurationMs": 2065,
+    "segs": [ {
+      "utf8": "from the first deal,\nlike what are you building?"
+    } ]
+  }, {
+    "tStartMs": 1193840,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "You're not just selling\none particular feature,"
+    } ]
+  }, {
+    "tStartMs": 1196090,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "one particular item,\nit's a roadmap, right?"
+    } ]
+  }, {
+    "tStartMs": 1198230,
+    "dDurationMs": 3760,
+    "segs": [ {
+      "utf8": "It's like you're investing at Lob, you're\ngoing to be building infrastructure on it."
+    } ]
+  }, {
+    "tStartMs": 1201990,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "We need to talk to that roadmap and\nwhen larger customers are purchasing,"
+    } ]
+  }, {
+    "tStartMs": 1204760,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "they're looking at what are we\nbuilding six months from now,"
+    } ]
+  }, {
+    "tStartMs": 1207170,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "trying to understand what that is."
+    } ]
+  }, {
+    "tStartMs": 1209150,
+    "dDurationMs": 2700,
+    "segs": [ {
+      "utf8": "And for us, it's about finding\nthe balance between the type of"
+    } ]
+  }, {
+    "tStartMs": 1211850,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "customers that we want."
+    } ]
+  }, {
+    "tStartMs": 1213655,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "And listening to those customers a little\nbit more that are more strategic."
+    } ]
+  }, {
+    "tStartMs": 1217035,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "So for us, we're selling something\nthat's very ubiquitous, right?"
+    } ]
+  }, {
+    "tStartMs": 1220055,
+    "dDurationMs": 2509,
+    "segs": [ {
+      "utf8": "Mail comes in many shapes,\nformats, sizes, and"
+    } ]
+  }, {
+    "tStartMs": 1222564,
+    "dDurationMs": 3482,
+    "segs": [ {
+      "utf8": "there's literally endless amounts\nof combinations that we can do."
+    } ]
+  }, {
+    "tStartMs": 1226046,
+    "dDurationMs": 2343,
+    "segs": [ {
+      "utf8": "And if we entertain every single request,"
+    } ]
+  }, {
+    "tStartMs": 1228389,
+    "dDurationMs": 2936,
+    "segs": [ {
+      "utf8": "we'd end up going a million\ndirections all the time."
+    } ]
+  }, {
+    "tStartMs": 1231325,
+    "dDurationMs": 4815,
+    "segs": [ {
+      "utf8": "So for us, we focus very\nstrategically on operational mail."
+    } ]
+  }, {
+    "tStartMs": 1236140,
+    "dDurationMs": 2140,
+    "segs": [ {
+      "utf8": "So mail that customers are compliant and"
+    } ]
+  }, {
+    "tStartMs": 1238280,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "required to send as\nopposed to marketing mail."
+    } ]
+  }, {
+    "tStartMs": 1241630,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "That's not to say we don't do a lot\nof marketing mail, we still do."
+    } ]
+  }, {
+    "tStartMs": 1244270,
+    "dDurationMs": 2974,
+    "segs": [ {
+      "utf8": "But when we think about\nroadmap conversations and"
+    } ]
+  }, {
+    "tStartMs": 1247244,
+    "dDurationMs": 2207,
+    "segs": [ {
+      "utf8": "it comes to a trade off between A or B."
+    } ]
+  }, {
+    "tStartMs": 1249451,
+    "dDurationMs": 2119,
+    "segs": [ {
+      "utf8": "We're always going to look\nat the customer who one,"
+    } ]
+  }, {
+    "tStartMs": 1251570,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "we have a relationship with, right?"
+    } ]
+  }, {
+    "tStartMs": 1253190,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "Two is the direction that we want\nthe company to move to begin with, and"
+    } ]
+  }, {
+    "tStartMs": 1256540,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "that's how we prioritize it."
+    } ]
+  }, {
+    "tStartMs": 1257620,
+    "dDurationMs": 1704,
+    "segs": [ {
+      "utf8": "And sometimes,\nthat means saying no to customers."
+    } ]
+  }, {
+    "tStartMs": 1259324,
+    "dDurationMs": 1968,
+    "segs": [ {
+      "utf8": "And oftentimes we found\nthey're okay with that, so"
+    } ]
+  }, {
+    "tStartMs": 1261292,
+    "dDurationMs": 2334,
+    "segs": [ {
+      "utf8": "long as you're transparent\nabout what you're trying to do."
+    } ]
+  }, {
+    "tStartMs": 1263626,
+    "dDurationMs": 1748,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, Solomon, let's talk,"
+    } ]
+  }, {
+    "tStartMs": 1265374,
+    "dDurationMs": 4421,
+    "segs": [ {
+      "utf8": "you said in the beginning you guys were\nfive co-founders for two years, right?"
+    } ]
+  }, {
+    "tStartMs": 1269795,
+    "dDurationMs": 706,
+    "segs": [ {
+      "utf8": "I think."
+    } ]
+  }, {
+    "tStartMs": 1270501,
+    "dDurationMs": 823,
+    "segs": [ {
+      "utf8": "\u003e\u003e No, that."
+    } ]
+  }, {
+    "tStartMs": 1271324,
+    "dDurationMs": 746,
+    "segs": [ {
+      "utf8": "\u003e\u003e Roughly?"
+    } ]
+  }, {
+    "tStartMs": 1272070,
+    "dDurationMs": 1490,
+    "segs": [ {
+      "utf8": "I have that wrong?"
+    } ]
+  }, {
+    "tStartMs": 1273560,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "\u003e\u003e No, I think I heard five co-founders\n\u003e\u003e Was it Tracy five?"
+    } ]
+  }, {
+    "tStartMs": 1276020,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e We'll get into equity splits later."
+    } ]
+  }, {
+    "tStartMs": 1277930,
+    "dDurationMs": 1304,
+    "segs": [ {
+      "utf8": "\u003e\u003e Okay.\n\u003e\u003e At minute 51,"
+    } ]
+  }, {
+    "tStartMs": 1279234,
+    "dDurationMs": 2018,
+    "segs": [ {
+      "utf8": "until I learn how to add, okay?"
+    } ]
+  }, {
+    "tStartMs": 1281252,
+    "dDurationMs": 6107,
+    "segs": [ {
+      "utf8": "But any related questions, so\nI wanted to ask most of the panel this."
+    } ]
+  }, {
+    "tStartMs": 1287359,
+    "dDurationMs": 3151,
+    "segs": [ {
+      "utf8": "As you scale, let's talk about,\nbecause this is always a great learning,"
+    } ]
+  }, {
+    "tStartMs": 1290510,
+    "dDurationMs": 850,
+    "segs": [ {
+      "utf8": "a mishire, right?"
+    } ]
+  }, {
+    "tStartMs": 1291360,
+    "dDurationMs": 4390,
+    "segs": [ {
+      "utf8": "So as you get out your core team,\nis there a core functional area or VP or"
+    } ]
+  }, {
+    "tStartMs": 1295750,
+    "dDurationMs": 3340,
+    "segs": [ {
+      "utf8": "someone that you thought you needed or\ngot wrong in the early days?"
+    } ]
+  }, {
+    "tStartMs": 1299090,
+    "dDurationMs": 1290,
+    "segs": [ {
+      "utf8": "Anything you can learn from?"
+    } ]
+  }, {
+    "tStartMs": 1300380,
+    "dDurationMs": 2230,
+    "segs": [ {
+      "utf8": "What's the biggest hiring\nmistake you've made?"
+    } ]
+  }, {
+    "tStartMs": 1302610,
+    "dDurationMs": 1537,
+    "segs": [ {
+      "utf8": "\u003e\u003e I don't know about the biggest but"
+    } ]
+  }, {
+    "tStartMs": 1304147,
+    "dDurationMs": 1127,
+    "segs": [ {
+      "utf8": "we made a lot-"
+    } ]
+  }, {
+    "tStartMs": 1305274,
+    "dDurationMs": 1456,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 1306730,
+    "dDurationMs": 1231,
+    "segs": [ {
+      "utf8": "\u003e\u003e We made a lot,"
+    } ]
+  }, {
+    "tStartMs": 1307961,
+    "dDurationMs": 2984,
+    "segs": [ {
+      "utf8": "I don't know anyone who hasn't."
+    } ]
+  }, {
+    "tStartMs": 1310945,
+    "dDurationMs": 2405,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, but we can learn from this for\nthe next week, right?"
+    } ]
+  }, {
+    "tStartMs": 1313350,
+    "dDurationMs": 1343,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, we can."
+    } ]
+  }, {
+    "tStartMs": 1314693,
+    "dDurationMs": 1797,
+    "segs": [ {
+      "utf8": "\u003e\u003e This mistake a fewer times."
+    } ]
+  }, {
+    "tStartMs": 1316490,
+    "dDurationMs": 5701,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, I mean, the biggest challenge is\nonce you've grown to full-fledged company,"
+    } ]
+  }, {
+    "tStartMs": 1322191,
+    "dDurationMs": 3549,
+    "segs": [ {
+      "utf8": "then you grow outside\nyour zone of comfort."
+    } ]
+  }, {
+    "tStartMs": 1325740,
+    "dDurationMs": 2519,
+    "segs": [ {
+      "utf8": "If you're in the technical and\nproduct side,"
+    } ]
+  }, {
+    "tStartMs": 1328259,
+    "dDurationMs": 3495,
+    "segs": [ {
+      "utf8": "then you'd have to hire business\npeople for the business side."
+    } ]
+  }, {
+    "tStartMs": 1331754,
+    "dDurationMs": 3926,
+    "segs": [ {
+      "utf8": "You have to hire more technical and\nproduct leadership."
+    } ]
+  }, {
+    "tStartMs": 1335680,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "And, it's things that at\nsome point you don't know."
+    } ]
+  }, {
+    "tStartMs": 1338640,
+    "dDurationMs": 2027,
+    "segs": [ {
+      "utf8": "And you don't know what you don't know."
+    } ]
+  }, {
+    "tStartMs": 1340667,
+    "dDurationMs": 2931,
+    "segs": [ {
+      "utf8": "And I remember as an engineer,\nhiring non-engineers,"
+    } ]
+  }, {
+    "tStartMs": 1343598,
+    "dDurationMs": 1532,
+    "segs": [ {
+      "utf8": "it was very difficult for me."
+    } ]
+  }, {
+    "tStartMs": 1345130,
+    "dDurationMs": 4870,
+    "segs": [ {
+      "utf8": "Because I knew I needed help but\nI didn't have the know-how to"
+    } ]
+  }, {
+    "tStartMs": 1350000,
+    "dDurationMs": 5350,
+    "segs": [ {
+      "utf8": "distinguish the different kinds\nof non-engineers that I needed."
+    } ]
+  }, {
+    "tStartMs": 1355350,
+    "dDurationMs": 4512,
+    "segs": [ {
+      "utf8": "It seems really silly to say that,\nbut to me marketing and"
+    } ]
+  }, {
+    "tStartMs": 1359862,
+    "dDurationMs": 3948,
+    "segs": [ {
+      "utf8": "sales, it was like the not coding thing."
+    } ]
+  }, {
+    "tStartMs": 1363810,
+    "dDurationMs": 6500,
+    "segs": [ {
+      "utf8": "And also, I moved to the US from France,"
+    } ]
+  }, {
+    "tStartMs": 1370310,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "and Americans are extremely\ngood at selling themselves."
+    } ]
+  }, {
+    "tStartMs": 1373610,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "\u003e\u003e You know I hear a lot\nfrom European founders."
+    } ]
+  }, {
+    "tStartMs": 1375330,
+    "dDurationMs": 1340,
+    "segs": [ {
+      "utf8": "I hear that as a consistent theme."
+    } ]
+  }, {
+    "tStartMs": 1376670,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "\u003e\u003e And so you're out here,\nand you meet ten people."
+    } ]
+  }, {
+    "tStartMs": 1379120,
+    "dDurationMs": 4614,
+    "segs": [ {
+      "utf8": "Wow, these are all rock stars [CROSSTALK]\n\u003e\u003e Hire them right then and there."
+    } ]
+  }, {
+    "tStartMs": 1383734,
+    "dDurationMs": 1360,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, and you do."
+    } ]
+  }, {
+    "tStartMs": 1385094,
+    "dDurationMs": 1609,
+    "segs": [ {
+      "utf8": "And then you realize,\nokay, there's more to this."
+    } ]
+  }, {
+    "tStartMs": 1386703,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "And the biggest problem is you're\nwhen you hire the wrong person,"
+    } ]
+  }, {
+    "tStartMs": 1391463,
+    "dDurationMs": 3787,
+    "segs": [ {
+      "utf8": "the state of mind is, it's a bad person."
+    } ]
+  }, {
+    "tStartMs": 1395250,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "They're bad and my company's good and\nnow I hired the bad person."
+    } ]
+  }, {
+    "tStartMs": 1398900,
+    "dDurationMs": 4440,
+    "segs": [ {
+      "utf8": "But really what's happening is,\neveryone's wasting their time."
+    } ]
+  }, {
+    "tStartMs": 1403340,
+    "dDurationMs": 2650,
+    "segs": [ {
+      "utf8": "It's not the right\ncombination of people and"
+    } ]
+  }, {
+    "tStartMs": 1405990,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "you're going to find out six months later\nand it's going to be a terrible nuisance."
+    } ]
+  }, {
+    "tStartMs": 1410200,
+    "dDurationMs": 5558,
+    "segs": [ {
+      "utf8": "So I don't really know if I've\nlearned anything how to avoid it."
+    } ]
+  }, {
+    "tStartMs": 1415758,
+    "dDurationMs": 4884,
+    "segs": [ {
+      "utf8": "But, every time we made a mistake, we've\ntried to really invest the time to go"
+    } ]
+  }, {
+    "tStartMs": 1420642,
+    "dDurationMs": 2598,
+    "segs": [ {
+      "utf8": "back and find out why, what we did wrong."
+    } ]
+  }, {
+    "tStartMs": 1423240,
+    "dDurationMs": 3430,
+    "segs": [ {
+      "utf8": "So that we don't make the same\nmistake twice, honestly."
+    } ]
+  }, {
+    "tStartMs": 1426670,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "And I guess."
+    } ]
+  }, {
+    "tStartMs": 1429630,
+    "dDurationMs": 3106,
+    "segs": [ {
+      "utf8": "[CROSSTALK]\n\u003e\u003e It's not the hired's fault,"
+    } ]
+  }, {
+    "tStartMs": 1432736,
+    "dDurationMs": 1982,
+    "segs": [ {
+      "utf8": "it's your fault, isn't it?"
+    } ]
+  }, {
+    "tStartMs": 1434718,
+    "dDurationMs": 1882,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, exactly, that's exactly right."
+    } ]
+  }, {
+    "tStartMs": 1436600,
+    "dDurationMs": 2966,
+    "segs": [ {
+      "utf8": "And my feeling is it's\nthe hardest at the beginning."
+    } ]
+  }, {
+    "tStartMs": 1439566,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "But if you find,\nonce you have a core group of people,"
+    } ]
+  }, {
+    "tStartMs": 1442026,
+    "dDurationMs": 4814,
+    "segs": [ {
+      "utf8": "like five key people in areas that you\ndon't really Understand and master, but"
+    } ]
+  }, {
+    "tStartMs": 1446840,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "you build a relationship\nof trust with those people."
+    } ]
+  }, {
+    "tStartMs": 1448960,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e Then it gets easier because you"
+    } ]
+  }, {
+    "tStartMs": 1450380,
+    "dDurationMs": 1540,
+    "segs": [ {
+      "utf8": "trust them to hire more people."
+    } ]
+  }, {
+    "tStartMs": 1453060,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "The really bad situation is if you\ndon't sort out that stuff early on."
+    } ]
+  }, {
+    "tStartMs": 1456190,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "Like you make a hire,\nyou feel like it might be a bad hire,"
+    } ]
+  }, {
+    "tStartMs": 1458540,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "but you don't deal with it right away."
+    } ]
+  }, {
+    "tStartMs": 1460820,
+    "dDurationMs": 3480,
+    "segs": [ {
+      "utf8": "You allow it to Fester."
+    } ]
+  }, {
+    "tStartMs": 1464300,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "And then before you know it,\nyou're growing and"
+    } ]
+  }, {
+    "tStartMs": 1466400,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "that person has hired 20 more people."
+    } ]
+  }, {
+    "tStartMs": 1468370,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "And now, you're in big trouble."
+    } ]
+  }, {
+    "tStartMs": 1470080,
+    "dDurationMs": 3310,
+    "segs": [ {
+      "utf8": "Because now, you gotta deal with\nthe mismatch, potentially, with 20 people."
+    } ]
+  }, {
+    "tStartMs": 1473390,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "So my only advice would be,"
+    } ]
+  }, {
+    "tStartMs": 1474940,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "you're going to make mistakes, just deal\nwith them early and listen to you're gut."
+    } ]
+  }, {
+    "tStartMs": 1478520,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "If your gut says, maybe this is\nthe wrong thing, trust yourself,"
+    } ]
+  }, {
+    "tStartMs": 1482650,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "even if it it's not your\nfield of expertise."
+    } ]
+  }, {
+    "tStartMs": 1484200,
+    "dDurationMs": 4610,
+    "segs": [ {
+      "utf8": "I mean, I'm probably repeating\ncommon sense here, but-"
+    } ]
+  }, {
+    "tStartMs": 1488810,
+    "dDurationMs": 1628,
+    "segs": [ {
+      "utf8": "\u003e\u003e We all make the same mistake."
+    } ]
+  }, {
+    "tStartMs": 1490438,
+    "dDurationMs": 2006,
+    "segs": [ {
+      "utf8": "Tracy, I want to hear your story too,\nbut let me flip it around."
+    } ]
+  }, {
+    "tStartMs": 1492444,
+    "dDurationMs": 2004,
+    "segs": [ {
+      "utf8": "You've five co-founders,right?"
+    } ]
+  }, {
+    "tStartMs": 1494448,
+    "dDurationMs": 4123,
+    "segs": [ {
+      "utf8": "So you've got, you felt like you had\nat least two of the bases covered in"
+    } ]
+  }, {
+    "tStartMs": 1498571,
+    "dDurationMs": 3099,
+    "segs": [ {
+      "utf8": "the early days, at least in theory, right?"
+    } ]
+  }, {
+    "tStartMs": 1501670,
+    "dDurationMs": 4280,
+    "segs": [ {
+      "utf8": "What was one of these early hires you\nmade that was extremely impactful,"
+    } ]
+  }, {
+    "tStartMs": 1505950,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "that moved the needle,\nthat helped increase the business?"
+    } ]
+  }, {
+    "tStartMs": 1509560,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "\u003e\u003e Our employee number one."
+    } ]
+  }, {
+    "tStartMs": 1510870,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "\u003e\u003e Employee number one, who was that?"
+    } ]
+  }, {
+    "tStartMs": 1512610,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "\u003e\u003e Cora Lorenz."
+    } ]
+  }, {
+    "tStartMs": 1516340,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "Where early on there's nothing, and\nyou have to build something from nothing."
+    } ]
+  }, {
+    "tStartMs": 1519800,
+    "dDurationMs": 3380,
+    "segs": [ {
+      "utf8": "The more people that we can\nget on the team to help"
+    } ]
+  }, {
+    "tStartMs": 1523180,
+    "dDurationMs": 3360,
+    "segs": [ {
+      "utf8": "realize our mission as a company\nis incredibly important."
+    } ]
+  }, {
+    "tStartMs": 1526540,
+    "dDurationMs": 1660,
+    "segs": [ {
+      "utf8": "And I would say the same\nabout employee number two and"
+    } ]
+  }, {
+    "tStartMs": 1528200,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "employee number three and\nemployee number 300."
+    } ]
+  }, {
+    "tStartMs": 1530090,
+    "dDurationMs": 510,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 1530600,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "Was there a particular functional area or\nsomeone that changed things for you?"
+    } ]
+  }, {
+    "tStartMs": 1535940,
+    "dDurationMs": 565,
+    "segs": [ {
+      "utf8": "They're all great."
+    } ]
+  }, {
+    "tStartMs": 1536505,
+    "dDurationMs": 2625,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I mean we brought them on because we"
+    } ]
+  }, {
+    "tStartMs": 1539130,
+    "dDurationMs": 990,
+    "segs": [ {
+      "utf8": "needed help, right?"
+    } ]
+  }, {
+    "tStartMs": 1540120,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "So it's hard to just pinpoint one person."
+    } ]
+  }, {
+    "tStartMs": 1543370,
+    "dDurationMs": 1816,
+    "segs": [ {
+      "utf8": "\u003e\u003e For sure,\nwell let me ask you a different question."
+    } ]
+  }, {
+    "tStartMs": 1545186,
+    "dDurationMs": 5021,
+    "segs": [ {
+      "utf8": "You have five founders, when do you\nbring on VP's or Directors or others to"
+    } ]
+  }, {
+    "tStartMs": 1550207,
+    "dDurationMs": 5515,
+    "segs": [ {
+      "utf8": "take over the function layers, from that\nwhat do you learn from that experience?"
+    } ]
+  }, {
+    "tStartMs": 1555722,
+    "dDurationMs": 4924,
+    "segs": [ {
+      "utf8": "\u003e\u003e The point where we realize that as\nbeing a founder especially doing it for"
+    } ]
+  }, {
+    "tStartMs": 1560646,
+    "dDurationMs": 4438,
+    "segs": [ {
+      "utf8": "the first time, so much of our jobs\nis just learning on the spot and"
+    } ]
+  }, {
+    "tStartMs": 1565084,
+    "dDurationMs": 1875,
+    "segs": [ {
+      "utf8": "trying to get the job done."
+    } ]
+  }, {
+    "tStartMs": 1566959,
+    "dDurationMs": 3622,
+    "segs": [ {
+      "utf8": "As we've recruited more and more people,\nthe team, there comes a point where it's"
+    } ]
+  }, {
+    "tStartMs": 1570581,
+    "dDurationMs": 2929,
+    "segs": [ {
+      "utf8": "like, wow, we have to become\nreally good at managing people."
+    } ]
+  }, {
+    "tStartMs": 1573510,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "And this is all new for the founders."
+    } ]
+  }, {
+    "tStartMs": 1575810,
+    "dDurationMs": 1350,
+    "segs": [ {
+      "utf8": "I think we got pretty good at it,"
+    } ]
+  }, {
+    "tStartMs": 1577160,
+    "dDurationMs": 3390,
+    "segs": [ {
+      "utf8": "especially as just a frontline\nengineering manager."
+    } ]
+  }, {
+    "tStartMs": 1580550,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "But there comes to a point\nwhere we're at 50 people,"
+    } ]
+  }, {
+    "tStartMs": 1584100,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "150 people, and it's like Dunbar's\nnumbers, like complete chaos."
+    } ]
+  }, {
+    "tStartMs": 1588130,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Suddenly communication gets so\nmuch harder."
+    } ]
+  }, {
+    "tStartMs": 1590970,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "And I think that's when we started\nlayering in executives who had"
+    } ]
+  }, {
+    "tStartMs": 1594120,
+    "dDurationMs": 960,
+    "segs": [ {
+      "utf8": "done it before."
+    } ]
+  }, {
+    "tStartMs": 1595080,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "Because now we have the experience of\npeople who aren't like the founders,"
+    } ]
+  }, {
+    "tStartMs": 1598730,
+    "dDurationMs": 1710,
+    "segs": [ {
+      "utf8": "aren't learning on the job,\nthey've done it before,"
+    } ]
+  }, {
+    "tStartMs": 1600440,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "they've done it three times\nbefore very successfully."
+    } ]
+  }, {
+    "tStartMs": 1603020,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "And it just is much easier to\nrun the business that way."
+    } ]
+  }, {
+    "tStartMs": 1606220,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, that's a good insight of when,"
+    } ]
+  }, {
+    "tStartMs": 1608690,
+    "dDurationMs": 2900,
+    "segs": [ {
+      "utf8": "we all want to hire the folks that\nhave done it before early, right?"
+    } ]
+  }, {
+    "tStartMs": 1611590,
+    "dDurationMs": 4780,
+    "segs": [ {
+      "utf8": "Not all of us, but we get attracted\nto the box on the resume, but"
+    } ]
+  }, {
+    "tStartMs": 1616370,
+    "dDurationMs": 2860,
+    "segs": [ {
+      "utf8": "maybe that Dunbar number is the right\ntime to think about it, right?"
+    } ]
+  }, {
+    "tStartMs": 1619230,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "When did you benefit from folks that maybe\nweren't as fluent in the product, but"
+    } ]
+  }, {
+    "tStartMs": 1623792,
+    "dDurationMs": 1756,
+    "segs": [ {
+      "utf8": "were fluent in the processes?"
+    } ]
+  }, {
+    "tStartMs": 1625548,
+    "dDurationMs": 2754,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, if I could do it over,\nI'd probably bring them on earlier,"
+    } ]
+  }, {
+    "tStartMs": 1628302,
+    "dDurationMs": 3444,
+    "segs": [ {
+      "utf8": "but at that point, it's just like you're\ntrying to recruit someone who's very,"
+    } ]
+  }, {
+    "tStartMs": 1631746,
+    "dDurationMs": 3416,
+    "segs": [ {
+      "utf8": "very good at their jobs who are getting\npaid tones of money where ever they're at."
+    } ]
+  }, {
+    "tStartMs": 1635162,
+    "dDurationMs": 4209,
+    "segs": [ {
+      "utf8": "And it's hard to recruit them to your,\nyou know, little **** start up,"
+    } ]
+  }, {
+    "tStartMs": 1639371,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "but you sell your butts off,\nactually you never stop selling your butts"
+    } ]
+  }, {
+    "tStartMs": 1643511,
+    "dDurationMs": 2979,
+    "segs": [ {
+      "utf8": "off about your mission,\nyour vision as a company."
+    } ]
+  }, {
+    "tStartMs": 1646490,
+    "dDurationMs": 4545,
+    "segs": [ {
+      "utf8": "And so being able to deliver that\nmessage of what you're trying to do and"
+    } ]
+  }, {
+    "tStartMs": 1651035,
+    "dDurationMs": 3197,
+    "segs": [ {
+      "utf8": "also showing the traction,\nshowing the growth."
+    } ]
+  }, {
+    "tStartMs": 1654232,
+    "dDurationMs": 3226,
+    "segs": [ {
+      "utf8": "When you see that graph,\neveryone wants to be a part of it."
+    } ]
+  }, {
+    "tStartMs": 1657458,
+    "dDurationMs": 1044,
+    "segs": [ {
+      "utf8": "\u003e\u003e They do, yeah."
+    } ]
+  }, {
+    "tStartMs": 1658502,
+    "dDurationMs": 2098,
+    "segs": [ {
+      "utf8": "Was there a moment,\nrecruiting was always hard, but"
+    } ]
+  }, {
+    "tStartMs": 1660600,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "was there a moment when it got easier?"
+    } ]
+  }, {
+    "tStartMs": 1663260,
+    "dDurationMs": 510,
+    "segs": [ {
+      "utf8": "\u003e\u003e Practice."
+    } ]
+  }, {
+    "tStartMs": 1663770,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "Practicing gets easier so I'd say maybe-\n\u003e\u003e But from a brand perspective."
+    } ]
+  }, {
+    "tStartMs": 1667320,
+    "dDurationMs": 920,
+    "segs": [ {
+      "utf8": "Get to the point?"
+    } ]
+  }, {
+    "tStartMs": 1669790,
+    "dDurationMs": 5130,
+    "segs": [ {
+      "utf8": "Did Sequoia or others, or Press or\nyou, I want to ask a related question,"
+    } ]
+  }, {
+    "tStartMs": 1674920,
+    "dDurationMs": 2090,
+    "segs": [ {
+      "utf8": "but did it get,\nin some ways easier when you became"
+    } ]
+  }, {
+    "tStartMs": 1678110,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "a more interesting startup\nto a broader community?"
+    } ]
+  }, {
+    "tStartMs": 1681960,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so we're a YC company,\nwe're also in the Sequoia portfolio."
+    } ]
+  }, {
+    "tStartMs": 1686890,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "We flash that to our advantage."
+    } ]
+  }, {
+    "tStartMs": 1689410,
+    "dDurationMs": 4860,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n[LAUGH] So good."
+    } ]
+  }, {
+    "tStartMs": 1694270,
+    "dDurationMs": 4050,
+    "segs": [ {
+      "utf8": "So Harry,\nany learnings on hiring mistakes or"
+    } ]
+  }, {
+    "tStartMs": 1698320,
+    "dDurationMs": 2120,
+    "segs": [ {
+      "utf8": "great hire you made,\nthat moved the needle for you?"
+    } ]
+  }, {
+    "tStartMs": 1702030,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah so I can actually talk to one."
+    } ]
+  }, {
+    "tStartMs": 1703450,
+    "dDurationMs": 5510,
+    "segs": [ {
+      "utf8": "You mentioned earlier just like realizing\nthat, you need to hire good managers."
+    } ]
+  }, {
+    "tStartMs": 1708960,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "It was a big moment for\nus in the past couple of years and"
+    } ]
+  }, {
+    "tStartMs": 1711320,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "that was actually one of\nthe early mistakes we made,"
+    } ]
+  }, {
+    "tStartMs": 1713270,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "which is one of our best IC's\nthought he wanted to be a manager."
+    } ]
+  }, {
+    "tStartMs": 1717130,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "And we really wanted him\nto managed a team too."
+    } ]
+  }, {
+    "tStartMs": 1720430,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "He hadn't actually had\nexperience doing that before and"
+    } ]
+  }, {
+    "tStartMs": 1723020,
+    "dDurationMs": 2310,
+    "segs": [ {
+      "utf8": "when we put him in that role,\nhe struggled."
+    } ]
+  }, {
+    "tStartMs": 1725330,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "And that had some, that put us\nthrough a tough six months, right?"
+    } ]
+  }, {
+    "tStartMs": 1729930,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "And I think we learned a lesson early on,\nit's like you want people who have already"
+    } ]
+  }, {
+    "tStartMs": 1733780,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "done it once before because even though\nyou may trust somebody and they're awesome"
+    } ]
+  }, {
+    "tStartMs": 1737330,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "at what they do, it's hard to discount\nthe value of experience, right?"
+    } ]
+  }, {
+    "tStartMs": 1742120,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "And that's something,\nlike just having seen it before,"
+    } ]
+  }, {
+    "tStartMs": 1744190,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "the type of problems you can see,\nthat's made a big difference."
+    } ]
+  }, {
+    "tStartMs": 1747250,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "So for us, like I said,\nour first most huge hires,"
+    } ]
+  }, {
+    "tStartMs": 1750530,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "like, we had somebody in our head\nengineering role that didn't pan out and"
+    } ]
+  }, {
+    "tStartMs": 1753380,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "our second head of engineering\nwas just incredible, right?"
+    } ]
+  }, {
+    "tStartMs": 1756930,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "He literally made problems disappear."
+    } ]
+  }, {
+    "tStartMs": 1758560,
+    "dDurationMs": 2270,
+    "segs": [ {
+      "utf8": "Like things that we would sit there and\nworry about."
+    } ]
+  }, {
+    "tStartMs": 1760830,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "I'd be there and\nmy co-founder talking about this and"
+    } ]
+  }, {
+    "tStartMs": 1762850,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "this people issue and next thing we knew."
+    } ]
+  }, {
+    "tStartMs": 1765580,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "Literally three weeks after we started,\nwe just never talked about it,"
+    } ]
+  }, {
+    "tStartMs": 1768390,
+    "dDurationMs": 900,
+    "segs": [ {
+      "utf8": "heard about it again."
+    } ]
+  }, {
+    "tStartMs": 1769290,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "Everyone seemed to be happy and\nworking harder and staying longer."
+    } ]
+  }, {
+    "tStartMs": 1771890,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "And we didn't really feel like we\nwere doing anything different."
+    } ]
+  }, {
+    "tStartMs": 1774020,
+    "dDurationMs": 1430,
+    "segs": [ {
+      "utf8": "We just had somebody\ndifferent on the role."
+    } ]
+  }, {
+    "tStartMs": 1775450,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "And-\n\u003e\u003e How quickly did you know, 30 days?"
+    } ]
+  }, {
+    "tStartMs": 1778440,
+    "dDurationMs": 1312,
+    "segs": [ {
+      "utf8": "\u003e\u003e What's that?\n\u003e\u003e How quickly did you know it"
+    } ]
+  }, {
+    "tStartMs": 1779752,
+    "dDurationMs": 1117,
+    "segs": [ {
+      "utf8": "was impactful, an hour?"
+    } ]
+  }, {
+    "tStartMs": 1780869,
+    "dDurationMs": 2677,
+    "segs": [ {
+      "utf8": "\u003e\u003e Probably it was, so we had\nthe advantage of already having someone on"
+    } ]
+  }, {
+    "tStartMs": 1783546,
+    "dDurationMs": 3074,
+    "segs": [ {
+      "utf8": "the role, so we sort of knew what\ngood looked like and what great was."
+    } ]
+  }, {
+    "tStartMs": 1786620,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "And obviously we are always\nlooking at that,"
+    } ]
+  }, {
+    "tStartMs": 1789140,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "but the first three days I think\nthe difference they are having as a team."
+    } ]
+  }, {
+    "tStartMs": 1793280,
+    "dDurationMs": 3369,
+    "segs": [ {
+      "utf8": "Even within the first two\nweeks a lot of learning, and"
+    } ]
+  }, {
+    "tStartMs": 1796649,
+    "dDurationMs": 3331,
+    "segs": [ {
+      "utf8": "you can just tell from the quality of\nquestion that they're asking, right?"
+    } ]
+  }, {
+    "tStartMs": 1799980,
+    "dDurationMs": 3160,
+    "segs": [ {
+      "utf8": "What are they thinking how\nfar they planning ahead."
+    } ]
+  }, {
+    "tStartMs": 1803140,
+    "dDurationMs": 902,
+    "segs": [ {
+      "utf8": "And then really,"
+    } ]
+  }, {
+    "tStartMs": 1804042,
+    "dDurationMs": 3288,
+    "segs": [ {
+      "utf8": "we started to see a lot of changes happens\nin second week in terms of, what I taking"
+    } ]
+  }, {
+    "tStartMs": 1807330,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "care I learned throughout the interview\nprocess, get to know the company."
+    } ]
+  }, {
+    "tStartMs": 1810750,
+    "dDurationMs": 2220,
+    "segs": [ {
+      "utf8": "And also adapting it to there own style,\nright."
+    } ]
+  }, {
+    "tStartMs": 1812970,
+    "dDurationMs": 4360,
+    "segs": [ {
+      "utf8": "And I think, first of for most it's like,\nnot just hiring for experience but"
+    } ]
+  }, {
+    "tStartMs": 1817330,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "hiring for culture fit is really,\nreally important."
+    } ]
+  }, {
+    "tStartMs": 1821560,
+    "dDurationMs": 2361,
+    "segs": [ {
+      "utf8": "We have had great hires in the past,"
+    } ]
+  }, {
+    "tStartMs": 1823921,
+    "dDurationMs": 5056,
+    "segs": [ {
+      "utf8": "awesome IC's that we let fester a little\ntoo long, because of cultural things."
+    } ]
+  }, {
+    "tStartMs": 1828977,
+    "dDurationMs": 5012,
+    "segs": [ {
+      "utf8": "And having to rewind that back a few years\nlater it was definitely challenging."
+    } ]
+  }, {
+    "tStartMs": 1833989,
+    "dDurationMs": 1962,
+    "segs": [ {
+      "utf8": "So I think culture fit now,"
+    } ]
+  }, {
+    "tStartMs": 1835951,
+    "dDurationMs": 4189,
+    "segs": [ {
+      "utf8": "like we spend a ton of time\nthrough our interview process."
+    } ]
+  }, {
+    "tStartMs": 1840140,
+    "dDurationMs": 3481,
+    "segs": [ {
+      "utf8": "We've updated our values,\nworked into the interview process,"
+    } ]
+  }, {
+    "tStartMs": 1843621,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "each person is responsible for\nasking one particular component of that."
+    } ]
+  }, {
+    "tStartMs": 1847561,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "And that's like one of the first\nthings we evaluate, regardless or"
+    } ]
+  }, {
+    "tStartMs": 1850191,
+    "dDurationMs": 1567,
+    "segs": [ {
+      "utf8": "not whether the person can do their job,"
+    } ]
+  }, {
+    "tStartMs": 1851758,
+    "dDurationMs": 2955,
+    "segs": [ {
+      "utf8": "it's like is this someone we'd work with,\nand is this someone who's going"
+    } ]
+  }, {
+    "tStartMs": 1854713,
+    "dDurationMs": 2794,
+    "segs": [ {
+      "utf8": "to fit well really bring their own\nindividual skill set to the company."
+    } ]
+  }, {
+    "tStartMs": 1857507,
+    "dDurationMs": 1008,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, it's a good point."
+    } ]
+  }, {
+    "tStartMs": 1858515,
+    "dDurationMs": 3928,
+    "segs": [ {
+      "utf8": "Tracy, let me go back to a point you made\nabout the journey that your customers"
+    } ]
+  }, {
+    "tStartMs": 1862443,
+    "dDurationMs": 3868,
+    "segs": [ {
+      "utf8": "are signing up for 6 and 12 months,\nand maybe they're even signing up for"
+    } ]
+  }, {
+    "tStartMs": 1866311,
+    "dDurationMs": 1649,
+    "segs": [ {
+      "utf8": "60 months and 100 months."
+    } ]
+  }, {
+    "tStartMs": 1867960,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "Especially in the early days,\nproducts are super feature poor, right?"
+    } ]
+  }, {
+    "tStartMs": 1871810,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "I mean, you had 29 folks sign up\nimmediately, but it's still, how do you"
+    } ]
+  }, {
+    "tStartMs": 1876660,
+    "dDurationMs": 4790,
+    "segs": [ {
+      "utf8": "convince them to go on that journey when\nyou have incumbents that are feature rich?"
+    } ]
+  }, {
+    "tStartMs": 1881450,
+    "dDurationMs": 520,
+    "segs": [ {
+      "utf8": "What did you learn?"
+    } ]
+  }, {
+    "tStartMs": 1883975,
+    "dDurationMs": 2895,
+    "segs": [ {
+      "utf8": "\u003e\u003e There's nothing like\nadoption in the field."
+    } ]
+  }, {
+    "tStartMs": 1886870,
+    "dDurationMs": 4520,
+    "segs": [ {
+      "utf8": "So there's certainly lots of incumbents,\nsome that you know very well."
+    } ]
+  }, {
+    "tStartMs": 1891390,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "There's also a lot of start ups here, and"
+    } ]
+  }, {
+    "tStartMs": 1893920,
+    "dDurationMs": 3690,
+    "segs": [ {
+      "utf8": "that are just, if you have any success\nat all, your software will be copied."
+    } ]
+  }, {
+    "tStartMs": 1897610,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "You guys are dealing with that right now."
+    } ]
+  }, {
+    "tStartMs": 1900050,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "And so just making sure that we\nare developing products that are actually"
+    } ]
+  }, {
+    "tStartMs": 1904180,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "being used in the field\nhas been key to success."
+    } ]
+  }, {
+    "tStartMs": 1907920,
+    "dDurationMs": 5845,
+    "segs": [ {
+      "utf8": "That regardless of what VP of operations\nor CIO's want to deploy, the software"
+    } ]
+  }, {
+    "tStartMs": 1913765,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "that's being used on construction site\n\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 1916275,
+    "dDurationMs": 5620,
+    "segs": [ {
+      "utf8": "\u003e\u003e Like for real is our software, because\nwe made sure we were building software for"
+    } ]
+  }, {
+    "tStartMs": 1921895,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "the superintendents and foremen, and\ncarpenter, and electricians in a way that"
+    } ]
+  }, {
+    "tStartMs": 1925805,
+    "dDurationMs": 4977,
+    "segs": [ {
+      "utf8": "is actually powerful to them that\nactually helps them Do their jobs better."
+    } ]
+  }, {
+    "tStartMs": 1930782,
+    "dDurationMs": 4002,
+    "segs": [ {
+      "utf8": "\u003e\u003e So this is learning from me, but\na lot of your history is coming in from"
+    } ]
+  }, {
+    "tStartMs": 1934784,
+    "dDurationMs": 3186,
+    "segs": [ {
+      "utf8": "the field, even if the CIO's office or\nwhoever it is."
+    } ]
+  }, {
+    "tStartMs": 1937970,
+    "dDurationMs": 3721,
+    "segs": [ {
+      "utf8": "\u003e\u003e We build software for them,\ntoo, so we've got admin panels."
+    } ]
+  }, {
+    "tStartMs": 1941691,
+    "dDurationMs": 1328,
+    "segs": [ {
+      "utf8": "We have SSO coming out for them."
+    } ]
+  }, {
+    "tStartMs": 1943019,
+    "dDurationMs": 712,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 1943731,
+    "dDurationMs": 4146,
+    "segs": [ {
+      "utf8": "\u003e\u003e We've got beautiful graphs and stuff,\nbecause they are a decision maker and"
+    } ]
+  }, {
+    "tStartMs": 1947877,
+    "dDurationMs": 1413,
+    "segs": [ {
+      "utf8": "that's important to us."
+    } ]
+  }, {
+    "tStartMs": 1949290,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "But I think early days,"
+    } ]
+  }, {
+    "tStartMs": 1950990,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "I mean first four years of Plangrid-\n\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 1953570,
+    "dDurationMs": 4933,
+    "segs": [ {
+      "utf8": "\u003e\u003e We were definitely not prioritizing\nproducts for the people in the office."
+    } ]
+  }, {
+    "tStartMs": 1958503,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "\u003e\u003e And how and\nlet's just talk about that for"
+    } ]
+  }, {
+    "tStartMs": 1960123,
+    "dDurationMs": 1767,
+    "segs": [ {
+      "utf8": "me because that's always interesting,\nright?"
+    } ]
+  }, {
+    "tStartMs": 1961890,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "And so, you get in through the field,\nthey love your product."
+    } ]
+  }, {
+    "tStartMs": 1964600,
+    "dDurationMs": 4807,
+    "segs": [ {
+      "utf8": "They can adopt it immediately instead of\ntaking six months, and how did you deal"
+    } ]
+  }, {
+    "tStartMs": 1969407,
+    "dDurationMs": 4825,
+    "segs": [ {
+      "utf8": "with that conflict if a different\nvendor had already been selected by."
+    } ]
+  }, {
+    "tStartMs": 1974232,
+    "dDurationMs": 1963,
+    "segs": [ {
+      "utf8": "Or, any learnings on how to-\n\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 1976195,
+    "dDurationMs": 629,
+    "segs": [ {
+      "utf8": "\u003e\u003e To deal with that [INAUDIBLE]?"
+    } ]
+  }, {
+    "tStartMs": 1976824,
+    "dDurationMs": 4518,
+    "segs": [ {
+      "utf8": "\u003e\u003e Our industry is super interesting\nbecause we essentially sold a construction"
+    } ]
+  }, {
+    "tStartMs": 1981342,
+    "dDurationMs": 688,
+    "segs": [ {
+      "utf8": "projects."
+    } ]
+  }, {
+    "tStartMs": 1982030,
+    "dDurationMs": 3490,
+    "segs": [ {
+      "utf8": "There certain construction companies that\nmanage like several projects at the time."
+    } ]
+  }, {
+    "tStartMs": 1985520,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "But the beauty of our industry, and\nit's also both like the best and"
+    } ]
+  }, {
+    "tStartMs": 1988870,
+    "dDurationMs": 4120,
+    "segs": [ {
+      "utf8": "the worst thing is,\nwhen we're in a construction project,"
+    } ]
+  }, {
+    "tStartMs": 1992990,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "there's actually 50 different\ncustomers for us to sell to."
+    } ]
+  }, {
+    "tStartMs": 1997370,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "There are the carpenters,\nthere's electricians,"
+    } ]
+  }, {
+    "tStartMs": 1999250,
+    "dDurationMs": 5390,
+    "segs": [ {
+      "utf8": "there's the concrete folks,\nthe pool installers, the paint person."
+    } ]
+  }, {
+    "tStartMs": 2004640,
+    "dDurationMs": 4330,
+    "segs": [ {
+      "utf8": "And so, there is this natural virally that\nhappens within construction projects."
+    } ]
+  }, {
+    "tStartMs": 2008970,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "The foreman starts using Plangrid,\nand it's a cultural thing too."
+    } ]
+  }, {
+    "tStartMs": 2012170,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "As a construction person, you just\nwant to show off your shiny new tool."
+    } ]
+  }, {
+    "tStartMs": 2016110,
+    "dDurationMs": 650,
+    "segs": [ {
+      "utf8": "And Plangrid's so"
+    } ]
+  }, {
+    "tStartMs": 2016760,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "cool that you sort of want to be the first\none to show everyone else on the project."
+    } ]
+  }, {
+    "tStartMs": 2020680,
+    "dDurationMs": 5850,
+    "segs": [ {
+      "utf8": "And so, we were always laser focused at\nbuilding something that was easy to adopt,"
+    } ]
+  }, {
+    "tStartMs": 2026530,
+    "dDurationMs": 980,
+    "segs": [ {
+      "utf8": "easy to use,"
+    } ]
+  }, {
+    "tStartMs": 2027510,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "and that we sort of sparked that network\neffect within construction projects."
+    } ]
+  }, {
+    "tStartMs": 2031860,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "So, here's corporate standardizing on\na software, then you've got the field,"
+    } ]
+  }, {
+    "tStartMs": 2037820,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "which the person paying for\nit really is the building owner."
+    } ]
+  }, {
+    "tStartMs": 2040690,
+    "dDurationMs": 2909,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e And so, we've just been laser focused"
+    } ]
+  }, {
+    "tStartMs": 2043599,
+    "dDurationMs": 4829,
+    "segs": [ {
+      "utf8": "at getting our software adopted,\nAt the ground level,"
+    } ]
+  }, {
+    "tStartMs": 2048428,
+    "dDurationMs": 2998,
+    "segs": [ {
+      "utf8": "which is very different than any\nother software in the space."
+    } ]
+  }, {
+    "tStartMs": 2051426,
+    "dDurationMs": 4597,
+    "segs": [ {
+      "utf8": "\u003e\u003e And you spent a lot of time on those\nother users that actually don't pay for"
+    } ]
+  }, {
+    "tStartMs": 2056023,
+    "dDurationMs": 1167,
+    "segs": [ {
+      "utf8": "a Plangrid?"
+    } ]
+  }, {
+    "tStartMs": 2057190,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "All the other folks in the project,\nhow do you make them happy too?"
+    } ]
+  }, {
+    "tStartMs": 2060620,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, we made sure to build something\nthat was flexible enough that could be"
+    } ]
+  }, {
+    "tStartMs": 2065040,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "used by anyone in the architectural,\nengineering, and construction industry."
+    } ]
+  }, {
+    "tStartMs": 2069970,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "Prioritizing products\nis a key factor here."
+    } ]
+  }, {
+    "tStartMs": 2072660,
+    "dDurationMs": 890,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e We didn't"
+    } ]
+  }, {
+    "tStartMs": 2073550,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "want to build something that was just for\none profile."
+    } ]
+  }, {
+    "tStartMs": 2075990,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "We wanted it to be flexible enough that it\ncould be used by everyone in the industry."
+    } ]
+  }, {
+    "tStartMs": 2081510,
+    "dDurationMs": 785,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\nSo, Solomon,"
+    } ]
+  }, {
+    "tStartMs": 2082295,
+    "dDurationMs": 2889,
+    "segs": [ {
+      "utf8": "let's talk a varying of these sort of\ncompetition, a long journey for you."
+    } ]
+  }, {
+    "tStartMs": 2085184,
+    "dDurationMs": 6683,
+    "segs": [ {
+      "utf8": "I feel like Dockers a product and\na vendor that people are rooting for."
+    } ]
+  }, {
+    "tStartMs": 2091867,
+    "dDurationMs": 2724,
+    "segs": [ {
+      "utf8": "I think there are a lot of\nthe Docker fans, I would say."
+    } ]
+  }, {
+    "tStartMs": 2094591,
+    "dDurationMs": 3901,
+    "segs": [ {
+      "utf8": "How do you invest in that,\nhow do you return that social contract in"
+    } ]
+  }, {
+    "tStartMs": 2098492,
+    "dDurationMs": 3848,
+    "segs": [ {
+      "utf8": "the product side especially as\ncompetition increases, right?"
+    } ]
+  }, {
+    "tStartMs": 2102340,
+    "dDurationMs": 3156,
+    "segs": [ {
+      "utf8": "As you prove yourself, everyone wants\nto do something in the broad container"
+    } ]
+  }, {
+    "tStartMs": 2105496,
+    "dDurationMs": 1806,
+    "segs": [ {
+      "utf8": "the market, competition's everywhere."
+    } ]
+  }, {
+    "tStartMs": 2107302,
+    "dDurationMs": 3994,
+    "segs": [ {
+      "utf8": "How do you keep that like\n100Mbps the Docker probably has?"
+    } ]
+  }, {
+    "tStartMs": 2111296,
+    "dDurationMs": 3964,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, so,\n\u003e\u003e Do you measure MBps?"
+    } ]
+  }, {
+    "tStartMs": 2115260,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "\u003e\u003e We measure it well,\n[LAUGH] we measure in Mbps."
+    } ]
+  }, {
+    "tStartMs": 2117440,
+    "dDurationMs": 998,
+    "segs": [ {
+      "utf8": "\u003e\u003e Happiness?"
+    } ]
+  }, {
+    "tStartMs": 2118438,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "[LAUGH]\n\u003e\u003e Yes, we do."
+    } ]
+  }, {
+    "tStartMs": 2119770,
+    "dDurationMs": 1551,
+    "segs": [ {
+      "utf8": "The problem for us is, who do we ask,"
+    } ]
+  }, {
+    "tStartMs": 2121321,
+    "dDurationMs": 2066,
+    "segs": [ {
+      "utf8": "because there's a lot\nof different audiences."
+    } ]
+  }, {
+    "tStartMs": 2123387,
+    "dDurationMs": 2566,
+    "segs": [ {
+      "utf8": "Actually, it's a really\ninteresting comparison to,"
+    } ]
+  }, {
+    "tStartMs": 2125953,
+    "dDurationMs": 2684,
+    "segs": [ {
+      "utf8": "I think the same thing is\nhappening in a lot of industries."
+    } ]
+  }, {
+    "tStartMs": 2128637,
+    "dDurationMs": 2473,
+    "segs": [ {
+      "utf8": "There was a sort of a bottom-up\ngo to market, right?"
+    } ]
+  }, {
+    "tStartMs": 2131110,
+    "dDurationMs": 4888,
+    "segs": [ {
+      "utf8": "Where, first you get\nthe partitioners on boards, and"
+    } ]
+  }, {
+    "tStartMs": 2135998,
+    "dDurationMs": 4684,
+    "segs": [ {
+      "utf8": "then, you get their bosses on board,\nmaybe later."
+    } ]
+  }, {
+    "tStartMs": 2140682,
+    "dDurationMs": 4842,
+    "segs": [ {
+      "utf8": "Maybe they learn about your\nproduct only once, Dozens or"
+    } ]
+  }, {
+    "tStartMs": 2145524,
+    "dDurationMs": 2376,
+    "segs": [ {
+      "utf8": "hundreds of people in\nthe organization are using it."
+    } ]
+  }, {
+    "tStartMs": 2147900,
+    "dDurationMs": 1330,
+    "segs": [ {
+      "utf8": "\u003e\u003e Even today at Docker?"
+    } ]
+  }, {
+    "tStartMs": 2149230,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "\u003e\u003e So it's, yeah, so we use that-\n\u003e\u003e There's a real gap in some-"
+    } ]
+  }, {
+    "tStartMs": 2152730,
+    "dDurationMs": 1769,
+    "segs": [ {
+      "utf8": "\u003e\u003e We use that heavily, yes, yeah."
+    } ]
+  }, {
+    "tStartMs": 2154499,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "And so today, as a business,\nwe target enterprises,"
+    } ]
+  }, {
+    "tStartMs": 2158409,
+    "dDurationMs": 3151,
+    "segs": [ {
+      "utf8": "very large businesses, that is our focus."
+    } ]
+  }, {
+    "tStartMs": 2161560,
+    "dDurationMs": 3322,
+    "segs": [ {
+      "utf8": "We sell also to small businesses,\nwe're kind of in a similar situation,"
+    } ]
+  }, {
+    "tStartMs": 2164882,
+    "dDurationMs": 2014,
+    "segs": [ {
+      "utf8": "you've got the tens of thousands and then,"
+    } ]
+  }, {
+    "tStartMs": 2166896,
+    "dDurationMs": 2461,
+    "segs": [ {
+      "utf8": "the majority of the revenue\ncomes from a few hundred."
+    } ]
+  }, {
+    "tStartMs": 2169357,
+    "dDurationMs": 4512,
+    "segs": [ {
+      "utf8": "But all of them are in this\nrelationship with us as a vendor,"
+    } ]
+  }, {
+    "tStartMs": 2173869,
+    "dDurationMs": 4511,
+    "segs": [ {
+      "utf8": "because someone on their team\nat some point said, new app,"
+    } ]
+  }, {
+    "tStartMs": 2178380,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "awesome Docker,\nI went to meetup, sounds great."
+    } ]
+  }, {
+    "tStartMs": 2182510,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "Or, I saw a discussion online about it."
+    } ]
+  }, {
+    "tStartMs": 2184870,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "So, we owe everything to that community,\nand"
+    } ]
+  }, {
+    "tStartMs": 2189290,
+    "dDurationMs": 2000,
+    "segs": [ {
+      "utf8": "there's a lot of positive\nvibes in that community."
+    } ]
+  }, {
+    "tStartMs": 2191290,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "Honestly, it's pretty insane, if you've\never been to a Docker meetup or DockerCon."
+    } ]
+  }, {
+    "tStartMs": 2194390,
+    "dDurationMs": 1775,
+    "segs": [ {
+      "utf8": "\u003e\u003e DockerCon,\nthat was like 5,000 people, right?"
+    } ]
+  }, {
+    "tStartMs": 2196165,
+    "dDurationMs": 2355,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's just, it's ridiculous."
+    } ]
+  }, {
+    "tStartMs": 2198520,
+    "dDurationMs": 1848,
+    "segs": [ {
+      "utf8": "\u003e\u003e So, in the early days,\nhow do you facilitate that?"
+    } ]
+  }, {
+    "tStartMs": 2200368,
+    "dDurationMs": 872,
+    "segs": [ {
+      "utf8": "What are the learnings?"
+    } ]
+  }, {
+    "tStartMs": 2201240,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "How do you get that flywheel going?"
+    } ]
+  }, {
+    "tStartMs": 2203440,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "\u003e\u003e Honestly, we started something\nvery small and the day, ten people,"
+    } ]
+  }, {
+    "tStartMs": 2206660,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "we showed it to a few people one by one."
+    } ]
+  }, {
+    "tStartMs": 2210560,
+    "dDurationMs": 5180,
+    "segs": [ {
+      "utf8": "And then, ten of them came back to our\noffice saying, hey, we want to know more."
+    } ]
+  }, {
+    "tStartMs": 2215740,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "And it was just the most\nfun three hours of my life."
+    } ]
+  }, {
+    "tStartMs": 2218880,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Basically we were just talking about all\nthe cool stuff that we could build with"
+    } ]
+  }, {
+    "tStartMs": 2221720,
+    "dDurationMs": 2840,
+    "segs": [ {
+      "utf8": "Docker and then they came back the week\nafter that, and it was 40 people, and"
+    } ]
+  }, {
+    "tStartMs": 2224560,
+    "dDurationMs": 752,
+    "segs": [ {
+      "utf8": "then it was 100."
+    } ]
+  }, {
+    "tStartMs": 2225312,
+    "dDurationMs": 4478,
+    "segs": [ {
+      "utf8": "So pretty, there was a first week\nof the existence of Docker, right?"
+    } ]
+  }, {
+    "tStartMs": 2229790,
+    "dDurationMs": 1774,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah.\n\u003e\u003e And so, right away we saw,"
+    } ]
+  }, {
+    "tStartMs": 2231564,
+    "dDurationMs": 4387,
+    "segs": [ {
+      "utf8": "okay, there's something special going on\nhere, and there is a community forming and"
+    } ]
+  }, {
+    "tStartMs": 2235951,
+    "dDurationMs": 3545,
+    "segs": [ {
+      "utf8": "they're basically saying, hey you,\nthe company who started this,"
+    } ]
+  }, {
+    "tStartMs": 2239496,
+    "dDurationMs": 1352,
+    "segs": [ {
+      "utf8": "you're the janitor now."
+    } ]
+  }, {
+    "tStartMs": 2240848,
+    "dDurationMs": 4749,
+    "segs": [ {
+      "utf8": "Like make sure that organize things for\nus, because this is our thing now."
+    } ]
+  }, {
+    "tStartMs": 2245597,
+    "dDurationMs": 4648,
+    "segs": [ {
+      "utf8": "And so, we just took that job\nreally seriously of enabling that"
+    } ]
+  }, {
+    "tStartMs": 2250245,
+    "dDurationMs": 3165,
+    "segs": [ {
+      "utf8": "community to do whatever it decides to do."
+    } ]
+  }, {
+    "tStartMs": 2253410,
+    "dDurationMs": 2490,
+    "segs": [ {
+      "utf8": "So, we've been following\nthat community ever since."
+    } ]
+  }, {
+    "tStartMs": 2255900,
+    "dDurationMs": 2752,
+    "segs": [ {
+      "utf8": "And just removing obstacles for\nthat community to grow,"
+    } ]
+  }, {
+    "tStartMs": 2258652,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "do more things together."
+    } ]
+  }, {
+    "tStartMs": 2259922,
+    "dDurationMs": 3188,
+    "segs": [ {
+      "utf8": "And so we have a whole team that's focused\non that, just enabling the community."
+    } ]
+  }, {
+    "tStartMs": 2263110,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "We have all these cool programs."
+    } ]
+  }, {
+    "tStartMs": 2264520,
+    "dDurationMs": 2195,
+    "segs": [ {
+      "utf8": "We have, I think,\n120 meetups in the world."
+    } ]
+  }, {
+    "tStartMs": 2266715,
+    "dDurationMs": 3795,
+    "segs": [ {
+      "utf8": "100,000 people have-\n\u003e\u003e 120 meetups a year, all right."
+    } ]
+  }, {
+    "tStartMs": 2270510,
+    "dDurationMs": 3013,
+    "segs": [ {
+      "utf8": "No, so it's 120 locations in the world,"
+    } ]
+  }, {
+    "tStartMs": 2273523,
+    "dDurationMs": 3823,
+    "segs": [ {
+      "utf8": "each with an average of a meet-up\nevery two months or so."
+    } ]
+  }, {
+    "tStartMs": 2277346,
+    "dDurationMs": 656,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it."
+    } ]
+  }, {
+    "tStartMs": 2278002,
+    "dDurationMs": 2121,
+    "segs": [ {
+      "utf8": "\u003e\u003e And then 100, 000 people I think,"
+    } ]
+  }, {
+    "tStartMs": 2280123,
+    "dDurationMs": 3219,
+    "segs": [ {
+      "utf8": "overall have showed up at least\nonce to one of these meet-ups."
+    } ]
+  }, {
+    "tStartMs": 2283342,
+    "dDurationMs": 6538,
+    "segs": [ {
+      "utf8": "There was a captains program which\nis sort of like elites power user,"
+    } ]
+  }, {
+    "tStartMs": 2289880,
+    "dDurationMs": 5084,
+    "segs": [ {
+      "utf8": "where the most savvy and\narticulate users of Docker."
+    } ]
+  }, {
+    "tStartMs": 2294964,
+    "dDurationMs": 4769,
+    "segs": [ {
+      "utf8": "We kind of promote them, and pay them for\nthem to go and speak at events,"
+    } ]
+  }, {
+    "tStartMs": 2299733,
+    "dDurationMs": 3435,
+    "segs": [ {
+      "utf8": "and they just become these\nstars in the community."
+    } ]
+  }, {
+    "tStartMs": 2303168,
+    "dDurationMs": 3652,
+    "segs": [ {
+      "utf8": "It's a huge investment for us, but\nall of it is about giving back."
+    } ]
+  }, {
+    "tStartMs": 2306820,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "\u003e\u003e Got it.\nHow many captains"
+    } ]
+  }, {
+    "tStartMs": 2307830,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "are there out of curiosity?"
+    } ]
+  }, {
+    "tStartMs": 2308600,
+    "dDurationMs": 2278,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think now, there's maybe 20, 30?"
+    } ]
+  }, {
+    "tStartMs": 2310878,
+    "dDurationMs": 1342,
+    "segs": [ {
+      "utf8": "It's a small number."
+    } ]
+  }, {
+    "tStartMs": 2313380,
+    "dDurationMs": 1085,
+    "segs": [ {
+      "utf8": "\u003e\u003e It sounds like a lot to some of us."
+    } ]
+  }, {
+    "tStartMs": 2314465,
+    "dDurationMs": 1625,
+    "segs": [ {
+      "utf8": "[LAUGH] Yeah, it's a lot of captains."
+    } ]
+  }, {
+    "tStartMs": 2316090,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's a lot of captains, yeah."
+    } ]
+  }, {
+    "tStartMs": 2317130,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "\u003e\u003e But you said, you had 400 employees."
+    } ]
+  }, {
+    "tStartMs": 2318570,
+    "dDurationMs": 1000,
+    "segs": [ {
+      "utf8": "I mean, they're not employees, but"
+    } ]
+  }, {
+    "tStartMs": 2319570,
+    "dDurationMs": 2420,
+    "segs": [ {
+      "utf8": "it's a significant amount of\nyour extended family, right?"
+    } ]
+  }, {
+    "tStartMs": 2321990,
+    "dDurationMs": 948,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes, correct."
+    } ]
+  }, {
+    "tStartMs": 2322938,
+    "dDurationMs": 4357,
+    "segs": [ {
+      "utf8": "Yeah, and so anyway, when you see\na community, when you see anyone super"
+    } ]
+  }, {
+    "tStartMs": 2327295,
+    "dDurationMs": 4573,
+    "segs": [ {
+      "utf8": "excited about what you're doing,\njust drop everything you're doing, and"
+    } ]
+  }, {
+    "tStartMs": 2331868,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "make sure you put themselves\nat their service."
+    } ]
+  }, {
+    "tStartMs": 2334701,
+    "dDurationMs": 4073,
+    "segs": [ {
+      "utf8": "In our case, it's the developers,\nusing an open source tool, but"
+    } ]
+  }, {
+    "tStartMs": 2338774,
+    "dDurationMs": 3156,
+    "segs": [ {
+      "utf8": "it looks like there's\nsomething similar going on."
+    } ]
+  }, {
+    "tStartMs": 2341930,
+    "dDurationMs": 3139,
+    "segs": [ {
+      "utf8": "I'm sure there's,\nI'm going to say it wrong, but"
+    } ]
+  }, {
+    "tStartMs": 2345069,
+    "dDurationMs": 4562,
+    "segs": [ {
+      "utf8": "whatever the job is of someone actually\nworking on a construction site,"
+    } ]
+  }, {
+    "tStartMs": 2349631,
+    "dDurationMs": 3623,
+    "segs": [ {
+      "utf8": "some of them, I'm sure,\nare just huge fans of the tool."
+    } ]
+  }, {
+    "tStartMs": 2353254,
+    "dDurationMs": 4956,
+    "segs": [ {
+      "utf8": "And they go everywhere, and\nthey just tell all their buddies about it."
+    } ]
+  }, {
+    "tStartMs": 2358210,
+    "dDurationMs": 4138,
+    "segs": [ {
+      "utf8": "And, I think that's how\nconsumer products used to grow."
+    } ]
+  }, {
+    "tStartMs": 2362348,
+    "dDurationMs": 697,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yes."
+    } ]
+  }, {
+    "tStartMs": 2363045,
+    "dDurationMs": 2034,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think now, it's increasingly and"
+    } ]
+  }, {
+    "tStartMs": 2365079,
+    "dDurationMs": 2991,
+    "segs": [ {
+      "utf8": "seeing the best B2B products\nalso grow that way."
+    } ]
+  }, {
+    "tStartMs": 2368070,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "\u003e\u003e So let's make that our last question."
+    } ]
+  }, {
+    "tStartMs": 2369340,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "I want to save a few minutes for\nquestions so we have it."
+    } ]
+  }, {
+    "tStartMs": 2371270,
+    "dDurationMs": 3210,
+    "segs": [ {
+      "utf8": "But related to that, I think I\nalready know the answer for Docker."
+    } ]
+  }, {
+    "tStartMs": 2374480,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "Lets just do Plangrid and Lob."
+    } ]
+  }, {
+    "tStartMs": 2376310,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "But, Tracy today, what percent of your new\ncustomers come from a word of mouth or"
+    } ]
+  }, {
+    "tStartMs": 2380550,
+    "dDurationMs": 790,
+    "segs": [ {
+      "utf8": "a brand?"
+    } ]
+  }, {
+    "tStartMs": 2381340,
+    "dDurationMs": 4800,
+    "segs": [ {
+      "utf8": "Or, does all these great good will\nthat you built across the industry,"
+    } ]
+  }, {
+    "tStartMs": 2386140,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "how was that pay off today?"
+    } ]
+  }, {
+    "tStartMs": 2387260,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "\u003e\u003e I mean we definitely ship\nFacebook ads and stuff, but"
+    } ]
+  }, {
+    "tStartMs": 2390130,
+    "dDurationMs": 6180,
+    "segs": [ {
+      "utf8": "most of our new customers comes from\njust word of mouth organic growth."
+    } ]
+  }, {
+    "tStartMs": 2396310,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "Which is awesome, but\nthen it's also uncontrollable, right?"
+    } ]
+  }, {
+    "tStartMs": 2399400,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "Just some, it kind of comes naturally to\nus, and we don't know what sparks it."
+    } ]
+  }, {
+    "tStartMs": 2403830,
+    "dDurationMs": 3630,
+    "segs": [ {
+      "utf8": "But, we know that if we make our clients\nhappy and we build a great product for"
+    } ]
+  }, {
+    "tStartMs": 2407460,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "them, that that does continue to happen."
+    } ]
+  }, {
+    "tStartMs": 2409810,
+    "dDurationMs": 768,
+    "segs": [ {
+      "utf8": "Year after year."
+    } ]
+  }, {
+    "tStartMs": 2410578,
+    "dDurationMs": 1526,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, is that happening at Lob yet?"
+    } ]
+  }, {
+    "tStartMs": 2412104,
+    "dDurationMs": 1843,
+    "segs": [ {
+      "utf8": "Do you get most of your\ncustomers from the base?"
+    } ]
+  }, {
+    "tStartMs": 2413947,
+    "dDurationMs": 4374,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, our base customers are the folks\nthat are referring a good portion of our"
+    } ]
+  }, {
+    "tStartMs": 2418321,
+    "dDurationMs": 761,
+    "segs": [ {
+      "utf8": "[CROSSTALK]."
+    } ]
+  }, {
+    "tStartMs": 2419082,
+    "dDurationMs": 2428,
+    "segs": [ {
+      "utf8": "\u003e\u003e So you're not having to send all\nthe emails yourself today anymore, right?"
+    } ]
+  }, {
+    "tStartMs": 2421510,
+    "dDurationMs": 3624,
+    "segs": [ {
+      "utf8": "\u003e\u003e No, I mean, what we've actually found,\nsimilar to what Solomon was saying,"
+    } ]
+  }, {
+    "tStartMs": 2425134,
+    "dDurationMs": 3517,
+    "segs": [ {
+      "utf8": "one of the things that's interesting,\nwe have these folks have been at three"
+    } ]
+  }, {
+    "tStartMs": 2428651,
+    "dDurationMs": 3799,
+    "segs": [ {
+      "utf8": "different companies in a four-year span,\nand have used Lob at three companies."
+    } ]
+  }, {
+    "tStartMs": 2432450,
+    "dDurationMs": 1207,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's when you know it's working."
+    } ]
+  }, {
+    "tStartMs": 2433657,
+    "dDurationMs": 1783,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, we see this all the time."
+    } ]
+  }, {
+    "tStartMs": 2435440,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "And it's great because every time I get an\nemail from them, it's a different company."
+    } ]
+  }, {
+    "tStartMs": 2438960,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "Hey, I want to bring you here."
+    } ]
+  }, {
+    "tStartMs": 2439800,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "I was like great,\nI love the challenge from you, right?"
+    } ]
+  }, {
+    "tStartMs": 2441980,
+    "dDurationMs": 3187,
+    "segs": [ {
+      "utf8": "And you want those folks who\nare going to be your evangelists,"
+    } ]
+  }, {
+    "tStartMs": 2445167,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "who love your product, everywhere they go,\nthey going to find a way to use you,"
+    } ]
+  }, {
+    "tStartMs": 2449307,
+    "dDurationMs": 1673,
+    "segs": [ {
+      "utf8": "because they like it, right?"
+    } ]
+  }, {
+    "tStartMs": 2450980,
+    "dDurationMs": 2805,
+    "segs": [ {
+      "utf8": "And that's really important,\nand that played a big part for"
+    } ]
+  }, {
+    "tStartMs": 2453785,
+    "dDurationMs": 3815,
+    "segs": [ {
+      "utf8": "some of our regular customers going to\ndifferent companies, bringing us there."
+    } ]
+  }, {
+    "tStartMs": 2457600,
+    "dDurationMs": 1572,
+    "segs": [ {
+      "utf8": "And then you also get the referrals,"
+    } ]
+  }, {
+    "tStartMs": 2459172,
+    "dDurationMs": 2698,
+    "segs": [ {
+      "utf8": "especially what you want to do is\nyou want to create word of mouth."
+    } ]
+  }, {
+    "tStartMs": 2461870,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "And we've found this to be very\nsuccessful at conferences, right?"
+    } ]
+  }, {
+    "tStartMs": 2464950,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "Where we already have a good\nfoundational layer of companies."
+    } ]
+  }, {
+    "tStartMs": 2468370,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "So for us, Fintech and\nthe lending space is a big one, right?"
+    } ]
+  }, {
+    "tStartMs": 2471600,
+    "dDurationMs": 2130,
+    "segs": [ {
+      "utf8": "So we're going out, we're at LendIt,"
+    } ]
+  }, {
+    "tStartMs": 2473730,
+    "dDurationMs": 2645,
+    "segs": [ {
+      "utf8": "and our customers will\nbring their friends over."
+    } ]
+  }, {
+    "tStartMs": 2476375,
+    "dDurationMs": 2135,
+    "segs": [ {
+      "utf8": "For our booth, well yeah,\nthese guys are great, right?"
+    } ]
+  }, {
+    "tStartMs": 2478510,
+    "dDurationMs": 3154,
+    "segs": [ {
+      "utf8": "And there's nothing like a positive\nreferral for all from someone who is"
+    } ]
+  }, {
+    "tStartMs": 2481664,
+    "dDurationMs": 3326,
+    "segs": [ {
+      "utf8": "existing customer to somebody else\nthat's doing something very similar."
+    } ]
+  }, {
+    "tStartMs": 2484990,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "And that is part of the reason\nwhy we go every single year."
+    } ]
+  }, {
+    "tStartMs": 2488060,
+    "dDurationMs": 2870,
+    "segs": [ {
+      "utf8": "And we sit there, we smile, we host,\ncustomer appreciative of that."
+    } ]
+  }, {
+    "tStartMs": 2490930,
+    "dDurationMs": 3640,
+    "segs": [ {
+      "utf8": "And eventually we'd love to get to\nthe point where we can do like a Lob Con,"
+    } ]
+  }, {
+    "tStartMs": 2494570,
+    "dDurationMs": 1550,
+    "segs": [ {
+      "utf8": "get a bunch of folks together."
+    } ]
+  }, {
+    "tStartMs": 2496120,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "\u003e\u003e You may be ready already, actually."
+    } ]
+  }, {
+    "tStartMs": 2497430,
+    "dDurationMs": 1074,
+    "segs": [ {
+      "utf8": "I think, right?"
+    } ]
+  }, {
+    "tStartMs": 2498504,
+    "dDurationMs": 853,
+    "segs": [ {
+      "utf8": "You may be ready."
+    } ]
+  }, {
+    "tStartMs": 2499357,
+    "dDurationMs": 1492,
+    "segs": [ {
+      "utf8": "All right.\nWe'll keep going on this, but"
+    } ]
+  }, {
+    "tStartMs": 2500849,
+    "dDurationMs": 1016,
+    "segs": [ {
+      "utf8": "let's take some questions."
+    } ]
+  }, {
+    "tStartMs": 2501865,
+    "dDurationMs": 3153,
+    "segs": [ {
+      "utf8": "Anyone got any great questions for\nthe panel?"
+    } ]
+  }, {
+    "tStartMs": 2505018,
+    "dDurationMs": 4954,
+    "segs": [ {
+      "utf8": "\u003e\u003e I was thinking what was one past\nexperience that you think helped"
+    } ]
+  }, {
+    "tStartMs": 2509972,
+    "dDurationMs": 3588,
+    "segs": [ {
+      "utf8": "you the most while\nstarting your own company?"
+    } ]
+  }, {
+    "tStartMs": 2514950,
+    "dDurationMs": 1150,
+    "segs": [ {
+      "utf8": "\u003e\u003e Jason, can you repeat the question?"
+    } ]
+  }, {
+    "tStartMs": 2516100,
+    "dDurationMs": 1635,
+    "segs": [ {
+      "utf8": "\u003e\u003e I can."
+    } ]
+  }, {
+    "tStartMs": 2517735,
+    "dDurationMs": 2149,
+    "segs": [ {
+      "utf8": "\u003e\u003e The question was what was one- You're,\nsure right."
+    } ]
+  }, {
+    "tStartMs": 2519884,
+    "dDurationMs": 1616,
+    "segs": [ {
+      "utf8": "I like redundancy."
+    } ]
+  }, {
+    "tStartMs": 2521500,
+    "dDurationMs": 1313,
+    "segs": [ {
+      "utf8": "I worry."
+    } ]
+  }, {
+    "tStartMs": 2522813,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "I like five nines of uptime."
+    } ]
+  }, {
+    "tStartMs": 2525383,
+    "dDurationMs": 3264,
+    "segs": [ {
+      "utf8": "What was one experience prior to starting\nyour company that actually helped"
+    } ]
+  }, {
+    "tStartMs": 2528647,
+    "dDurationMs": 1122,
+    "segs": [ {
+      "utf8": "you get it off the ground?"
+    } ]
+  }, {
+    "tStartMs": 2529769,
+    "dDurationMs": 4373,
+    "segs": [ {
+      "utf8": "\u003e\u003e So two of the five co-founders of\nPlangrid had built buildings before, and"
+    } ]
+  }, {
+    "tStartMs": 2534142,
+    "dDurationMs": 2408,
+    "segs": [ {
+      "utf8": "the other three were building software."
+    } ]
+  }, {
+    "tStartMs": 2537910,
+    "dDurationMs": 5626,
+    "segs": [ {
+      "utf8": "Just our ability to rally resources and\npeople, and build something together,"
+    } ]
+  }, {
+    "tStartMs": 2543536,
+    "dDurationMs": 5144,
+    "segs": [ {
+      "utf8": "the ability to work together really\nhelped us work in a startup together."
+    } ]
+  }, {
+    "tStartMs": 2548680,
+    "dDurationMs": 1800,
+    "segs": [ {
+      "utf8": "It just feels like\nthe medium's changed for me."
+    } ]
+  }, {
+    "tStartMs": 2550480,
+    "dDurationMs": 7430,
+    "segs": [ {
+      "utf8": "Instead of concrete and brick,\nit's people in code and more people."
+    } ]
+  }, {
+    "tStartMs": 2557910,
+    "dDurationMs": 2450,
+    "segs": [ {
+      "utf8": "\u003e\u003e Do you think you can penetrate\nthe industry with no domain expertise?"
+    } ]
+  }, {
+    "tStartMs": 2560360,
+    "dDurationMs": 3320,
+    "segs": [ {
+      "utf8": "I mean, I am sure it's been done, but\nwhat's your learning on domain expertise?"
+    } ]
+  }, {
+    "tStartMs": 2564990,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think it's possible."
+    } ]
+  }, {
+    "tStartMs": 2566970,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "You just have to become an expert fast,\nso somehow you have to compensate for it."
+    } ]
+  }, {
+    "tStartMs": 2571940,
+    "dDurationMs": 1400,
+    "segs": [ {
+      "utf8": "\u003e\u003e I can comment on that one a little bit."
+    } ]
+  }, {
+    "tStartMs": 2573340,
+    "dDurationMs": 2115,
+    "segs": [ {
+      "utf8": "I didn't have any domain\nexpertise in mail,"
+    } ]
+  }, {
+    "tStartMs": 2575455,
+    "dDurationMs": 2791,
+    "segs": [ {
+      "utf8": "I don't think a ton of people\nhad domain expertise in mail."
+    } ]
+  }, {
+    "tStartMs": 2578246,
+    "dDurationMs": 2529,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I am an expert now, though, and"
+    } ]
+  }, {
+    "tStartMs": 2580775,
+    "dDurationMs": 2345,
+    "segs": [ {
+      "utf8": "certainly that's something I've learned."
+    } ]
+  }, {
+    "tStartMs": 2583120,
+    "dDurationMs": 2690,
+    "segs": [ {
+      "utf8": "But for me past experience, right?"
+    } ]
+  }, {
+    "tStartMs": 2585810,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "I came out of college I went to Microsoft."
+    } ]
+  }, {
+    "tStartMs": 2587920,
+    "dDurationMs": 3095,
+    "segs": [ {
+      "utf8": "And this is like the last place in\nthe world you'll expect to send mail and"
+    } ]
+  }, {
+    "tStartMs": 2591015,
+    "dDurationMs": 1425,
+    "segs": [ {
+      "utf8": "have it be effective."
+    } ]
+  }, {
+    "tStartMs": 2592440,
+    "dDurationMs": 4948,
+    "segs": [ {
+      "utf8": "One of the projects I worked on there, we\nfollow multiple different privacy reasons,"
+    } ]
+  }, {
+    "tStartMs": 2597388,
+    "dDurationMs": 1977,
+    "segs": [ {
+      "utf8": "like we're not allowed to email."
+    } ]
+  }, {
+    "tStartMs": 2599365,
+    "dDurationMs": 4132,
+    "segs": [ {
+      "utf8": "We couldn't do it through the channel for\nanother couple of reasons, and my only"
+    } ]
+  }, {
+    "tStartMs": 2603497,
+    "dDurationMs": 4377,
+    "segs": [ {
+      "utf8": "option was either calling everybody which\ndidn't seem very feasible at the time, or"
+    } ]
+  }, {
+    "tStartMs": 2607874,
+    "dDurationMs": 2606,
+    "segs": [ {
+      "utf8": "sending people these nice little kits."
+    } ]
+  }, {
+    "tStartMs": 2610480,
+    "dDurationMs": 3287,
+    "segs": [ {
+      "utf8": "And it turns out like the best performing\nthing was mail, and I ended up"
+    } ]
+  }, {
+    "tStartMs": 2613767,
+    "dDurationMs": 3858,
+    "segs": [ {
+      "utf8": "spending three months in hundreds of\nthousands of dollars, it's a huge budget."
+    } ]
+  }, {
+    "tStartMs": 2617625,
+    "dDurationMs": 4274,
+    "segs": [ {
+      "utf8": "So working on this, and realizing that\nthis is something like people actually do,"
+    } ]
+  }, {
+    "tStartMs": 2621899,
+    "dDurationMs": 3221,
+    "segs": [ {
+      "utf8": "and companies like Microsoft\ndo everyday and it works."
+    } ]
+  }, {
+    "tStartMs": 2625120,
+    "dDurationMs": 2580,
+    "segs": [ {
+      "utf8": "But it's really hard and it's ancient."
+    } ]
+  }, {
+    "tStartMs": 2627700,
+    "dDurationMs": 4151,
+    "segs": [ {
+      "utf8": "We had people suggesting us,\nlike automation, paying tens of thousand"
+    } ]
+  }, {
+    "tStartMs": 2631851,
+    "dDurationMs": 4789,
+    "segs": [ {
+      "utf8": "dollars for implementation to get an FTP\nfolder that we drop an Excel file into."
+    } ]
+  }, {
+    "tStartMs": 2636640,
+    "dDurationMs": 3209,
+    "segs": [ {
+      "utf8": "And it seems sort of ridiculous but\nI was part of the inspiration for"
+    } ]
+  }, {
+    "tStartMs": 2639849,
+    "dDurationMs": 1501,
+    "segs": [ {
+      "utf8": "how we started working in Lob."
+    } ]
+  }, {
+    "tStartMs": 2643562,
+    "dDurationMs": 978,
+    "segs": [ {
+      "utf8": "\u003e\u003e Go ahead."
+    } ]
+  }, {
+    "tStartMs": 2644540,
+    "dDurationMs": 3747,
+    "segs": [ {
+      "utf8": "\u003e\u003e What are your thoughts about big\ncompanies who can offer a competing"
+    } ]
+  }, {
+    "tStartMs": 2648287,
+    "dDurationMs": 4283,
+    "segs": [ {
+      "utf8": "service or product that can damage\ntheir operations expertise like Amazon?"
+    } ]
+  }, {
+    "tStartMs": 2653886,
+    "dDurationMs": 4614,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, or let's how do you deal with\nbig companies that can do it all, right?"
+    } ]
+  }, {
+    "tStartMs": 2658500,
+    "dDurationMs": 893,
+    "segs": [ {
+      "utf8": "How do you deal with that situation?"
+    } ]
+  }, {
+    "tStartMs": 2659393,
+    "dDurationMs": 815,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure, yes."
+    } ]
+  }, {
+    "tStartMs": 2660208,
+    "dDurationMs": 2805,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I think there's probably,"
+    } ]
+  }, {
+    "tStartMs": 2663013,
+    "dDurationMs": 3747,
+    "segs": [ {
+      "utf8": "there's a generic answer that's true for\nevery business, and then there's for"
+    } ]
+  }, {
+    "tStartMs": 2666760,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "every startup, and then there is\nmaybe some domain specific answers."
+    } ]
+  }, {
+    "tStartMs": 2670050,
+    "dDurationMs": 3609,
+    "segs": [ {
+      "utf8": "I think, personally I think\nsomething that's true for"
+    } ]
+  }, {
+    "tStartMs": 2673659,
+    "dDurationMs": 3551,
+    "segs": [ {
+      "utf8": "all startups is that you have focus and\nyou have speed."
+    } ]
+  }, {
+    "tStartMs": 2677210,
+    "dDurationMs": 3805,
+    "segs": [ {
+      "utf8": "And I had never worked at\na large company before, so"
+    } ]
+  }, {
+    "tStartMs": 2681015,
+    "dDurationMs": 6225,
+    "segs": [ {
+      "utf8": "I did not appreciate exactly the advantage\nwe have as a smaller company."
+    } ]
+  }, {
+    "tStartMs": 2687240,
+    "dDurationMs": 2461,
+    "segs": [ {
+      "utf8": "But now that we're growing a little bit,"
+    } ]
+  }, {
+    "tStartMs": 2689701,
+    "dDurationMs": 2754,
+    "segs": [ {
+      "utf8": "I can already tell what\nhappens when you grow."
+    } ]
+  }, {
+    "tStartMs": 2692455,
+    "dDurationMs": 1393,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e And so"
+    } ]
+  }, {
+    "tStartMs": 2693848,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "the goal really is to take advantage\nof our small size while we're small,"
+    } ]
+  }, {
+    "tStartMs": 2698048,
+    "dDurationMs": 2722,
+    "segs": [ {
+      "utf8": "faster than we accumulate\nproblems as we grow."
+    } ]
+  }, {
+    "tStartMs": 2700770,
+    "dDurationMs": 4858,
+    "segs": [ {
+      "utf8": "When you're big and you have a successful\nbusiness, everyone working there,"
+    } ]
+  }, {
+    "tStartMs": 2705628,
+    "dDurationMs": 2602,
+    "segs": [ {
+      "utf8": "the majority of people working there."
+    } ]
+  }, {
+    "tStartMs": 2708230,
+    "dDurationMs": 3975,
+    "segs": [ {
+      "utf8": "First of all we're not there at the time\nwhen the business became successful, so"
+    } ]
+  }, {
+    "tStartMs": 2712205,
+    "dDurationMs": 3935,
+    "segs": [ {
+      "utf8": "they all, it's long forgotten how they\nbecame successful in the first place."
+    } ]
+  }, {
+    "tStartMs": 2716140,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "They're administrating\nan existing cash cow."
+    } ]
+  }, {
+    "tStartMs": 2720040,
+    "dDurationMs": 3680,
+    "segs": [ {
+      "utf8": "And so there's a completely kind of\npeople, generally speaking, right?"
+    } ]
+  }, {
+    "tStartMs": 2723720,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "Except maybe the very top."
+    } ]
+  }, {
+    "tStartMs": 2724910,
+    "dDurationMs": 2882,
+    "segs": [ {
+      "utf8": "You got a few VPs there,\nthe original guy who did it and"
+    } ]
+  }, {
+    "tStartMs": 2727792,
+    "dDurationMs": 1742,
+    "segs": [ {
+      "utf8": "then he's running something."
+    } ]
+  }, {
+    "tStartMs": 2729534,
+    "dDurationMs": 3616,
+    "segs": [ {
+      "utf8": "But usually these\nare people who at a large,"
+    } ]
+  }, {
+    "tStartMs": 2733150,
+    "dDurationMs": 5085,
+    "segs": [ {
+      "utf8": "your average large company,\nthey're not united as one group"
+    } ]
+  }, {
+    "tStartMs": 2738235,
+    "dDurationMs": 5530,
+    "segs": [ {
+      "utf8": "to make that company succeed\nagainst outside threats like you."
+    } ]
+  }, {
+    "tStartMs": 2743765,
+    "dDurationMs": 4925,
+    "segs": [ {
+      "utf8": "They are focused usually on their career,\nare they going to get promoted?"
+    } ]
+  }, {
+    "tStartMs": 2748690,
+    "dDurationMs": 1690,
+    "segs": [ {
+      "utf8": "Are they going to get\nmore people under them?"
+    } ]
+  }, {
+    "tStartMs": 2752210,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "It's inside facing rather\nthan outside facing."
+    } ]
+  }, {
+    "tStartMs": 2755240,
+    "dDurationMs": 2530,
+    "segs": [ {
+      "utf8": "And most large companies are like that."
+    } ]
+  }, {
+    "tStartMs": 2757770,
+    "dDurationMs": 4485,
+    "segs": [ {
+      "utf8": "And that's an advantage,\nbecause they're not looking for threats."
+    } ]
+  }, {
+    "tStartMs": 2762255,
+    "dDurationMs": 2115,
+    "segs": [ {
+      "utf8": "The other advantage is focus."
+    } ]
+  }, {
+    "tStartMs": 2764370,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "Large companies tend to\nbe doing a lot of things."
+    } ]
+  }, {
+    "tStartMs": 2766700,
+    "dDurationMs": 4387,
+    "segs": [ {
+      "utf8": "And when you're competing with a company\nthat has 10,000 people and you have ten,"
+    } ]
+  }, {
+    "tStartMs": 2771087,
+    "dDurationMs": 1593,
+    "segs": [ {
+      "utf8": "it might seem really daunting."
+    } ]
+  }, {
+    "tStartMs": 2772680,
+    "dDurationMs": 4953,
+    "segs": [ {
+      "utf8": "But the particular parts of that company\nthat is actually competing with you, for"
+    } ]
+  }, {
+    "tStartMs": 2777633,
+    "dDurationMs": 2317,
+    "segs": [ {
+      "utf8": "all you know might also be ten people."
+    } ]
+  }, {
+    "tStartMs": 2779950,
+    "dDurationMs": 3466,
+    "segs": [ {
+      "utf8": "And they might be underfunded, they might\nbe on the wrong side of the big boss who"
+    } ]
+  }, {
+    "tStartMs": 2783416,
+    "dDurationMs": 2204,
+    "segs": [ {
+      "utf8": "just doesn't care about their product."
+    } ]
+  }, {
+    "tStartMs": 2785620,
+    "dDurationMs": 4097,
+    "segs": [ {
+      "utf8": "And over time, as you start competing,\nyou'll find out which ones are serious"
+    } ]
+  }, {
+    "tStartMs": 2789717,
+    "dDurationMs": 2703,
+    "segs": [ {
+      "utf8": "threats and\nwhich ones are basically to be ignored."
+    } ]
+  }, {
+    "tStartMs": 2792420,
+    "dDurationMs": 1450,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's hard to tell from the outside."
+    } ]
+  }, {
+    "tStartMs": 2793870,
+    "dDurationMs": 4553,
+    "segs": [ {
+      "utf8": "\u003e\u003e Hard to tell but as you start becoming\nan expert, and you talk to customers,"
+    } ]
+  }, {
+    "tStartMs": 2798423,
+    "dDurationMs": 1577,
+    "segs": [ {
+      "utf8": "I mean it's pretty easy."
+    } ]
+  }, {
+    "tStartMs": 2800000,
+    "dDurationMs": 3324,
+    "segs": [ {
+      "utf8": "Customers are going to say well I'm\nthinking about you and these other two,"
+    } ]
+  }, {
+    "tStartMs": 2803324,
+    "dDurationMs": 766,
+    "segs": [ {
+      "utf8": "three things."
+    } ]
+  }, {
+    "tStartMs": 2804090,
+    "dDurationMs": 3865,
+    "segs": [ {
+      "utf8": "And some names are going to come up a lot,\nand some of them will be other startups,"
+    } ]
+  }, {
+    "tStartMs": 2807955,
+    "dDurationMs": 3885,
+    "segs": [ {
+      "utf8": "some of them will be other big companies,\nand then you narrow down your focus."
+    } ]
+  }, {
+    "tStartMs": 2811840,
+    "dDurationMs": 4258,
+    "segs": [ {
+      "utf8": "And you figure out okay, what makes that\nbig company smarter than the others?"
+    } ]
+  }, {
+    "tStartMs": 2816098,
+    "dDurationMs": 3822,
+    "segs": [ {
+      "utf8": "But you can break down the problem,\nbasically."
+    } ]
+  }, {
+    "tStartMs": 2821910,
+    "dDurationMs": 580,
+    "segs": [ {
+      "utf8": "\u003e\u003e Go ahead."
+    } ]
+  }, {
+    "tStartMs": 2822490,
+    "dDurationMs": 3493,
+    "segs": [ {
+      "utf8": "\u003e\u003e What do you think the biggest factors\nthat lead customers to tell other"
+    } ]
+  }, {
+    "tStartMs": 2825983,
+    "dDurationMs": 1607,
+    "segs": [ {
+      "utf8": "customers about your product?"
+    } ]
+  }, {
+    "tStartMs": 2827590,
+    "dDurationMs": 1463,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's the magic question,"
+    } ]
+  }, {
+    "tStartMs": 2829053,
+    "dDurationMs": 3577,
+    "segs": [ {
+      "utf8": "what do you think the biggest factors\nare that create this word of mouth?"
+    } ]
+  }, {
+    "tStartMs": 2832630,
+    "dDurationMs": 2500,
+    "segs": [ {
+      "utf8": "They get other customers to refer you out."
+    } ]
+  }, {
+    "tStartMs": 2835130,
+    "dDurationMs": 1537,
+    "segs": [ {
+      "utf8": "What can you point to specifically?"
+    } ]
+  }, {
+    "tStartMs": 2836667,
+    "dDurationMs": 6573,
+    "segs": [ {
+      "utf8": "\u003e\u003e I mean the short answer is good\nproduct, something that saves them time."
+    } ]
+  }, {
+    "tStartMs": 2843240,
+    "dDurationMs": 2358,
+    "segs": [ {
+      "utf8": "At the end of the day\nthat's all we care about,"
+    } ]
+  }, {
+    "tStartMs": 2845598,
+    "dDurationMs": 3402,
+    "segs": [ {
+      "utf8": "we've got this one precious\nthing that we don't get more of."
+    } ]
+  }, {
+    "tStartMs": 2849000,
+    "dDurationMs": 3651,
+    "segs": [ {
+      "utf8": "And because PlanGrid absolutely\nsaves our users time,"
+    } ]
+  }, {
+    "tStartMs": 2852651,
+    "dDurationMs": 2649,
+    "segs": [ {
+      "utf8": "it's why they've told everyone else."
+    } ]
+  }, {
+    "tStartMs": 2855300,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "\u003e\u003e But\nlet me just buried in that question."
+    } ]
+  }, {
+    "tStartMs": 2857320,
+    "dDurationMs": 3520,
+    "segs": [ {
+      "utf8": "So you had the great story of\nthe customer that left, the three X,"
+    } ]
+  }, {
+    "tStartMs": 2860840,
+    "dDurationMs": 1630,
+    "segs": [ {
+      "utf8": "that's a great story."
+    } ]
+  }, {
+    "tStartMs": 2862470,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "But in B2B it's hard for\nthat to happen in three weeks, right?"
+    } ]
+  }, {
+    "tStartMs": 2865690,
+    "dDurationMs": 1492,
+    "segs": [ {
+      "utf8": "How long did that take to get that,"
+    } ]
+  }, {
+    "tStartMs": 2867182,
+    "dDurationMs": 2738,
+    "segs": [ {
+      "utf8": "there's three customers out of\nthat first grade experience?"
+    } ]
+  }, {
+    "tStartMs": 2869920,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, I think the first thing I\nrealized is customers aren't going to just"
+    } ]
+  }, {
+    "tStartMs": 2873287,
+    "dDurationMs": 2053,
+    "segs": [ {
+      "utf8": "all of a sudden start\nreferring them to you."
+    } ]
+  }, {
+    "tStartMs": 2875340,
+    "dDurationMs": 2410,
+    "segs": [ {
+      "utf8": "They want to build a relationship and\ntrust you."
+    } ]
+  }, {
+    "tStartMs": 2877750,
+    "dDurationMs": 3878,
+    "segs": [ {
+      "utf8": "And the only reason why that happened is\nbecause the first year It went from this"
+    } ]
+  }, {
+    "tStartMs": 2881628,
+    "dDurationMs": 3173,
+    "segs": [ {
+      "utf8": "particular individual,\nlike start off as a very, very small,"
+    } ]
+  }, {
+    "tStartMs": 2884801,
+    "dDurationMs": 3467,
+    "segs": [ {
+      "utf8": "like couple of $1,000 a month customer and\ngrew to be like 50,"
+    } ]
+  }, {
+    "tStartMs": 2888268,
+    "dDurationMs": 4622,
+    "segs": [ {
+      "utf8": "$60,000 a month customer, very,\nvery large in a short period of time."
+    } ]
+  }, {
+    "tStartMs": 2892890,
+    "dDurationMs": 3442,
+    "segs": [ {
+      "utf8": "And we did a lot, like in a lot of things,\nwe are very transparent,"
+    } ]
+  }, {
+    "tStartMs": 2896332,
+    "dDurationMs": 4018,
+    "segs": [ {
+      "utf8": "like hey, we can't get this done in\nthis time frame, here's what we can do."
+    } ]
+  }, {
+    "tStartMs": 2900350,
+    "dDurationMs": 4340,
+    "segs": [ {
+      "utf8": "I had a cellphone number we\nfrequently text when things go wrong."
+    } ]
+  }, {
+    "tStartMs": 2904690,
+    "dDurationMs": 2548,
+    "segs": [ {
+      "utf8": "And for us, I think the biggest\nreason why he actually went and"
+    } ]
+  }, {
+    "tStartMs": 2907238,
+    "dDurationMs": 3234,
+    "segs": [ {
+      "utf8": "referred us is because of how we handled\nthings when things didn't go the way we"
+    } ]
+  }, {
+    "tStartMs": 2910472,
+    "dDurationMs": 788,
+    "segs": [ {
+      "utf8": "planned, right?"
+    } ]
+  }, {
+    "tStartMs": 2911260,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "Everybody wants projects to go perfectly,\nlaunch on time."
+    } ]
+  }, {
+    "tStartMs": 2915610,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "And the reality is it doesn't\nalways happen that way."
+    } ]
+  }, {
+    "tStartMs": 2918270,
+    "dDurationMs": 3631,
+    "segs": [ {
+      "utf8": "And sometimes there's factors out of your\ncontrol, but I think the way that we"
+    } ]
+  }, {
+    "tStartMs": 2921901,
+    "dDurationMs": 3699,
+    "segs": [ {
+      "utf8": "handle ourselves when things didn't go\nplanned was a huge vote in confidence."
+    } ]
+  }, {
+    "tStartMs": 2925600,
+    "dDurationMs": 3780,
+    "segs": [ {
+      "utf8": "That this is a company that we can trust\nbecause we were watching people scramble."
+    } ]
+  }, {
+    "tStartMs": 2929380,
+    "dDurationMs": 2127,
+    "segs": [ {
+      "utf8": "And I remember there is once instance,"
+    } ]
+  }, {
+    "tStartMs": 2931507,
+    "dDurationMs": 4363,
+    "segs": [ {
+      "utf8": "around Christmas some deliveries\ndidn't happen for key customers."
+    } ]
+  }, {
+    "tStartMs": 2935870,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "We went out and drove out, and\njust delivered it, because I was yeah,"
+    } ]
+  }, {
+    "tStartMs": 2938700,
+    "dDurationMs": 3260,
+    "segs": [ {
+      "utf8": "the guy's down the street is not a big\ndeal, we'll just go and get it done."
+    } ]
+  }, {
+    "tStartMs": 2941960,
+    "dDurationMs": 1100,
+    "segs": [ {
+      "utf8": "And he was hugely appreciative."
+    } ]
+  }, {
+    "tStartMs": 2943060,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "I know it was a small thing, right?"
+    } ]
+  }, {
+    "tStartMs": 2944630,
+    "dDurationMs": 2482,
+    "segs": [ {
+      "utf8": "And it was a very small\ncampaign that he was doing."
+    } ]
+  }, {
+    "tStartMs": 2947112,
+    "dDurationMs": 4422,
+    "segs": [ {
+      "utf8": "But stories like that that he clings on\nto, when he goes to a new company, and so"
+    } ]
+  }, {
+    "tStartMs": 2951534,
+    "dDurationMs": 4156,
+    "segs": [ {
+      "utf8": "the reason I worked with these guys is\nbecause they did all this for us, right?"
+    } ]
+  }, {
+    "tStartMs": 2955690,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "And when things were not going well, they\nstill stepped up and did the right thing."
+    } ]
+  }, {
+    "tStartMs": 2959650,
+    "dDurationMs": 1680,
+    "segs": [ {
+      "utf8": "And that's why they love us today."
+    } ]
+  }, {
+    "tStartMs": 2961330,
+    "dDurationMs": 1755,
+    "segs": [ {
+      "utf8": "But I think it starts with\nhaving your product, right?"
+    } ]
+  }, {
+    "tStartMs": 2963085,
+    "dDurationMs": 1675,
+    "segs": [ {
+      "utf8": "\u003e\u003e Mm-hm.\n\u003e\u003e If your product's not good,"
+    } ]
+  }, {
+    "tStartMs": 2964760,
+    "dDurationMs": 3140,
+    "segs": [ {
+      "utf8": "no matter what you do for the customer,\nhe's probably not going to take you."
+    } ]
+  }, {
+    "tStartMs": 2967900,
+    "dDurationMs": 2514,
+    "segs": [ {
+      "utf8": "Because then he is\nputting his job at risk."
+    } ]
+  }, {
+    "tStartMs": 2970414,
+    "dDurationMs": 813,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 2971227,
+    "dDurationMs": 609,
+    "segs": [ {
+      "utf8": "\u003e\u003e You should wrap up right there."
+    } ]
+  }, {
+    "tStartMs": 2971836,
+    "dDurationMs": 911,
+    "segs": [ {
+      "utf8": "\u003e\u003e Wrap up right there?"
+    } ]
+  }, {
+    "tStartMs": 2972747,
+    "dDurationMs": 1056,
+    "segs": [ {
+      "utf8": "All right, let's thank the panel."
+    } ]
+  }, {
+    "tStartMs": 2973803,
+    "dDurationMs": 713,
+    "segs": [ {
+      "utf8": "This was great."
+    } ]
+  }, {
+    "tStartMs": 2974516,
+    "dDurationMs": 1098,
+    "segs": [ {
+      "utf8": "Thank you everybody."
+    } ]
+  }, {
+    "tStartMs": 2975614,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]"
+    } ]
+  } ]
+}

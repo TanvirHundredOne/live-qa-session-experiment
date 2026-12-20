@@ -1,0 +1,5155 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  } ],
+  "wpWinPositions": [ {
+  
+  } ],
+  "events": [ {
+    "tStartMs": 10971,
+    "dDurationMs": 6053,
+    "segs": [ {
+      "utf8": "So this is going to be the first of four\nlectures on how to build a great product."
+    } ]
+  }, {
+    "tStartMs": 17024,
+    "dDurationMs": 3311,
+    "segs": [ {
+      "utf8": "I apologize because none of the people\nhere today can speak to that topic."
+    } ]
+  }, {
+    "tStartMs": 20335,
+    "dDurationMs": 3235,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e [LAUGH] My name is Michael."
+    } ]
+  }, {
+    "tStartMs": 24830,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "I'm the CEO of YC and\nhelp run the batch and"
+    } ]
+  }, {
+    "tStartMs": 29290,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "program as most of you\nunderstand YC to be."
+    } ]
+  }, {
+    "tStartMs": 32690,
+    "dDurationMs": 4030,
+    "segs": [ {
+      "utf8": "This here is Steve who's\nthe co-founder and CEO of Reddit."
+    } ]
+  }, {
+    "tStartMs": 36720,
+    "dDurationMs": 5131,
+    "segs": [ {
+      "utf8": "And there's Emmet who's cofounder and\nCEO of Twitch."
+    } ]
+  }, {
+    "tStartMs": 41851,
+    "dDurationMs": 4603,
+    "segs": [ {
+      "utf8": "Can you guys introduce yourselves\nin a couple of seconds?"
+    } ]
+  }, {
+    "tStartMs": 46454,
+    "dDurationMs": 2241,
+    "segs": [ {
+      "utf8": "\u003e\u003e You just did but I can do it again."
+    } ]
+  }, {
+    "tStartMs": 48695,
+    "dDurationMs": 3525,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e And Steve, yeah co-founder and"
+    } ]
+  }, {
+    "tStartMs": 52220,
+    "dDurationMs": 909,
+    "segs": [ {
+      "utf8": "CEO of Reddit."
+    } ]
+  }, {
+    "tStartMs": 53129,
+    "dDurationMs": 2618,
+    "segs": [ {
+      "utf8": "I study computer science."
+    } ]
+  }, {
+    "tStartMs": 55747,
+    "dDurationMs": 3273,
+    "segs": [ {
+      "utf8": "I graduated from UVA in 2005."
+    } ]
+  }, {
+    "tStartMs": 59020,
+    "dDurationMs": 3845,
+    "segs": [ {
+      "utf8": "I was at Reddit for five years,\nI left for five years."
+    } ]
+  }, {
+    "tStartMs": 62865,
+    "dDurationMs": 4058,
+    "segs": [ {
+      "utf8": "I've been back for\nabout a year and a half."
+    } ]
+  }, {
+    "tStartMs": 66923,
+    "dDurationMs": 5972,
+    "segs": [ {
+      "utf8": "\u003e\u003e My name is Emmet I graduated\nfrom Yale computer science in 2005."
+    } ]
+  }, {
+    "tStartMs": 72895,
+    "dDurationMs": 4569,
+    "segs": [ {
+      "utf8": "I started my first company\nright out of college."
+    } ]
+  }, {
+    "tStartMs": 77464,
+    "dDurationMs": 3658,
+    "segs": [ {
+      "utf8": "We made a bad copy of Google calendar\nbefore Google calendar existed."
+    } ]
+  }, {
+    "tStartMs": 81122,
+    "dDurationMs": 2557,
+    "segs": [ {
+      "utf8": "And-\n\u003e\u003e Google calendar"
+    } ]
+  }, {
+    "tStartMs": 83679,
+    "dDurationMs": 2202,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, that's right, and"
+    } ]
+  }, {
+    "tStartMs": 85881,
+    "dDurationMs": 4979,
+    "segs": [ {
+      "utf8": "then we started Justin TV which\nis the company that one turn and"
+    } ]
+  }, {
+    "tStartMs": 90860,
+    "dDurationMs": 4504,
+    "segs": [ {
+      "utf8": "so I've been doing,\nbasically continuously employed"
+    } ]
+  }, {
+    "tStartMs": 95364,
+    "dDurationMs": 4738,
+    "segs": [ {
+      "utf8": "working on that since 2006\n\u003e\u003e And"
+    } ]
+  }, {
+    "tStartMs": 100102,
+    "dDurationMs": 4724,
+    "segs": [ {
+      "utf8": "then can you just, each of you guys say\nwhatever the KPI you guys track for"
+    } ]
+  }, {
+    "tStartMs": 104826,
+    "dDurationMs": 2883,
+    "segs": [ {
+      "utf8": "the business and approximately what it is?"
+    } ]
+  }, {
+    "tStartMs": 107709,
+    "dDurationMs": 3848,
+    "segs": [ {
+      "utf8": "Just to give folks a sense\nof why you guys might be"
+    } ]
+  }, {
+    "tStartMs": 111557,
+    "dDurationMs": 3092,
+    "segs": [ {
+      "utf8": "experts at building great products."
+    } ]
+  }, {
+    "tStartMs": 114649,
+    "dDurationMs": 3748,
+    "segs": [ {
+      "utf8": "\u003e\u003e [COUGH] One of our more shareable\nones is monthly active users and"
+    } ]
+  }, {
+    "tStartMs": 118397,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "we hit 300 million last month."
+    } ]
+  }, {
+    "tStartMs": 120457,
+    "dDurationMs": 514,
+    "segs": [ {
+      "utf8": "\u003e\u003e Nice.\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 120971,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's a good number."
+    } ]
+  }, {
+    "tStartMs": 123691,
+    "dDurationMs": 4186,
+    "segs": [ {
+      "utf8": "\u003e\u003e Our primary metric that we care about\nis a metric called minutes watched,"
+    } ]
+  }, {
+    "tStartMs": 127877,
+    "dDurationMs": 4062,
+    "segs": [ {
+      "utf8": "the number of minutes of video that\nare consumed every month on Twitch."
+    } ]
+  }, {
+    "tStartMs": 131939,
+    "dDurationMs": 4479,
+    "segs": [ {
+      "utf8": "And we just crossed 30 billion minutes."
+    } ]
+  }, {
+    "tStartMs": 136418,
+    "dDurationMs": 2179,
+    "segs": [ {
+      "utf8": "This year for the first timers."
+    } ]
+  }, {
+    "tStartMs": 138597,
+    "dDurationMs": 586,
+    "segs": [ {
+      "utf8": "This is very exciting."
+    } ]
+  }, {
+    "tStartMs": 139183,
+    "dDurationMs": 1922,
+    "segs": [ {
+      "utf8": "\u003e\u003e Total?\n\u003e\u003e No, per month."
+    } ]
+  }, {
+    "tStartMs": 141105,
+    "dDurationMs": 1179,
+    "segs": [ {
+      "utf8": "\u003e\u003e Jesus."
+    } ]
+  }, {
+    "tStartMs": 142284,
+    "dDurationMs": 955,
+    "segs": [ {
+      "utf8": "\u003e\u003e [INAUDIBLE]\n\u003e\u003e So"
+    } ]
+  }, {
+    "tStartMs": 143239,
+    "dDurationMs": 4268,
+    "segs": [ {
+      "utf8": "that's the main thing we\nlook at rather than uniques."
+    } ]
+  }, {
+    "tStartMs": 147507,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "\u003e\u003e So, what we're going to do for"
+    } ]
+  }, {
+    "tStartMs": 149547,
+    "dDurationMs": 5102,
+    "segs": [ {
+      "utf8": "you guys today is I have about 12\nquestions I'm going to ask these guys."
+    } ]
+  }, {
+    "tStartMs": 154649,
+    "dDurationMs": 2455,
+    "segs": [ {
+      "utf8": "We're going to see how many\nof them we get through."
+    } ]
+  }, {
+    "tStartMs": 157104,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "And then we're going to leave\nthe last ten minutes for"
+    } ]
+  }, {
+    "tStartMs": 159984,
+    "dDurationMs": 4776,
+    "segs": [ {
+      "utf8": "questions about start up stuff, YC, or\nwhatever else you'd like to talk about."
+    } ]
+  }, {
+    "tStartMs": 164760,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "My goal is to kind of focus this\nadvice on early, early stage."
+    } ]
+  }, {
+    "tStartMs": 170030,
+    "dDurationMs": 2545,
+    "segs": [ {
+      "utf8": "So, these guys do a lot\nof stuff now that really"
+    } ]
+  }, {
+    "tStartMs": 172575,
+    "dDurationMs": 3801,
+    "segs": [ {
+      "utf8": "is completely irrelevant to you\n\u003e\u003e But hopefully they'll be talking to you"
+    } ]
+  }, {
+    "tStartMs": 176376,
+    "dDurationMs": 3834,
+    "segs": [ {
+      "utf8": "about the things they did, bad or\ngood, when they were starting."
+    } ]
+  }, {
+    "tStartMs": 180210,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "So, I want to start with\none of the major tenants of"
+    } ]
+  }, {
+    "tStartMs": 183810,
+    "dDurationMs": 2960,
+    "segs": [ {
+      "utf8": "YC is how you talking to your users."
+    } ]
+  }, {
+    "tStartMs": 186770,
+    "dDurationMs": 4140,
+    "segs": [ {
+      "utf8": "And we repeat that a bunch of times, and\nthen we don't really go into any detail."
+    } ]
+  }, {
+    "tStartMs": 190910,
+    "dDurationMs": 4150,
+    "segs": [ {
+      "utf8": "So, can you guys talk a little bit about\nhow you talk to talk to your users?"
+    } ]
+  }, {
+    "tStartMs": 195060,
+    "dDurationMs": 3625,
+    "segs": [ {
+      "utf8": "Maybe the good and maybe some of\nthe mistakes you've made as well."
+    } ]
+  }, {
+    "tStartMs": 198685,
+    "dDurationMs": 4895,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sure, so, I, most of the advice I\ngive today will have two perspectives,"
+    } ]
+  }, {
+    "tStartMs": 203580,
+    "dDurationMs": 2191,
+    "segs": [ {
+      "utf8": "one at Reddit and one at Hipmunk."
+    } ]
+  }, {
+    "tStartMs": 205771,
+    "dDurationMs": 3525,
+    "segs": [ {
+      "utf8": "because the companies are completely\ndifferent and had different paths and"
+    } ]
+  }, {
+    "tStartMs": 209296,
+    "dDurationMs": 2759,
+    "segs": [ {
+      "utf8": "I think, kind of the ground rules for\nthis discussion,"
+    } ]
+  }, {
+    "tStartMs": 212055,
+    "dDurationMs": 3757,
+    "segs": [ {
+      "utf8": "the first piece of advice I would give\nis every company is really different,"
+    } ]
+  }, {
+    "tStartMs": 215812,
+    "dDurationMs": 2548,
+    "segs": [ {
+      "utf8": "and there are lots of\ndifferent paths you can take."
+    } ]
+  }, {
+    "tStartMs": 218360,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "And what works in one place,\nvery likely won't work in another."
+    } ]
+  }, {
+    "tStartMs": 223360,
+    "dDurationMs": 5430,
+    "segs": [ {
+      "utf8": "So at Reddit, I mean the product\nis talking to users, right?"
+    } ]
+  }, {
+    "tStartMs": 228790,
+    "dDurationMs": 2642,
+    "segs": [ {
+      "utf8": "That was built in."
+    } ]
+  }, {
+    "tStartMs": 231432,
+    "dDurationMs": 3498,
+    "segs": [ {
+      "utf8": "In the early days we didn't have\ncomments and we didn't have communities."
+    } ]
+  }, {
+    "tStartMs": 234930,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "So actually,\nwe got a lot of emails, was our,"
+    } ]
+  }, {
+    "tStartMs": 238470,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "for the first probably six months was\nthe way we communicated to our users."
+    } ]
+  }, {
+    "tStartMs": 241890,
+    "dDurationMs": 1190,
+    "segs": [ {
+      "utf8": "But when we added the comment feature,"
+    } ]
+  }, {
+    "tStartMs": 243080,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "there was basically no option but\nto talk to our users."
+    } ]
+  }, {
+    "tStartMs": 246870,
+    "dDurationMs": 5110,
+    "segs": [ {
+      "utf8": "And the challenge then becomes which\nusers do you want to listen to?"
+    } ]
+  }, {
+    "tStartMs": 251980,
+    "dDurationMs": 1520,
+    "segs": [ {
+      "utf8": "And what are they actually saying?"
+    } ]
+  }, {
+    "tStartMs": 253500,
+    "dDurationMs": 1130,
+    "segs": [ {
+      "utf8": "And what do they actually mean?"
+    } ]
+  }, {
+    "tStartMs": 254630,
+    "dDurationMs": 3840,
+    "segs": [ {
+      "utf8": "Because they're often saying one thing and\nthey mean something else."
+    } ]
+  }, {
+    "tStartMs": 258470,
+    "dDurationMs": 5370,
+    "segs": [ {
+      "utf8": "At Hipmunk, because it was selling\nplane tickets and hotel reservations."
+    } ]
+  }, {
+    "tStartMs": 263840,
+    "dDurationMs": 2166,
+    "segs": [ {
+      "utf8": "It was completely different."
+    } ]
+  }, {
+    "tStartMs": 266006,
+    "dDurationMs": 3124,
+    "segs": [ {
+      "utf8": "We didn't really have a good forum for\nconnecting with our users."
+    } ]
+  }, {
+    "tStartMs": 269130,
+    "dDurationMs": 4296,
+    "segs": [ {
+      "utf8": "We used a product called Olark which\nwas basically this imbedded Java Script"
+    } ]
+  }, {
+    "tStartMs": 273426,
+    "dDurationMs": 746,
+    "segs": [ {
+      "utf8": "chat thing."
+    } ]
+  }, {
+    "tStartMs": 274172,
+    "dDurationMs": 5756,
+    "segs": [ {
+      "utf8": "And that was indispensable,\nwe still use it."
+    } ]
+  }, {
+    "tStartMs": 279928,
+    "dDurationMs": 2872,
+    "segs": [ {
+      "utf8": "It was users, if they got stuck,\nthey could ask us for help."
+    } ]
+  }, {
+    "tStartMs": 282800,
+    "dDurationMs": 3100,
+    "segs": [ {
+      "utf8": "If they wanted to give us compliments or\ncriticisms, they could do that."
+    } ]
+  }, {
+    "tStartMs": 285900,
+    "dDurationMs": 5015,
+    "segs": [ {
+      "utf8": "And we can often, both over email at\nReddit and over Olark at Hipmunk,"
+    } ]
+  }, {
+    "tStartMs": 290915,
+    "dDurationMs": 5270,
+    "segs": [ {
+      "utf8": "turn Like emotional users, angry users\nwill often become your most loyal"
+    } ]
+  }, {
+    "tStartMs": 296185,
+    "dDurationMs": 5884,
+    "segs": [ {
+      "utf8": "users if you can flip them around, there's\nlike this absolute value of emotion."
+    } ]
+  }, {
+    "tStartMs": 302069,
+    "dDurationMs": 3306,
+    "segs": [ {
+      "utf8": "And so, if you can find those angry\nusers that are having a bad time and"
+    } ]
+  }, {
+    "tStartMs": 305375,
+    "dDurationMs": 1700,
+    "segs": [ {
+      "utf8": "treat them well they will likely."
+    } ]
+  }, {
+    "tStartMs": 307075,
+    "dDurationMs": 1840,
+    "segs": [ {
+      "utf8": "Quickly turn into some of\nyour most loyal supporters."
+    } ]
+  }, {
+    "tStartMs": 308915,
+    "dDurationMs": 1914,
+    "segs": [ {
+      "utf8": "So, we found that whole\ncycle to be very valuable."
+    } ]
+  }, {
+    "tStartMs": 312465,
+    "dDurationMs": 3433,
+    "segs": [ {
+      "utf8": "\u003e\u003e The interesting thing for me,\nbetween Twitch and Justin TV,"
+    } ]
+  }, {
+    "tStartMs": 315898,
+    "dDurationMs": 2717,
+    "segs": [ {
+      "utf8": "which are two very similar\nproduct right there."
+    } ]
+  }, {
+    "tStartMs": 318615,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "With live video products with chat."
+    } ]
+  }, {
+    "tStartMs": 320465,
+    "dDurationMs": 2330,
+    "segs": [ {
+      "utf8": "So for Justin TV, we were our own users."
+    } ]
+  }, {
+    "tStartMs": 322795,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "We were building a product for\nus to build a TV show."
+    } ]
+  }, {
+    "tStartMs": 325785,
+    "dDurationMs": 982,
+    "segs": [ {
+      "utf8": "And after that,"
+    } ]
+  }, {
+    "tStartMs": 326767,
+    "dDurationMs": 4571,
+    "segs": [ {
+      "utf8": "we really sort of declined to actually\nspeak to users in any significant way."
+    } ]
+  }, {
+    "tStartMs": 331338,
+    "dDurationMs": 4141,
+    "segs": [ {
+      "utf8": "And, unsurprisingly, all of the good\nideas we had were things we came up with"
+    } ]
+  }, {
+    "tStartMs": 335479,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "when we were building it for ourselves."
+    } ]
+  }, {
+    "tStartMs": 337659,
+    "dDurationMs": 3441,
+    "segs": [ {
+      "utf8": "Which sort of brings me to my first point,\nof talking to users, is it's possible,"
+    } ]
+  }, {
+    "tStartMs": 341100,
+    "dDurationMs": 2280,
+    "segs": [ {
+      "utf8": "especially very early,\nto build a product yourself."
+    } ]
+  }, {
+    "tStartMs": 344450,
+    "dDurationMs": 2680,
+    "segs": [ {
+      "utf8": "And, if you truly are building\nsomething that is for"
+    } ]
+  }, {
+    "tStartMs": 347130,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "you to use, that can be super effective."
+    } ]
+  }, {
+    "tStartMs": 349590,
+    "dDurationMs": 2460,
+    "segs": [ {
+      "utf8": "You don't necessarily need to\ntalk to talk to anyone else."
+    } ]
+  }, {
+    "tStartMs": 352050,
+    "dDurationMs": 4143,
+    "segs": [ {
+      "utf8": "Eventually, you'll need to, because you'll\nlearn about people other than yourself but"
+    } ]
+  }, {
+    "tStartMs": 356193,
+    "dDurationMs": 4328,
+    "segs": [ {
+      "utf8": "for the first three months it's to develop\nsomething, just something that you want."
+    } ]
+  }, {
+    "tStartMs": 360521,
+    "dDurationMs": 1909,
+    "segs": [ {
+      "utf8": "But you have to actually really want it."
+    } ]
+  }, {
+    "tStartMs": 362430,
+    "dDurationMs": 2134,
+    "segs": [ {
+      "utf8": "It can't be, you can't be like\nlying to yourself about that,"
+    } ]
+  }, {
+    "tStartMs": 364564,
+    "dDurationMs": 1429,
+    "segs": [ {
+      "utf8": "it can't be something you think is cool."
+    } ]
+  }, {
+    "tStartMs": 365993,
+    "dDurationMs": 5620,
+    "segs": [ {
+      "utf8": "It has to be something you, yourself\nactually desperately want to use everyday."
+    } ]
+  }, {
+    "tStartMs": 371613,
+    "dDurationMs": 2758,
+    "segs": [ {
+      "utf8": "And then we had went through a long\nperiod in the desert where we were"
+    } ]
+  }, {
+    "tStartMs": 374371,
+    "dDurationMs": 1439,
+    "segs": [ {
+      "utf8": "wondering about."
+    } ]
+  }, {
+    "tStartMs": 375810,
+    "dDurationMs": 3246,
+    "segs": [ {
+      "utf8": "Not talking to users,\nnot really using our own product, and"
+    } ]
+  }, {
+    "tStartMs": 379056,
+    "dDurationMs": 1794,
+    "segs": [ {
+      "utf8": "not building anything of value."
+    } ]
+  }, {
+    "tStartMs": 380850,
+    "dDurationMs": 2833,
+    "segs": [ {
+      "utf8": "And the thing we did with Twitch\nthat I thought was really good for"
+    } ]
+  }, {
+    "tStartMs": 383683,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "production users is we\ntalked to them in person."
+    } ]
+  }, {
+    "tStartMs": 387080,
+    "dDurationMs": 3510,
+    "segs": [ {
+      "utf8": "I had done some amount of surveys and\ntalking to users over email."
+    } ]
+  }, {
+    "tStartMs": 390590,
+    "dDurationMs": 4245,
+    "segs": [ {
+      "utf8": "And I found that getting people on,\nat least on Skype, or if not,"
+    } ]
+  }, {
+    "tStartMs": 394835,
+    "dDurationMs": 4731,
+    "segs": [ {
+      "utf8": "literally in person changed my depth\nof understanding of who they were."
+    } ]
+  }, {
+    "tStartMs": 399566,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "The other thing I would say about about\nit is that we focused down really hard on"
+    } ]
+  }, {
+    "tStartMs": 403856,
+    "dDurationMs": 1924,
+    "segs": [ {
+      "utf8": "which of our users we cared about."
+    } ]
+  }, {
+    "tStartMs": 405780,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "And we decided it was the broadcasters and"
+    } ]
+  }, {
+    "tStartMs": 407710,
+    "dDurationMs": 3570,
+    "segs": [ {
+      "utf8": "not only was it the broadcasters,\nit was the successful broadcasters."
+    } ]
+  }, {
+    "tStartMs": 411280,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "We didn't want to talk to\npeople who had two viewers."
+    } ]
+  }, {
+    "tStartMs": 413200,
+    "dDurationMs": 2538,
+    "segs": [ {
+      "utf8": "We wanted to talk to\npeople who had 200 views."
+    } ]
+  }, {
+    "tStartMs": 415738,
+    "dDurationMs": 3583,
+    "segs": [ {
+      "utf8": "And so, we went and talked to a bunch\nof broadcasters on the platform who"
+    } ]
+  }, {
+    "tStartMs": 419321,
+    "dDurationMs": 1989,
+    "segs": [ {
+      "utf8": "decided they were the important ones."
+    } ]
+  }, {
+    "tStartMs": 421310,
+    "dDurationMs": 3812,
+    "segs": [ {
+      "utf8": "The other thing we did that was I think\nreally valuable is we decided it wasn't"
+    } ]
+  }, {
+    "tStartMs": 425122,
+    "dDurationMs": 3990,
+    "segs": [ {
+      "utf8": "just people who were currently using our\nservice it was people who we wanted to use"
+    } ]
+  }, {
+    "tStartMs": 429112,
+    "dDurationMs": 722,
+    "segs": [ {
+      "utf8": "our service."
+    } ]
+  }, {
+    "tStartMs": 429834,
+    "dDurationMs": 4573,
+    "segs": [ {
+      "utf8": "And so, we talked to a bunch of people who\nwere streaming on other platforms rather"
+    } ]
+  }, {
+    "tStartMs": 434407,
+    "dDurationMs": 1671,
+    "segs": [ {
+      "utf8": "than just already on Twitch."
+    } ]
+  }, {
+    "tStartMs": 436078,
+    "dDurationMs": 3854,
+    "segs": [ {
+      "utf8": "Because the people who have\nchosen to not use your product,"
+    } ]
+  }, {
+    "tStartMs": 439932,
+    "dDurationMs": 4086,
+    "segs": [ {
+      "utf8": "especially if they have deliberately\nlooked at your product,"
+    } ]
+  }, {
+    "tStartMs": 444018,
+    "dDurationMs": 3545,
+    "segs": [ {
+      "utf8": "decided it sucked and\nwent somewhere else, are like,"
+    } ]
+  }, {
+    "tStartMs": 447563,
+    "dDurationMs": 4952,
+    "segs": [ {
+      "utf8": "some of the best people to talk to,\nbecause they know what's wrong with it."
+    } ]
+  }, {
+    "tStartMs": 452515,
+    "dDurationMs": 4385,
+    "segs": [ {
+      "utf8": "And so, I actually think the most valuable\nthings I learned, especially early on,"
+    } ]
+  }, {
+    "tStartMs": 456900,
+    "dDurationMs": 3419,
+    "segs": [ {
+      "utf8": "were from users who had tried Justin TV,\nthey had tried UStream."
+    } ]
+  }, {
+    "tStartMs": 460319,
+    "dDurationMs": 2915,
+    "segs": [ {
+      "utf8": "They tried own 3D, they tried YouTube, and"
+    } ]
+  }, {
+    "tStartMs": 463234,
+    "dDurationMs": 4386,
+    "segs": [ {
+      "utf8": "they had a coherent opinion as to\nwhy ours was not the one they chose."
+    } ]
+  }, {
+    "tStartMs": 467620,
+    "dDurationMs": 1515,
+    "segs": [ {
+      "utf8": "And that was super valuable,"
+    } ]
+  }, {
+    "tStartMs": 469135,
+    "dDurationMs": 4235,
+    "segs": [ {
+      "utf8": "because they really pointed at\nthe details of where we were wrong."
+    } ]
+  }, {
+    "tStartMs": 473370,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "\u003e\u003e And often those details\nare smaller than you think."
+    } ]
+  }, {
+    "tStartMs": 477647,
+    "dDurationMs": 4594,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's like memorably one of\nthe biggest issues was we were"
+    } ]
+  }, {
+    "tStartMs": 482241,
+    "dDurationMs": 4316,
+    "segs": [ {
+      "utf8": "not listed on\nthe Team Liquid Starcraft fan website."
+    } ]
+  }, {
+    "tStartMs": 486557,
+    "dDurationMs": 4939,
+    "segs": [ {
+      "utf8": "We lost maybe 3,000\nbroadcasters over that."
+    } ]
+  }, {
+    "tStartMs": 491496,
+    "dDurationMs": 2753,
+    "segs": [ {
+      "utf8": "We had to email them and\nask them to re list us,"
+    } ]
+  }, {
+    "tStartMs": 494249,
+    "dDurationMs": 2544,
+    "segs": [ {
+      "utf8": "because they just didn't have us there."
+    } ]
+  }, {
+    "tStartMs": 496793,
+    "dDurationMs": 3394,
+    "segs": [ {
+      "utf8": "Tiny issue, but\nlike really mattered to our users."
+    } ]
+  }, {
+    "tStartMs": 500187,
+    "dDurationMs": 4094,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's easy to run a company for\nyears and then be like,"
+    } ]
+  }, {
+    "tStartMs": 504281,
+    "dDurationMs": 5281,
+    "segs": [ {
+      "utf8": "I should have fixed this stupid one day\nfix if you don't talk to your users."
+    } ]
+  }, {
+    "tStartMs": 509562,
+    "dDurationMs": 4550,
+    "segs": [ {
+      "utf8": "\u003e\u003e So a lot of people talk about MVPs,\nminimum viable products."
+    } ]
+  }, {
+    "tStartMs": 514112,
+    "dDurationMs": 3181,
+    "segs": [ {
+      "utf8": "How many of you have heard that term,\nMVPs?"
+    } ]
+  }, {
+    "tStartMs": 517293,
+    "dDurationMs": 3833,
+    "segs": [ {
+      "utf8": "So one of the challenges I have is\nwhen folks like you apply to YC and"
+    } ]
+  }, {
+    "tStartMs": 521126,
+    "dDurationMs": 4605,
+    "segs": [ {
+      "utf8": "get into YC even though you know the idea\nthat you should be releasing something"
+    } ]
+  }, {
+    "tStartMs": 525731,
+    "dDurationMs": 2046,
+    "segs": [ {
+      "utf8": "that is crappy, you don't do it."
+    } ]
+  }, {
+    "tStartMs": 527777,
+    "dDurationMs": 3804,
+    "segs": [ {
+      "utf8": "And as a result, users slow down."
+    } ]
+  }, {
+    "tStartMs": 531581,
+    "dDurationMs": 3835,
+    "segs": [ {
+      "utf8": "And oftentimes,\nthat prevents you from getting into YC or"
+    } ]
+  }, {
+    "tStartMs": 535416,
+    "dDurationMs": 3611,
+    "segs": [ {
+      "utf8": "prevents you from building and\ntalking to customers."
+    } ]
+  }, {
+    "tStartMs": 539027,
+    "dDurationMs": 3686,
+    "segs": [ {
+      "utf8": "And so, I think that what's\ninteresting is that just TV and"
+    } ]
+  }, {
+    "tStartMs": 542713,
+    "dDurationMs": 3187,
+    "segs": [ {
+      "utf8": "Reddit are pretty good\nexamples of crappy MVP's."
+    } ]
+  }, {
+    "tStartMs": 545900,
+    "dDurationMs": 5112,
+    "segs": [ {
+      "utf8": "So, can you guys describe how\nthe products worked in the beginning or"
+    } ]
+  }, {
+    "tStartMs": 551012,
+    "dDurationMs": 2657,
+    "segs": [ {
+      "utf8": "maybe how they only kind of worked?"
+    } ]
+  }, {
+    "tStartMs": 553669,
+    "dDurationMs": 6206,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, we started, I think I wrote\nmy first line of code on June 3rd or"
+    } ]
+  }, {
+    "tStartMs": 559875,
+    "dDurationMs": 5351,
+    "segs": [ {
+      "utf8": "4th, 2005 for Reddit and\nwe launched on June 22nd."
+    } ]
+  }, {
+    "tStartMs": 565226,
+    "dDurationMs": 1332,
+    "segs": [ {
+      "utf8": "I didn't even launch it."
+    } ]
+  }, {
+    "tStartMs": 566558,
+    "dDurationMs": 3106,
+    "segs": [ {
+      "utf8": "Paul Graham linked to us from\nhis blog without telling me."
+    } ]
+  }, {
+    "tStartMs": 569664,
+    "dDurationMs": 2644,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e And from then,"
+    } ]
+  }, {
+    "tStartMs": 572308,
+    "dDurationMs": 3104,
+    "segs": [ {
+      "utf8": "it was on and\nthe good thing about that for"
+    } ]
+  }, {
+    "tStartMs": 575412,
+    "dDurationMs": 5113,
+    "segs": [ {
+      "utf8": "us in particular is we didn't\nactually have a vision for Reddit for"
+    } ]
+  }, {
+    "tStartMs": 580525,
+    "dDurationMs": 6333,
+    "segs": [ {
+      "utf8": "better or for worse which would affect us\nin a lot of different ways going forward."
+    } ]
+  }, {
+    "tStartMs": 586858,
+    "dDurationMs": 4177,
+    "segs": [ {
+      "utf8": "But as soon as we launched, that's when we\nstarted to find the path and we just would"
+    } ]
+  }, {
+    "tStartMs": 591035,
+    "dDurationMs": 3711,
+    "segs": [ {
+      "utf8": "kind of follow the users everyday as\nwhat do we think is best for the users?"
+    } ]
+  }, {
+    "tStartMs": 594746,
+    "dDurationMs": 1962,
+    "segs": [ {
+      "utf8": "What do we think is best for us?"
+    } ]
+  }, {
+    "tStartMs": 596708,
+    "dDurationMs": 1892,
+    "segs": [ {
+      "utf8": "And just build towards that and"
+    } ]
+  }, {
+    "tStartMs": 598600,
+    "dDurationMs": 3348,
+    "segs": [ {
+      "utf8": "we've built a lot of loyalty\nthrough those actions and"
+    } ]
+  }, {
+    "tStartMs": 601948,
+    "dDurationMs": 5037,
+    "segs": [ {
+      "utf8": "that would not have happened, if we were\nsitting in our apartment not launching."
+    } ]
+  }, {
+    "tStartMs": 606985,
+    "dDurationMs": 4974,
+    "segs": [ {
+      "utf8": "Because if we launched and then for the\nnext six months, we just added a ton of"
+    } ]
+  }, {
+    "tStartMs": 611959,
+    "dDurationMs": 4897,
+    "segs": [ {
+      "utf8": "new features, only about 25% of which\nlasted more than a day or two, but"
+    } ]
+  }, {
+    "tStartMs": 616856,
+    "dDurationMs": 2839,
+    "segs": [ {
+      "utf8": "there was stuff we\nthough was a great idea."
+    } ]
+  }, {
+    "tStartMs": 619695,
+    "dDurationMs": 3614,
+    "segs": [ {
+      "utf8": "Like we had these categories,\nI remember in July at some point."
+    } ]
+  }, {
+    "tStartMs": 623309,
+    "dDurationMs": 3218,
+    "segs": [ {
+      "utf8": "I made Alexis my co-founder stay up all\nnight one night categorizing every link"
+    } ]
+  }, {
+    "tStartMs": 626527,
+    "dDurationMs": 1644,
+    "segs": [ {
+      "utf8": "that'd ever been submitted to Reddit."
+    } ]
+  }, {
+    "tStartMs": 628171,
+    "dDurationMs": 2027,
+    "segs": [ {
+      "utf8": "And the next morning, I was like we lost."
+    } ]
+  }, {
+    "tStartMs": 630198,
+    "dDurationMs": 4824,
+    "segs": [ {
+      "utf8": "It's not working turn it off, but\nwe could've probably, if we had launched,"
+    } ]
+  }, {
+    "tStartMs": 635022,
+    "dDurationMs": 4032,
+    "segs": [ {
+      "utf8": "we could have had that feature until\nNovember and then launched and"
+    } ]
+  }, {
+    "tStartMs": 639054,
+    "dDurationMs": 2166,
+    "segs": [ {
+      "utf8": "then wondered why it didn't work."
+    } ]
+  }, {
+    "tStartMs": 641220,
+    "dDurationMs": 5059,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think that Amazon actually has\na really good saying about mineral and"
+    } ]
+  }, {
+    "tStartMs": 646279,
+    "dDurationMs": 1294,
+    "segs": [ {
+      "utf8": "viral products."
+    } ]
+  }, {
+    "tStartMs": 647573,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "They like to call them,\nwhat they're aiming for"
+    } ]
+  }, {
+    "tStartMs": 650123,
+    "dDurationMs": 4041,
+    "segs": [ {
+      "utf8": "a minimum remarkable product which I\nthink gets more at what you're trying to"
+    } ]
+  }, {
+    "tStartMs": 654164,
+    "dDurationMs": 4353,
+    "segs": [ {
+      "utf8": "accomplish which is a viral product bring\ninto mind this whole ecosystem of support"
+    } ]
+  }, {
+    "tStartMs": 658517,
+    "dDurationMs": 3542,
+    "segs": [ {
+      "utf8": "like a viable organism that's got\nall the things it needs to live and"
+    } ]
+  }, {
+    "tStartMs": 662059,
+    "dDurationMs": 1704,
+    "segs": [ {
+      "utf8": "you don't actually want that."
+    } ]
+  }, {
+    "tStartMs": 663763,
+    "dDurationMs": 4345,
+    "segs": [ {
+      "utf8": "Like if you're launching something that's\nactually self-sufficient, that's viable in"
+    } ]
+  }, {
+    "tStartMs": 668108,
+    "dDurationMs": 3415,
+    "segs": [ {
+      "utf8": "a this thing could live on its own sense,\nyou definitely waited too long."
+    } ]
+  }, {
+    "tStartMs": 671523,
+    "dDurationMs": 1989,
+    "segs": [ {
+      "utf8": "This thing is going to be on live\nsupport when you launch it and"
+    } ]
+  }, {
+    "tStartMs": 673512,
+    "dDurationMs": 1148,
+    "segs": [ {
+      "utf8": "you are the life support system."
+    } ]
+  }, {
+    "tStartMs": 674660,
+    "dDurationMs": 4054,
+    "segs": [ {
+      "utf8": "What you actually want is\nyou want something about"
+    } ]
+  }, {
+    "tStartMs": 678714,
+    "dDurationMs": 4162,
+    "segs": [ {
+      "utf8": "the product when you launch\nit to be actually good."
+    } ]
+  }, {
+    "tStartMs": 682876,
+    "dDurationMs": 4384,
+    "segs": [ {
+      "utf8": "You want to get to the part where you've\nbuilt something that maybe at least one"
+    } ]
+  }, {
+    "tStartMs": 687260,
+    "dDurationMs": 4385,
+    "segs": [ {
+      "utf8": "person in the world finds remarkably\nuseful or remarkably good and you don't"
+    } ]
+  }, {
+    "tStartMs": 691645,
+    "dDurationMs": 4116,
+    "segs": [ {
+      "utf8": "know really if you've gotten there\nuntil you put it in front of someone,"
+    } ]
+  }, {
+    "tStartMs": 695761,
+    "dDurationMs": 2590,
+    "segs": [ {
+      "utf8": "which is why you need to launch it so\nquickly."
+    } ]
+  }, {
+    "tStartMs": 698351,
+    "dDurationMs": 3326,
+    "segs": [ {
+      "utf8": "I think it's really important to\nremember Dropbox, for example,"
+    } ]
+  }, {
+    "tStartMs": 701677,
+    "dDurationMs": 4025,
+    "segs": [ {
+      "utf8": "one of the big YC successes did not launch\nan immediate product, because they were"
+    } ]
+  }, {
+    "tStartMs": 705702,
+    "dDurationMs": 3934,
+    "segs": [ {
+      "utf8": "building a backup system and backup\nsystems aren't allowed to lose your data."
+    } ]
+  }, {
+    "tStartMs": 709636,
+    "dDurationMs": 3896,
+    "segs": [ {
+      "utf8": "[LAUGH] And so, the last thing you want to\ndo if you're building backup software is"
+    } ]
+  }, {
+    "tStartMs": 713532,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "go rush something out that's\ngoing to lose your customer's data,"
+    } ]
+  }, {
+    "tStartMs": 716732,
+    "dDurationMs": 2168,
+    "segs": [ {
+      "utf8": "because you will never\nget that trust back."
+    } ]
+  }, {
+    "tStartMs": 718900,
+    "dDurationMs": 7170,
+    "segs": [ {
+      "utf8": "And so, the minimum remarkable product for\nDropbox was a video."
+    } ]
+  }, {
+    "tStartMs": 726070,
+    "dDurationMs": 4128,
+    "segs": [ {
+      "utf8": "Basically, saying, look at this awesome\nthing we were going to build and"
+    } ]
+  }, {
+    "tStartMs": 730198,
+    "dDurationMs": 4396,
+    "segs": [ {
+      "utf8": "getting all the senate for a newsletter\nand that worked, because the idea like"
+    } ]
+  }, {
+    "tStartMs": 734594,
+    "dDurationMs": 4236,
+    "segs": [ {
+      "utf8": "the visual idea of what Dropbox is\ngoing to do was super compelling."
+    } ]
+  }, {
+    "tStartMs": 738830,
+    "dDurationMs": 3222,
+    "segs": [ {
+      "utf8": "That would not have worked for just in TV."
+    } ]
+  }, {
+    "tStartMs": 742052,
+    "dDurationMs": 3029,
+    "segs": [ {
+      "utf8": "We really need to get something out\nin front of customers Immediately."
+    } ]
+  }, {
+    "tStartMs": 745081,
+    "dDurationMs": 4204,
+    "segs": [ {
+      "utf8": "Most importantly, because we all need to\npush the show in this idea we are going to"
+    } ]
+  }, {
+    "tStartMs": 749285,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "build the show and\nwe basically did the minimum possible work"
+    } ]
+  }, {
+    "tStartMs": 752535,
+    "dDurationMs": 3265,
+    "segs": [ {
+      "utf8": "may be a little less than that\nto get our show on the internet."
+    } ]
+  }, {
+    "tStartMs": 756830,
+    "dDurationMs": 5110,
+    "segs": [ {
+      "utf8": "And when we launch it,\nit like could only have one channel."
+    } ]
+  }, {
+    "tStartMs": 763760,
+    "dDurationMs": 4995,
+    "segs": [ {
+      "utf8": "The way that broadcasting worked,\nthe only way we could"
+    } ]
+  }, {
+    "tStartMs": 768755,
+    "dDurationMs": 4888,
+    "segs": [ {
+      "utf8": "actually get it to work\nconsistently is we had a Mac Mini"
+    } ]
+  }, {
+    "tStartMs": 773643,
+    "dDurationMs": 5528,
+    "segs": [ {
+      "utf8": "running Parallels which is\na virtualization environment for"
+    } ]
+  }, {
+    "tStartMs": 779171,
+    "dDurationMs": 4568,
+    "segs": [ {
+      "utf8": "Windows XP where we had this\npiece of a broadcasting"
+    } ]
+  }, {
+    "tStartMs": 783739,
+    "dDurationMs": 4705,
+    "segs": [ {
+      "utf8": "software called,\nit had got bought by Adobe later."
+    } ]
+  }, {
+    "tStartMs": 788444,
+    "dDurationMs": 1080,
+    "segs": [ {
+      "utf8": "Onflicks?"
+    } ]
+  }, {
+    "tStartMs": 789524,
+    "dDurationMs": 951,
+    "segs": [ {
+      "utf8": "OnLot?"
+    } ]
+  }, {
+    "tStartMs": 790475,
+    "dDurationMs": 785,
+    "segs": [ {
+      "utf8": "I can't remember."
+    } ]
+  }, {
+    "tStartMs": 791260,
+    "dDurationMs": 5283,
+    "segs": [ {
+      "utf8": "Anyway, that we were automating\nwith Windows shell scripting"
+    } ]
+  }, {
+    "tStartMs": 796543,
+    "dDurationMs": 5780,
+    "segs": [ {
+      "utf8": "to pick up the right camera input and\nthen auto reboot if it went down,"
+    } ]
+  }, {
+    "tStartMs": 802323,
+    "dDurationMs": 5781,
+    "segs": [ {
+      "utf8": "because it broke all the time because\nit was really buggy software and"
+    } ]
+  }, {
+    "tStartMs": 808104,
+    "dDurationMs": 3816,
+    "segs": [ {
+      "utf8": "that extremely jury-rigged thing worked."
+    } ]
+  }, {
+    "tStartMs": 811920,
+    "dDurationMs": 3581,
+    "segs": [ {
+      "utf8": "It was like put a video stream on\nthe internet and it was not a scale."
+    } ]
+  }, {
+    "tStartMs": 815501,
+    "dDurationMs": 2618,
+    "segs": [ {
+      "utf8": "We could not scale that up\nto thousands of streams."
+    } ]
+  }, {
+    "tStartMs": 818119,
+    "dDurationMs": 5814,
+    "segs": [ {
+      "utf8": "It was impossible, but we got something\nthat at least was compelling to one person"
+    } ]
+  }, {
+    "tStartMs": 823933,
+    "dDurationMs": 5747,
+    "segs": [ {
+      "utf8": "onto the internet, that was compelling to\nus and that was a critical step for us."
+    } ]
+  }, {
+    "tStartMs": 829680,
+    "dDurationMs": 720,
+    "segs": [ {
+      "utf8": "because before, we did that."
+    } ]
+  }, {
+    "tStartMs": 830400,
+    "dDurationMs": 2984,
+    "segs": [ {
+      "utf8": "We basically weren't learning anything."
+    } ]
+  }, {
+    "tStartMs": 833384,
+    "dDurationMs": 4253,
+    "segs": [ {
+      "utf8": "\u003e\u003e At HitMonk, we again,\nstarted in June 2010 and"
+    } ]
+  }, {
+    "tStartMs": 837637,
+    "dDurationMs": 6103,
+    "segs": [ {
+      "utf8": "I'd given my co-founder, basically\nyhis ultimatum of what our MVP was."
+    } ]
+  }, {
+    "tStartMs": 843740,
+    "dDurationMs": 4612,
+    "segs": [ {
+      "utf8": "We have to have legit data,\nbecause we could scrape anybody."
+    } ]
+  }, {
+    "tStartMs": 848352,
+    "dDurationMs": 2913,
+    "segs": [ {
+      "utf8": "We needed legit data, real data."
+    } ]
+  }, {
+    "tStartMs": 851265,
+    "dDurationMs": 4568,
+    "segs": [ {
+      "utf8": "And when a customer buys a flight,\nwe get revenue."
+    } ]
+  }, {
+    "tStartMs": 855833,
+    "dDurationMs": 1681,
+    "segs": [ {
+      "utf8": "And I'll say,\nif we can do that in three months,"
+    } ]
+  }, {
+    "tStartMs": 857514,
+    "dDurationMs": 1316,
+    "segs": [ {
+      "utf8": "we will continue with this business."
+    } ]
+  }, {
+    "tStartMs": 858830,
+    "dDurationMs": 3070,
+    "segs": [ {
+      "utf8": "And if we can't launch that in\nthree months, we're calling it."
+    } ]
+  }, {
+    "tStartMs": 861900,
+    "dDurationMs": 5327,
+    "segs": [ {
+      "utf8": "And that for me, that MVP,\nthat was that minimum useful thing."
+    } ]
+  }, {
+    "tStartMs": 867227,
+    "dDurationMs": 1845,
+    "segs": [ {
+      "utf8": "Like if we had a customer\nwho was giving us money,"
+    } ]
+  }, {
+    "tStartMs": 869072,
+    "dDurationMs": 2058,
+    "segs": [ {
+      "utf8": "that meant we did something right."
+    } ]
+  }, {
+    "tStartMs": 871130,
+    "dDurationMs": 2518,
+    "segs": [ {
+      "utf8": "And unfortunately, we actually\nachieved that in three months, so"
+    } ]
+  }, {
+    "tStartMs": 873648,
+    "dDurationMs": 1114,
+    "segs": [ {
+      "utf8": "I worked on it for five years."
+    } ]
+  }, {
+    "tStartMs": 874762,
+    "dDurationMs": 2180,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e But"
+    } ]
+  }, {
+    "tStartMs": 876942,
+    "dDurationMs": 3424,
+    "segs": [ {
+      "utf8": "I think it's good, sometimes to set\nyourself deadlines and specific"
+    } ]
+  }, {
+    "tStartMs": 880366,
+    "dDurationMs": 3724,
+    "segs": [ {
+      "utf8": "milestones to keep you focused and\nkeep you pointed in the right direction."
+    } ]
+  }, {
+    "tStartMs": 886070,
+    "dDurationMs": 3676,
+    "segs": [ {
+      "utf8": "\u003e\u003e So another thing that comes up\na lot and this is actually one of"
+    } ]
+  }, {
+    "tStartMs": 889746,
+    "dDurationMs": 4755,
+    "segs": [ {
+      "utf8": "the things that hits the, when a company\ngets into YC is we will often ask them,"
+    } ]
+  }, {
+    "tStartMs": 894501,
+    "dDurationMs": 2187,
+    "segs": [ {
+      "utf8": "what are they doing for analytics?"
+    } ]
+  }, {
+    "tStartMs": 896688,
+    "dDurationMs": 2032,
+    "segs": [ {
+      "utf8": "What are they tracking?"
+    } ]
+  }, {
+    "tStartMs": 898720,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "And I think that this is another one of\nthose MVP like things, everyone knows they"
+    } ]
+  }, {
+    "tStartMs": 902140,
+    "dDurationMs": 4250,
+    "segs": [ {
+      "utf8": "should be doing it and it's the first\nthing that gets caught off of any list."
+    } ]
+  }, {
+    "tStartMs": 906390,
+    "dDurationMs": 3112,
+    "segs": [ {
+      "utf8": "So, can you guys talk about\nhow an early stage startup"
+    } ]
+  }, {
+    "tStartMs": 909502,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": "should think about measuring?"
+    } ]
+  }, {
+    "tStartMs": 911381,
+    "dDurationMs": 1864,
+    "segs": [ {
+      "utf8": "What analytics tools should they be using?"
+    } ]
+  }, {
+    "tStartMs": 913245,
+    "dDurationMs": 4805,
+    "segs": [ {
+      "utf8": "And generally, like how you incorporate\ntracking into building a product?"
+    } ]
+  }, {
+    "tStartMs": 920380,
+    "dDurationMs": 3174,
+    "segs": [ {
+      "utf8": "\u003e\u003e I have two very different answers,\nso reality is somewhere in between."
+    } ]
+  }, {
+    "tStartMs": 923554,
+    "dDurationMs": 1499,
+    "segs": [ {
+      "utf8": "At Reddit, we just didn't."
+    } ]
+  }, {
+    "tStartMs": 925053,
+    "dDurationMs": 1788,
+    "segs": [ {
+      "utf8": "We didn't know our traffic for years."
+    } ]
+  }, {
+    "tStartMs": 926841,
+    "dDurationMs": 1159,
+    "segs": [ {
+      "utf8": "We didn't measure anything."
+    } ]
+  }, {
+    "tStartMs": 928000,
+    "dDurationMs": 4430,
+    "segs": [ {
+      "utf8": "We did the product development by\nintuition for a very long time."
+    } ]
+  }, {
+    "tStartMs": 932430,
+    "dDurationMs": 2606,
+    "segs": [ {
+      "utf8": "The company ended up working out."
+    } ]
+  }, {
+    "tStartMs": 935036,
+    "dDurationMs": 4127,
+    "segs": [ {
+      "utf8": "I'm still now quite sure how many\nusers we have and it's a huge,"
+    } ]
+  }, {
+    "tStartMs": 939163,
+    "dDurationMs": 1617,
+    "segs": [ {
+      "utf8": "huge pain in the **** now."
+    } ]
+  }, {
+    "tStartMs": 942030,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "\u003e\u003e How many users you have?"
+    } ]
+  }, {
+    "tStartMs": 943700,
+    "dDurationMs": 4588,
+    "segs": [ {
+      "utf8": "When you get to 300 million, it's like-\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 948288,
+    "dDurationMs": 695,
+    "segs": [ {
+      "utf8": "\u003e\u003e No, in all seriousness,"
+    } ]
+  }, {
+    "tStartMs": 948983,
+    "dDurationMs": 1681,
+    "segs": [ {
+      "utf8": "we have no idea how many unique\npeople use the site every month."
+    } ]
+  }, {
+    "tStartMs": 950664,
+    "dDurationMs": 2106,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's probably somewhere between 250 and\n320."
+    } ]
+  }, {
+    "tStartMs": 952770,
+    "dDurationMs": 1362,
+    "segs": [ {
+      "utf8": "Yeah."
+    } ]
+  }, {
+    "tStartMs": 954132,
+    "dDurationMs": 3552,
+    "segs": [ {
+      "utf8": "\u003e\u003e Anyway, at Hipmunk we were actually\nreally good about it from day one."
+    } ]
+  }, {
+    "tStartMs": 957684,
+    "dDurationMs": 3583,
+    "segs": [ {
+      "utf8": "And we were really because we didn't\nhave that kind of instant feedback with"
+    } ]
+  }, {
+    "tStartMs": 961267,
+    "dDurationMs": 3697,
+    "segs": [ {
+      "utf8": "the users we actually got really\ndisciplined about testing, and analytics,"
+    } ]
+  }, {
+    "tStartMs": 964964,
+    "dDurationMs": 1517,
+    "segs": [ {
+      "utf8": "and measuring, and watching."
+    } ]
+  }, {
+    "tStartMs": 967820,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "And that company lasted honestly,"
+    } ]
+  }, {
+    "tStartMs": 969240,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "quite a bit longer than I think\nit would have without doing that."
+    } ]
+  }, {
+    "tStartMs": 972330,
+    "dDurationMs": 1606,
+    "segs": [ {
+      "utf8": "And so if I can do it again,"
+    } ]
+  }, {
+    "tStartMs": 973936,
+    "dDurationMs": 4236,
+    "segs": [ {
+      "utf8": "there are a lot of corners you can\ncut when you're building your MVP."
+    } ]
+  }, {
+    "tStartMs": 978172,
+    "dDurationMs": 4687,
+    "segs": [ {
+      "utf8": "You can create all kinds of tech sins and\ncorporate sins and I don't know,"
+    } ]
+  }, {
+    "tStartMs": 982859,
+    "dDurationMs": 3645,
+    "segs": [ {
+      "utf8": "be completely dysfunctional,\nyour users don't care."
+    } ]
+  }, {
+    "tStartMs": 986504,
+    "dDurationMs": 3022,
+    "segs": [ {
+      "utf8": "But data debt can haunt you."
+    } ]
+  }, {
+    "tStartMs": 989526,
+    "dDurationMs": 2959,
+    "segs": [ {
+      "utf8": "because you can't make up missing data,\nand"
+    } ]
+  }, {
+    "tStartMs": 992485,
+    "dDurationMs": 3491,
+    "segs": [ {
+      "utf8": "eventually your intuition's\ngoing to fail you."
+    } ]
+  }, {
+    "tStartMs": 995976,
+    "dDurationMs": 4066,
+    "segs": [ {
+      "utf8": "So I would think very carefully about\nwhat's the minimum viable data."
+    } ]
+  }, {
+    "tStartMs": 1000042,
+    "dDurationMs": 1466,
+    "segs": [ {
+      "utf8": "You don't even have to look at it."
+    } ]
+  }, {
+    "tStartMs": 1001508,
+    "dDurationMs": 3153,
+    "segs": [ {
+      "utf8": "Just log it somewhere so\nit's there when you need it."
+    } ]
+  }, {
+    "tStartMs": 1004661,
+    "dDurationMs": 3714,
+    "segs": [ {
+      "utf8": "\u003e\u003e To reinforce that point,\nhaving historical baselines for"
+    } ]
+  }, {
+    "tStartMs": 1008375,
+    "dDurationMs": 4245,
+    "segs": [ {
+      "utf8": "important user actions,\nyou will thank yourself later."
+    } ]
+  }, {
+    "tStartMs": 1012620,
+    "dDurationMs": 4240,
+    "segs": [ {
+      "utf8": "Every time I've ever been like, right,\nhow many people are using that feature?"
+    } ]
+  }, {
+    "tStartMs": 1017890,
+    "dDurationMs": 3120,
+    "segs": [ {
+      "utf8": "And we don't know, and we can't find out."
+    } ]
+  }, {
+    "tStartMs": 1021010,
+    "dDurationMs": 3842,
+    "segs": [ {
+      "utf8": "And now even if we find out how much it is\nnow, we don't know if it's up a lot, or"
+    } ]
+  }, {
+    "tStartMs": 1024852,
+    "dDurationMs": 602,
+    "segs": [ {
+      "utf8": "down a lot."
+    } ]
+  }, {
+    "tStartMs": 1025454,
+    "dDurationMs": 2796,
+    "segs": [ {
+      "utf8": "And we have no idea what the trends are."
+    } ]
+  }, {
+    "tStartMs": 1028250,
+    "dDurationMs": 2600,
+    "segs": [ {
+      "utf8": "It's awful and\nyou can't make a decision for"
+    } ]
+  }, {
+    "tStartMs": 1030850,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "another three to six months\nas you build that baseline."
+    } ]
+  }, {
+    "tStartMs": 1034080,
+    "dDurationMs": 3628,
+    "segs": [ {
+      "utf8": "Actually I got the best advice about\nthis from Sue Hale, who runs Mixpanel,"
+    } ]
+  }, {
+    "tStartMs": 1037708,
+    "dDurationMs": 2899,
+    "segs": [ {
+      "utf8": "when he was convincing us to run\nMixpanel for the first time."
+    } ]
+  }, {
+    "tStartMs": 1040607,
+    "dDurationMs": 4007,
+    "segs": [ {
+      "utf8": "Which, by the way, didn't work, because\nMixpanel at the time was only six month"
+    } ]
+  }, {
+    "tStartMs": 1044614,
+    "dDurationMs": 2746,
+    "segs": [ {
+      "utf8": "old, and\nit broke when we tried to everything."
+    } ]
+  }, {
+    "tStartMs": 1047360,
+    "dDurationMs": 1055,
+    "segs": [ {
+      "utf8": "But, we went back to it-\n\u003e\u003e Thanks for"
+    } ]
+  }, {
+    "tStartMs": 1048415,
+    "dDurationMs": 2236,
+    "segs": [ {
+      "utf8": "convincing me to use Mixpanel\nbefore you came to that conclusion."
+    } ]
+  }, {
+    "tStartMs": 1050651,
+    "dDurationMs": 1458,
+    "segs": [ {
+      "utf8": "[LAUGH]\n\u003e\u003e You're welcome."
+    } ]
+  }, {
+    "tStartMs": 1052109,
+    "dDurationMs": 938,
+    "segs": [ {
+      "utf8": "\u003e\u003e It works better now."
+    } ]
+  }, {
+    "tStartMs": 1053047,
+    "dDurationMs": 5162,
+    "segs": [ {
+      "utf8": "\u003e\u003e It works a lot better now, we went back\nto it, we're still on Mixpanel today."
+    } ]
+  }, {
+    "tStartMs": 1058209,
+    "dDurationMs": 3856,
+    "segs": [ {
+      "utf8": "We use a bunch of other stuff to, because\nwe're a little too big for just Mixpanel."
+    } ]
+  }, {
+    "tStartMs": 1062065,
+    "dDurationMs": 4244,
+    "segs": [ {
+      "utf8": "But Mixpanel,\nthe advice Sue Hale gave me that was,"
+    } ]
+  }, {
+    "tStartMs": 1066309,
+    "dDurationMs": 4732,
+    "segs": [ {
+      "utf8": "I think, more important that\nthe software we were using."
+    } ]
+  }, {
+    "tStartMs": 1071041,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "Mixpanel in specific, even though\nI do think it's good software was,"
+    } ]
+  }, {
+    "tStartMs": 1075001,
+    "dDurationMs": 4554,
+    "segs": [ {
+      "utf8": "pick your top five to seven most important\nuser actions, whatever those are, and"
+    } ]
+  }, {
+    "tStartMs": 1079555,
+    "dDurationMs": 1745,
+    "segs": [ {
+      "utf8": "just log those."
+    } ]
+  }, {
+    "tStartMs": 1081300,
+    "dDurationMs": 2320,
+    "segs": [ {
+      "utf8": "You don't need to log everything,\nyou really don't."
+    } ]
+  }, {
+    "tStartMs": 1083620,
+    "dDurationMs": 4380,
+    "segs": [ {
+      "utf8": "Most of the things people are going to\ndo with your product aren't important."
+    } ]
+  }, {
+    "tStartMs": 1088000,
+    "dDurationMs": 2241,
+    "segs": [ {
+      "utf8": "There's maybe five things people can do."
+    } ]
+  }, {
+    "tStartMs": 1090241,
+    "dDurationMs": 4097,
+    "segs": [ {
+      "utf8": "Like for Reddit, Reddit might be vote\non something, comment on something,"
+    } ]
+  }, {
+    "tStartMs": 1094338,
+    "dDurationMs": 3731,
+    "segs": [ {
+      "utf8": "submit a story, load a page,\nI don't know some short list of things."
+    } ]
+  }, {
+    "tStartMs": 1098069,
+    "dDurationMs": 4312,
+    "segs": [ {
+      "utf8": "And those are important and you can\nkind of just ignore everything else."
+    } ]
+  }, {
+    "tStartMs": 1102381,
+    "dDurationMs": 2608,
+    "segs": [ {
+      "utf8": "If they're not instrumented who cares."
+    } ]
+  }, {
+    "tStartMs": 1104989,
+    "dDurationMs": 5630,
+    "segs": [ {
+      "utf8": "And so we instrumented,\nI watched a minute of video,"
+    } ]
+  }, {
+    "tStartMs": 1110619,
+    "dDurationMs": 4628,
+    "segs": [ {
+      "utf8": "I sent a chat message,\nI followed a stream,"
+    } ]
+  }, {
+    "tStartMs": 1115247,
+    "dDurationMs": 3141,
+    "segs": [ {
+      "utf8": "and I bought a subscription."
+    } ]
+  }, {
+    "tStartMs": 1118388,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "And that turned out to just give, those\nfour actions gave us a huge amount of"
+    } ]
+  }, {
+    "tStartMs": 1121888,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "insight into what was going on with our\ncustomers, that we hadn't had before."
+    } ]
+  }, {
+    "tStartMs": 1125628,
+    "dDurationMs": 3492,
+    "segs": [ {
+      "utf8": "\u003e\u003e This is one of those areas where, if I\ncould go back and give myself just advice"
+    } ]
+  }, {
+    "tStartMs": 1129120,
+    "dDurationMs": 3765,
+    "segs": [ {
+      "utf8": "for 30 minutes, that would dramatically\naffect the trajectory of the company,"
+    } ]
+  }, {
+    "tStartMs": 1132885,
+    "dDurationMs": 1423,
+    "segs": [ {
+      "utf8": "it would be around this topic."
+    } ]
+  }, {
+    "tStartMs": 1134308,
+    "dDurationMs": 4219,
+    "segs": [ {
+      "utf8": "And so if I were in your shoes,\nI would just take half a day, and"
+    } ]
+  }, {
+    "tStartMs": 1138527,
+    "dDurationMs": 4564,
+    "segs": [ {
+      "utf8": "just read best practices for\ncollecting events and storing them."
+    } ]
+  }, {
+    "tStartMs": 1143091,
+    "dDurationMs": 3262,
+    "segs": [ {
+      "utf8": "\u003e\u003e But and also, I know another thing I'd\nrecommend is use a third party service."
+    } ]
+  }, {
+    "tStartMs": 1146353,
+    "dDurationMs": 4229,
+    "segs": [ {
+      "utf8": "Use, collect logs, by all means,\nput them into your own system."
+    } ]
+  }, {
+    "tStartMs": 1150582,
+    "dDurationMs": 811,
+    "segs": [ {
+      "utf8": "because I guarantee you,"
+    } ]
+  }, {
+    "tStartMs": 1151393,
+    "dDurationMs": 3109,
+    "segs": [ {
+      "utf8": "you'll want to do something a third party\nservice doesn't allow at some point and"
+    } ]
+  }, {
+    "tStartMs": 1154502,
+    "dDurationMs": 3168,
+    "segs": [ {
+      "utf8": "you'll be super annoyed if your data's\nonly in the third party service."
+    } ]
+  }, {
+    "tStartMs": 1157670,
+    "dDurationMs": 2720,
+    "segs": [ {
+      "utf8": "So collect logs or whatever,\nbut just in the beginning,"
+    } ]
+  }, {
+    "tStartMs": 1160390,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "you don't have time to mess around\nwith building analytics tools."
+    } ]
+  }, {
+    "tStartMs": 1163940,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "So just use Mixpanel or\nuse Google Analytics or use whatever."
+    } ]
+  }, {
+    "tStartMs": 1167480,
+    "dDurationMs": 4172,
+    "segs": [ {
+      "utf8": "Anything, they're all better\nthan what you need right now."
+    } ]
+  }, {
+    "tStartMs": 1171652,
+    "dDurationMs": 1718,
+    "segs": [ {
+      "utf8": "Later on you'll need\nsomething more complicated."
+    } ]
+  }, {
+    "tStartMs": 1173370,
+    "dDurationMs": 560,
+    "segs": [ {
+      "utf8": "You don't need it today."
+    } ]
+  }, {
+    "tStartMs": 1176310,
+    "dDurationMs": 4770,
+    "segs": [ {
+      "utf8": "\u003e\u003e So one of the challenges that\nhappens usually after a company,"
+    } ]
+  }, {
+    "tStartMs": 1181080,
+    "dDurationMs": 4419,
+    "segs": [ {
+      "utf8": "in the early stages,\nstarts talking to their customers."
+    } ]
+  }, {
+    "tStartMs": 1185499,
+    "dDurationMs": 4669,
+    "segs": [ {
+      "utf8": "Is they realize maybe there's a big\ndisconnect between what they thought their"
+    } ]
+  }, {
+    "tStartMs": 1190168,
+    "dDurationMs": 2799,
+    "segs": [ {
+      "utf8": "customers wanted and\nwhat they actually want."
+    } ]
+  }, {
+    "tStartMs": 1192967,
+    "dDurationMs": 4235,
+    "segs": [ {
+      "utf8": "And at YC this usually comes to\nus in office hours in terms of,"
+    } ]
+  }, {
+    "tStartMs": 1197202,
+    "dDurationMs": 1838,
+    "segs": [ {
+      "utf8": "we call the big redesign."
+    } ]
+  }, {
+    "tStartMs": 1199040,
+    "dDurationMs": 4729,
+    "segs": [ {
+      "utf8": "So everything about our site's incorrect."
+    } ]
+  }, {
+    "tStartMs": 1203769,
+    "dDurationMs": 3381,
+    "segs": [ {
+      "utf8": "We just basically need to\nrebuild it from scratch."
+    } ]
+  }, {
+    "tStartMs": 1207150,
+    "dDurationMs": 4939,
+    "segs": [ {
+      "utf8": "Or rebuild huge components of it from\nscratch in order to start serving our"
+    } ]
+  }, {
+    "tStartMs": 1212089,
+    "dDurationMs": 883,
+    "segs": [ {
+      "utf8": "customers."
+    } ]
+  }, {
+    "tStartMs": 1212972,
+    "dDurationMs": 5176,
+    "segs": [ {
+      "utf8": "Needless to say, this is a very,\nhow do I phrase this?"
+    } ]
+  }, {
+    "tStartMs": 1218148,
+    "dDurationMs": 3815,
+    "segs": [ {
+      "utf8": "Distracting and\noftentimes not fruitful exercise."
+    } ]
+  }, {
+    "tStartMs": 1221963,
+    "dDurationMs": 4736,
+    "segs": [ {
+      "utf8": "But how do you see that type of challenge\nof, man, we got this feedback and"
+    } ]
+  }, {
+    "tStartMs": 1226699,
+    "dDurationMs": 3552,
+    "segs": [ {
+      "utf8": "we think we need to be going\nin a different direction now?"
+    } ]
+  }, {
+    "tStartMs": 1230251,
+    "dDurationMs": 3314,
+    "segs": [ {
+      "utf8": "But how do you deal with\nthat kind of challenge?"
+    } ]
+  }, {
+    "tStartMs": 1235505,
+    "dDurationMs": 2629,
+    "segs": [ {
+      "utf8": "\u003e\u003e That's a big one."
+    } ]
+  }, {
+    "tStartMs": 1238134,
+    "dDurationMs": 4510,
+    "segs": [ {
+      "utf8": "And I think you need to be clear whether\nyou're talking about tech or the product."
+    } ]
+  }, {
+    "tStartMs": 1242644,
+    "dDurationMs": 4757,
+    "segs": [ {
+      "utf8": "I'll repeat what I said before,\nis your users don't care about your tech."
+    } ]
+  }, {
+    "tStartMs": 1247401,
+    "dDurationMs": 3367,
+    "segs": [ {
+      "utf8": "So if you can move forward,\nleave that for another day."
+    } ]
+  }, {
+    "tStartMs": 1250768,
+    "dDurationMs": 5008,
+    "segs": [ {
+      "utf8": "When you're talking about\nredesigning your products."
+    } ]
+  }, {
+    "tStartMs": 1255776,
+    "dDurationMs": 2291,
+    "segs": [ {
+      "utf8": "You're probably in trouble,"
+    } ]
+  }, {
+    "tStartMs": 1258067,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "because whatever habits led you to build\na product your customers don't like."
+    } ]
+  }, {
+    "tStartMs": 1263977,
+    "dDurationMs": 2583,
+    "segs": [ {
+      "utf8": "If you haven't addressed those habits,"
+    } ]
+  }, {
+    "tStartMs": 1266560,
+    "dDurationMs": 4733,
+    "segs": [ {
+      "utf8": "you're probably going to build another\nproduct your customers don't like."
+    } ]
+  }, {
+    "tStartMs": 1271293,
+    "dDurationMs": 3546,
+    "segs": [ {
+      "utf8": "So I would make sure that, because\nI've been through lots of rewrites."
+    } ]
+  }, {
+    "tStartMs": 1274839,
+    "dDurationMs": 4551,
+    "segs": [ {
+      "utf8": "At Hipmunk we rewrote out flight and\nhotels probably half a dozen times each."
+    } ]
+  }, {
+    "tStartMs": 1279390,
+    "dDurationMs": 1828,
+    "segs": [ {
+      "utf8": "At Reddit,\nwe re-wrote the tech a bunch of times."
+    } ]
+  }, {
+    "tStartMs": 1281218,
+    "dDurationMs": 3194,
+    "segs": [ {
+      "utf8": "And we're redoing the UI and"
+    } ]
+  }, {
+    "tStartMs": 1284412,
+    "dDurationMs": 4799,
+    "segs": [ {
+      "utf8": "UX now with better habits and better data."
+    } ]
+  }, {
+    "tStartMs": 1289211,
+    "dDurationMs": 4587,
+    "segs": [ {
+      "utf8": "And so you want to make sure\nthat you know something new."
+    } ]
+  }, {
+    "tStartMs": 1293798,
+    "dDurationMs": 4905,
+    "segs": [ {
+      "utf8": "But honestly, if you're in that situation,\nI would also go through"
+    } ]
+  }, {
+    "tStartMs": 1298703,
+    "dDurationMs": 4581,
+    "segs": [ {
+      "utf8": "another mental exercise of okay,\nwhat's the new MVP, right?"
+    } ]
+  }, {
+    "tStartMs": 1303284,
+    "dDurationMs": 2806,
+    "segs": [ {
+      "utf8": "It comes up in tech a lot, right?"
+    } ]
+  }, {
+    "tStartMs": 1306090,
+    "dDurationMs": 1560,
+    "segs": [ {
+      "utf8": "The second system syndrome."
+    } ]
+  }, {
+    "tStartMs": 1307650,
+    "dDurationMs": 1870,
+    "segs": [ {
+      "utf8": "The same thing happens in the product\nwhere you're like, all right,"
+    } ]
+  }, {
+    "tStartMs": 1309520,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "I've got this vision."
+    } ]
+  }, {
+    "tStartMs": 1310940,
+    "dDurationMs": 3090,
+    "segs": [ {
+      "utf8": "I'm going to fix all of the products,\nall of the mistakes at once, and"
+    } ]
+  }, {
+    "tStartMs": 1314030,
+    "dDurationMs": 1260,
+    "segs": [ {
+      "utf8": "it's going to be perfect."
+    } ]
+  }, {
+    "tStartMs": 1315290,
+    "dDurationMs": 2730,
+    "segs": [ {
+      "utf8": "That product never ships."
+    } ]
+  }, {
+    "tStartMs": 1318020,
+    "dDurationMs": 1530,
+    "segs": [ {
+      "utf8": "It never ships."
+    } ]
+  }, {
+    "tStartMs": 1319550,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "So can you iterate your way there, can you\njust start from scratch with an MVP and"
+    } ]
+  }, {
+    "tStartMs": 1322550,
+    "dDurationMs": 600,
+    "segs": [ {
+      "utf8": "build it back up?"
+    } ]
+  }, {
+    "tStartMs": 1323150,
+    "dDurationMs": 2228,
+    "segs": [ {
+      "utf8": "Those are much more likely to\nactually get you somewhere."
+    } ]
+  }, {
+    "tStartMs": 1325378,
+    "dDurationMs": 3846,
+    "segs": [ {
+      "utf8": "But they're also harder to do, and\nrequires a little bit more discipline."
+    } ]
+  }, {
+    "tStartMs": 1329224,
+    "dDurationMs": 3156,
+    "segs": [ {
+      "utf8": "\u003e\u003e So we've also gone\nthrough a bunch of redesigns."
+    } ]
+  }, {
+    "tStartMs": 1332380,
+    "dDurationMs": 4710,
+    "segs": [ {
+      "utf8": "Big redesigns where you have\nto rebuild the whole product."
+    } ]
+  }, {
+    "tStartMs": 1337090,
+    "dDurationMs": 1857,
+    "segs": [ {
+      "utf8": "They've been mixed actually."
+    } ]
+  }, {
+    "tStartMs": 1338947,
+    "dDurationMs": 1331,
+    "segs": [ {
+      "utf8": "We've had some that were super successful."
+    } ]
+  }, {
+    "tStartMs": 1340278,
+    "dDurationMs": 3192,
+    "segs": [ {
+      "utf8": "Twitch did a big redesign of our\nmobile app, maybe three years ago,"
+    } ]
+  }, {
+    "tStartMs": 1343470,
+    "dDurationMs": 3080,
+    "segs": [ {
+      "utf8": "from the first version that had\nbasically been a cloned version of"
+    } ]
+  }, {
+    "tStartMs": 1346550,
+    "dDurationMs": 2307,
+    "segs": [ {
+      "utf8": "the Justin.tv app to\na completely new version."
+    } ]
+  }, {
+    "tStartMs": 1348857,
+    "dDurationMs": 2560,
+    "segs": [ {
+      "utf8": "It's basically the version\nyou can use today."
+    } ]
+  }, {
+    "tStartMs": 1351417,
+    "dDurationMs": 6647,
+    "segs": [ {
+      "utf8": "And that increased engagement by 35,\n40% per customer when we launched it."
+    } ]
+  }, {
+    "tStartMs": 1358064,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "It's huge, changes that make that big\nof an impact are actually really rare."
+    } ]
+  }, {
+    "tStartMs": 1362068,
+    "dDurationMs": 1676,
+    "segs": [ {
+      "utf8": "\u003e\u003e Usually data errors."
+    } ]
+  }, {
+    "tStartMs": 1363744,
+    "dDurationMs": 1743,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, yeah, [LAUGH] yeah,\nthey're usually data errors."
+    } ]
+  }, {
+    "tStartMs": 1365487,
+    "dDurationMs": 991,
+    "segs": [ {
+      "utf8": "And in this case it wasn't."
+    } ]
+  }, {
+    "tStartMs": 1366478,
+    "dDurationMs": 3931,
+    "segs": [ {
+      "utf8": "In this case,\nit actually was a huge increase in usage."
+    } ]
+  }, {
+    "tStartMs": 1370409,
+    "dDurationMs": 3986,
+    "segs": [ {
+      "utf8": "And so absolutely,\nredesigns can make a big difference."
+    } ]
+  }, {
+    "tStartMs": 1374395,
+    "dDurationMs": 3697,
+    "segs": [ {
+      "utf8": "But we weren't doing the big Twitch,\nwe didn't do that redesign because we'd"
+    } ]
+  }, {
+    "tStartMs": 1378092,
+    "dDurationMs": 3215,
+    "segs": [ {
+      "utf8": "discovered we couldn't move\nforward on our existing product."
+    } ]
+  }, {
+    "tStartMs": 1381307,
+    "dDurationMs": 3163,
+    "segs": [ {
+      "utf8": "Since we got some insights is\nthe what what things should"
+    } ]
+  }, {
+    "tStartMs": 1384470,
+    "dDurationMs": 2167,
+    "segs": [ {
+      "utf8": "be presented at the top level of a nav."
+    } ]
+  }, {
+    "tStartMs": 1386637,
+    "dDurationMs": 2965,
+    "segs": [ {
+      "utf8": "And we re-did the navigation to present\nthose things at the top level instead of"
+    } ]
+  }, {
+    "tStartMs": 1389602,
+    "dDurationMs": 1247,
+    "segs": [ {
+      "utf8": "burying them three clicks deep."
+    } ]
+  }, {
+    "tStartMs": 1390849,
+    "dDurationMs": 2710,
+    "segs": [ {
+      "utf8": "Three touches deep, I should say."
+    } ]
+  }, {
+    "tStartMs": 1393559,
+    "dDurationMs": 4876,
+    "segs": [ {
+      "utf8": "Most of the time when I see people doing\na big redesign it's because they fall into"
+    } ]
+  }, {
+    "tStartMs": 1398435,
+    "dDurationMs": 3884,
+    "segs": [ {
+      "utf8": "this trap that engineers and\nproject managers often fall into."
+    } ]
+  }, {
+    "tStartMs": 1402319,
+    "dDurationMs": 3119,
+    "segs": [ {
+      "utf8": "Which is,\nwe have to fix this eight things."
+    } ]
+  }, {
+    "tStartMs": 1405438,
+    "dDurationMs": 3181,
+    "segs": [ {
+      "utf8": "Let's just fix them all\nat once it'll be easier."
+    } ]
+  }, {
+    "tStartMs": 1408619,
+    "dDurationMs": 4219,
+    "segs": [ {
+      "utf8": "That's wrong, you should just fix\nthem each one at a time individually."
+    } ]
+  }, {
+    "tStartMs": 1412838,
+    "dDurationMs": 3234,
+    "segs": [ {
+      "utf8": "If you have eight things that are wrong\nwith your product that's awesome,"
+    } ]
+  }, {
+    "tStartMs": 1416072,
+    "dDurationMs": 1755,
+    "segs": [ {
+      "utf8": "you have this huge great list of things."
+    } ]
+  }, {
+    "tStartMs": 1417827,
+    "dDurationMs": 2896,
+    "segs": [ {
+      "utf8": "Just fix them one at a time,\nfix everything one at a time."
+    } ]
+  }, {
+    "tStartMs": 1420723,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "Crank them out quickly,"
+    } ]
+  }, {
+    "tStartMs": 1421993,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "you'll get there way faster one change at\na time than you will in a big rewrite."
+    } ]
+  }, {
+    "tStartMs": 1428413,
+    "dDurationMs": 761,
+    "segs": [ {
+      "utf8": "That'd be great for"
+    } ]
+  }, {
+    "tStartMs": 1429174,
+    "dDurationMs": 2883,
+    "segs": [ {
+      "utf8": "a really early stage startup is almost\nequivalent to pivoting the company."
+    } ]
+  }, {
+    "tStartMs": 1432057,
+    "dDurationMs": 2054,
+    "segs": [ {
+      "utf8": "And we generally advise against it."
+    } ]
+  }, {
+    "tStartMs": 1434111,
+    "dDurationMs": 4479,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's this weird sort of\nprogrammer product procrastination."
+    } ]
+  }, {
+    "tStartMs": 1438590,
+    "dDurationMs": 1061,
+    "segs": [ {
+      "utf8": "If I don't know what to do,"
+    } ]
+  }, {
+    "tStartMs": 1439651,
+    "dDurationMs": 2226,
+    "segs": [ {
+      "utf8": "therefore I'm going to invent\nthis big project to work on."
+    } ]
+  }, {
+    "tStartMs": 1441877,
+    "dDurationMs": 3784,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e We don't need to use that library."
+    } ]
+  }, {
+    "tStartMs": 1445661,
+    "dDurationMs": 937,
+    "segs": [ {
+      "utf8": "I'm going to build it myself."
+    } ]
+  }, {
+    "tStartMs": 1446598,
+    "dDurationMs": 2866,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Very common, use the damn library."
+    } ]
+  }, {
+    "tStartMs": 1449464,
+    "dDurationMs": 4810,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e So I'd like to talk"
+    } ]
+  }, {
+    "tStartMs": 1454274,
+    "dDurationMs": 4291,
+    "segs": [ {
+      "utf8": "a little bit about decision making."
+    } ]
+  }, {
+    "tStartMs": 1458565,
+    "dDurationMs": 4655,
+    "segs": [ {
+      "utf8": "So maybe after you talk to your users but\nbefore you decide what to build, usually"
+    } ]
+  }, {
+    "tStartMs": 1463220,
+    "dDurationMs": 4247,
+    "segs": [ {
+      "utf8": "there has to be some type of consensus\nbuilding process either function or"
+    } ]
+  }, {
+    "tStartMs": 1467467,
+    "dDurationMs": 2563,
+    "segs": [ {
+      "utf8": "dysfunctional between the co-founders."
+    } ]
+  }, {
+    "tStartMs": 1470030,
+    "dDurationMs": 6420,
+    "segs": [ {
+      "utf8": "And what are some tips or\ntricks on how to come to a consensus?"
+    } ]
+  }, {
+    "tStartMs": 1476450,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "And then maybe more importantly,"
+    } ]
+  }, {
+    "tStartMs": 1478800,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "how do you deal with the contrarian,\nhow do you deal with"
+    } ]
+  }, {
+    "tStartMs": 1483720,
+    "dDurationMs": 3590,
+    "segs": [ {
+      "utf8": "having to make a decision where you\nknow there's going to be a disagreement?"
+    } ]
+  }, {
+    "tStartMs": 1487310,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think the first thing you\nsaid is actually super important."
+    } ]
+  }, {
+    "tStartMs": 1489340,
+    "dDurationMs": 1460,
+    "segs": [ {
+      "utf8": "It's something I want to reinforce."
+    } ]
+  }, {
+    "tStartMs": 1490800,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "You talk to your users first, and\nthen you have the ideas about the product."
+    } ]
+  }, {
+    "tStartMs": 1495430,
+    "dDurationMs": 1910,
+    "segs": [ {
+      "utf8": "Almost everyone does it\nin the opposite order."
+    } ]
+  }, {
+    "tStartMs": 1497340,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "It's called product validation."
+    } ]
+  }, {
+    "tStartMs": 1499080,
+    "dDurationMs": 2770,
+    "segs": [ {
+      "utf8": "If you find yourself thinking, I'm going\nto go talk to my users to validate my"
+    } ]
+  }, {
+    "tStartMs": 1501850,
+    "dDurationMs": 4680,
+    "segs": [ {
+      "utf8": "product idea,\nyou've gone horribly off the rails."
+    } ]
+  }, {
+    "tStartMs": 1506530,
+    "dDurationMs": 2980,
+    "segs": [ {
+      "utf8": "You do it in the other order, you don't\ntalk to users to validate your product"
+    } ]
+  }, {
+    "tStartMs": 1509510,
+    "dDurationMs": 3242,
+    "segs": [ {
+      "utf8": "ideas, you talk to your users\nto have your product ideas."
+    } ]
+  }, {
+    "tStartMs": 1512752,
+    "dDurationMs": 3788,
+    "segs": [ {
+      "utf8": "And so\nI would just have a rule in general for"
+    } ]
+  }, {
+    "tStartMs": 1516540,
+    "dDurationMs": 4130,
+    "segs": [ {
+      "utf8": "people who want to have\na voice in product design,"
+    } ]
+  }, {
+    "tStartMs": 1520670,
+    "dDurationMs": 2596,
+    "segs": [ {
+      "utf8": "is that they better talk to the users and\nlook at the data too."
+    } ]
+  }, {
+    "tStartMs": 1523266,
+    "dDurationMs": 1744,
+    "segs": [ {
+      "utf8": "If you haven't talked to users and"
+    } ]
+  }, {
+    "tStartMs": 1525010,
+    "dDurationMs": 4850,
+    "segs": [ {
+      "utf8": "you haven't looked at data, you don't get\nto have an opinion about the product."
+    } ]
+  }, {
+    "tStartMs": 1529860,
+    "dDurationMs": 3280,
+    "segs": [ {
+      "utf8": "I'm sorry, the person who's actually\ndone the work gets to have the opinion."
+    } ]
+  }, {
+    "tStartMs": 1533140,
+    "dDurationMs": 2850,
+    "segs": [ {
+      "utf8": "You can have ideas but\nthey get to make the call."
+    } ]
+  }, {
+    "tStartMs": 1535990,
+    "dDurationMs": 4064,
+    "segs": [ {
+      "utf8": "But in case you wind up where both\npeople really have talked to the users."
+    } ]
+  }, {
+    "tStartMs": 1540054,
+    "dDurationMs": 2286,
+    "segs": [ {
+      "utf8": "And both people really\nhave looked at the data."
+    } ]
+  }, {
+    "tStartMs": 1542340,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "And people still disagree\nas to what we should build."
+    } ]
+  }, {
+    "tStartMs": 1546340,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "Which by the way is\nactually much more rare."
+    } ]
+  }, {
+    "tStartMs": 1548320,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "Once both people have\nactually talked to users and"
+    } ]
+  }, {
+    "tStartMs": 1550350,
+    "dDurationMs": 3940,
+    "segs": [ {
+      "utf8": "actually looked at the data, it's usually\nrelatively easy to get to consensus."
+    } ]
+  }, {
+    "tStartMs": 1554290,
+    "dDurationMs": 2820,
+    "segs": [ {
+      "utf8": "But it will come up where\npeople still disagree."
+    } ]
+  }, {
+    "tStartMs": 1559230,
+    "dDurationMs": 3960,
+    "segs": [ {
+      "utf8": "I've found it's better when you\njust have someone who's in charge."
+    } ]
+  }, {
+    "tStartMs": 1563190,
+    "dDurationMs": 2258,
+    "segs": [ {
+      "utf8": "And at the end of the day,\nyou have someone who's the CEO, and"
+    } ]
+  }, {
+    "tStartMs": 1565448,
+    "dDurationMs": 2972,
+    "segs": [ {
+      "utf8": "everyone agrees this person's\njudgement will be trusted."
+    } ]
+  }, {
+    "tStartMs": 1568420,
+    "dDurationMs": 2740,
+    "segs": [ {
+      "utf8": "And you let them make the call."
+    } ]
+  }, {
+    "tStartMs": 1571160,
+    "dDurationMs": 2040,
+    "segs": [ {
+      "utf8": "Don't avoid conflict."
+    } ]
+  }, {
+    "tStartMs": 1573200,
+    "dDurationMs": 840,
+    "segs": [ {
+      "utf8": "Talk about it.\nArgue about it,"
+    } ]
+  }, {
+    "tStartMs": 1574040,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "but then you have someone who just gets\nto make the call, because anything else"
+    } ]
+  }, {
+    "tStartMs": 1579030,
+    "dDurationMs": 3905,
+    "segs": [ {
+      "utf8": "leads to just decision making\nthat's far too slow for a startup."
+    } ]
+  }, {
+    "tStartMs": 1584510,
+    "dDurationMs": 3420,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, maybe it's because\nI'm usually the one in charge,"
+    } ]
+  }, {
+    "tStartMs": 1587930,
+    "dDurationMs": 2195,
+    "segs": [ {
+      "utf8": "I just feel like I don't\nhave a lot of disagreements."
+    } ]
+  }, {
+    "tStartMs": 1590125,
+    "dDurationMs": 1813,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 1591938,
+    "dDurationMs": 651,
+    "segs": [ {
+      "utf8": "\u003e\u003e There are-"
+    } ]
+  }, {
+    "tStartMs": 1592589,
+    "dDurationMs": 1481,
+    "segs": [ {
+      "utf8": "\u003e\u003e Meet the CEO."
+    } ]
+  }, {
+    "tStartMs": 1594070,
+    "dDurationMs": 500,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah."
+    } ]
+  }, {
+    "tStartMs": 1596770,
+    "dDurationMs": 3460,
+    "segs": [ {
+      "utf8": "Largely, I find the situation I'm in,\nI say one of two things a lot,"
+    } ]
+  }, {
+    "tStartMs": 1600230,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "which is I don't want to argue\nabout it if we can just test it,"
+    } ]
+  }, {
+    "tStartMs": 1606190,
+    "dDurationMs": 3860,
+    "segs": [ {
+      "utf8": "and I'm very willing to\nbe surprised on this."
+    } ]
+  }, {
+    "tStartMs": 1610050,
+    "dDurationMs": 1464,
+    "segs": [ {
+      "utf8": "I'm probably right, but"
+    } ]
+  }, {
+    "tStartMs": 1611514,
+    "dDurationMs": 4334,
+    "segs": [ {
+      "utf8": "this isn't getting into my top three\nimportant things to worry about today."
+    } ]
+  }, {
+    "tStartMs": 1615848,
+    "dDurationMs": 2977,
+    "segs": [ {
+      "utf8": "So let's just see."
+    } ]
+  }, {
+    "tStartMs": 1618825,
+    "dDurationMs": 4515,
+    "segs": [ {
+      "utf8": "It's easy to do that when you have\nmore resources, to let's just see."
+    } ]
+  }, {
+    "tStartMs": 1623340,
+    "dDurationMs": 2428,
+    "segs": [ {
+      "utf8": "But I think about,\nlike Ciss and I over the years."
+    } ]
+  }, {
+    "tStartMs": 1625768,
+    "dDurationMs": 3355,
+    "segs": [ {
+      "utf8": "And Adam and I over the years at Hipmunk,\nI think as it panned out,"
+    } ]
+  }, {
+    "tStartMs": 1629123,
+    "dDurationMs": 4149,
+    "segs": [ {
+      "utf8": "we've very rarely had these philosophical\ndifferences over with the product,"
+    } ]
+  }, {
+    "tStartMs": 1633272,
+    "dDurationMs": 1353,
+    "segs": [ {
+      "utf8": "sometimes it was timing."
+    } ]
+  }, {
+    "tStartMs": 1634625,
+    "dDurationMs": 1184,
+    "segs": [ {
+      "utf8": "Should we build this thing now?"
+    } ]
+  }, {
+    "tStartMs": 1635809,
+    "dDurationMs": 2421,
+    "segs": [ {
+      "utf8": "What's the prioritization of these things?"
+    } ]
+  }, {
+    "tStartMs": 1638230,
+    "dDurationMs": 4020,
+    "segs": [ {
+      "utf8": "But we always agreed on general\nmechanics of what we were doing and"
+    } ]
+  }, {
+    "tStartMs": 1642250,
+    "dDurationMs": 1455,
+    "segs": [ {
+      "utf8": "why we were doing it."
+    } ]
+  }, {
+    "tStartMs": 1643705,
+    "dDurationMs": 6350,
+    "segs": [ {
+      "utf8": "And so the strategy might change but the\ndetails, we're very rarely not emotional."
+    } ]
+  }, {
+    "tStartMs": 1650055,
+    "dDurationMs": 1325,
+    "segs": [ {
+      "utf8": "So those are getting emotional,"
+    } ]
+  }, {
+    "tStartMs": 1651380,
+    "dDurationMs": 2565,
+    "segs": [ {
+      "utf8": "I think there's probably\nsomething else structurally wrong."
+    } ]
+  }, {
+    "tStartMs": 1653945,
+    "dDurationMs": 1860,
+    "segs": [ {
+      "utf8": "You might be swimming upstream."
+    } ]
+  }, {
+    "tStartMs": 1655805,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "That happens a lot."
+    } ]
+  }, {
+    "tStartMs": 1657075,
+    "dDurationMs": 4317,
+    "segs": [ {
+      "utf8": "The arguments have gotten that rid over\nthe last year like when we try to promote,"
+    } ]
+  }, {
+    "tStartMs": 1661392,
+    "dDurationMs": 4213,
+    "segs": [ {
+      "utf8": "we do cross promotion from mobile web\nto the app, it just doesn't feel great."
+    } ]
+  }, {
+    "tStartMs": 1665605,
+    "dDurationMs": 1052,
+    "segs": [ {
+      "utf8": "It works."
+    } ]
+  }, {
+    "tStartMs": 1666657,
+    "dDurationMs": 3158,
+    "segs": [ {
+      "utf8": "It works and\nwe like the numbers going up but"
+    } ]
+  }, {
+    "tStartMs": 1669815,
+    "dDurationMs": 5201,
+    "segs": [ {
+      "utf8": "it's not really with the user's best\nintention in mind all the time."
+    } ]
+  }, {
+    "tStartMs": 1675016,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "Sometimes it drifts into this like\nit's good for the company but"
+    } ]
+  }, {
+    "tStartMs": 1677446,
+    "dDurationMs": 1254,
+    "segs": [ {
+      "utf8": "maybe not for the users."
+    } ]
+  }, {
+    "tStartMs": 1678700,
+    "dDurationMs": 1370,
+    "segs": [ {
+      "utf8": "And when you're in those situations,"
+    } ]
+  }, {
+    "tStartMs": 1680070,
+    "dDurationMs": 2350,
+    "segs": [ {
+      "utf8": "that's usually when\nthe disagreements come out."
+    } ]
+  }, {
+    "tStartMs": 1682420,
+    "dDurationMs": 1438,
+    "segs": [ {
+      "utf8": "And you're not really arguing\nabout the future anymore."
+    } ]
+  }, {
+    "tStartMs": 1683858,
+    "dDurationMs": 3916,
+    "segs": [ {
+      "utf8": "You're arguing about short term or long\nterm, or best for the business or best for"
+    } ]
+  }, {
+    "tStartMs": 1687774,
+    "dDurationMs": 766,
+    "segs": [ {
+      "utf8": "the users."
+    } ]
+  }, {
+    "tStartMs": 1688540,
+    "dDurationMs": 1420,
+    "segs": [ {
+      "utf8": "And then when you beat at it,\nand beat at it, and"
+    } ]
+  }, {
+    "tStartMs": 1689960,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "beat at it, eventually you come to a\nsolution that actually feels right, right."
+    } ]
+  }, {
+    "tStartMs": 1693160,
+    "dDurationMs": 3540,
+    "segs": [ {
+      "utf8": "That meets your intuition, you don't feel\nlike you're fighting the technology,"
+    } ]
+  }, {
+    "tStartMs": 1696700,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "you're not fighting the users anymore."
+    } ]
+  }, {
+    "tStartMs": 1698210,
+    "dDurationMs": 1445,
+    "segs": [ {
+      "utf8": "Those are usually\nsituations I look out for."
+    } ]
+  }, {
+    "tStartMs": 1699655,
+    "dDurationMs": 5985,
+    "segs": [ {
+      "utf8": "\u003e\u003e Sir, I want to get to you\nguys telling product story but"
+    } ]
+  }, {
+    "tStartMs": 1705640,
+    "dDurationMs": 6340,
+    "segs": [ {
+      "utf8": "I want to cover one topic first which\nis that lets take people passed lunch."
+    } ]
+  }, {
+    "tStartMs": 1711980,
+    "dDurationMs": 4980,
+    "segs": [ {
+      "utf8": "Well now you need to have some type\nof process around talking to users,"
+    } ]
+  }, {
+    "tStartMs": 1716960,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "looking at data, making a decision,\nbuilding a product, releasing a product."
+    } ]
+  }, {
+    "tStartMs": 1722560,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "Checking your success and repeating,\nproduct development cycle."
+    } ]
+  }, {
+    "tStartMs": 1728840,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "What are some advice you can give to early\nstage startups around how to set that up,"
+    } ]
+  }, {
+    "tStartMs": 1733100,
+    "dDurationMs": 3500,
+    "segs": [ {
+      "utf8": "what that cadence should be,\nmaybe some pitfalls to avoid?"
+    } ]
+  }, {
+    "tStartMs": 1739130,
+    "dDurationMs": 5810,
+    "segs": [ {
+      "utf8": "\u003e\u003e The first, just to take one\nlittle step back is, I see a lot"
+    } ]
+  }, {
+    "tStartMs": 1744940,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "of startups, they get too emotionally\nhigh when the numbers are going up."
+    } ]
+  }, {
+    "tStartMs": 1749160,
+    "dDurationMs": 2780,
+    "segs": [ {
+      "utf8": "And they're not investing\nin this sort of process."
+    } ]
+  }, {
+    "tStartMs": 1751940,
+    "dDurationMs": 2010,
+    "segs": [ {
+      "utf8": "Because growth masks all problems."
+    } ]
+  }, {
+    "tStartMs": 1753950,
+    "dDurationMs": 1740,
+    "segs": [ {
+      "utf8": "And then at some point\nthat kind of stops and"
+    } ]
+  }, {
+    "tStartMs": 1755690,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "you don't have any of these mannerisms."
+    } ]
+  }, {
+    "tStartMs": 1757630,
+    "dDurationMs": 3032,
+    "segs": [ {
+      "utf8": "I also see startups get a little too low\nwhen things not going right at first."
+    } ]
+  }, {
+    "tStartMs": 1760662,
+    "dDurationMs": 2048,
+    "segs": [ {
+      "utf8": "And they kind of psych themselves out."
+    } ]
+  }, {
+    "tStartMs": 1762710,
+    "dDurationMs": 1765,
+    "segs": [ {
+      "utf8": "So you want to live in that in between,\nright?"
+    } ]
+  }, {
+    "tStartMs": 1764475,
+    "dDurationMs": 2185,
+    "segs": [ {
+      "utf8": "If the data's really good,\nwell, check the data."
+    } ]
+  }, {
+    "tStartMs": 1766660,
+    "dDurationMs": 2479,
+    "segs": [ {
+      "utf8": "Right, if the data's really bad,\ncheck the data."
+    } ]
+  }, {
+    "tStartMs": 1769139,
+    "dDurationMs": 1040,
+    "segs": [ {
+      "utf8": "[LAUGH]\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 1770179,
+    "dDurationMs": 1103,
+    "segs": [ {
+      "utf8": "\u003e\u003e Okay, so then in terms"
+    } ]
+  }, {
+    "tStartMs": 1771282,
+    "dDurationMs": 3952,
+    "segs": [ {
+      "utf8": "of the actual process, first of all it's\ngoing to be different at every company and"
+    } ]
+  }, {
+    "tStartMs": 1775234,
+    "dDurationMs": 2386,
+    "segs": [ {
+      "utf8": "it's going to change, as you scale."
+    } ]
+  }, {
+    "tStartMs": 1777620,
+    "dDurationMs": 6225,
+    "segs": [ {
+      "utf8": "I think it's just most important\nto have a way of working,"
+    } ]
+  }, {
+    "tStartMs": 1783845,
+    "dDurationMs": 6872,
+    "segs": [ {
+      "utf8": "to have if you just want to start\nout really, really specific of."
+    } ]
+  }, {
+    "tStartMs": 1790717,
+    "dDurationMs": 2683,
+    "segs": [ {
+      "utf8": "The way I like to think about it is\nwhere do we want to be in a year?"
+    } ]
+  }, {
+    "tStartMs": 1793400,
+    "dDurationMs": 3410,
+    "segs": [ {
+      "utf8": "Okay, let's draw a straight\nline from that to here,"
+    } ]
+  }, {
+    "tStartMs": 1796810,
+    "dDurationMs": 2520,
+    "segs": [ {
+      "utf8": "what do we need to be doing\ntoday to get there in a year?"
+    } ]
+  }, {
+    "tStartMs": 1799330,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "So that's why I like our hypothesis."
+    } ]
+  }, {
+    "tStartMs": 1800930,
+    "dDurationMs": 2670,
+    "segs": [ {
+      "utf8": "Do we need to validate\nanything about that?"
+    } ]
+  }, {
+    "tStartMs": 1803600,
+    "dDurationMs": 1640,
+    "segs": [ {
+      "utf8": "Probably a few things here or there."
+    } ]
+  }, {
+    "tStartMs": 1805240,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "Do that, go to check out."
+    } ]
+  }, {
+    "tStartMs": 1807300,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "Yes, and\nthen it's just like straight line."
+    } ]
+  }, {
+    "tStartMs": 1809930,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "And I like to work on two week cycles."
+    } ]
+  }, {
+    "tStartMs": 1812430,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "Check in every week on\nbasically that kind of thing."
+    } ]
+  }, {
+    "tStartMs": 1814680,
+    "dDurationMs": 790,
+    "segs": [ {
+      "utf8": "Where do we want to be in a year?"
+    } ]
+  }, {
+    "tStartMs": 1815470,
+    "dDurationMs": 1480,
+    "segs": [ {
+      "utf8": "Are we still on track,\nare we still doing the right thing?"
+    } ]
+  }, {
+    "tStartMs": 1816950,
+    "dDurationMs": 1600,
+    "segs": [ {
+      "utf8": "Does it still make sense?"
+    } ]
+  }, {
+    "tStartMs": 1818550,
+    "dDurationMs": 1930,
+    "segs": [ {
+      "utf8": "Are our assumptions still\nholding to be true?"
+    } ]
+  }, {
+    "tStartMs": 1820480,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "If not, pop it up a stack."
+    } ]
+  }, {
+    "tStartMs": 1823630,
+    "dDurationMs": 3400,
+    "segs": [ {
+      "utf8": "And then you give people whatever it is."
+    } ]
+  }, {
+    "tStartMs": 1827030,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "If you're early startup,\nyou give them 13 days to work."
+    } ]
+  }, {
+    "tStartMs": 1829690,
+    "dDurationMs": 2849,
+    "segs": [ {
+      "utf8": "And if you're a more mature startup,\nyou give them nine days to work."
+    } ]
+  }, {
+    "tStartMs": 1832539,
+    "dDurationMs": 1146,
+    "segs": [ {
+      "utf8": "[LAUGH]\n\u003e\u003e [LAUGH]"
+    } ]
+  }, {
+    "tStartMs": 1833685,
+    "dDurationMs": 1495,
+    "segs": [ {
+      "utf8": "\u003e\u003e And then keep going on at that."
+    } ]
+  }, {
+    "tStartMs": 1835180,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "I found that that's worked really well for\nme."
+    } ]
+  }, {
+    "tStartMs": 1838210,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "\u003e\u003e One thing I found actually is that\nif your goal of talking to users"
+    } ]
+  }, {
+    "tStartMs": 1842790,
+    "dDurationMs": 5320,
+    "segs": [ {
+      "utf8": "shouldn't be course corrections\non a week to week basis."
+    } ]
+  }, {
+    "tStartMs": 1848110,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "I did a whole crap on a talking\nusers at the very start of"
+    } ]
+  }, {
+    "tStartMs": 1852430,
+    "dDurationMs": 4420,
+    "segs": [ {
+      "utf8": "trying to figure out what the users\nwanted, how to think about them."
+    } ]
+  }, {
+    "tStartMs": 1856850,
+    "dDurationMs": 6050,
+    "segs": [ {
+      "utf8": "But then actually, we didn't because we\nhad other reasons to go talk to users,"
+    } ]
+  }, {
+    "tStartMs": 1862900,
+    "dDurationMs": 2630,
+    "segs": [ {
+      "utf8": "but we could have gone six months\nwithout talking to a user,"
+    } ]
+  }, {
+    "tStartMs": 1865530,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "because actually we\nknew what users wanted."
+    } ]
+  }, {
+    "tStartMs": 1867000,
+    "dDurationMs": 1885,
+    "segs": [ {
+      "utf8": "They wanted to make money on the service."
+    } ]
+  }, {
+    "tStartMs": 1868885,
+    "dDurationMs": 4327,
+    "segs": [ {
+      "utf8": "Streamers wanted to be able to make money,\nthey wanted to reach more viewers and"
+    } ]
+  }, {
+    "tStartMs": 1873212,
+    "dDurationMs": 3502,
+    "segs": [ {
+      "utf8": "they wanted positive social feedback for\nwhat they were doing."
+    } ]
+  }, {
+    "tStartMs": 1876714,
+    "dDurationMs": 2218,
+    "segs": [ {
+      "utf8": "And you kind of just check\nanything you were doing,"
+    } ]
+  }, {
+    "tStartMs": 1878932,
+    "dDurationMs": 3048,
+    "segs": [ {
+      "utf8": "is this going to deliver this\nto our streamers, yes or no?"
+    } ]
+  }, {
+    "tStartMs": 1881980,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "And if so how much?"
+    } ]
+  }, {
+    "tStartMs": 1883650,
+    "dDurationMs": 1125,
+    "segs": [ {
+      "utf8": "Great, you don't have to talk to anybody."
+    } ]
+  }, {
+    "tStartMs": 1884775,
+    "dDurationMs": 2605,
+    "segs": [ {
+      "utf8": "You already know what they want."
+    } ]
+  }, {
+    "tStartMs": 1887380,
+    "dDurationMs": 3880,
+    "segs": [ {
+      "utf8": "And you need to go back and\nrevisit it and sort of talk to users"
+    } ]
+  }, {
+    "tStartMs": 1891260,
+    "dDurationMs": 3790,
+    "segs": [ {
+      "utf8": "periodically because you need to\nunderstand more of the nuances."
+    } ]
+  }, {
+    "tStartMs": 1895050,
+    "dDurationMs": 4752,
+    "segs": [ {
+      "utf8": "The things about your service that are\nbugging them [INAUDIBLE] doing something"
+    } ]
+  }, {
+    "tStartMs": 1899802,
+    "dDurationMs": 864,
+    "segs": [ {
+      "utf8": "really cool."
+    } ]
+  }, {
+    "tStartMs": 1900666,
+    "dDurationMs": 3559,
+    "segs": [ {
+      "utf8": "But the goal of talking to users is not\nto get them to tell you what features to"
+    } ]
+  }, {
+    "tStartMs": 1904225,
+    "dDurationMs": 2105,
+    "segs": [ {
+      "utf8": "build because users\nare really bad at that."
+    } ]
+  }, {
+    "tStartMs": 1906330,
+    "dDurationMs": 2015,
+    "segs": [ {
+      "utf8": "They actually have no idea\nwhat features to build."
+    } ]
+  }, {
+    "tStartMs": 1908345,
+    "dDurationMs": 3005,
+    "segs": [ {
+      "utf8": "[INAUDIBLE] users is to get to\nunderstand them really well."
+    } ]
+  }, {
+    "tStartMs": 1911350,
+    "dDurationMs": 2100,
+    "segs": [ {
+      "utf8": "And users don't change that fast."
+    } ]
+  }, {
+    "tStartMs": 1913450,
+    "dDurationMs": 5910,
+    "segs": [ {
+      "utf8": "So I personally prefer more\nin-depth time With my customers,"
+    } ]
+  }, {
+    "tStartMs": 1919360,
+    "dDurationMs": 1383,
+    "segs": [ {
+      "utf8": "talking to them for a while."
+    } ]
+  }, {
+    "tStartMs": 1920743,
+    "dDurationMs": 3662,
+    "segs": [ {
+      "utf8": "And then, depending on the size of\nthe thing we need to do or we're trying to"
+    } ]
+  }, {
+    "tStartMs": 1924405,
+    "dDurationMs": 4755,
+    "segs": [ {
+      "utf8": "move, we might go just work and build and\nlook at metrics for the next six months."
+    } ]
+  }, {
+    "tStartMs": 1929160,
+    "dDurationMs": 3580,
+    "segs": [ {
+      "utf8": "And not actually talk to\nusers that much for a while."
+    } ]
+  }, {
+    "tStartMs": 1932740,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "Because if you know that what\npeople want is to make more money,"
+    } ]
+  }, {
+    "tStartMs": 1936780,
+    "dDurationMs": 4700,
+    "segs": [ {
+      "utf8": "you can spend six months optimizing\nthe sell through rate on an object or"
+    } ]
+  }, {
+    "tStartMs": 1941480,
+    "dDurationMs": 1750,
+    "segs": [ {
+      "utf8": "on how much advertising you have."
+    } ]
+  }, {
+    "tStartMs": 1943230,
+    "dDurationMs": 6255,
+    "segs": [ {
+      "utf8": "And you just can have faith that it's\ngoing to be good and you will be rewarded."
+    } ]
+  }, {
+    "tStartMs": 1949485,
+    "dDurationMs": 2526,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think the classic advice\nthat's very difficult to follow is,"
+    } ]
+  }, {
+    "tStartMs": 1952011,
+    "dDurationMs": 2834,
+    "segs": [ {
+      "utf8": "you need to have the courage\nof your convictions."
+    } ]
+  }, {
+    "tStartMs": 1954845,
+    "dDurationMs": 4110,
+    "segs": [ {
+      "utf8": "So, you decide what you're going to build,\nit might take six months to build it."
+    } ]
+  }, {
+    "tStartMs": 1958955,
+    "dDurationMs": 2124,
+    "segs": [ {
+      "utf8": "And at Reddit we just kind of\ndo it in front of everybody and"
+    } ]
+  }, {
+    "tStartMs": 1961079,
+    "dDurationMs": 2003,
+    "segs": [ {
+      "utf8": "get flamed by users the whole time."
+    } ]
+  }, {
+    "tStartMs": 1963082,
+    "dDurationMs": 3618,
+    "segs": [ {
+      "utf8": "Which is fine, I'm used to it, but I have\nto kind of tell our product people like,"
+    } ]
+  }, {
+    "tStartMs": 1966700,
+    "dDurationMs": 1850,
+    "segs": [ {
+      "utf8": "just keep pushing, keep pushing."
+    } ]
+  }, {
+    "tStartMs": 1968550,
+    "dDurationMs": 4200,
+    "segs": [ {
+      "utf8": "Just ship a little bit every week, and\nthen in six months, they'll get it."
+    } ]
+  }, {
+    "tStartMs": 1972750,
+    "dDurationMs": 1120,
+    "segs": [ {
+      "utf8": "And at the same time,"
+    } ]
+  }, {
+    "tStartMs": 1973870,
+    "dDurationMs": 2880,
+    "segs": [ {
+      "utf8": "the completely contradictory advice is\nyou have to know when you're wrong."
+    } ]
+  }, {
+    "tStartMs": 1976750,
+    "dDurationMs": 1440,
+    "segs": [ {
+      "utf8": "You have to be able to\nidentify when you're wrong."
+    } ]
+  }, {
+    "tStartMs": 1978190,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "You have to be able to say, all of\nyou people are wrong, and I'm right."
+    } ]
+  }, {
+    "tStartMs": 1982670,
+    "dDurationMs": 2905,
+    "segs": [ {
+      "utf8": "And then at some point you have to decide,\nwait no, you're right."
+    } ]
+  }, {
+    "tStartMs": 1985575,
+    "dDurationMs": 5555,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e And if you can walk that line, you need"
+    } ]
+  }, {
+    "tStartMs": 1991130,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "to have this like good combination of high\nego and high humility and balance those."
+    } ]
+  }, {
+    "tStartMs": 1996410,
+    "dDurationMs": 1900,
+    "segs": [ {
+      "utf8": "But I always try to just kind\nof run this process in my head."
+    } ]
+  }, {
+    "tStartMs": 1998310,
+    "dDurationMs": 1195,
+    "segs": [ {
+      "utf8": "Wait, am I wrong?"
+    } ]
+  }, {
+    "tStartMs": 1999505,
+    "dDurationMs": 3189,
+    "segs": [ {
+      "utf8": "Nope, they're still wrong."
+    } ]
+  }, {
+    "tStartMs": 2002694,
+    "dDurationMs": 3556,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e As much as I said don't talk to users,"
+    } ]
+  }, {
+    "tStartMs": 2006250,
+    "dDurationMs": 3190,
+    "segs": [ {
+      "utf8": "you don't have to talk to users every\nweek, it's totally unnecessary."
+    } ]
+  }, {
+    "tStartMs": 2009440,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "You do need to look at your numbers\nevery week, you really need to know."
+    } ]
+  }, {
+    "tStartMs": 2013600,
+    "dDurationMs": 2385,
+    "segs": [ {
+      "utf8": "And you don't need to look at them every\nday, it's actually like pointless and"
+    } ]
+  }, {
+    "tStartMs": 2015985,
+    "dDurationMs": 1970,
+    "segs": [ {
+      "utf8": "almost just ego gratification to\nlook at your numbers every day."
+    } ]
+  }, {
+    "tStartMs": 2017955,
+    "dDurationMs": 3777,
+    "segs": [ {
+      "utf8": "But you should look at your\nnumbers every single week, and"
+    } ]
+  }, {
+    "tStartMs": 2021732,
+    "dDurationMs": 4099,
+    "segs": [ {
+      "utf8": "you should confront, are they up or\ndown and ask yourself why."
+    } ]
+  }, {
+    "tStartMs": 2025831,
+    "dDurationMs": 5177,
+    "segs": [ {
+      "utf8": "And the holy grail of product design\nis for your numbers to move and"
+    } ]
+  }, {
+    "tStartMs": 2031008,
+    "dDurationMs": 3497,
+    "segs": [ {
+      "utf8": "for you to truly\nunderstand why they moved."
+    } ]
+  }, {
+    "tStartMs": 2036650,
+    "dDurationMs": 1270,
+    "segs": [ {
+      "utf8": "We still struggle with that."
+    } ]
+  }, {
+    "tStartMs": 2037920,
+    "dDurationMs": 4990,
+    "segs": [ {
+      "utf8": "Like, there have been points where\nI feel like I understood it, and"
+    } ]
+  }, {
+    "tStartMs": 2042910,
+    "dDurationMs": 2640,
+    "segs": [ {
+      "utf8": "then it slips away again as\nthe business gets more complicated."
+    } ]
+  }, {
+    "tStartMs": 2045550,
+    "dDurationMs": 4670,
+    "segs": [ {
+      "utf8": "But you're always trying to be able to\nexplain fully down to like atomic ground"
+    } ]
+  }, {
+    "tStartMs": 2050220,
+    "dDurationMs": 8100,
+    "segs": [ {
+      "utf8": "truth, we are up 20% this week because\nwe got this many more new devices in."
+    } ]
+  }, {
+    "tStartMs": 2058320,
+    "dDurationMs": 2830,
+    "segs": [ {
+      "utf8": "And our retention rate is\nthis on those devices, and"
+    } ]
+  }, {
+    "tStartMs": 2061150,
+    "dDurationMs": 1010,
+    "segs": [ {
+      "utf8": "this is the conversation rates."
+    } ]
+  }, {
+    "tStartMs": 2062160,
+    "dDurationMs": 4350,
+    "segs": [ {
+      "utf8": "And if you do the math and you can explain\nit all the way down to this new feature"
+    } ]
+  }, {
+    "tStartMs": 2066510,
+    "dDurationMs": 4530,
+    "segs": [ {
+      "utf8": "moved this conversation rate on this page,\nby this amount, and therefore we are up."
+    } ]
+  }, {
+    "tStartMs": 2071040,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "And if you can really do that,\nit's super powerful."
+    } ]
+  }, {
+    "tStartMs": 2073850,
+    "dDurationMs": 1110,
+    "segs": [ {
+      "utf8": "It's also really hard."
+    } ]
+  }, {
+    "tStartMs": 2074960,
+    "dDurationMs": 3316,
+    "segs": [ {
+      "utf8": "But you'll never get there if you don't\nbuild with the intention of looking at it"
+    } ]
+  }, {
+    "tStartMs": 2078276,
+    "dDurationMs": 554,
+    "segs": [ {
+      "utf8": "every week."
+    } ]
+  }, {
+    "tStartMs": 2080400,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "\u003e\u003e So in the last five minutes\nbefore we open for questions,"
+    } ]
+  }, {
+    "tStartMs": 2084620,
+    "dDurationMs": 4660,
+    "segs": [ {
+      "utf8": "can you guys walk through a feature\nthat is visible on your sites now?"
+    } ]
+  }, {
+    "tStartMs": 2090620,
+    "dDurationMs": 4580,
+    "segs": [ {
+      "utf8": "And I'll let you choose,\nthat's either bad or good."
+    } ]
+  }, {
+    "tStartMs": 2095200,
+    "dDurationMs": 5353,
+    "segs": [ {
+      "utf8": "And talk about the process\nof how it came to be."
+    } ]
+  }, {
+    "tStartMs": 2103671,
+    "dDurationMs": 2554,
+    "segs": [ {
+      "utf8": "\u003e\u003e I have a lot."
+    } ]
+  }, {
+    "tStartMs": 2106225,
+    "dDurationMs": 3556,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I'll talk about"
+    } ]
+  }, {
+    "tStartMs": 2109781,
+    "dDurationMs": 2639,
+    "segs": [ {
+      "utf8": "one of my favorite ones."
+    } ]
+  }, {
+    "tStartMs": 2112420,
+    "dDurationMs": 1219,
+    "segs": [ {
+      "utf8": "This is from the early days of Reddit."
+    } ]
+  }, {
+    "tStartMs": 2113639,
+    "dDurationMs": 4661,
+    "segs": [ {
+      "utf8": "So the early days of Reddit,\nit was just links."
+    } ]
+  }, {
+    "tStartMs": 2118300,
+    "dDurationMs": 910,
+    "segs": [ {
+      "utf8": "Everything was external."
+    } ]
+  }, {
+    "tStartMs": 2120260,
+    "dDurationMs": 5200,
+    "segs": [ {
+      "utf8": "And eventually we added comments,\nprobably about six months in."
+    } ]
+  }, {
+    "tStartMs": 2125460,
+    "dDurationMs": 2025,
+    "segs": [ {
+      "utf8": "The first comment was,\nthis is the end of Reddit."
+    } ]
+  }, {
+    "tStartMs": 2127485,
+    "dDurationMs": 1965,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e The first of,"
+    } ]
+  }, {
+    "tStartMs": 2129450,
+    "dDurationMs": 3650,
+    "segs": [ {
+      "utf8": "that would be the first comment on\nevery product we've ever released."
+    } ]
+  }, {
+    "tStartMs": 2135600,
+    "dDurationMs": 4750,
+    "segs": [ {
+      "utf8": "And users started doing this\ncurious thing where they would, so"
+    } ]
+  }, {
+    "tStartMs": 2140350,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "on any post you could go,\nyou could click on the link or"
+    } ]
+  }, {
+    "tStartMs": 2142550,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "you could click on the comments page\nto go to the comments for that page."
+    } ]
+  }, {
+    "tStartMs": 2147040,
+    "dDurationMs": 3600,
+    "segs": [ {
+      "utf8": "Our IDs for posts are just\na counter that's in the URL."
+    } ]
+  }, {
+    "tStartMs": 2150640,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "So users would submit the URL that\nwould represent the comment page for"
+    } ]
+  }, {
+    "tStartMs": 2155230,
+    "dDurationMs": 1500,
+    "segs": [ {
+      "utf8": "the URL they're submitting, right?"
+    } ]
+  }, {
+    "tStartMs": 2156730,
+    "dDurationMs": 2070,
+    "segs": [ {
+      "utf8": "So that would just increment,\nthey would take the newest post and"
+    } ]
+  }, {
+    "tStartMs": 2158800,
+    "dDurationMs": 2030,
+    "segs": [ {
+      "utf8": "increment by one and submit that URL."
+    } ]
+  }, {
+    "tStartMs": 2160830,
+    "dDurationMs": 2440,
+    "segs": [ {
+      "utf8": "So that you had a post that would\nlink to its own comments page."
+    } ]
+  }, {
+    "tStartMs": 2165590,
+    "dDurationMs": 2430,
+    "segs": [ {
+      "utf8": "And it was really cool, so\nwe called those self posts."
+    } ]
+  }, {
+    "tStartMs": 2168020,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "And users were doing this, and\nI remember watching them do it thinking,"
+    } ]
+  }, {
+    "tStartMs": 2170170,
+    "dDurationMs": 590,
+    "segs": [ {
+      "utf8": "this is really cool."
+    } ]
+  }, {
+    "tStartMs": 2170760,
+    "dDurationMs": 1830,
+    "segs": [ {
+      "utf8": "I would have never thought to do this."
+    } ]
+  }, {
+    "tStartMs": 2172590,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "Sometimes they'd guess wrong, right?"
+    } ]
+  }, {
+    "tStartMs": 2174610,
+    "dDurationMs": 3255,
+    "segs": [ {
+      "utf8": "And so they'd submit a post to\nsomebody else's comment page."
+    } ]
+  }, {
+    "tStartMs": 2177865,
+    "dDurationMs": 1555,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e Which was funny."
+    } ]
+  }, {
+    "tStartMs": 2179420,
+    "dDurationMs": 5103,
+    "segs": [ {
+      "utf8": "And so because our user base at the time\nwas fairly technical, the way we made this"
+    } ]
+  }, {
+    "tStartMs": 2184523,
+    "dDurationMs": 6257,
+    "segs": [ {
+      "utf8": "work is when you're submitting a link, you\nwould just type in in the URL area, self."
+    } ]
+  }, {
+    "tStartMs": 2190780,
+    "dDurationMs": 2610,
+    "segs": [ {
+      "utf8": "And it would automatically do that\nlittle circular thing for you."
+    } ]
+  }, {
+    "tStartMs": 2193390,
+    "dDurationMs": 2160,
+    "segs": [ {
+      "utf8": "And that was the beginning\nof self posts on Reddit."
+    } ]
+  }, {
+    "tStartMs": 2197010,
+    "dDurationMs": 1908,
+    "segs": [ {
+      "utf8": "Self posts are now 60% of our content."
+    } ]
+  }, {
+    "tStartMs": 2198918,
+    "dDurationMs": 2912,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I don't know, a few million a day."
+    } ]
+  }, {
+    "tStartMs": 2204220,
+    "dDurationMs": 5600,
+    "segs": [ {
+      "utf8": "And we would've never built that feature\nif we hadn't been watching our users."
+    } ]
+  }, {
+    "tStartMs": 2209820,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "I don't think I, I mean I'm\nexplaining it now, but if I explained"
+    } ]
+  }, {
+    "tStartMs": 2213980,
+    "dDurationMs": 3020,
+    "segs": [ {
+      "utf8": "that feature without it existing I don't\nknow if it would make a ton of sense."
+    } ]
+  }, {
+    "tStartMs": 2217000,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "And users, most of them didn't\nget it at first either."
+    } ]
+  }, {
+    "tStartMs": 2220300,
+    "dDurationMs": 2810,
+    "segs": [ {
+      "utf8": "They were just like,\ncomments are destroying the site and"
+    } ]
+  }, {
+    "tStartMs": 2223110,
+    "dDurationMs": 1820,
+    "segs": [ {
+      "utf8": "there's not even a link here,\nit's just comments."
+    } ]
+  }, {
+    "tStartMs": 2226580,
+    "dDurationMs": 5000,
+    "segs": [ {
+      "utf8": "And it just kind of goes to show, I think\nthe best product ideas are the ones"
+    } ]
+  }, {
+    "tStartMs": 2231580,
+    "dDurationMs": 4490,
+    "segs": [ {
+      "utf8": "where your users doing it anyway,\nand you just grease it a little bit."
+    } ]
+  }, {
+    "tStartMs": 2236070,
+    "dDurationMs": 3150,
+    "segs": [ {
+      "utf8": "That's when I talk about before where\nyou're either swimming upstream, or"
+    } ]
+  }, {
+    "tStartMs": 2239220,
+    "dDurationMs": 1940,
+    "segs": [ {
+      "utf8": "just everything just feels right."
+    } ]
+  }, {
+    "tStartMs": 2241160,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "That was a classic example\nof it just felt right."
+    } ]
+  }, {
+    "tStartMs": 2243180,
+    "dDurationMs": 2020,
+    "segs": [ {
+      "utf8": "And it completely changed the site."
+    } ]
+  }, {
+    "tStartMs": 2246490,
+    "dDurationMs": 4480,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think my favorite story here\nis an advertising product actually,"
+    } ]
+  }, {
+    "tStartMs": 2250970,
+    "dDurationMs": 1280,
+    "segs": [ {
+      "utf8": "which is funny."
+    } ]
+  }, {
+    "tStartMs": 2252250,
+    "dDurationMs": 5420,
+    "segs": [ {
+      "utf8": "So all of our users told us\nreally really clearly, we want to"
+    } ]
+  }, {
+    "tStartMs": 2257670,
+    "dDurationMs": 6260,
+    "segs": [ {
+      "utf8": "show advertising and\nmake money off of our streams."
+    } ]
+  }, {
+    "tStartMs": 2263930,
+    "dDurationMs": 1990,
+    "segs": [ {
+      "utf8": "It was a clear desire,\neverybody wanted it."
+    } ]
+  }, {
+    "tStartMs": 2265920,
+    "dDurationMs": 3850,
+    "segs": [ {
+      "utf8": "And they also told us their\nleast favorite thing about"
+    } ]
+  }, {
+    "tStartMs": 2269770,
+    "dDurationMs": 4190,
+    "segs": [ {
+      "utf8": "our competitors' products was that they\nwould show these ads over the stream, and"
+    } ]
+  }, {
+    "tStartMs": 2273960,
+    "dDurationMs": 3910,
+    "segs": [ {
+      "utf8": "it would be disruptive to their\nuser's experience, and they hated it."
+    } ]
+  }, {
+    "tStartMs": 2277870,
+    "dDurationMs": 3290,
+    "segs": [ {
+      "utf8": "And it was very interesting getting\nthese two pieces of feedback because"
+    } ]
+  }, {
+    "tStartMs": 2281160,
+    "dDurationMs": 1310,
+    "segs": [ {
+      "utf8": "they both really wanted us to put ads on."
+    } ]
+  }, {
+    "tStartMs": 2282470,
+    "dDurationMs": 2400,
+    "segs": [ {
+      "utf8": "And sometimes, literally,\nsometimes different people,"
+    } ]
+  }, {
+    "tStartMs": 2284870,
+    "dDurationMs": 1510,
+    "segs": [ {
+      "utf8": "sometimes it was literally\nthe same people."
+    } ]
+  }, {
+    "tStartMs": 2286380,
+    "dDurationMs": 2250,
+    "segs": [ {
+      "utf8": "Their biggest complaint about\nthe opposing service was,"
+    } ]
+  }, {
+    "tStartMs": 2289860,
+    "dDurationMs": 4320,
+    "segs": [ {
+      "utf8": "competitive service is annoying\nmy viewers with all these ads."
+    } ]
+  }, {
+    "tStartMs": 2294180,
+    "dDurationMs": 3300,
+    "segs": [ {
+      "utf8": "And this was like,\nthis is a hard nut to crack."
+    } ]
+  }, {
+    "tStartMs": 2297480,
+    "dDurationMs": 2540,
+    "segs": [ {
+      "utf8": "Because you kind of need to solve for\nboth,"
+    } ]
+  }, {
+    "tStartMs": 2300020,
+    "dDurationMs": 3030,
+    "segs": [ {
+      "utf8": "you're not allowed to just give up\nas a product manager and pick one."
+    } ]
+  }, {
+    "tStartMs": 2303050,
+    "dDurationMs": 2930,
+    "segs": [ {
+      "utf8": "And I'm really proud of our solution,\nwhich was, we gave them a button."
+    } ]
+  }, {
+    "tStartMs": 2305980,
+    "dDurationMs": 1890,
+    "segs": [ {
+      "utf8": "We inverted it, and"
+    } ]
+  }, {
+    "tStartMs": 2307870,
+    "dDurationMs": 3660,
+    "segs": [ {
+      "utf8": "we gave the streamer the ability to hit\na button to run ads on their own channel."
+    } ]
+  }, {
+    "tStartMs": 2312995,
+    "dDurationMs": 3065,
+    "segs": [ {
+      "utf8": "And, like it's funny because\nnormally you'd think"
+    } ]
+  }, {
+    "tStartMs": 2317250,
+    "dDurationMs": 3750,
+    "segs": [ {
+      "utf8": "of that as something that will, if you're\nuploading content to like Facebook,"
+    } ]
+  }, {
+    "tStartMs": 2321000,
+    "dDurationMs": 4930,
+    "segs": [ {
+      "utf8": "you would never press a button on that\nto show more ads to your friends."
+    } ]
+  }, {
+    "tStartMs": 2325930,
+    "dDurationMs": 1620,
+    "segs": [ {
+      "utf8": "But because we were cutting\nthem in on the revenue,"
+    } ]
+  }, {
+    "tStartMs": 2327550,
+    "dDurationMs": 2360,
+    "segs": [ {
+      "utf8": "they were actually heavily\nincentivized to hit this button."
+    } ]
+  }, {
+    "tStartMs": 2329910,
+    "dDurationMs": 2970,
+    "segs": [ {
+      "utf8": "And we basically got this paid workforce"
+    } ]
+  }, {
+    "tStartMs": 2332880,
+    "dDurationMs": 4600,
+    "segs": [ {
+      "utf8": "of people placing advertising\nin the downtime of the stream."
+    } ]
+  }, {
+    "tStartMs": 2337480,
+    "dDurationMs": 1470,
+    "segs": [ {
+      "utf8": "And I'm really proud of\nthat clever solution and"
+    } ]
+  }, {
+    "tStartMs": 2338950,
+    "dDurationMs": 2660,
+    "segs": [ {
+      "utf8": "I think it points at something that I\nthink is a really important principle of"
+    } ]
+  }, {
+    "tStartMs": 2341610,
+    "dDurationMs": 770,
+    "segs": [ {
+      "utf8": "product design in general."
+    } ]
+  }, {
+    "tStartMs": 2342380,
+    "dDurationMs": 5340,
+    "segs": [ {
+      "utf8": "Which is, that you want to just try\ninverting all of your assumptions."
+    } ]
+  }, {
+    "tStartMs": 2347720,
+    "dDurationMs": 2510,
+    "segs": [ {
+      "utf8": "We got stuck on that\nadvertising problem for"
+    } ]
+  }, {
+    "tStartMs": 2350230,
+    "dDurationMs": 3900,
+    "segs": [ {
+      "utf8": "a long time because we didn't want to make\nit disruptive to the customer experience."
+    } ]
+  }, {
+    "tStartMs": 2354130,
+    "dDurationMs": 4100,
+    "segs": [ {
+      "utf8": "And we couldn't figure out how to automate\nputting it on the stream in a good way."
+    } ]
+  }, {
+    "tStartMs": 2358230,
+    "dDurationMs": 4590,
+    "segs": [ {
+      "utf8": "And at the same time we really wanted\nto show ads on the video stream."
+    } ]
+  }, {
+    "tStartMs": 2362820,
+    "dDurationMs": 680,
+    "segs": [ {
+      "utf8": "And we had"
+    } ]
+  }, {
+    "tStartMs": 2365040,
+    "dDurationMs": 5590,
+    "segs": [ {
+      "utf8": "this implicit assumption in our heads that\nwe had to figure out where to put the ad."
+    } ]
+  }, {
+    "tStartMs": 2370630,
+    "dDurationMs": 1980,
+    "segs": [ {
+      "utf8": "And once we gave that assumption up,"
+    } ]
+  }, {
+    "tStartMs": 2372610,
+    "dDurationMs": 2060,
+    "segs": [ {
+      "utf8": "it was much more clear\nwhat to do going forward."
+    } ]
+  }, {
+    "tStartMs": 2374670,
+    "dDurationMs": 3049,
+    "segs": [ {
+      "utf8": "And I think that's a, and\nit's one of the most, I don't know,"
+    } ]
+  }, {
+    "tStartMs": 2377719,
+    "dDurationMs": 3333,
+    "segs": [ {
+      "utf8": "I'm just really proud of that product\ntoday because it was one of the things"
+    } ]
+  }, {
+    "tStartMs": 2381052,
+    "dDurationMs": 2004,
+    "segs": [ {
+      "utf8": "that made our broadcasters super happy."
+    } ]
+  }, {
+    "tStartMs": 2383056,
+    "dDurationMs": 3034,
+    "segs": [ {
+      "utf8": "And no one, like you can't complain,\nyou hit the button."
+    } ]
+  }, {
+    "tStartMs": 2386090,
+    "dDurationMs": 3050,
+    "segs": [ {
+      "utf8": "\u003e\u003e How many times is that\nbutton clicked every day now?"
+    } ]
+  }, {
+    "tStartMs": 2389140,
+    "dDurationMs": 2336,
+    "segs": [ {
+      "utf8": "You know, that's a really good question,\nI don't know the numbers off hand, a lot,"
+    } ]
+  }, {
+    "tStartMs": 2391476,
+    "dDurationMs": 934,
+    "segs": [ {
+      "utf8": "it's clicked very often."
+    } ]
+  }, {
+    "tStartMs": 2392410,
+    "dDurationMs": 2014,
+    "segs": [ {
+      "utf8": "People really like that\nbutton because it's a,"
+    } ]
+  }, {
+    "tStartMs": 2394424,
+    "dDurationMs": 2368,
+    "segs": [ {
+      "utf8": "click the button make $15 button and\nlike, you know."
+    } ]
+  }, {
+    "tStartMs": 2396792,
+    "dDurationMs": 4004,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e But"
+    } ]
+  }, {
+    "tStartMs": 2400796,
+    "dDurationMs": 1344,
+    "segs": [ {
+      "utf8": "they're also aware of the trade off."
+    } ]
+  }, {
+    "tStartMs": 2402140,
+    "dDurationMs": 3200,
+    "segs": [ {
+      "utf8": "Which is that their viewers don't like\nit when they hit the button too much."
+    } ]
+  }, {
+    "tStartMs": 2405340,
+    "dDurationMs": 4000,
+    "segs": [ {
+      "utf8": "And so by putting that in their court,\nthey get to make the optimal trade-off for"
+    } ]
+  }, {
+    "tStartMs": 2409340,
+    "dDurationMs": 2470,
+    "segs": [ {
+      "utf8": "their stream and their situation."
+    } ]
+  }, {
+    "tStartMs": 2413550,
+    "dDurationMs": 3450,
+    "segs": [ {
+      "utf8": "\u003e\u003e All right, those are my questions,\nI want to hook it up to you guys."
+    } ]
+  }, {
+    "tStartMs": 2417000,
+    "dDurationMs": 2137,
+    "segs": [ {
+      "utf8": "Happy to talk about product,\nhappy to talk about YC stuff,"
+    } ]
+  }, {
+    "tStartMs": 2419137,
+    "dDurationMs": 1723,
+    "segs": [ {
+      "utf8": "whatever you'd like to chat about,\ngo ahead."
+    } ]
+  }, {
+    "tStartMs": 2422280,
+    "dDurationMs": 3130,
+    "segs": [ {
+      "utf8": "\u003e\u003e What about the process of discovering\nyou've had product market fit."
+    } ]
+  }, {
+    "tStartMs": 2425410,
+    "dDurationMs": 4326,
+    "segs": [ {
+      "utf8": "Getting past that launch pathway and\ndiscovering there's something sustainable,"
+    } ]
+  }, {
+    "tStartMs": 2429736,
+    "dDurationMs": 3554,
+    "segs": [ {
+      "utf8": "beyond this real core group of users\nthat are really committed to you?"
+    } ]
+  }, {
+    "tStartMs": 2433290,
+    "dDurationMs": 4152,
+    "segs": [ {
+      "utf8": "\u003e\u003e Just to repeat the question, how did\nyou know when you had product market fit?"
+    } ]
+  }, {
+    "tStartMs": 2437442,
+    "dDurationMs": 6198,
+    "segs": [ {
+      "utf8": "So at Reddit, this is the nice scenario,\nwe were growing."
+    } ]
+  }, {
+    "tStartMs": 2443640,
+    "dDurationMs": 3316,
+    "segs": [ {
+      "utf8": "Despite not knowing anything\nabout our business,"
+    } ]
+  }, {
+    "tStartMs": 2446956,
+    "dDurationMs": 4858,
+    "segs": [ {
+      "utf8": "knowing little about our users,\nnot really knowing how to run a business,"
+    } ]
+  }, {
+    "tStartMs": 2451814,
+    "dDurationMs": 3406,
+    "segs": [ {
+      "utf8": "not having a ton of product sense,\nbeing down a lot."
+    } ]
+  }, {
+    "tStartMs": 2456510,
+    "dDurationMs": 1060,
+    "segs": [ {
+      "utf8": "We were growing."
+    } ]
+  }, {
+    "tStartMs": 2457570,
+    "dDurationMs": 3270,
+    "segs": [ {
+      "utf8": "So that's the nice scenario,\nthat's a good one."
+    } ]
+  }, {
+    "tStartMs": 2460840,
+    "dDurationMs": 4115,
+    "segs": [ {
+      "utf8": "At Hipmunk,\nour natural state was zero users."
+    } ]
+  }, {
+    "tStartMs": 2464955,
+    "dDurationMs": 3829,
+    "segs": [ {
+      "utf8": "I'm not sure we ever\ngot product market fit."
+    } ]
+  }, {
+    "tStartMs": 2468784,
+    "dDurationMs": 3517,
+    "segs": [ {
+      "utf8": "The users who came to Hipmunk liked it,\nbut"
+    } ]
+  }, {
+    "tStartMs": 2472301,
+    "dDurationMs": 4044,
+    "segs": [ {
+      "utf8": "we had to fight for\nevery single one of them."
+    } ]
+  }, {
+    "tStartMs": 2476345,
+    "dDurationMs": 4210,
+    "segs": [ {
+      "utf8": "It's possible to do that, but we were,\nagain, I think that entire company,"
+    } ]
+  }, {
+    "tStartMs": 2480555,
+    "dDurationMs": 3220,
+    "segs": [ {
+      "utf8": "we were swimming upstream."
+    } ]
+  }, {
+    "tStartMs": 2483775,
+    "dDurationMs": 3000,
+    "segs": [ {
+      "utf8": "And I remember the day we\nkind of realized that."
+    } ]
+  }, {
+    "tStartMs": 2486775,
+    "dDurationMs": 2200,
+    "segs": [ {
+      "utf8": "We ran the survey of like,\nwhy do you use Hipmunk?"
+    } ]
+  }, {
+    "tStartMs": 2490085,
+    "dDurationMs": 2835,
+    "segs": [ {
+      "utf8": "And we put a lot of\neffort into the product,"
+    } ]
+  }, {
+    "tStartMs": 2492920,
+    "dDurationMs": 1410,
+    "segs": [ {
+      "utf8": "we thought it was a really good product."
+    } ]
+  }, {
+    "tStartMs": 2494330,
+    "dDurationMs": 4105,
+    "segs": [ {
+      "utf8": "Legitimately you can find a flight a lot\nfaster on us than our competitors."
+    } ]
+  }, {
+    "tStartMs": 2498435,
+    "dDurationMs": 3370,
+    "segs": [ {
+      "utf8": "35% of people said it's\nbecause of the logo, and"
+    } ]
+  }, {
+    "tStartMs": 2501805,
+    "dDurationMs": 4760,
+    "segs": [ {
+      "utf8": "50% of the people said because we\nhad lower prices, which we didn't."
+    } ]
+  }, {
+    "tStartMs": 2506565,
+    "dDurationMs": 6068,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e So, [LAUGH] I mean it's like,"
+    } ]
+  }, {
+    "tStartMs": 2512633,
+    "dDurationMs": 1978,
+    "segs": [ {
+      "utf8": "we made it."
+    } ]
+  }, {
+    "tStartMs": 2514611,
+    "dDurationMs": 1409,
+    "segs": [ {
+      "utf8": "The company ran for five years."
+    } ]
+  }, {
+    "tStartMs": 2516020,
+    "dDurationMs": 3350,
+    "segs": [ {
+      "utf8": "And I ended up selling,\nwhich is fine, but yeah."
+    } ]
+  }, {
+    "tStartMs": 2519370,
+    "dDurationMs": 1994,
+    "segs": [ {
+      "utf8": "I think we were really fighting that one."
+    } ]
+  }, {
+    "tStartMs": 2521364,
+    "dDurationMs": 3866,
+    "segs": [ {
+      "utf8": "\u003e\u003e I think this is a huge misconception,\nby the way."
+    } ]
+  }, {
+    "tStartMs": 2525230,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "Most of the companies that apply to\nYC don't have product market fit."
+    } ]
+  }, {
+    "tStartMs": 2528460,
+    "dDurationMs": 2940,
+    "segs": [ {
+      "utf8": "Most of the companies on demo day\ndon't have product market fit."
+    } ]
+  }, {
+    "tStartMs": 2531400,
+    "dDurationMs": 2150,
+    "segs": [ {
+      "utf8": "Most companies die before\nproduct market fit."
+    } ]
+  }, {
+    "tStartMs": 2535580,
+    "dDurationMs": 4560,
+    "segs": [ {
+      "utf8": "A lot of people talk about product market\nfit as this organic step in the process."
+    } ]
+  }, {
+    "tStartMs": 2540140,
+    "dDurationMs": 2080,
+    "segs": [ {
+      "utf8": "You raise angel,\nthen you get an office, and"
+    } ]
+  }, {
+    "tStartMs": 2542220,
+    "dDurationMs": 2390,
+    "segs": [ {
+      "utf8": "you hire some people, and\nyou have product market fit."
+    } ]
+  }, {
+    "tStartMs": 2544610,
+    "dDurationMs": 4460,
+    "segs": [ {
+      "utf8": "And it's just like, you would be\nsurprised at how few companies."
+    } ]
+  }, {
+    "tStartMs": 2549070,
+    "dDurationMs": 5280,
+    "segs": [ {
+      "utf8": "Product market fit is typically described\nas, you are overwhelmed with demand for"
+    } ]
+  }, {
+    "tStartMs": 2554350,
+    "dDurationMs": 1250,
+    "segs": [ {
+      "utf8": "your product."
+    } ]
+  }, {
+    "tStartMs": 2555600,
+    "dDurationMs": 2550,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's really obvious when\nyou've hit product market fit."
+    } ]
+  }, {
+    "tStartMs": 2558150,
+    "dDurationMs": 3920,
+    "segs": [ {
+      "utf8": "So your product is bad, you can point at\nseven things that are broken about it."
+    } ]
+  }, {
+    "tStartMs": 2563920,
+    "dDurationMs": 4220,
+    "segs": [ {
+      "utf8": "And you have all these features\nyou know you need to build."
+    } ]
+  }, {
+    "tStartMs": 2568140,
+    "dDurationMs": 3060,
+    "segs": [ {
+      "utf8": "And weirdly,\nit's growing really fast anyways."
+    } ]
+  }, {
+    "tStartMs": 2571200,
+    "dDurationMs": 1720,
+    "segs": [ {
+      "utf8": "It's really obvious when you\nhave product market fit,"
+    } ]
+  }, {
+    "tStartMs": 2572920,
+    "dDurationMs": 1668,
+    "segs": [ {
+      "utf8": "your product is growing like crazy."
+    } ]
+  }, {
+    "tStartMs": 2574588,
+    "dDurationMs": 3332,
+    "segs": [ {
+      "utf8": "And you are spending, you don't get to\nfix any of the things that are broken or"
+    } ]
+  }, {
+    "tStartMs": 2577920,
+    "dDurationMs": 645,
+    "segs": [ {
+      "utf8": "bad about your product,"
+    } ]
+  }, {
+    "tStartMs": 2578565,
+    "dDurationMs": 4735,
+    "segs": [ {
+      "utf8": "because you're spending all of\nyour time fixing it as it scales."
+    } ]
+  }, {
+    "tStartMs": 2583300,
+    "dDurationMs": 3577,
+    "segs": [ {
+      "utf8": "And you are, so the metaphor I use for\nstartups is kind of Sisyphean,"
+    } ]
+  }, {
+    "tStartMs": 2586877,
+    "dDurationMs": 2110,
+    "segs": [ {
+      "utf8": "you're pushing this boulder up a hill."
+    } ]
+  }, {
+    "tStartMs": 2588987,
+    "dDurationMs": 1812,
+    "segs": [ {
+      "utf8": "And you're pushing the boulder and"
+    } ]
+  }, {
+    "tStartMs": 2590799,
+    "dDurationMs": 3149,
+    "segs": [ {
+      "utf8": "you're pushing the boulder,\nyou're pushing the boulder."
+    } ]
+  }, {
+    "tStartMs": 2593948,
+    "dDurationMs": 2072,
+    "segs": [ {
+      "utf8": "Product market fit is\nwhen you crest the hill."
+    } ]
+  }, {
+    "tStartMs": 2597100,
+    "dDurationMs": 3610,
+    "segs": [ {
+      "utf8": "And your job doesn't get easier, but\nit does change a lot, because now you"
+    } ]
+  }, {
+    "tStartMs": 2600710,
+    "dDurationMs": 3688,
+    "segs": [ {
+      "utf8": "are chasing the boulder as it tries to\nroll away from you down the other side."
+    } ]
+  }, {
+    "tStartMs": 2604398,
+    "dDurationMs": 4432,
+    "segs": [ {
+      "utf8": "And now you're springing flat out, trying\nto catch up, which is hard in its own way."
+    } ]
+  }, {
+    "tStartMs": 2608830,
+    "dDurationMs": 4327,
+    "segs": [ {
+      "utf8": "But it feels totally different, because\nas whereas before you have this, God,"
+    } ]
+  }, {
+    "tStartMs": 2613157,
+    "dDurationMs": 3903,
+    "segs": [ {
+      "utf8": "where every inch is like,\nas Steve was describing with Hipmunk,"
+    } ]
+  }, {
+    "tStartMs": 2617060,
+    "dDurationMs": 3550,
+    "segs": [ {
+      "utf8": "every inch is you're pushing this boulder\nand you're fighting for every inch."
+    } ]
+  }, {
+    "tStartMs": 2620610,
+    "dDurationMs": 5380,
+    "segs": [ {
+      "utf8": "Now it's like, crap, if we don't keep up\nwith this, it's going to run away from us."
+    } ]
+  }, {
+    "tStartMs": 2625990,
+    "dDurationMs": 2340,
+    "segs": [ {
+      "utf8": "And that's a totally different feeling,\nand you'll know."
+    } ]
+  }, {
+    "tStartMs": 2628330,
+    "dDurationMs": 1570,
+    "segs": [ {
+      "utf8": "\u003e\u003e And here's the problem."
+    } ]
+  }, {
+    "tStartMs": 2629900,
+    "dDurationMs": 2890,
+    "segs": [ {
+      "utf8": "Eventually you'll catch the boulder on\nthe way down, and then you're like ****,"
+    } ]
+  }, {
+    "tStartMs": 2632790,
+    "dDurationMs": 1417,
+    "segs": [ {
+      "utf8": "I'm actually pushing it uphill again."
+    } ]
+  }, {
+    "tStartMs": 2634207,
+    "dDurationMs": 1291,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH] Yep, absolutely."
+    } ]
+  }, {
+    "tStartMs": 2635498,
+    "dDurationMs": 1987,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e That's what happens."
+    } ]
+  }, {
+    "tStartMs": 2637485,
+    "dDurationMs": 3638,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e And I guess it's like asking,"
+    } ]
+  }, {
+    "tStartMs": 2641123,
+    "dDurationMs": 2531,
+    "segs": [ {
+      "utf8": "how do you know if you're in love?"
+    } ]
+  }, {
+    "tStartMs": 2643654,
+    "dDurationMs": 2709,
+    "segs": [ {
+      "utf8": "Trust me, you know."
+    } ]
+  }, {
+    "tStartMs": 2646363,
+    "dDurationMs": 5332,
+    "segs": [ {
+      "utf8": "\u003e\u003e It's funny, because I think one of the\nmajor problems that YC companies have is,"
+    } ]
+  }, {
+    "tStartMs": 2651695,
+    "dDurationMs": 4555,
+    "segs": [ {
+      "utf8": "how do they stay small and lean and\ndon't spend a lot of money."
+    } ]
+  }, {
+    "tStartMs": 2656250,
+    "dDurationMs": 1240,
+    "segs": [ {
+      "utf8": "Don't have a management overhead,"
+    } ]
+  }, {
+    "tStartMs": 2657490,
+    "dDurationMs": 4290,
+    "segs": [ {
+      "utf8": "don't have a lot of bills,\nuntil they reach product market.fit."
+    } ]
+  }, {
+    "tStartMs": 2661780,
+    "dDurationMs": 4260,
+    "segs": [ {
+      "utf8": "One of the typical mistakes is\nconfusing an angel round or"
+    } ]
+  }, {
+    "tStartMs": 2666040,
+    "dDurationMs": 1950,
+    "segs": [ {
+      "utf8": "a couple million dollars in the bank for\nproduct market fit."
+    } ]
+  }, {
+    "tStartMs": 2669600,
+    "dDurationMs": 1956,
+    "segs": [ {
+      "utf8": "It's extremely common."
+    } ]
+  }, {
+    "tStartMs": 2671556,
+    "dDurationMs": 1298,
+    "segs": [ {
+      "utf8": "All right, other questions?"
+    } ]
+  }, {
+    "tStartMs": 2675360,
+    "dDurationMs": 3527,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do you recognize\nyour first group of user?"
+    } ]
+  }, {
+    "tStartMs": 2681470,
+    "dDurationMs": 3250,
+    "segs": [ {
+      "utf8": "\u003e\u003e How do you recognize\nyour first groups of users?"
+    } ]
+  }, {
+    "tStartMs": 2684720,
+    "dDurationMs": 3560,
+    "segs": [ {
+      "utf8": "\u003e\u003e Reddit was easy,\nthey were just like Alexis and I."
+    } ]
+  }, {
+    "tStartMs": 2689790,
+    "dDurationMs": 4180,
+    "segs": [ {
+      "utf8": "Emmet was kind of talking about\nthe intuition phase of building products."
+    } ]
+  }, {
+    "tStartMs": 2693970,
+    "dDurationMs": 1920,
+    "segs": [ {
+      "utf8": "We were in that for a long time."
+    } ]
+  }, {
+    "tStartMs": 2695890,
+    "dDurationMs": 2990,
+    "segs": [ {
+      "utf8": "Our users, they read the same\nPaul Graham blog that we did."
+    } ]
+  }, {
+    "tStartMs": 2699990,
+    "dDurationMs": 3278,
+    "segs": [ {
+      "utf8": "They were programmers like I was,\nso it was really, really easy."
+    } ]
+  }, {
+    "tStartMs": 2703268,
+    "dDurationMs": 6569,
+    "segs": [ {
+      "utf8": "Hipmunk, we were actually completely\nwrong about who our users were."
+    } ]
+  }, {
+    "tStartMs": 2709837,
+    "dDurationMs": 1913,
+    "segs": [ {
+      "utf8": "And I don't know if we ever\nquite solved this problem."
+    } ]
+  }, {
+    "tStartMs": 2711750,
+    "dDurationMs": 1030,
+    "segs": [ {
+      "utf8": "They solved it through acquisition."
+    } ]
+  }, {
+    "tStartMs": 2712780,
+    "dDurationMs": 5720,
+    "segs": [ {
+      "utf8": "Which is, we built a product for\nourselves, like tech savvy"
+    } ]
+  }, {
+    "tStartMs": 2718500,
+    "dDurationMs": 5790,
+    "segs": [ {
+      "utf8": "people who travel a fair amount and\nbuy their own travel."
+    } ]
+  }, {
+    "tStartMs": 2724290,
+    "dDurationMs": 4040,
+    "segs": [ {
+      "utf8": "But in reality, the only way to make\nmoney in travel is to sell to business"
+    } ]
+  }, {
+    "tStartMs": 2728330,
+    "dDurationMs": 2760,
+    "segs": [ {
+      "utf8": "travelers, because they're the only one\nthat travels multiple times a year."
+    } ]
+  }, {
+    "tStartMs": 2731090,
+    "dDurationMs": 4025,
+    "segs": [ {
+      "utf8": "And business travelers don't get use\nthings like Hipmunk or Kayak, right?"
+    } ]
+  }, {
+    "tStartMs": 2735115,
+    "dDurationMs": 1865,
+    "segs": [ {
+      "utf8": "They use American Express and Concur."
+    } ]
+  }, {
+    "tStartMs": 2736980,
+    "dDurationMs": 3149,
+    "segs": [ {
+      "utf8": "So it took us actually a couple\nyears to synthesize that, and"
+    } ]
+  }, {
+    "tStartMs": 2740129,
+    "dDurationMs": 1375,
+    "segs": [ {
+      "utf8": "we were just like, ****."
+    } ]
+  }, {
+    "tStartMs": 2741504,
+    "dDurationMs": 7305,
+    "segs": [ {
+      "utf8": "\u003e\u003e [LAUGH]\n\u003e\u003e I think there's two kinds of startups."
+    } ]
+  }, {
+    "tStartMs": 2748809,
+    "dDurationMs": 3470,
+    "segs": [ {
+      "utf8": "There are startups that\nare building things for themselves,"
+    } ]
+  }, {
+    "tStartMs": 2752279,
+    "dDurationMs": 2342,
+    "segs": [ {
+      "utf8": "where your customer is easy to identify."
+    } ]
+  }, {
+    "tStartMs": 2754621,
+    "dDurationMs": 2063,
+    "segs": [ {
+      "utf8": "It's you and people like you."
+    } ]
+  }, {
+    "tStartMs": 2756684,
+    "dDurationMs": 3922,
+    "segs": [ {
+      "utf8": "And there are startups building things for\nthird party group users."
+    } ]
+  }, {
+    "tStartMs": 2760606,
+    "dDurationMs": 4886,
+    "segs": [ {
+      "utf8": "Where you should arrive at which\ncustomers are your customers through"
+    } ]
+  }, {
+    "tStartMs": 2765492,
+    "dDurationMs": 1918,
+    "segs": [ {
+      "utf8": "an analytic mode, right?"
+    } ]
+  }, {
+    "tStartMs": 2767410,
+    "dDurationMs": 1670,
+    "segs": [ {
+      "utf8": "Through like thinking about the problem."
+    } ]
+  }, {
+    "tStartMs": 2769080,
+    "dDurationMs": 1880,
+    "segs": [ {
+      "utf8": "So Twitch was an analytic start up,"
+    } ]
+  }, {
+    "tStartMs": 2770960,
+    "dDurationMs": 3230,
+    "segs": [ {
+      "utf8": "because I was a huge fan\nof watching game streaming."
+    } ]
+  }, {
+    "tStartMs": 2774190,
+    "dDurationMs": 4160,
+    "segs": [ {
+      "utf8": "But actually I wasn't much of a streamer,\nI've never been much of a streamer."
+    } ]
+  }, {
+    "tStartMs": 2778350,
+    "dDurationMs": 5156,
+    "segs": [ {
+      "utf8": "And I basically dug in on Justin TV and\nrealized that 80% of"
+    } ]
+  }, {
+    "tStartMs": 2783506,
+    "dDurationMs": 5473,
+    "segs": [ {
+      "utf8": "the minutes watched were coming\nfrom our top 200 streamers."
+    } ]
+  }, {
+    "tStartMs": 2788979,
+    "dDurationMs": 2261,
+    "segs": [ {
+      "utf8": "And I was like they're\nthe most important people."
+    } ]
+  }, {
+    "tStartMs": 2791240,
+    "dDurationMs": 2300,
+    "segs": [ {
+      "utf8": "We lose them, we lose everything,\nand if we can get 200 more of them,"
+    } ]
+  }, {
+    "tStartMs": 2793540,
+    "dDurationMs": 766,
+    "segs": [ {
+      "utf8": "we'll be twice as big."
+    } ]
+  }, {
+    "tStartMs": 2794306,
+    "dDurationMs": 4944,
+    "segs": [ {
+      "utf8": "And so it was sort of\nidentified analytically that"
+    } ]
+  }, {
+    "tStartMs": 2799250,
+    "dDurationMs": 3740,
+    "segs": [ {
+      "utf8": "that was the right group of users,\nand those are the right customers."
+    } ]
+  }, {
+    "tStartMs": 2802990,
+    "dDurationMs": 3930,
+    "segs": [ {
+      "utf8": "And I think that you should\njust know which one you are."
+    } ]
+  }, {
+    "tStartMs": 2806920,
+    "dDurationMs": 4630,
+    "segs": [ {
+      "utf8": "And the most important thing there is,\nif it's not for you, if you're not"
+    } ]
+  }, {
+    "tStartMs": 2811550,
+    "dDurationMs": 4996,
+    "segs": [ {
+      "utf8": "legitimately building something for you\nand for you to use, and you aren't a big"
+    } ]
+  }, {
+    "tStartMs": 2816546,
+    "dDurationMs": 4735,
+    "segs": [ {
+      "utf8": "group of people in this case, you should\nabsolutely use the analytic mode."
+    } ]
+  }, {
+    "tStartMs": 2821281,
+    "dDurationMs": 1879,
+    "segs": [ {
+      "utf8": "I don't know, it's different for\nevery single company."
+    } ]
+  }, {
+    "tStartMs": 2823160,
+    "dDurationMs": 2570,
+    "segs": [ {
+      "utf8": "But think hard about it, I don't know."
+    } ]
+  }, {
+    "tStartMs": 2825730,
+    "dDurationMs": 2874,
+    "segs": [ {
+      "utf8": "\u003e\u003e But if it's not for you,\nyour intuition is lying to you."
+    } ]
+  }, {
+    "tStartMs": 2828604,
+    "dDurationMs": 772,
+    "segs": [ {
+      "utf8": "\u003e\u003e Yeah, yes, yes."
+    } ]
+  }, {
+    "tStartMs": 2829376,
+    "dDurationMs": 6715,
+    "segs": [ {
+      "utf8": "\u003e\u003e Every time, and you have to supplement\nwith data or talking to users or whatever."
+    } ]
+  }, {
+    "tStartMs": 2836091,
+    "dDurationMs": 4039,
+    "segs": [ {
+      "utf8": "\u003e\u003e So shockingly, we were 100% on time."
+    } ]
+  }, {
+    "tStartMs": 2840130,
+    "dDurationMs": 2572,
+    "segs": [ {
+      "utf8": "If everyone can thank these guys for\ncoming out today, appreciate it."
+    } ]
+  }, {
+    "tStartMs": 2842702,
+    "dDurationMs": 3598,
+    "segs": [ {
+      "utf8": "\u003e\u003e [APPLAUSE]"
+    } ]
+  } ]
+}
