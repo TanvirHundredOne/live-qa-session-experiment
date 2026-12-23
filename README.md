@@ -1,6 +1,6 @@
 # live-qa-session-experiment
 Experiment Live Q/A session with Multi-modal LLMs
-
+#### video dataset, <a src="https://kaggle.com/datasets/df4922f1257431b22bb9ae40da5b7b7999af40d601dca0e6376af57718b66be2">kaggle link</a>
 ### commit nov 24, 2026
 - Added exploration agents for each university courses' youtube playlists;  
 - Check which video in each playlist has Q/A session/metada/video section;
@@ -27,3 +27,7 @@ Experiment Live Q/A session with Multi-modal LLMs
         ```
 ### commit nov 25, 2026
 - added consolidated qa session information;
+
+
+### commit dec 23 2026
+- generated transcript using whisper.cpp, using kaggle notebook, and dataset.
